@@ -53,14 +53,14 @@ variable {X E : Type*} [TopologicalSpace X] [T2Space X]
 omit [NormedSpace ℝ E] in
 /-- A continuous trajectory which remains in a compact subchart until
 a positive time also belongs to the chart at that time. -/
-theorem chart_at_limit (e : OpenPartialHomeomorph X E) (p : ℝ → X)
-    (hc : ContinuousOn p (Ici 0)) {q : E} {R t : ℝ} (ht : 0 < t)
+theorem chart_at_limit_after (e : OpenPartialHomeomorph X E) (p : ℝ → X)
+    (hc : ContinuousOn p (Ici 0)) {q : E} {R a t : ℝ} (ha : 0 ≤ a) (ht : a < t)
     (hR : closedBall q R ⊆ e.target)
-    (h : ∀ u ∈ Ico 0 t, p u ∈ e.source ∧ ‖e (p u) - q‖ < R) :
+    (h : ∀ u ∈ Ico a t, p u ∈ e.source ∧ ‖e (p u) - q‖ < R) :
     p t ∈ e.source ∧ ‖e (p t) - q‖ ≤ R := by
   have hlim : Tendsto p (𝓝[<] t) (𝓝 (p t)) :=
-    ((continuousWithinAt_iff_continuousAt (Ici_mem_nhds ht)).mp
-      (hc t ht.le)).tendsto.mono_left nhdsWithin_le_nhds
+    ((continuousWithinAt_iff_continuousAt (Ici_mem_nhds (ha.trans_lt ht))).mp
+      (hc t (ha.trans ht.le))).tendsto.mono_left nhdsWithin_le_nhds
   have hclosed := ((isCompact_closedBall q R).image_of_continuousOn
     (e.symm.continuousOn.mono hR)).isClosed
   have hm : p t ∈ e.symm '' closedBall q R := by
@@ -154,7 +154,7 @@ theorem stays (hC : 0 ≤ C) (hM : 0 < M) (hR : closedBall q R ⊆ e.target)
     exact ⟨hys, hyb, hyv⟩
   by_contra hbad
   obtain ⟨u, hu, hno, hgood⟩ := first_failure P h0 hbad ht.1 hopen
-  have he := chart_at_limit e p h.cont hu.1 hR fun y hy =>
+  have he := chart_at_limit_after e p h.cont le_rfl hu.1 hR fun y hy =>
     ⟨(hgood y hy).1, (hgood y hy).2.1⟩
   have hall : ∀ y ∈ Icc 0 u, p y ∈ e.source := by
     intro y hy
