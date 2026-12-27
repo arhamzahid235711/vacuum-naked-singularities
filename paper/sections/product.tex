@@ -3,65 +3,361 @@
 
 \subsection{MS-R5a. Identity in the full product}
 
-Use the long completion of GC-024c--e and the clock in UE-006 \S{}3. By GC-026c and GC-028e--f the spacetime of MS-R1 has the entire regular exterior product
+\begin{proposition}[The specified optical exterior]
+Use the long completion of GC-024c--e and the clock
+of UE-006 \S{}3. In the dilated units the spacetime
+of MS-R1 has the entire regular optical product
 \[
-       -1\le U<0,\qquad 0<V_R<\infty,\qquad \xi\in S^2
+                  -1\le U<0,\qquad 0<V_R<\infty,
+                                    \qquad \xi\in\Sph .
 \]
-in dilated units, including the earlier part of that exterior. The angles $\xi$ are the original Lie labels, with the one fixed change of sphere chart if specified in the data. The projected characteristic field of (8) in GC-026c is precisely the projection of the null normal divided by its positive $v$ component. This follows by differentiating the null symbol with respect to the angular covector with the opposite sign for a graph. Hence transport of the section labels along that field gives the required Lie angles. The graph foliation has no zero transverse differential at any finite regular point. In particular the cone normalization $-2\nabla U=\partial_\lambda$ on $U=-1$ propagates from the open collar by affinity, and fixes the lapse in the given $V_R$ clock for every finite cut.
+The parameters are those of the original prescription,
+including its one fixed choice of sphere chart. A
+second full product with the same earlier geometry,
+data and clocks agrees over the marking, provided the
+metrics have the regularity of GC-001 after returning
+to these gauges on compact regular rectangles. On
+each outgoing generator the lapse-renormalized distance
+from the incoming front ranges over $[0,\infty)$.
+\end{proposition}
 
-As in GC-028e, the old solution coincides exactly throughout the retained bounded-ratio wedge. For any already given full geometric product with the same earlier geometry and the same entire prescription, use instead \textbf{any} finite $V_p>0$, with $-1<U_p<0$. In the two products on
-\[
-         [-1,U_p]\times[c,V_p]\times S^2,\qquad
-                    0<c<\min(-U_p,V_p),
-\]
-the lower face is contained in the common regular earlier solution. The entire left face has identical $\gamma,\Omega$ by GC-024e and the lapse identity. If a later angular gauge was shifted, return to the transported labels, starting at the common earlier part on each generator. A power reparametrization is undone on $V_R>0$. These comparisons require genuine product coordinates, the specified clocks and at least the regularity of GC-001 after the changes on compact regular rectangles. GC-001 identifies every such pair of rectangles. Their union gives a marked isometry \textbf{onto} the entire prescribed product, regardless of an independent maximality assertion for that product. The inclusion result of MS-R4 is still the conclusion under its weaker geometric hypotheses without such a product. Neither argument compares two distinct free extensions or selects among unspecified choices of an interior.
+\begin{proof}
+\step{Comparison.}
+GC-026c and GC-028e--f give this product by adjoining
+the earlier region of the exterior. The projected field
+of GC-026c (8) is the angular projection of the null
+normal divided by its positive $v$ component, as computed
+in GC-028f. Thus transporting the labels gives the required
+Lie angles. The foliation has nonzero transverse derivative
+at all finite regular points. On $U=-1$ the normalization
+$-2\nabla U=\partial_\lambda$ continues by affinity from
+the common open collar and fixes the lapse for the given
+$V_R$ clock at every finite cut.
 
-We also verify the range of the lapse-renormalized coordinate in SR 6496. Fix any compact interval $0<\rho_0\le\rho=-U\le1$. In the outer slab of GC-028f the graph is $u=F_\rho(x,\vartheta)$ in MS-5 units. The bounds for $\log w$ along characteristics and positivity of the starting $w$ imply $w=-F_\rho\ge c_{\rho_0}>0$ there. The estimates for $R$ bound $d_\vartheta F_\rho$. The unlogged equation is
+Agreement with the original solution on the retained
+bounded-ratio wedge follows from GC-028e. For two full
+products use \emph{any} finite $V_p>0$, $-1<U_p<0$ and
+the rectangles
 \[
- (F_\rho)_x=\mathcal H(x,\vartheta,F_\rho,d_\vartheta F_\rho),
- \qquad \mathcal H=a-b p-|c-E p|^2 ,
+        [-1,U_p]\times[c,V_p]\times\Sph,\qquad
+                                       0<c<\min(-U_p,V_p).
 \]
-where the coefficients are evaluated at the graph. By the conormal estimates with the preceding separation, $\partial_u\mathcal H$ is bounded by $C_{\rho_0}$ up to $x=1$, uniformly on $x<1$. The label derivative $J=-\partial_\rho F_\rho$ satisfies
+Undo any power change of $V_R$ on the positive axis.
+Return from shifted labels to the transported ones,
+starting in the common earlier region on each generator.
+The GC-001 regularity hypothesis concerns the resulting
+coordinates. For instance a $C^8$ metric in the resulting
+gauge suffices. One must allow for any derivative loss
+in the preliminary change.
+
+
+The lower face is in the common regular earlier solution.
+It gives $b,\gamma,\Omega$ and the corner torsion.
+The entire left face has identical $\gamma,\Omega$ by
+GC-024e and the lapse identity. GC-001 identifies the
+metrics on each such rectangle. These identifications
+agree on intersections and give a marked isometry onto
+the full product without a separate maximality assumption.
+Under the weaker hypotheses of MS-R4 one obtains the
+inclusion there. Neither argument selects an interior
+or compares distinct free extensions.
+
+\step{The range in the affine clock.}
+We verify the range in SR line 6496. Fix
+$0<\rho_0\le\rho=-U\le1$. In the outer slab of GC-028f
+write $u=F_\rho(x,\vartheta)$ in the MS-5 units.
+The starting values of $w=-F_\rho$ have a positive
+minimum in this label range. The characteristic bound
+on the change of $\log w$ gives $w\ge c_{\rho_0}>0$,
+and the estimate for $R$ bounds $d_\vartheta F_\rho$.
+Before taking the logarithm the equation is
+\[
+ \begin{aligned}
+ (F_\rho)_x&=\mathcal H(x,\vartheta,F_\rho,d_\vartheta F_\rho),\\
+ \mathcal H(x,\vartheta,u,p)&=a-b\cdot p-|c-Ep|^2 .
+ \end{aligned}
+\]
+By the separation from the front, (S11)--(S12) and the
+ordinary collar estimates give a bound $C_{\rho_0}$ on
+$\partial_u\mathcal H$ at the arguments of the graph,
+uniformly on $0\le x<1$. This derivative holds $p$ fixed.
+Differentiating at fixed $(x,\vartheta)$ gives for
+$J=-\partial_\rho F_\rho$
 \[
        (\partial_x-\partial_p\mathcal H\cdot\partial_\vartheta)J
-                 =(\partial_u\mathcal H)J .
+                                        =(\partial_u\mathcal H)J .
 \]
-Its initial positive minimum on this compact label range and the finite $x$-interval give $0<c'_{\rho_0}\le J\le C'_{\rho_0}$. In the dilated physical metric $g$, (S0) gives $-2\nabla_g V_R=V_0^{-1}\partial_u$. Thus
+At $x=0$ the sign argument of GC-028f gives a positive
+minimum, including the one-sided derivative at $\rho=1$.
+The $x$ interval has length one. Consequently
+$0<c'_{\rho_0}\le J\le C'_{\rho_0}$.
+
+
+For the first dilated physical metric $g$, (S0) gives
+$-2\nabla_g V_R=V_0^{-1}\partial_u$ since
+$g^\sharp=V_0^{-2}g$ and $v=V_R/V_0$ on the outer piece.
+The inverse label derivative is $\partial_u U=1/J$.
+Hence
 \[
-  \Omega_{\rm DN}^{-2}=-2g^{-1}(dU,dV_R)
-    =V_0^{-1}\partial_u U=(V_0 J)^{-1}.
+           \Omega_{\rm DN}^{-2}=-2g^{-1}(dU,dV_R)
+                       =V_0^{-1}\partial_u U=(V_0 J)^{-1}.
 \]
-In particular $\hat V=\int_0^{V_R}\Omega_{\rm DN}^2\,dV'_R$ at fixed $U,\xi$ increases without bound on every outgoing ray. Its integral is finite at zero by the power chart and $2\kappa<1$. This gives the full affine range $[0,\infty)$, with no uniform assertion as $\rho_0\downarrow0$. Completeness along these outgoing rays is compatible with the bounded inward lengths of MS-R1.
+In particular at fixed $U,\xi$,
+\[
+                      \hat V=\int_0^{V_R}
+                                \Omega_{\rm DN}^2\,dV_R'
+\]
+is strictly increasing and unbounded. At zero the power
+chart gives $\Omega_{\rm DN}^2=(V_R/\rho)^{-2\kappa}W^2$
+with bounded $W$, integrable since $2\kappa<1$. Since
+$\partial_{\hat V}=-2\nabla_g U$ on the ray this gives
+the full affine range. On $U=-1$ one adds $\Lambda_H$
+to recover the marked clock from the vertex. The proof
+makes no uniform assertion as $\rho_0\downarrow0$.
+Completeness on these outgoing rays is compatible with
+the bounded inward lengths of MS-R1.
+\end{proof}
 
 \subsection{MS-R5b. Finite regularity on the open exterior}
 
-Here is a regularity check for the constructed product itself. One can fix any required finite $n\ge 8$ in advance. It suffices to have the left and lower data on these rectangles through $2s_*+100$ usable ordinary orders with $s_*=12(n+20)$, by the choices for GC-018 and GC-024. All bounds in this paragraph and the lift below can depend on the individual compact rectangle. No high regularity on an infinite-time limit of conformal charts is assumed.
+\begin{proposition}
+Fix any finite $n\ge8$ in advance and set
+$s_*=12(n+20)$. Suppose the actual left and lower data
+on each rectangle in MS-R5a have $2s_*+100$ usable
+ordinary orders, as provided by the choices for GC-018
+and GC-024. Then the constructed regular product has a
+$C^n$ metric, including the one-sided regular boundaries.
+The bounds may depend on the individual compact rectangle.
+\end{proposition}
 
-First take $C^{12}$ in the parallel charts of MS-R1 on each regular compact piece. On the final slab this uses $k_s=24$, the lower bounds through 13 derivatives and (S12), since both the inverse distance to $u=0$ and the inverse conformal factor are bounded there. Indeed the geometry has conormal derivatives through 13 in supremum by steps 1--7 of MS-5c with the Sobolev reserve, and the coframe is algebraic in those coefficients. In the collar use the unshifted bounds and the estimates on the front and tilt in that argument. On the first segment the available reserve is larger. Use compactness with one spare derivative. The characteristic ODE in GC-028e thus gives a $C^{11}$ chart on the regular product and a $C^{10}$ metric, including the one-sided boundaries. The coordinate isometry at a regular join gains one derivative over the metric there by the transformation law for the Christoffels. Thus (3) of GC-018 holds, since $\mathcal F$ there uses at most two metric derivatives. The initial $\mathcal F$ on both axes has $H^{s_*}$ angular bounds by the face integrations in GC-018a, with the actual positive lapse on each face. Those integrations use no unit-lapse existence theorem.
+The argument raises the regularity of a solution that
+has already been obtained. The estimates of GC-018b
+were a priori estimates on smooth solutions, so we
+justify their use at each new order. We use no high
+regularity of a limiting conformal metric at infinity.
 
-We give the lift since the estimates in GC-018b were a priori estimates for smooth solutions. On this rectangle translate $U,V_R$ to $x,y$ with lower corner $(0,0)$. We claim $\mathcal F\in L^2_{x,y}H^s_q$ successively for $9\le s\le s_*$. At the preceding order $s-1$, (5) of GC-018b is valid on almost every sphere by the weak first-order elliptic estimate. More explicitly, if $f=\Omega X,\Omega Y,\eta,\bar\eta$, then $f\in H^{s-1}$. For the system div on trace-free tensors or div-curl on one-forms, the differentiated equation at order $s-1$ has $L^2$ right side bounded by $C N_{s-1}$, including the differentiated trace after discarding it. The coefficient $D\gamma$ is an entry of $\mathcal F$. One can apply the basic estimate to the equivariant regularization of these $L^2$ unknowns. The commutator with a leading coefficient times a derivative is bounded in $L^2$ by the $L^2$ norm of the unknown, by (S16) of UE-016. Differentiating the trace commutator gives that same bound plus a multiplier with one coefficient derivative. Weak compactness therefore gives (5) at this order. The same argument gives $H^8$ bounds for these $Df$ from (3).
 
+\begin{proof}
+\step{Initial regularity and traces.}
+Take $C^{12}$ on each compact regular piece in the
+parallel charts of MS-R1. Indeed on the final slab use
+$k_s=24$ and the lower conormal suprema through order
+$\ell_s=13$ in steps 1--7 of MS-5c. Both the inverse
+distance to $u=0$ and the inverse conformal factor are
+bounded here. The coframe is algebraic in the controlled
+coefficients by (S12). Near the boundary use the
+unshifted estimates and the front and tilt bounds,
+and on the first piece the larger reserve. Compactness
+then costs one order. Thus GC-028e gives a $C^{11}$
+chart and a $C^{10}$ metric on the product, with its
+one-sided boundaries. The coordinate isometry on each
+regular overlap gains one order over the metric by
+the Christoffel transformation law.
 
-Put $T_I=J_h\mathcal L^I_{\mathrm{rot}}$ as in UE-016, $|I|\le s$, and $B_s^h=\sum_I\|T_I\mathcal F\|_2$. We have
+Translate $U,V_R$ to $x,y$ respectively with lower corner
+$(0,0)$, and use all the notation of GC-018b. Its (3)
+holds since $\mathcal F$ uses at most two metric derivatives.
+The initial $\mathcal F$ on both axes has angular bounds
+through $H^{s_*}$ by the face integrations of GC-018a,
+with the \emph{actual} positive lapse on each face.
+In detail, on $x=0$ the direct shape and nonaffinity
+follow from $V\gamma,V\Omega$, and $Z,p$ are known.
+Integrate
 \[
-       \sum_{I,f}\|D T_I f\|_2+
-       \sum_I\|T_I\mathcal R\|_2
-                   \le C_s(B_s^h+N_{s-1}) .                      \tag{R5}
+               V\eta=Z+p(2d\log\Omega-\eta)
 \]
-To see the first estimate use (5)'s div and div-curl systems on $T_I f$. The commutator with all rotations on the differentiated $f$ is bounded by $C\|T_I f\|_2$ using (S16). Terms with $s$ derivatives on a single multiplier in $\mathcal F$ use the first inequality of (S16) and the $C^2$ norms of all low factors. For the discarded trace commute $T_I$ into $\gamma^{-1} f$ and take one angular derivative. The leading commutator on $D\mathcal L^I_{\rm rot}f$ has just been estimated, and $D\gamma$ is in the list. No more than $s$ derivatives fall on a single entry in the remaining terms. When none has $s$ derivatives the product costs $C N_{s-1}$. Indeed the derivative total is at most $s+1$. Put the highest order in $L^2$, the others with two additional orders in $L^\infty$, and interpolate from the fixed $H^8$ bound. For $s=9$ all orders used are at most eight. For $s>9$ the total excess over eight among the factors costing more than eight is at most $s-9$. This follows for a single such factor from the individual bounds and for $j\ge2$ from $s+1+2j-8j\le s-9$. This proves the first estimate and then the second, applying the same products with $Df$ now among the fields. The differentiated transport and curvature principal coefficients in (4) of GC-018b satisfy exactly these commutator bounds. Only the uncommuted principal terms still contain one derivative of the new unknowns.
+from the regular corner, then the equations for
+$Vb,V\bar p,V(\Omega Y),V\bar\omega$ with Gauss
+substituted. This gives all the other entries, including
+the required angular expressions, without unknown
+transverse jets. The lower face has the interchanged
+description with prescribed shift and already lies
+in the old solution. The reserve covers these angular
+derivatives, the clock and angular changes and the
+ordinary face derivatives used below in (9).
+This step uses the constraints alone.
 
 
-At fixed $h>0$, $T_I\mathcal F\in L^2_{x,y}H^1_q$ by the two derivative gain, and its evolution derivatives in the respective null variables are in $L^2$ by (4) and (R5). The $L^2$ traces for these differentiations are the indicated initial $T_I$ traces by distributional continuity of the original classical fields. Thus the integrated product rule and angular adjoint cancellations in (6) give
+\step{Weak angular estimates on a sphere.}
+We prove $\mathcal F\in L^2_{x,y}H^s_q$ successively for
+$9\le s\le s_*$. Denote the rotations by $\mathcal L_i$
+and use the equivariant operators $J_h$ of UE-016
+(S16), acting on each round tensor bundle. They commute
+with $D$ including its extra slot. For
 \[
- \partial_x E_x^h+\partial_y E_y^h
-       \le C_s(E_x^h+E_y^h+N_{s-1}^2)
+         f\in\{\Omega X,\Omega Y,\eta,\bar\eta\}
 \]
-with the regularized energies defined as there. The last term is integrable by induction. The same exponential weighting gives the two fluxes in (7) and the integrated energy with constants independent of $h$. Taking weak limits gives the claim, and the limiting flux bounds for almost every fixed $x$ and $y$ by weak-star compactness. At $s=s_*$, (8) follows also for these solutions. For instance at almost every fixed $y$ all fields have $L^2_x H^s$ control, so their $x$ equations where used at order $s-1$ have $L^2_x L^2_\omega$ differentiated right sides. The complementary flux gives the uniform integral bound on the principal sources. In the remaining $N_{s-1}$ term the portion measured by the complementary flux also has a uniform integral, and the part being transported obeys Gronwall at that $y$. The same holds interchanging $x,y$, giving (8) with essential supremum. Distributional continuity extends the bound to each sphere.
+we first have the estimate GC-018b (5) at order $s-1$
+on almost every sphere. To see this, the system of
+divergence on trace-free tensors or divergence and curl
+on one-forms, differentiated $s-1$ times by rotations,
+has $L^2$ right side bounded by $C N_{s-1}$. In treating
+the discarded trace use that $D\gamma$ is already in
+$\mathcal F$. The unknown at this stage is only in $L^2$.
+Apply the basic elliptic estimate to its regularization
+by $J_h$. For a leading coefficient $A$ multiplying
+$D$ the commutator $[J_h,A]D$ is bounded on $L^2$
+by (S16) with the low $C^3$ bound on $A$. The same
+estimate and the multiplier bound apply to
+\[
+        D[J_h,\gamma^{-1}]z
+         =[J_h,\gamma^{-1}]Dz+[J_h,D\gamma^{-1}]z
+\]
+in the trace term, with the indicated contractions
+understood. Passing to a weak limit gives the angular
+derivative in $L^2$, as required in (5). In particular
+(3) gives a uniform $H^8$ bound on $Df$ by this argument
+at the base order.
+
+\step{The next angular order.}
+Put
+\[
+          T_I=J_h\mathcal L^I,\qquad
+          B_s^h=\sum_{|I|\le s}\|T_I\mathcal F\|_2 .
+\]
+We claim
+\[
+     \sum_{I,f}\|D T_I f\|_2+\sum_I\|T_I\mathcal R\|_2
+                           \le C_s(B_s^h+N_{s-1}).                \tag{R5}
+\]
 
 
-The ordinary induction of GC-018c now applies to the solution itself. Here is a justification before assuming the new ordinary derivatives exist. The angular bounds and low continuity first give continuity into $C^{s-4}_q$ by interpolation and Sobolev embedding. Given ordinary derivatives through $m-1$ in $C^j_q$, (9) there gives the $m$-th $x$ derivatives of $\mathcal A,\mathcal C$ into $C^{j-2}_q$. Integrate $b_y=k(\mathcal C)$ from the smooth incoming values to get the same for $b$. The equation for $\mathcal B$ along $y$ is then an ODE with $m$ continuous parameter derivatives of its coefficients in $C^{j-4}_q$, giving that derivative from the incoming values. In the other direction obtain the $m$-th $y$ derivatives of $\mathcal B,\mathcal C,b$ from their equations. Pull the $\mathcal A$ equation back by the flow of $b$ in $x$ and differentiate the integral equation in $y$. Equivalently use successive difference quotients of the linearized transports. At the last step the source contains the already obtained $y$ derivatives and at most one drift derivative of lower $y$ jets of $\mathcal A$. For precision, subtract the equations for the $(m-1)$-st $y$ derivative at $y+h,y$ and use the drift at $y+h$ on the quotient. Smooth dependence of the algebraic kernels gives coefficients and sources converging in $C^{j-5}_q$, the drift difference acting on the known jet. The linear transport estimate along its regular characteristics gives convergence of the quotient into $C^{j-6}_q$, also one-sided at the end cuts. This uses only one parameter differentiation of the transport equation at a time. Mixed derivatives follow directly from (9) with lower total order on the right. Losing eight angular orders per step suffices. This proves $C^n$ on the regular product, with the separate one-sided and affine junction regularity of GC-017--018 unchanged at $V_R=0$. No estimate in this lift is used to initiate the original evolution.
+Use the same div and div-curl systems on $T_I f$.
+If all rotations land on the differentiated unknown,
+the commutator has the relative estimate
+\[
+              \|[J_h,A]D\mathcal L^I f\|_2
+                               \le C\|J_h\mathcal L^I f\|_2
+\]
+by (S16). Products with $s$ derivatives on one
+$\mathcal F$ entry are bounded by $C_s B_s^h$ using
+the first inequality of (S16) with $C^2$ low factors.
+An angular derivative adjoining $s-1$ rotations has
+the same bound since $J_h$ commutes with $D$ and
+rotations span the angular directions. For the removed
+trace commute $T_I$ through the contraction with
+$\gamma^{-1}$ and differentiate once more. The leading
+commutator was just estimated. The other terms use the
+multiplier estimate or the inclusion of $D\gamma$ in
+$\mathcal F$, so at most $s$ derivatives act on a
+single entry.
 
-The lapse-renormalized chart of MS-R5a on a compact positive-$V_R$ range loses at most one of these $n$ orders on the metric. Indeed in the defining integral the initial portion uses the old exterior, with $(U,\xi)$ derivatives of the integrand bounded by $C_{\rho_0} V_R^{-2\kappa}$ by GC-010 and GC-017. The rest uses $C^n$ here. Invert the strictly positive derivative in $V_R$ and pull back the metric. Thus $n\ge2N+3$ suffices on regular compact sets for the separate mixed orders $C^{1,s}_{\hat V} C^N_U C^N_\xi$. At the front itself use the affine estimates with the corresponding tangential reserve, taking $2N+2$ tangential orders in GC-017d and MS-6c in the preliminary construction. The affine parameter on $U=-1$ starts at the front in this chart and adds the marked distance $\Lambda_H$ for the original vertex clock. $\square$
+If no entry has $s$ derivatives, the product costs
+$C_s N_{s-1}$. Indeed the total is at most $s+1$.
+Put the highest in $L^2$, the rest in $L^\infty$
+using two more derivatives. The second largest count
+is at most $\lfloor(s+1)/2\rfloor\le s-3$. For $s=9$
+all norms needed have order at most eight. Otherwise
+interpolate between the fixed $H^8$ bound and $H^{s-1}$.
+The sum of the excess orders above eight is at most
+$s-9$, by the individual bound for one high factor and,
+for $j\ge2$ high factors, by
+\[
+                       s+1+2j-8j\le s-9 .
+\]
+This proves the first estimate in (R5). Apply the
+same product bounds with $Df$ among the fields for
+the second. They also control all the commutators of
+the transport and curvature principal coefficients
+in GC-018b (4). Only the unchanged principal terms
+differentiate the new unknowns.
+
+
+\step{Flux and sphere estimates.}
+At fixed $h>0$ the gain of two derivatives gives
+$T_I\mathcal F\in L^2_{x,y}H^1_q$. The derivatives
+in the respective evolution variables then lie in
+$L^2$ by (4) and (R5). The initial traces of these fields are the
+corresponding $T_I$ traces from the face calculation,
+by continuity of the original classical fields as
+angular distributions. Thus the integrated product
+rule on almost all coordinate lines and the angular
+adjoint cancellations of GC-018b (6) give
+\[
+        \partial_x E_x^h+\partial_y E_y^h
+             \le C_s(E_x^h+E_y^h+N_{s-1}^2).
+\]
+The energies are those of (6) with $T_I$ in place of
+the unregularized derivatives. The last term is
+integrable by induction. Integration with the same
+exponential weight as there gives both fluxes (7)
+and the integrated energy with constants independent
+of $h$. The weak limit proves the claim at order $s$.
+Weak-star compactness of the two families bounded in
+$L^\infty$ of one variable with values in $L^2$ of the
+other and the sphere gives the flux bounds on almost
+every fixed $x$ and $y$.
+
+At $s=s_*$ recover (8). For almost every fixed $y$
+all fields have $L^2_xH^s_q$ control. Integrate the
+$x$ equations for $A_0,Z,K,T$ at order $s-1$, with
+the drift integrated by parts in the norm inequality.
+The differentiated right sides are $L^2_xL^2_\omega$.
+In particular the principal sources involving one
+more derivative of $K,T,\bar Z$ have a uniform
+integral bound from the complementary flux of $E_y$.
+In the $N_{s-1}$ error the part measured by that flux
+has the same bound and the transported part is handled
+by Gronwall at fixed $y$. Interchange $x,y$ to recover
+$B_0,\bar Z$. We obtain (8) with essential supremum,
+and hence on every sphere by distributional continuity
+and weak compactness.
+
+
+\step{Ordinary regularity.}
+Interpolation of (8) with low continuity gives continuity
+into $H^{s_*-2}$, hence into $C^{s_*-4}_q$. Use the lists
+$\mathcal A,\mathcal B,\mathcal C,b$ in GC-018c (9).
+Given ordinary derivatives through $m-1$ in $C^j_q$,
+the equations yield the $m$-th $x$ derivatives of
+$\mathcal A,\mathcal C$ in $C^{j-2}_q$. Integrate
+$b_y=k(\mathcal C)$ from the prescribed incoming
+values to obtain the same for $b$. The equation for
+$\mathcal B$ in $y$ is now an ODE with $m$ continuous
+parameter derivatives of its coefficients in $C^{j-4}_q$.
+It gives that derivative from the incoming direct data.
+
+For the opposite direction take the $m$-th $y$ derivatives
+of $\mathcal B,\mathcal C,b$ directly from (9).
+The equation for $\mathcal A$ is a transport in $x$.
+Pull it back by the flow of $b$ and differentiate its
+integral equation in $y$, taking one parameter derivative
+at a time. More explicitly, subtract the transports of
+$\partial_y^{m-1}\mathcal A$ at $y+h$ and $y$, using
+the drift at $y+h$ on the difference quotient. The
+drift quotient acts on one angular derivative of the
+known jet at $y$. The remaining leading quotient enters
+linearly with coefficients obtained by averaging the
+derivative of the smooth kernel. All other terms use
+the already obtained jets or at most one angular
+derivative of a lower $y$ jet of $\mathcal A$.
+The coefficients and sources converge in $C^{j-5}_q$,
+and the initial values converge by the left face
+regularity. The characteristic integral and its
+angular derivatives give convergence of the quotient
+in $C^{j-6}_q$, also one-sided at the ends.
+
+For mixed derivatives use (9) directly at one lower
+total order. A loss of eight angular orders per step
+suffices. As $s_*=12(n+20)$ this proves the desired
+$C^n$ regularity, independently of the one-sided and
+affine estimates at $V_R=0$. No step of this lift is
+used to start the evolution.
+\end{proof}
+
+
+In the lapse-renormalized chart the metric loses at most
+one of the $n$ orders on a compact positive-$V_R$ range.
+Indeed for the initial part of the defining integral
+use GC-010 and GC-017, bounding the $(U,\xi)$ derivatives
+of the integrand by $C_{\rho_0}V_R^{-2\kappa}$ with the
+reserve chosen in advance. The remaining part uses the
+$C^n$ product metric. Invert the positive derivative in
+$V_R$ and pull back the metric. Thus $n\ge2N+3$ suffices
+for the separate mixed orders
+$C^{1,s}_{\hat V}C^N_U C^N_\xi$ on regular compact sets.
+At the front take $2N+2$ tangential orders in GC-017d
+and MS-6c in the preliminary construction.
 
 \subsection{MS-R6. Separation of the marked data at the rough cut}
 \label{sec:separation}
@@ -235,347 +531,1739 @@ the entire family.
 
 \subsection{UE-024. Detecting the axis from the marked germ}
 
-We need a fact for identifying a second realization of the same data. Use the estimates and raw projections of GC-023 or the replacement GC-037. The two direct constructions have these inputs by GC-027k and MS-7e. In the actual unit vertex tetrad the magnetic Weyl tensor satisfies
+\begin{lemma}[A magnetic curvature component at the regular vertex]
+Use the individual bounds and projections of GC-023 or
+their GC-037 variant. These include both direct families
+by GC-027k and MS-7e. In the actual unit vertex tetrad
+with axis $\mathbf e_3$, the magnetic Weyl tensor satisfies
 \[
-        |B_{\rm mag}(\mathbf e_3,\mathbf e_3)|(p(1))\ge c_\gamma\epsilon
+          |B_{\rm mag}(\mathbf e_3,\mathbf e_3)|(p(\rho))
+                                 \ge c_\gamma\epsilon\,\rho^{-2}
 \]
-for all sufficiently small positive amplitudes at fixed shape, orders and estimate constants. Here $\mathbf e_3$ is the specified axis in the sphere of directions. Either time orientation gives the same absolute value. By homothety the bound acquires a factor $\rho^{-2}$ at $p(\rho)$. No symmetry of the open interior or comparison of the rough cuts is used.
+for every sufficiently small positive amplitude at fixed
+shape, orders and estimate constants. The absolute value
+is independent of the choice of time orientation.
+\end{lemma}
 
-\textbf{Moment in the raw chart.} Use old $u,v,\omega$, $r=-u,\ x=-v/r=-\lambda$, and $F=r^2\Omega^2\underline\alpha$ in the GC-010 unit screen $r^{-1}U$, with the positive isometry at zero. Here $U$ denotes the screen isometry and $J=\mathbf e_3\times\omega=\partial_\phi$. At $r=1$, GC-017 (4),(8) and GC-037 give
+The proof uses a single moment of curvature on a sphere
+strictly within the homogeneous region. It needs neither
+a prior symmetry of the open interior nor an identification
+of the rough cut in any second solution.
+
+\begin{proof}
+By homothety it suffices to take $\rho=1$.
+
+\step{A moment in the actual directions.}
+In the original $u,v,\omega$ coordinates put
+$r=-u$ and $x=-v/r=-\lambda$. Use the normalized
+incoming extreme $F=r^2\Omega^2\underline\alpha$
+in the unit screen $r^{-1}U$ of GC-010 with the
+positive isometry at zero. Here $U$ denotes the
+screen isometry and
+$J=\mathbf e_3\times\omega=\partial_\phi$. At $r=1$,
+GC-017 (4),(8) and GC-037 give
 \[
- F_0=\tfrac12\epsilon S_q(\beta J)+O_\gamma(\epsilon^2)
+                 F_0=\tfrac12\epsilon S_q(\beta J)
+                                  +O_\gamma(\epsilon^2).
 \]
-in these same original directions. The free rotation $c_\epsilon J$ is killed by $S_q$. In GC-037 the $O_\gamma(\epsilon)$ diffeomorphism acts on the smooth leading profile with error $O_\gamma(\epsilon^2)$ after including the amplitude. No such angle map is extended through the axis.
+The possible free rotation $c_\epsilon J$ is killed by
+$S_q$. In GC-037 the $O_\gamma(\epsilon)$ change of
+angles acting on the fixed smooth leading profile costs
+$O_\gamma(\epsilon^2)$ after including its amplitude.
+We extend no such angle map through the centre.
 
-For the interior half of GC-011 (4) use $e=O(E)$ with $E\lesssim_\gamma\epsilon$ as above, giving
+Use the interior estimate GC-011 (4) with $e=O(E)$,
+$E\lesssim_\gamma\epsilon$, to obtain
 \[
-                \|F-F_0\|_{C^0}\le C E x^{.90}.
+                       \|F-F_0\|_{C^0}\le C E x^{.90}.
 \]
-Indeed GC-023 gives the raw increments for $g,B,P$ after subtraction of flat increments with $O(E x^{1-})$, including angular derivatives and $T=x\partial_x$, and deviations of $m,X$ with $O(E x^{0-})$. Integrate $VU=-mUX$ for $U$, then use GC-011 (3) for $Y$. The same increment bound holds for the incoming spin $\mathfrak c$. Explicitly, in the normalized cut metric,
+
+
+Indeed after subtraction of flat increments GC-023
+gives $O(E x^{1-})$ increments for $g,B,P$, including
+angular derivatives and $T=x\partial_x$, and
+$O(E x^{0-})$ deviations for $m,X$. Integrate
+$VU=-mUX$ for the screen and use GC-011 (3) for $Y$.
+For the incoming spin the formula in the normalized
+cut metric is
 \[
- U\mathfrak c=\nabla^q_B U-(\nabla^q B)U+
-                 \tfrac12(g^{-1}\mathcal L_B g)U.
+      U\mathfrak c=\nabla^q_B U-(\nabla^q B)U+
+                            \tfrac12(g^{-1}\mathcal L_Bg)U .
 \]
-This follows by commuting $D_B$ with angular vectors and differentiating $r^{-1}U$, since $TU=-\lambda mUX$ cancels the last term of (3). Hence $F=-\mathcal{D}Y-Y-Y^2-4PY$ has the stated increment, with zero flat part. The loss .10 is allotted before taking the amplitude small.
+This follows from GC-010 (9), since $TU=-\lambda mUX$
+cancels the last term in GC-011 (3). Thus the same
+increment estimate holds for $\mathfrak c$. Apply
+$F=-\mathcal D Y-Y-Y^2-4PY$, whose flat part is zero.
+The loss $.10$ is allotted before decreasing the
+amplitude.
 
-Put $z=-\omega_3,\ P_{\rm test}=S_q(zJ)=dz\otimes J^\flat+J^\flat\otimes dz$. The off-diagonal entries of $S_q(\beta J)$ and $P_{\rm test}$ in the polar round unit frame are $a(\theta)$ and $\sin^2\theta$, respectively. The factor two from contraction cancels the half above. Thus
+Take $z=-\omega_3$ and use the tensor
 \[
- I_\epsilon(x)=\int_{\mathbb S^2}\langle F(x),P_{\rm test}\rangle_q\,dA_q,\qquad
- I_\epsilon(0)=\epsilon m_\gamma+O_\gamma(\epsilon^2),\quad
- m_\gamma=\int_{\mathbb S^2}a(\theta)\sin^2\theta\,dA_q>0 .
+      P_{\rm test}=S_q(zJ)=dz\otimes J^\flat+J^\flat\otimes dz .
 \]
-Choose one fixed $0<x_*<.10$ small enough that $I_\epsilon(x_*)\ge\epsilon m_\gamma/2$ for all sufficiently small amplitudes.
-
-\textbf{Common limit.} Suppose the bound fails along a sequence $\epsilon\to0$ with absolute central component $o(\epsilon)$. Set $t=-u-v,\ \mathbf X=(v-u)\omega,\ z=\mathbf X/t$. Use raw Cartesian coordinates on $.65<|z|<(1-x_*/2)/(1+x_*/2)$. On the closure of this annular range with a small margin, $x=(1-|z|)/(1+|z|)$ stays in a compact subset of $(0,1/2)$. GC-023 conormals convert to scaled $C^7$ deviations $O_{x_*}(E)$ of the metric by ordinary differentiation and homogeneity. For instance $K_*\ge12$ in the stated GC-023 reserve suffices for this local use. Inside use GC-015 steps 1--3 directly, $y=t f(z)$, through $|\mathbf y|/y^0<.82$. Its input is $O(E)$ in $W^{1,12}$ by $12\check\delta<3$. The coordinate estimate is $O(E)$ in $W^{2,12}$ and $C^1$, and the wave metric is $O(E)$ from the model in $C^7$ by the quantitative elliptic argument. On $.68<|z|<.78$ the transition and inverse are $\mathrm{Id}+O(E)$ through scaled $C^7$ by the interior elliptic estimates for the coordinates on a slightly larger annulus. These orders exceed those needed for $C^2_{\rm loc}$ compactness of all-lowered curvature divided by $\epsilon$ and the flat limit of its vacuum equations. All charts have exact dilation. On compact scale intervals extract a $C^2_{\rm loc}$ limit $\mathcal R$ of $\epsilon^{-1}{\rm Rm}$ with all indices down. The chart convergence identifies a single Cartesian tensor on the overlap. By exact dilation it is defined for all positive times through the required radius ratio with a margin. It is homogeneous of degree $-2$, since the pullback curvature has weight two with four covariant slots. Applying the vacuum curvature wave identity of (S14) and dividing by $\epsilon$ gives $\Box_\eta\mathcal R=0$ componentwise. The quadratic term tends to zero and the connections and their first derivatives tend to the flat ones.
-
-The actual centre in wave coordinates is $2f(0)=(2,0)+O(E)$. Its reversed orthonormal Cartesian marking in this chart is exactly $f(0),\,\partial_i f(0)$, within $O(E)$ of the standard tetrad, by the $C^1$ transition and the flat continuous axis value in GC-023. Thus a sequence with physical magnetic $33$ component $o(\epsilon)$ yields limiting $B_{33}(2,0)=0$. No rate for a derivative of curvature at the missing axis in the old chart is needed.
-
-Back at $r=1,\ x=x_*$, $t=1+x_*,\ |\mathbf X|=1-x_*$, the two repeated incoming slots of $F$ are $\Omega e_{\rm in}=\partial_u+b^A\partial_A=-(1,\omega)+O(E)$. The unit angular slots are $(0,\mathring e_i)+O_{x_*}(E)$ since $U=(1-x_*)^{-1}\mathrm{Id}+O_{x_*}(E)$ in fixed round frames. The two minus signs cancel.
-
-In the remaining flat calculation write $R=|\mathbf X|$, $E$ for the electric part and $B$ for the magnetic part. Set
+The off-diagonal entries of $S_q(\beta J)$ and
+$P_{\rm test}$ in the round polar unit frame are
+$a(\theta)$ and $\sin^2\theta$ respectively. The factor
+two in the contraction cancels the preceding half.
+Consequently
 \[
- E_{ij}=\mathcal R_{i0j0},\qquad
- B_{ij}=\tfrac12\varepsilon_{ikl}\mathcal R_{klj0},\qquad
- e=\mathbf e_3,\quad \mu=e\cdot\omega,\quad p=-e+\mu\omega,\quad J=e\times\omega.
+ \begin{aligned}
+   I_\epsilon(x)&=\int_{\Sph}\langle F(x),P_{\rm test}\rangle_q\,dA_q,\\
+   I_\epsilon(0)&=\epsilon m_\gamma+O_\gamma(\epsilon^2),\qquad
+                  m_\gamma=\int_{\Sph} a(\theta)\sin^2\theta\,dA_q>0 .
+ \end{aligned}
 \]
-The vacuum algebraic and differential Bianchi equations pass to the limit, giving symmetric trace-free $E,B$, zero spatial divergences, $\partial_t B_{ij}=-\varepsilon_{ikl}\partial_k E_{lj}$, and $\mathcal R_{ijkl}=-\varepsilon_{ijp}\varepsilon_{klq}E_{pq}$. We have $B(e,e)(2,0)=0$, hence $B(e,e)(t,0)=0$ for every $t>0$ by homogeneity.
+The increment bound permits a \emph{fixed}
+$0<x_*<.10$ with $I_\epsilon(x_*)\ge\epsilon m_\gamma/2$
+for every sufficiently small amplitude.
 
-Use angular means $\mathop{\rm Avg}$ on spheres at fixed $(t,R)$ throughout the open timelike subcone. The function $R\mathop{\rm Avg} B(e,e)$ solves the one-space-dimensional wave equation and has both value and $R$-derivative zero at $R=0$. Hence it vanishes by the characteristic formula, since the triangle with endpoints $t\pm R$ on the axis stays in $R'/t'\le R/t$. For each ball integrate $\mathrm{div}\,B=0$ against the vectors
-\[
-                 (e\cdot \mathbf X)e,\qquad \mathbf X,\qquad (e\cdot \mathbf X)^2\mathbf X .
-\]
-The volume contractions with their gradients are $B(e,e),\ 0,\ 2(e\cdot \mathbf X)B(e,\mathbf X)$, respectively. The divergence theorem therefore gives, in order,
-\[
-         \mathop{\rm Avg}\mu B(e,\omega)=\mathop{\rm Avg} B(\omega,\omega)
-           =\mathop{\rm Avg}\mu^2B(\omega,\omega)=0.
-\]
-Differentiate the vanishing ball integral of $B(e,e)$ in time. The curl equation gives $\mathop{\rm Avg} E(e,J)=0$. Integrating $\mathrm{div}\,E=0$ against $(e\cdot \mathbf X)(e\times \mathbf X)$ gives $\mathop{\rm Avg}\mu E(\omega,J)=0$, since its volume contraction is $E(e,e\times \mathbf X)$ by symmetry.
 
-Thus with $L_0=(1,\omega)$, the limiting integrand of $I_\epsilon(x_*)/\epsilon$ at $t=1+x_*,\ R=1-x_*$ is twice
+\step{A common flat limit.}
+Suppose instead that along a sequence $\epsilon\to0$
+the physical central component is $o(\epsilon)$.
+Set
 \[
-\begin{aligned}
+         t=-u-v,\qquad \mathbf X=(v-u)\omega,\qquad
+                                              z=\mathbf X/t.
+\]
+Use these raw Cartesian coordinates on
+\[
+                 .65<|z|<(1-x_*/2)/(1+x_*/2) .
+\]
+On the closure with a small margin,
+$x=(1-|z|)/(1+|z|)$ stays in a compact subset of
+$(0,1/2)$. Homogeneity and the conormal estimates of
+GC-023 therefore give scaled $C^7$ metric deviations
+of size $O_{x_*}(E)$ by ordinary differentiation.
+For this use one may take $K_*\ge12$ within the
+stated reserve.
+
+In the inner region use the wave coordinates
+$y=t f(z)$ of GC-015, steps 1--3, through
+$|\mathbf y|/y^0<.82$. The input is $O(E)$ in
+$W^{1,12}$ since $12\check\delta<3$. The coordinate
+estimate is $O(E)$ in $W^{2,12}$ and $C^1$, and the
+wave metric is $O(E)$ from the model in $C^7$ by the
+quantitative elliptic argument. On $.68<|z|<.78$ the
+coordinate change and inverse are $\mathrm{Id}+O(E)$
+in scaled $C^7$ by estimates on a slightly larger
+regular annulus.
+
+Thus on compact scale intervals a subsequence of
+$\epsilon^{-1}{\rm Rm}$ with all four indices down
+converges in $C^2_{\rm loc}$. The transition estimates
+identify one Cartesian tensor $\mathcal R$ on the
+overlap. The coordinates have exact dilation, so the
+limit is defined for all positive times through the
+desired radius ratio with a strict margin. Its
+components are homogeneous of degree $-2$, since the
+pullback has weight two and there are four covariant
+slots.
+
+
+The vacuum algebraic and differential Bianchi equations
+pass to the flat limit. In particular
+$\Box_{\eta_{\rm M}}\mathcal R=0$ componentwise, by
+taking a divergence of the differential Bianchi equation
+and commuting flat derivatives. Equivalently in the
+curvature wave identity used before UE-016 (S14),
+divide by $\epsilon$. The quadratic source tends to zero
+and the connections and their first derivatives tend
+to the flat ones.
+
+The centre in the wave coordinates is
+$2 f(0)=(2,0)+O(E)$. Its reversed Cartesian tetrad
+there is exactly $f(0),\partial_i f(0)$, within
+$O(E)$ of the standard tetrad, by the $C^1$ transition
+and the continuous flat value on the axis in GC-023.
+This needs no estimate on derivatives of curvature in
+the old chart at the axis. On the test sphere $r=1$,
+$x=x_*$ the time and radius are $t=1+x_*$,
+$|\mathbf X|=1-x_*$. In the two repeated incoming
+slots of $F$ the vector is
+\[
+                \Omega e_{\rm in}=\partial_u+b^A\partial_A
+                                      =-(1,\omega)+O_{x_*}(E).
+\]
+The unit angular slots are $(0,\mathring e_i)+O_{x_*}(E)$
+in a fixed round frame, since
+$U=(1-x_*)^{-1}\mathrm{Id}+O_{x_*}(E)$. The two
+minus signs cancel.
+
+\step{The sphere integral of the limiting Weyl field.}
+Now write $R=|\mathbf X|$ and use $E,B$ for electric
+and magnetic curvature. Put
+\[
+ \begin{gathered}
+      E_{ij}=\mathcal R_{i0j0},\qquad
+            B_{ij}=\tfrac12\varepsilon_{ikl}\mathcal R_{klj0},\\
+      e=\mathbf e_3,\qquad \mu=e\cdot\omega,\qquad
+                  p=-e+\mu\omega,\qquad J=e\times\omega .
+ \end{gathered}
+\]
+
+
+The vacuum identities give symmetric trace-free
+$E,B$ with zero spatial divergences,
+\[
+ \partial_tB_{ij}=-\varepsilon_{ikl}\partial_k E_{lj},
+   \qquad \mathcal R_{ijkl}=-\varepsilon_{ijp}\varepsilon_{klq}E_{pq}.
+\]
+By the centre and tetrad limits, $B(e,e)(2,0)=0$.
+Homogeneity gives $B(e,e)(t,0)=0$ for every $t>0$.
+
+Take angular means $\operatorname{Avg}$ at fixed $t,R$
+within the open timelike subcone under consideration.
+The function $R\operatorname{Avg} B(e,e)$ solves the
+one-dimensional wave equation, with zero value and
+$R$ derivative at $R=0$. The characteristic formula
+makes it zero throughout. Indeed the triangle with
+endpoints $t\pm R$ on the axis stays in
+$R'/t'\le R/t$.
+
+On the ball of radius $R$ at fixed $t$, integrate
+$\dv B=0$ against
+\[
+            (e\cdot\mathbf X)e,\qquad \mathbf X,\qquad
+                                  (e\cdot\mathbf X)^2\mathbf X .
+\]
+The volume contractions with the gradients are
+$B(e,e)$, $0$ and $2(e\cdot\mathbf X)B(e,\mathbf X)$.
+The divergence theorem applied in this order yields
+\[
+       \operatorname{Avg}\mu B(e,\omega)=
+       \operatorname{Avg}B(\omega,\omega)=
+              \operatorname{Avg}\mu^2 B(\omega,\omega)=0.
+\]
+The third volume integral vanishes by the first
+sphere identity at all smaller radii. Differentiate
+the vanishing ball integral of $B(e,e)$ in time.
+The curl equation gives $\operatorname{Avg} E(e,J)=0$.
+Finally integrate $\dv E=0$ against
+$(e\cdot\mathbf X)(e\times\mathbf X)$. Its gradient
+contracts to $E(e,e\times\mathbf X)$ by symmetry, so
+$\operatorname{Avg}\mu E(\omega,J)=0$.
+
+
+With $L_0=(1,\omega)$ the limiting integrand of
+$I_\epsilon(x_*)/\epsilon$ is twice
+\[
+ \begin{aligned}
  \mathcal R((0,p),L_0,(0,J),L_0)
- &=2E(p,J)+B(p,p)-B(J,J)\\
- &=-2E(e,J)+2\mu E(\omega,J)+2B(e,e)
-      -4\mu B(e,\omega)+(1+\mu^2)B(\omega,\omega).
-\end{aligned}
+    &=2E(p,J)+B(p,p)-B(J,J)\\
+    &=-2E(e,J)+2\mu E(\omega,J)+2B(e,e)\\
+    &\quad -4\mu B(e,\omega)+(1+\mu^2)B(\omega,\omega).
+ \end{aligned}
 \]
-Use $p\times\omega=-J,\ J\times\omega=p$ and trace-freeness. Every mean on the right vanishes, a contradiction. Thus the absolute value of the physical magnetic $33$ component at the vertex is at least $c_\gamma\epsilon$. $\square$
+Indeed $p\times\omega=-J$ and $J\times\omega=p$
+give the two mixed terms. The spatial-spatial term
+is $E(p,J)$, and the last line uses trace-freeness
+of $B$. Every displayed mean vanishes, contradicting
+the positive lower bound on the fixed sphere. This
+proves the lemma uniformly with the indicated fixed
+constants.
+\end{proof}
+
 
 \subsection{GC-040. Exact axial symmetry from the original traces}
 
-\textbf{Conclusion.} For any solution as in UE-024, with the stated classical, homogeneous, sufficiently high-order small estimates and raw axial invariance of $g_0,B_0$, the entire interior and its regular axis admit the rotation isometries
+\begin{lemma}[Interior rotation isometries]
+For each solution in UE-024 assume the stated axial
+invariance of $g_0,B_0$ in the original directions.
+Then the entire homogeneous interior, including its
+regular axis, has the isometries
 \[
-                  (U,V,\xi)\longmapsto (U,V,R\xi)
+                         (U,V,\xi)\longmapsto (U,V,R\xi)
 \]
-for every rotation $R$ about the specified raw axis. Here $U,V$ are the original optical labels of the supplied solution. The marked directions at the vertex transform by $R$ and the affine distance to $H$ is invariant. No half-turn, geodesic-axis condition, or prior symmetry of the supplied interior is used.
+for rotations $R$ about the specified axis. The marked
+vertex directions transform by $R$ and the affine
+distance to $H$ is invariant. Here $U,V$ are the
+original optical coordinates.
+\end{lemma}
 
-\textbf{The comparison traces.}
-
-Work first in the original angles. In GC-017 (7), the difference between the rotated and original torsions solves
-$(2-D)\alpha-\mathcal L_{B_0}\alpha=0$. At a maximum of $|\alpha|_{g_0}^2$, contraction with $\alpha$ and $D,\nabla B_0=O_\gamma(\epsilon)$ imply $\alpha=0$. With this torsion fixed the expansion difference solves
-$B_0 h=(1-D+4P_0)h$, and has zero maximum of its square by the same argument. Here $2P_0=\kappa$ is constant by GC-023. The limits and the equations are justified in GC-023. The raw leading twist and drift needed for GC-017 (14)--(17) follow in the second case by GC-037 and in the first by the stated raw projections. The stationary forcing and operator now commute with rotations. The unique stationary shear is invariant by (14), and it is the actual interior trace by (16)--(17).
-
-Thus in the affine chart
+\begin{proof}
+\step{The comparison data.}
+Work in the original angles. In GC-017 (7) the difference
+$\alpha$ of the rotated and original torsions satisfies
 \[
-       v=-U,\qquad u=\int_V^0\Omega^2(U,w,\xi)\,dw
+                      (2-D)\alpha-\mathcal L_{B_0}\alpha=0 .
 \]
-the entire metric first jet at $u=0$ is invariant by GC-017 (20), including its tangential derivatives. No value of an unrenormalized lapse at $H$ was prescribed. Use the same positive square-root screen relative to the raw round metric on the two copies, then parallel transport as in GC-011. The rotation comparison identifies the frame and connection entries of (U1) at the front. It also identifies $W_3,W_4,W_2$. Curvature with the derivative pair tangential is obtained from the tangential derivative of the connection and its products, and the remaining middle scalar follows by vacuum contraction or Gauss, with normal curl for the imaginary part, as in GC-011. All limits here exist with the required angular derivatives by GC-017d. The subtracted product in $W_2-\mathcal P$ has the corresponding common trace. This use of a first jet to obtain (U1) requires no inference of a first jet in the opposite direction.
+At a maximum of $|\alpha|_{g_0}^2$ contract with
+$\alpha$. The drift of the square vanishes and
+$D,\nabla B_0=O_\gamma(\epsilon)$, forcing $\alpha=0$.
+With torsion fixed the expansion difference satisfies
+$B_0 h=(1-D+4P_0)h$ with $2P_0=\kappa$ constant, so
+its square has zero maximum as well. GC-023 justifies
+these limiting equations. The leading twist and drift
+needed in GC-017 (14)--(17) follow from the projections
+in the first prescription and from GC-037 in the second.
+Both stationary forcing and operator now commute with
+rotations. The stationary shear is unique by (14), hence
+invariant, and is the actual interior trace by (16)--(17).
 
-\textbf{Applying the timelike comparison.}
+Use the reversed affine chart
+\[
+                  v=-U,\qquad u=\int_V^0\Omega^2(U,w,\xi)\,dw .
+\]
+By GC-017 (20) the full metric first jet at $u=0$ and
+its tangential derivatives are invariant. No value of
+the unrenormalized lapse on $H$ was imposed. Use the
+same positive square-root screen relative to the round
+metric in both copies, then parallel transport as in
+GC-011. The rotation identifies the front frame and
+connection entries of (U1).
 
-Compare two copies of this same regular interior. In copy two use the ray labeled $R\xi$ wherever copy one uses $\xi$. Use Cartesian core coordinates $(Y^0,R^{-1}\mathbf Y)$ in copy two, with $Y$ from GC-015. This is a smooth chart change in the core, and on the affine overlap it has exactly the required second-copy marking. It does not presume that a rotation in the original polar variables extends smoothly to the axis.
 
-The individual bounds used by GC-014b,c hold on all scales. Indeed GC-011 with GC-023 gives the conormal bounds, including $|D^{\le2}W_0|\lesssim e\,s^{-1-.04}$, $s=u/v$, and the required mixed norm since $4/3-2-.08>-1$. The remaining curvature terms obey the required weak powers or regular bounds, with the connection estimates and derivative reserves there. The size $e$ can be made small at the fixed orders. The potentially large constants in the stationary shear trace are used only for identifying traces. GC-015 gives the $C^3$ and curvature bounds with the .80 tube margin and the affine overlap. A rotation preserves all smallness estimates in the round atlas.
+It also identifies $W_3,W_4,W_2$. With the derivative
+pair tangential, curvature is obtained from tangential
+derivatives of the connection and its products. For the
+remaining middle scalar use vacuum contraction or Gauss
+and the normal curl for the imaginary part, as in
+GC-011. GC-017d gives the required angular derivatives
+of all these limits. The product subtracted in
+$W_2-\mathcal P$ has the same trace as well. This
+derives (U1) from the first jet. No converse is used.
 
-Apply GC-014b,c. Only the estimates in the positive reversed region and equality of (U1) are used. No limiting sequence or common negative-side solution is needed. The annular identity and common tube give a local isometry from copy one to copy two throughout the core, including the regular axis. The overlap identification is the one in (U8). In particular the annular range $s\le1/5$ extends down to Cartesian ratio $2/3$ and the core through ratio .70. The second tube has the extra margin through .71. One may work up to any large fixed comparison scale by homogeneity of the original interior before truncation. For a fixed $v$, the full ray to its centre lies at comparison scales bounded by a constant times $v$, since in the core $Y^0$ is comparable to $-(U+V)\in[v,2v]$. Thus the isometry is available past every required centre. On the annulus its actual action is $(u,v,\xi)\mapsto(u,v,R\xi)$.
+\step{Timelike comparison.}
+Compare two copies of this interior with the ray
+$R\xi$ in copy two corresponding to $\xi$ in copy one.
+In copy two take the core coordinates
+$(Y^0,R^{-1}\mathbf Y)$ with $Y$ from GC-015. This
+smooth chart change has just the prescribed marking
+on the affine overlap. It presupposes no regularity
+at the axis of a rotation defined in polar variables.
 
-\textbf{Fixing the axis and the true labels.}
+The individual estimates for GC-014b,c hold on all
+scales. GC-011 and GC-023 give the conormal bounds,
+including
+\[
+         |D^{\le2}W_0|\lesssim e\,s^{-1-.04},\qquad s=u/v .
+\]
+The required mixed norm is finite with small bound
+since $4/3-2-.08>-1$. The other curvature components
+obey the weak powers or regular bounds there, with
+the required connection estimates and reserve. The
+size $e$ is small at the chosen orders. The possibly
+large stationary shear trace constants enter only in
+the trace identification. GC-015 gives the $C^3$ and
+curvature bounds through the $.80$ tube margin and
+the affine overlap. Rotation preserves these estimates
+in the round atlas.
 
-At fixed $v$ put $a(\xi)=\int_{-v}^0\Omega^2(-v,w,\xi)\,dw$. This is the positive affine depth of the vertex, continuous with angular derivatives by the integrable powers of GC-023. For each $\xi$ the annular formula for the isometry continues on
-$0<u<\min(a(\xi),a(R\xi))$ by ordinary uniqueness of affine geodesics in the regular open side. At fixed $u,v$ the angular metric is the old cut metric evaluated at the corresponding $V$, since the displacement along the generator adds only radical directions. If the two depths differed, the identity of these angular metrics, pulled back by $R$, would have a zero limit on exactly one side at the smaller depth. Indeed the vertex estimate of GC-023 gives collapse like $(V-U)^2q$, whereas every regular nonvertex cut is positive definite. This is impossible. The depths agree. Continuity fixes the same centre event, and the formula gives a global isometry with inverse the corresponding formula for $R^{-1}$. In particular $U$ and $\lambda=a(\xi)-u$ are preserved throughout.
+Apply GC-014b,c on the reversed positive side using
+the common (U1). The proof uses neither a limiting
+sequence nor a common negative-side solution. It
+gives a local isometry throughout the core including
+the regular axis. The annular identification
+$(u,v,\xi)\mapsto(u,v,R\xi)$ agrees with the tube
+identification on the overlap by (U8). The annulus
+$s\le1/5$ reaches Cartesian ratio $2/3$, while the
+core comparison reaches $.70$ with room to $.71$
+in the second tube.
 
-The raw Cartesian chart $(t,\mathbf x)=(U+V,(V-U)\xi)$ is $C^1$ relative to the smooth core chart and the metric there takes its Minkowski value on the axis by GC-023 and GC-015. Thus the centre has proper time $2U$. The outgoing affine tangent $\Omega^{-2}\partial_V$ has initial components $(1,\xi)$. These are the normalized tetrad directions, equivariant under homothety by the degree-one chart, so the differential of the isometry sends $T+\xi$ to $T+R\xi$. This does not require a parallel tetrad on a possibly accelerated orbit.
 
-Finally fix $V=V_*<0$. The future affine incoming generator is
-$\Omega^{-2}(\partial_U+b\cdot\partial_\xi)$. As $U\uparrow V_*$, its angular equation $d\xi/dU=b$ has integrable Lipschitz coefficient and speed, since $\|b\|_{C^1}\le C_{V_*}(V_*-U)^{-\check\delta}$ by the axis bounds and homogeneity. Solving also from each limiting direction $\eta$ at the upper endpoint gives all directions, by the integral equation and ordinary continuation on compact subintervals. Its endpoint is the centre $p(V_*)$ and its limiting velocity in the raw Cartesian chart is $(1,-\eta)$, since $(V_*-U)b\to0$ and $\Omega\to1$. These are genuine geodesic initial data at the centre in the smooth chart by continuity and the regular geodesic equation. The isometry thus maps this generator locally to the one on the same level with limiting direction $R\eta$. The equality continues along the whole generator by geodesic uniqueness. At any putative first finite break $U<V_*$, the target generator has a regular point at that same $U$, which the isometry already preserves. Consequently $V$ is invariant everywhere. Restriction to $-1\le U<0$ now gives the claimed action including the marked vertex and the original incoming optical label. $\square$
+By homogeneity before truncation we may take any
+fixed large comparison scale. For fixed $v$ the ray
+to its vertex remains at comparison scales bounded
+by a constant times $v$ since in the core $Y^0$ is
+comparable to $-(U+V)\in[v,2v]$. Thus the isometry
+is available through every required centre event.
+
+\step{The true axis and the marked direction.}
+At fixed $v$ put
+\[
+                      a(\xi)=\int_{-v}^0\Omega^2(-v,w,\xi)\,dw .
+\]
+This positive affine depth is continuous with the
+required angular derivatives by the integrable powers
+of GC-023. For each $\xi$ the annular formula continues
+on
+\[
+                      0<u<\min(a(\xi),a(R\xi))
+\]
+by uniqueness of affine geodesics on the regular open
+side. At fixed $u,v$ the angular metric equals the old
+cut metric at the corresponding $V$, because moving
+the angular tangent by a multiple of the generator
+does not affect its pairings. If the two depths differed,
+as $u$ tended to the smaller one the two equal metrics
+under the rotation would have a zero limit on exactly
+one side. Indeed GC-023 gives collapse like $(V-U)^2q$
+at the vertex and positivity at each nonvertex cut.
+
+It follows that $a(R\xi)=a(\xi)$. Continuity fixes the
+same centre event. The formula now gives a global
+isometry with inverse the formula for $R^{-1}$.
+In particular it preserves $U$ and the affine distance
+$\lambda=a(\xi)-u$ from the vertex. In the actual
+Cartesian chart
+\[
+                    (t,\mathbf x)=(U+V,(V-U)\xi)
+\]
+the metric takes its Minkowski value on the axis, and
+this chart is $C^1$ relative to the regular core chart
+by GC-023 and GC-015. Thus proper time there is $2U$
+and the outgoing tangent $\Omega^{-2}\partial_V$ has
+initial components $(1,\xi)$. These are the normalized
+tetrad directions and are equivariant under homothety
+by the degree-one chart. The differential of the
+isometry sends $T+\xi$ to $T+R\xi$. Parallelism of
+the tetrad along the axis is unnecessary.
+
+
+\step{The original incoming optical label.}
+For $V=V_*<0$ the future affine incoming tangent is
+$\Omega^{-2}(\partial_U+b\cdot\partial_\xi)$.
+Its angular equation $d\xi/dU=b$ has integrable speed
+and Lipschitz bound near $U=V_*$. Indeed by the axis
+estimates and homogeneity,
+\[
+                   \|b\|_{C^1}\le C_{V_*}(V_*-U)^{-\check\delta}.
+\]
+Every limiting direction $\eta$ occurs by solving
+the integral equation back from this endpoint and
+continuing on ordinary compact subintervals. The
+endpoint is the centre event $U=V_*$ and the limiting
+Cartesian velocity is $(1,-\eta)$ since
+$(V_*-U)b\to0$ and $\Omega\to1$. By the $C^1$ chart
+transition and the regular geodesic equation these
+are genuine geodesic data there.
+
+Consequently the isometry maps this geodesic locally
+to the one on the same level with limiting direction
+$R\eta$. Equality continues along the whole generator
+by geodesic uniqueness. At a first finite break
+$U<V_*$ the target generator would have a regular
+point at that same $U$, which is already preserved.
+Thus $V$ is invariant everywhere. Restrict now to
+$-1\le U<0$. This proves the assertion without any
+half-turn symmetry or geodesic-axis hypothesis.
+\end{proof}
+
 
 \subsection{MS-R7. Identifying a full product from the fixed marked cone}
 
-For each reference in Theorem MS we can compare full products without prior agreement on an open earlier piece. Here we identify a second realization of the fixed data. The argument cannot identify those data from a seed alone.
+We now compare two solutions without prescribing equality
+on any open earlier region. The datum used for comparison
+is the entire marked affine cut metric of a \emph{fixed}
+reference. The argument does not select this datum from
+a seed alone.
 
-\textbf{Product hypotheses.} Take either direct construction or any of the supplied realizations satisfying GC-023 or GC-037 with the stated geometric continuation as the first solution. For the second take a vacuum product of the interior and exterior type in GC-029, with these precise requirements.
+\begin{assumption}[Products for the marked comparison]
+Take either direct reference, or any one supplied under
+GC-023 or GC-037 with the stated geometric continuation,
+as the first solution. Take a second vacuum product of
+the interior and exterior type in GC-029. Impose the
+following precise conditions, writing $i=1,2$ for the
+solutions.
+\begin{enumerate}
+ \item There is a regular axis with proper time $2U$
+ and a homogeneous family of vertex cones through the
+ interior up to $H$, with $-1\le U<0$. Use the marked
+ tetrad transported by the dilation differential divided
+ by the dilation factor. Its time vector on the axis is
+ the unit velocity. The affine generator is $-2\nabla U$.
+ There is a second homogeneous optical coordinate
+ $U<V_i<0$ of the double-null form in GC-027g, tending
+ continuously to zero at $H$ with $\partial_\lambda V_i>0$
+ off $H$. Here $\lambda$ is affine distance from the
+ vertex. The terminal cuts
+ $\lambda=\Lambda_i=\rho\Lambda_{H,i}(\xi)>0$,
+ $\rho=-U$, are allowed to differ.
+ \item Use the joined affine chart $(U,z,\xi)$ with
+ signed outgoing affine distance $z$ from $H$ and
+ transported vertex labels as outgoing Lie angles.
+ On compact seam patches require a
+ $C^{1,\alpha}_z C^{64}_{U,\xi}$ metric for some
+ $\alpha>0$ and $C^{64}$ regular sides locally near
+ but off the seam. Require $\Lambda_{H,i}\in C^{64}$.
+ Elsewhere use at least $C^8$ regularity, the smooth
+ axis and $C^7$ markings of full rank away from the
+ vertex on all finite cuts.
+ \item Require the full regular exterior optical product
+ of MS-R5a, with $V_R>0$ tending to zero at $H$ and
+ infinity at the end of the marked cone, and the genuine
+ product topology with $H$ attached. The nonaffine clocks
+ may differ. At $U=-1$ require equality of the marked
+ cut metric for \emph{every} affine parameter.
+\end{enumerate}
+\end{assumption}
 
-\par\noindent\hspace{.5em}\textbullet\enspace On the interior there are the actual regular axis, with proper time $2U$, and the homogeneous family of vertex cones up to $H$, $-1\le U<0$. Transport the marked tetrad by the dilation differential divided by the dilation factor. At the axis the time vector is its unit velocity. The affine generator is $-2\nabla U$. Use the same whole marked cut metric at $U=-1$. Each interior has a second homogeneous optical coordinate $V_i$ with $U<V_i<0$, $V_i\to0$ continuously at $H$, $\partial_\lambda V_i>0$ off $H$, and double-null form as in GC-027g. Write the two a priori different terminal cuts as $\lambda=\Lambda_i=\rho\Lambda_{H,i}(\xi)>0$, $\rho=-U$. We do not assume they agree.
-\par\noindent\hspace{.5em}\textbullet\enspace Use the joined affine chart $(U,z,\xi)$, with $z$ signed outgoing affine distance from $H$, and the transported vertex labels as Lie angles, constant on the outgoing rays. Require a $C^{1,\alpha}_z C^{64}_{U,\xi}$ metric for some $\alpha>0$ on compact parts of the seam with $C^{64}$ regular sides locally near it \textbf{off} the seam. Require $\Lambda_{H,i}$ of class $C^{64}$. Elsewhere use at least $C^8$ regularity, the smooth axis and $C^7$ finite-cut markings with full rank away from the vertex.
-\par\noindent\hspace{.5em}\textbullet\enspace On the exterior require the full regular optical product of MS-R5a, with its $V_R>0$ tending to zero at $H$ and infinity at the end of the marked cone. Use the genuine product topology with $H$ attached. The two nonaffine clocks need not be identical. The initial metric is compared at \textbf{every} marked affine parameter.
 
-Then the solutions from the marked cone are isometric over the marking, onto. In particular the second has the same incomplete end and extension maximality. For the direct solutions these requirements follow from the order choices of MS-0. Near the seam on every compact $U$-interval use the old bounded-ratio region, GC-017d, GC-018c and MS-6c at the preliminary orders, and the interior coordinates of GC-027g. In the reversed coordinates, $U=-v,\ z=-u,\ \xi=\Theta^{-1}\omega$ in the fixed point collars. Here $\lambda=\rho\Lambda(\Theta(\xi))-u$ near the edge, with $\Lambda$ of (AR16). The angle map, inverse and affine offset have the requisite orders by MS-7e with $j\ge70$. Thus at fixed $z$ the angular change costs no differentiation in a displaced transverse coordinate. The $64$ orders off the seam near it are available there independently of the requested regularity in the far exterior. The clocks, axis and full product follow from MS-0, GC-024 and MS-R5. For a supplied interior GC-023 and GC-015 give the actual axis and tetrad as in GC-040. The given optical labels have $\partial_\lambda V_1=\Omega^{-2}>0$ and $V_1=0$ at the affine endpoint by GC-017 (22). The angular integral estimate after (22) gives the offset to the required orders. The mixed norm follows from (21), and the local ordinary orders on the open sides from GC-023, GC-010 and GC-018. Use the old overlap through the same wedge and MS-R5 for the remaining product. At the marked crossing $z=\lambda-\Lambda_H(\xi)$ has unit radial derivative, hence gives the stated marking regularity. Only the first solution needs GC-040.
+\begin{theorem}[Uniqueness among the indicated products]
+Under these assumptions the two spacetimes are isometric
+onto one another over the marking. In particular the
+second has the same incomplete end and extension
+maximality.
+\end{theorem}
+
+\step{Verification for the first solution.}
+For the direct solutions use the order choices of MS-0.
+On compact $U$ intervals near the seam use the original
+bounded-ratio region, GC-017d, GC-018c, MS-6c at the
+preliminary orders and the interior coordinates of
+GC-027g. In the reversed fixed-point collars one has
+\[
+      U=-v,\quad z=-u,\quad \xi=\Theta^{-1}\omega,\qquad
+               \lambda=\rho\Lambda(\Theta(\xi))-u
+\]
+with $\Lambda$ of (AR16). Omit the angular change if
+already in vertex labels. MS-7e with $j\ge70$ supplies
+the change, its inverse and the affine offset. At
+fixed $z$ no angular differentiation of a displaced
+transverse coordinate occurs. The 64 ordinary orders
+locally off the seam are available independently of
+the requested regularity in the far exterior. GC-027g
+gives the second optical coordinate up to the front,
+and MS-0, GC-024 and MS-R5 give the clocks, axis and
+full product.
+
+For a supplied solution GC-023 and GC-015 give the
+actual axis and tetrad as in GC-040. Its optical labels
+have $\partial_\lambda V_1=\Omega^{-2}>0$ and $V_1=0$
+at the affine endpoint by GC-017 (22). The angular
+integral estimate after (22) gives the offset through
+the required orders. Use (21) there for the mixed norm,
+GC-023, GC-010 and GC-018 for the ordinary orders on
+the open sides, then MS-R5 for the remaining product.
+On the marked cone $z=\lambda-\Lambda_H(\xi)$ with
+unit radial derivative at the crossing, giving the
+required marking regularity. Only this first solution
+will need the rotation isometries of GC-040.
 
 \subsubsection{MS-R7a. The remaining freedom in the homogeneous interior}
 
-Let $\rho=-U$. On each interior cone use its affine parameter $\lambda$ from the vertex, and angles $\xi$ in the transported marking. By homothety in either spacetime
+\begin{proof}[Proof of the theorem]
+\step{Reconstruction up to a sphere field and a radial function.}
+
+
+Homothety in each spacetime gives
 \[
- \gamma(U,\lambda,\xi)=\rho^2\gamma(-1,\lambda/\rho,\xi),\qquad
- z_i=\lambda-\Lambda_i,\qquad \Lambda_i=\rho\Lambda_{H,i}(\xi).
+ \gamma_i(U,\lambda,\xi)=\rho^2\gamma_i(-1,\lambda/\rho,\xi),
+   \qquad z_i=\lambda-\Lambda_i,\qquad
+                  \Lambda_i=\rho\Lambda_{H,i}(\xi).
 \]
-Thus $\gamma$ agrees on the common interior range $0<\lambda<\min(\Lambda_1,\Lambda_2)$. Before passing to $z_i$, the metrics have the form
+Consequently the two cut metrics agree for
+$0<\lambda<\min(\Lambda_1,\Lambda_2)$. Before changing
+to $z_i$, the spacetime metrics on this common range
+have the form
 \[
  -2(dU\otimes d\lambda+d\lambda\otimes dU)
-       +\gamma_{AB}(d\xi^A+P^A dU)(d\xi^B+P^B dU)-4F\,dU^2 .
-                                                               \tag{R7.1}
+    +\gamma_{AB}(d\xi^A+P^A dU)(d\xi^B+P^B dU)-4F\,dU^2 .
+                                                                    \tag{R7.1}
 \]
-Indeed $g(\partial_\lambda,\partial_U)=-2$ at the vertex by the proper time convention, hence all along a generator by the affine variation. The mixed angular products with $\partial_\lambda$ vanish. Here $g^{\lambda\lambda}=F,\ 2g^{\lambda A}=P^A$. The other null normal to affine cuts is $D=\partial_U-P-F\partial_\lambda$.
+Indeed $g(\partial_\lambda,\partial_U)=-2$ by the
+vertex proper time convention and affine variation.
+The angular products with $\partial_\lambda$ vanish.
+Here $g^{\lambda\lambda}=F$, $2g^{\lambda A}=P^A$
+and the other null normal to the cuts is
+$D=\partial_U-P-F\partial_\lambda$.
 
-At fixed $U$ the torsion $t_A=-g(\nabla_A\partial_\lambda,D)/2$ and second form $Y$ for $D$ agree, by the affine equations and vertex argument of MG through the recovery of $N$ there. Only integrations on open regular segments are used, locally in angle for a nonconstant last cut. Directly
+At fixed $U$ the torsion
+$t_A=-g(\nabla_A\partial_\lambda,D)/2$ and the second
+form $Y$ for $D$ agree in the two metrics. Use the
+affine reconstruction of MG through the recovery of
+its $N$, integrating only on the regular open segments.
+The integrations localize in angle before a nonconstant
+final cut. Directly from (R7.1),
 \[
- t_A=-\tfrac14\gamma_{AB}\partial_\lambda P^B,\qquad
- 2Y=\partial_U\gamma-\mathcal L_P\gamma-F\partial_\lambda\gamma .
+      t_A=-\tfrac14\gamma_{AB}\partial_\lambda P^B,\qquad
+      2Y=\partial_U\gamma-\mathcal L_P\gamma
+                                           -F\partial_\lambda\gamma .
 \]
-Thus at $U=-1$ the differences $k=P_2-P_1,\ f=F_2-F_1$ satisfy
+At $U=-1$ the differences $k=P_2-P_1$ and $f=F_2-F_1$
+therefore obey
 \[
- \partial_\lambda k=0,\qquad
- \mathcal L_k\gamma+f\partial_\lambda\gamma=0.                   \tag{R7.2}
+        \partial_\lambda k=0,\qquad
+          \mathcal L_k\gamma+f\partial_\lambda\gamma=0.           \tag{R7.2}
 \]
-At any other $U$ the differences are $\rho^{-1}k(\xi)$ and $f(\lambda/\rho,\xi)$.
+At any other $U$ they are $\rho^{-1}k(\xi)$ and
+$f(\lambda/\rho,\xi)$ by homothety.
 
-In fact $f=b(\xi)\lambda$. The local flow of $k+f\partial_\lambda$ preserves the degenerate cone metric by (R7.2), including its zero radial components. Its angular map is independent of $\lambda$. If its radial component is $r(\lambda,\xi)$, pullback gives the same cut metric with the new radius and a fixed angular change. The area factor acquires the square root of the angular Jacobian, independent of $\lambda$, and $S$ acquires $r_\lambda$ and conjugation. Substitution in (MS.1) leaves $r_{\lambda\lambda}\phi'(r)=0$ up to this positive Jacobian factor. Here $\phi'>0$ by MS-IV. Differentiating in flow time at zero gives $\partial_\lambda^2 f=0$. The trace of (R7.2), with $\lambda^{-2}\gamma\to q$ and $\operatorname{tr}_\gamma\partial_\lambda\gamma=4/\lambda+O(\lambda)$, gives $f=O(\lambda)$ at the vertex. Thus
-\[
- \mathcal L_k q=-2bq,\quad
- k(\xi)=w\times\xi+d-(d\cdot\xi)\xi,\qquad b=d\cdot\xi
-\]
-for constant three-vectors $w,d$. Indeed the divergence of the trace-free deformation gives $(\Delta_q+1)k=0$ with the rough Laplacian, leaving just the exact and coexact first harmonics.
 
-\textbf{Excluding a boost.} Near the tip the symmetry just found is the action of $\exp(tA)$ on $\lambda(1,\xi)$, with
+\step{The infinitesimal Lorentz action.}
+In fact $f=b(\xi)\lambda$. By (R7.2) the flow of
+$k+f\partial_\lambda$ locally preserves the degenerate
+cone metric, including the zero radial components.
+Its angular component $\Psi$ is independent of
+$\lambda$. Write $r(\lambda,\xi)$ for its radial
+component and $J$ for the angular Jacobian. The
+pullback has area radius
+$J^{1/2}\phi(r,\Psi)$, while the shear is conjugated
+by the angular map and multiplied by $r_\lambda$.
+Substitute into (MS.1). Terms carrying $r_\lambda^2$
+cancel, leaving
 \[
-                        A(a,x)=(d\cdot x,ad+w\times x).
+                           J^{1/2}r_{\lambda\lambda}\phi'(r,\Psi)=0 .
 \]
-This follows by differentiation of the Lorentz action. In the \textbf{first} metric change the initial tetrad by this map. For each sufficiently small $t$ it gives identical marked data on a short cone by (R7.2). Use the local solid-cone step of the MG collar proof, before its spacelike graph. Only the smooth vertex and a sufficiently short truncated cone are needed there. It gives an isometry on the future side fixing the vertex, with differential $\exp(tA)$ there since the images of the initial null velocities prescribe it. In particular this Lorentz map preserves the curvature and its first covariant derivative at the vertex. On the regular open side this follows by isometry, and we then pass to the vertex by continuity of the first differential.
+The positive slope proved in MS-IV gives
+$r_{\lambda\lambda}=0$. Differentiating in flow time
+at zero gives $\partial_\lambda^2f=0$. At the vertex
+$\lambda^{-2}\gamma\to q$ with angular derivatives and
+$\tr_\gamma\partial_\lambda\gamma=4/\lambda+O(\lambda)$.
+The trace of (R7.2) thus gives $f=O(\lambda)$, proving
+the claim. Dividing the second equation of (R7.2)
+by $\lambda^2$ and passing to zero yields
+\[
+  \mathcal L_k q=-2bq,\qquad
+  k(\xi)=w\times\xi+d-(d\cdot\xi)\xi,\qquad b=d\cdot\xi .
+\]
+Here $w,d$ are constant three-vectors. Indeed the
+divergence of the trace-free deformation yields
+$(\Delta_q+1)k=0$ with the rough Laplacian, leaving
+only exact and coexact first harmonics.
 
-In the vertex tetrad the electric and magnetic Weyl matrices $E,B$ are each multiples of ${\rm diag}(1,1,-2)$ by GC-040. The magnetic one is nonzero by UE-024. Put $W x=w\times x,\ D x=d\times x$, using $D$ here just for this matrix. On bivectors in the ordered pairs $(i0)$, then $(23,31,12)$, the infinitesimal action and the all-lower curvature matrix are respectively
+Near the tip the resulting flow on $\lambda(1,\xi)$ is
+the action of $\exp(tA)$ with
 \[
- K_A=\begin{pmatrix}W&D\\-D&W\end{pmatrix},\qquad
- M=\begin{pmatrix}E&B\\B&-E\end{pmatrix}.
+                    A(a,x)=(d\cdot x,ad+w\times x).
 \]
-For example the spatial part of $A(e_i\wedge T)$ is $e_i\wedge d$, represented by $-De_i$. The second matrix is the vacuum decomposition used in UE-024 with the time index in the vertex tetrad. The first two blocks of $K_A^t M+M K_A=0$ give
-\[
-                    [E+iB,W+iD]=0 .
-\]
-The third eigenvalue of $E+iB$ differs from the other two. Hence $w,d$ are both axial. To exclude the remaining boost, use
-\[
- {\cal I}=({\rm Rm}\cdot{\rm Rm})^2+({\rm Rm}\cdot{}^\star{\rm Rm})^2>0 .
-\]
-Indeed the two contractions are $8(|E|^2-|B|^2)$ and, up to orientation, $16 E:B$ by summation. The derivative along the unit centre velocity $T$ is nonzero since ${\cal I}(p(\rho))=\rho^{-8}{\cal I}(p(1))$ and the proper time is $-2\rho$. Invariance of $d{\cal I}$ gives
-\[
-        0=d{\cal I}(A(0,\mathbf e_3))=(d\cdot\mathbf e_3)\,T{\cal I}.
-\]
-Thus $d=0$, without requiring a geodesic centre or any spatial derivative of ${\cal I}$ to vanish. Now $f=0$ on the common open range and $k$ is an axial rotation, possibly zero. By GC-040 its flow preserves the full first interior metric, its terminal graph and the opposite optical label $V_1$.
+This follows by differentiating the Lorentz action on
+null vectors. Change the initial tetrad of the
+\emph{first} solution by this map. Shrinking the common
+cone once, (R7.2) gives identical marked data for all
+sufficiently small positive and negative $t$.
 
-\textbf{The two terminal cuts agree.} Both terminal graphs are null. This follows even just from the interior optical description and metric continuity. Locally in $(U,\xi)$ with $-1<U<0$, write $V_i=-\delta$ as $\lambda=L_\delta(U,\xi)$. On each compact coordinate ball $L_\delta\uparrow\Lambda_i$ uniformly as $\delta\downarrow0$, by monotonicity and continuity of the limit. For a ball centred at $x_0$, maxima of $L_\delta-\Lambda_i-|x-x_0|^2$ tend to $x_0$ and are interior. Thus $dL_\delta$ there tends to $d\Lambda_i(x_0)$. Pass to the limit in the equation $g_i^{-1}(d(\lambda-L_\delta),d(\lambda-L_\delta))=0$ at those points on the graphs. Extend to $U=-1$ by continuity.
 
-Suppose $\Lambda_1<\Lambda_2$ somewhere. The first graph is null also in the second interior there. Indeed the squared length of its defining covector $d(\lambda-\Lambda_1)$ is
+Apply the solid-cone step of the local comparison in
+MG, before forming the spacelike graph. It uses only
+the regular vertex and a sufficiently short truncated
+cone. We obtain a local future isometry fixing the
+vertex with differential $\exp(tA)$ there, since
+the images of the initial null velocities determine
+that linear map. It follows that $\exp(tA)$ preserves
+the curvature and its first covariant derivative at
+the vertex, by isometry in the open region and passage
+to the vertex using continuity of the differential.
+
+\step{Exclusion of the boost.}
+By GC-040 the vertex electric and magnetic Weyl
+matrices $E,B$ are multiples of
+$\operatorname{diag}(1,1,-2)$ in the true tetrad.
+The magnetic one is nonzero by UE-024. Put
+$Wx=w\times x$ and $Dx=d\times x$ here. In bivector
+order $(i0)$ followed by $(23,31,12)$ the infinitesimal
+action and the all-lower curvature matrix are
 \[
-          F+\partial_U\Lambda_1-P\Lambda_1+|d_\xi\Lambda_1|^2_\gamma
+     K_A=\begin{pmatrix}W&D\\-D&W\end{pmatrix},
+     \qquad M=\begin{pmatrix}E&B\\B&-E\end{pmatrix}.
 \]
-by (R7.1). Its difference is zero at the graph since $k\Lambda_1=0$, taking limits from the common open range. In the second interior's double-null coordinates the graph reads $V_2=-\rho h_2(\xi)$ by homogeneity. The positive function $h_2$ extends continuously by zero at the boundary of the strict inequality set. At a positive maximum $d(V_2+\rho h_2)=dV_2-h_2\,dU$ has squared length $h_2/\Omega_2^2>0$, contradicting nullness. Here the two defining covectors are proportional and nonzero by $\partial_\lambda V_2>0$.
-
-If $\Lambda_2<\Lambda_1$ somewhere, take the positive maximum of $-V_1/\rho$ on the second graph in the first interior. At that point $k\Lambda_2=0$, by differentiating the restricted scalar along $k$, since $V_1$ at fixed $\lambda$ is invariant and $\partial_\lambda V_1>0$. The two squared lengths for this graph therefore agree at that point too. Nullness contradicts the same maximum calculation. This proves equality of the cuts without using a pointwise curvature lower bound on every ray in MS-R6.
-
-By GC-040 the rotation flow $\Phi_t$ of $k$ preserves all of $\gamma,P_1,F_1$ and the common $\Lambda_H$ throughout the interior in marked affine coordinates. Therefore the map from solution two to one
+For instance the spatial part of $A(e_i\wedge T)$ is
+$e_i\wedge d$, represented by $-De_i$. The matrix $M$
+is the vacuum decomposition of UE-024 in the vertex
+tetrad. The first two blocks of $K_A^t M+M K_A=0$
+give
 \[
-                (U,\lambda,\xi)\longmapsto
-                   (U,\lambda,\Phi_{-\log\rho}(\xi))
+                              [E+iB,W+iD]=0 .
 \]
-is an interior isometry. In (R7.1) the additional angular velocity is exactly $k/\rho$. This map fixes every marked ray on $U=-1$. It extends across the regular axis. In smooth charts its differential, tested on $\partial_U,\partial_\lambda,\lambda^{-1}\partial_A$, tends to the map taking the second time vector to the first and rotating the spatial tetrads by the indicated rotation. The extra angular term in the $U$ derivative costs $O(\lambda)$. These limits follow from the Jacobi expansions with bounded initial velocity derivatives, including for possibly accelerated axes. The limiting basis maps give a single continuous differential independently of the approaching direction. For instance they are the weak derivatives of the continuous extension by integration with a shrinking tube removed, whose boundary area tends to zero. The connection transformation law then gives $C^2$ regularity by the same argument. The inverse has the same properties. Make this angular identification on the exterior too, keeping each solution's own optical clock. In the joined $(U,z,\xi)$ gauges all metric components and first derivatives now agree on $H$.
+The third eigenvalue of $E+iB$ differs from the
+other two. Thus $w,d$ are both axial.
+
+To eliminate an axial boost use
+\[
+       \mathcal I=({\rm Rm}\cdot{\rm Rm})^2+
+                            ({\rm Rm}\cdot{}^\star{\rm Rm})^2>0 .
+\]
+Indeed the contractions are $8(|E|^2-|B|^2)$ and,
+up to orientation, $16 E:B$. By the common diagonal
+form they cannot both vanish. Along the centre
+$\mathcal I(p(\rho))=\rho^{-8}\mathcal I(p(1))$ and
+proper time is $-2\rho$, so $T\mathcal I\ne0$.
+
+
+The invariance of $d\mathcal I$ gives
+\[
+     0=d\mathcal I(A(0,\mathbf e_3))
+                         =(d\cdot\mathbf e_3)\,T\mathcal I .
+\]
+Therefore $d=0$. This uses no vanishing spatial
+derivative of $\mathcal I$ and allows an accelerated
+axis. We have $f=0$ on the common open range and $k$
+is a possibly zero axial rotation. Its flow preserves
+the entire first interior metric, the terminal graph
+and the opposite optical label $V_1$ by GC-040.
+
+\step{The terminal graphs are null.}
+We derive this from the interior optical levels and
+metric continuity, without assuming convergence of
+their gradients. On a compact coordinate ball in
+$(U,\xi)$ with $-1<U<0$, the levels $V_i=-\delta$
+for sufficiently small $\delta>0$ are graphs
+$\lambda=L_\delta(U,\xi)$ by the strict radial
+derivative. They converge increasingly and uniformly
+to the continuous $\Lambda_i$ as $\delta\downarrow0$.
+With $x=(U,\xi)$ in the local coordinates and $x_0$
+the centre of the ball, maximize
+\[
+                L_\delta(x)-\Lambda_i(x)-|x-x_0|^2 .
+\]
+The maxima approach $x_0$ and are interior for small
+$\delta$. Hence at these points $dL_\delta\to
+d\Lambda_i(x_0)$. Pass to the limit at the corresponding
+points of the null graphs in
+\[
+                 g_i^{-1}(d(\lambda-L_\delta),d(\lambda-L_\delta))=0 .
+\]
+This proves nullness of the terminal graph, extending
+also to $U=-1$ by continuity.
+
+\step{Exclusion of either strict order.}
+The squared norm of the defining covector of a graph
+$\lambda=\Lambda$ in (R7.1) is
+\[
+              F+\partial_U\Lambda-P\Lambda+|d_\xi\Lambda|_\gamma^2 .
+\]
+On the earlier of the two graphs the difference of
+the squared norms, second metric minus first metric,
+is exactly $-k\Lambda/\rho$ by the common open range
+and continuity, since $f=0$.
+
+
+Suppose $\Lambda_1<\Lambda_2$ somewhere. Then
+$k\Lambda_1=0$, so the earlier graph is null also in
+the second interior there. In its double-null coordinates
+this graph has equation $V_2=-\rho h_2(\xi)$ with
+$h_2>0$ by homogeneity. Extend $h_2$ by zero across the
+boundary of the strict set. It is continuous by the
+optical endpoint condition and smooth to the required
+order wherever positive. It attains a positive maximum,
+also when the strict set is the entire sphere. On the graph
+\[
+       d(V_2+\rho h_2)=(\partial_\lambda V_2)d(\lambda-\Lambda_1).
+\]
+At a positive maximum the left side is $dV_2-h_2dU$,
+of squared norm $h_2/\Omega_2^2>0$. This contradicts
+nullness.
+
+If $\Lambda_2<\Lambda_1$ somewhere, instead maximize
+$h_1=-V_1/\rho$ on the second graph in the first
+interior, with the same zero extension. At a positive
+maximum
+\[
+       0=-\rho k h_1=(kV_1)|_{U,\lambda}
+                          +(\partial_\lambda V_1)k\Lambda_2 .
+\]
+The first term vanishes by the already proved invariance
+in the first solution. Since $\partial_\lambda V_1>0$
+we have $k\Lambda_2=0$ at this point. Thus the squared
+norms agree here too, and the same positive-norm
+calculation contradicts nullness. Both strict orders
+are excluded. This proves equality of the two terminal
+cuts without a raywise curvature lower bound at the
+rough cut.
+
+\step{Angular identification and extension to the axis.}
+By GC-040 the flow $\Phi_t$ of $k$ preserves
+$\gamma,P_1,F_1$ and the common $\Lambda_H$ throughout
+the interior in the affine marking. The map from
+solution two to one
+\[
+                  (U,\lambda,\xi)\longmapsto
+                                 (U,\lambda,\Phi_{-\log\rho}(\xi))
+\]
+therefore gives an isometry, since the added angular
+velocity in (R7.1) is exactly $k/\rho$. It fixes every
+marked ray at $U=-1$.
+
+
+In regular charts the exponential ray map has expansion
+\[
+              p(-U)+\lambda(T(U)+\xi^i E_i(U))+O(\lambda^2)
+\]
+with differentiated Jacobi estimates on each compact
+positive scale interval. In variables
+$(2U+\lambda,\lambda\xi)$ the leading change in $p$
+from adding $\lambda$ to its proper time absorbs
+$\lambda T$. The error has first derivatives
+$O(\lambda)$ in these variables. Equivalently the
+differential tested on $\partial_U,\partial_\lambda,
+\lambda^{-1}\partial_A$ tends to the map taking the
+second time vector to the first and rotating the spatial
+tetrads by the indicated rotation. The extra angular
+term in the $U$ derivative costs $O(\lambda)$. Thus
+there is a single continuous limiting differential,
+independent of direction, even for accelerated centres.
+It gives the weak derivatives of the continuous extension
+by omitting a shrinking tube of vanishing boundary area.
+The Christoffel transformation law expresses the second
+derivatives off the axis by continuous quantities up to it,
+so the same tube argument yields a $C^2$ extension. Apply
+this also to the inverse.
+
+Use this rotational identification for the exterior
+labels as well, leaving each solution's optical clock in
+place. In the joined $(U,z,\xi)$ charts all metric
+components and their first derivatives now agree along
+$H$.
 
 \subsubsection{MS-R7b. Crossing $H$ in a common optical gauge}
 
-Work on $-1\le U\le U_p<0$. Use (R7.1) with $z$ in place of $\lambda$, renaming the coefficients $P,F,\gamma$ in this chart, in particular $F=g^{zz}$. Primes in this step are $z$ derivatives. The nonzero twist gives
-\[
-                   F(0)=0,\qquad F'(0)=2\kappa/\rho>0.           \tag{R7.3}
-\]
-Indeed on $H$, $D=-2\nabla z$ is the generator with $DU=1$. The acceleration of this gradient is $2\nabla F=-F'(0)D$, and GC-028b gives the same acceleration with coefficient $-2\kappa/\rho$. The first jets agree, so the second solution has the same coefficient. All estimates here can depend on $U_p,\kappa$.
+Work on $-1\le U\le U_p<0$. For either metric use
+(R7.1) in the variable $z$ instead of $\lambda$,
+renaming its coefficients $P,F,\gamma$. In particular
+$F=g^{zz}$. Write primes for $z$ derivatives.
 
-We verify the regularity of a new optical coordinate, since a change of angles on variable cuts can otherwise cost unavailable transverse derivatives. On a short common exterior band let ${\cal Z}=z\partial_z$, $A_A=\gamma_{AB}P^B$. In this affine chart
+\step{A nonvanishing first derivative.}
+On $H$ the common first jets satisfy
 \[
- t_A=\Gamma^z_{zA}=-\gamma_{AB}(P^B)'/4,\quad
- \Gamma^z_{zU}=F'+P^A t_A,\quad
- \Gamma^B_{zU}=\gamma^{BC} A'_C/2,\quad
- \Gamma^B_{zA}=\gamma^{BC}\gamma'_{AC}/2,\quad
- \Gamma^U_{z\mu}=\Gamma^\mu_{zz}=0 .
+                 F(0)=0,\qquad F'(0)=2\kappa/\rho>0 .             \tag{R7.3}
 \]
-In $\operatorname{Ric}_{zi}$, $i=U,A$, the only second derivative in $z$ occurs in $\partial_z\Gamma^z_{zi}$. The remaining derivative terms are $\partial_B\Gamma^B_{zi}-\partial_i\operatorname{tr}(\gamma^{-1}\gamma')/2$. Thus first $t'$, then $P''$ and $F''$ are smooth expressions in the metric, its inverse and jets of total order at most two with at most one $z$ derivative. In $\operatorname{Ric}_{AB}$ the only pure second transverse term is $-F\gamma_{AB}''/2$, by the coordinate principal part of Ricci. Hence the same description holds for $F\gamma''$. It has zero trace at $z=0$. Otherwise in a component with a nonzero limit the derivative $\gamma''$ would have a fixed sign and magnitude at least $c/z$, contradicting boundedness of $\gamma'$.
+Indeed $D=-2\nabla z$ at $H$ is its generator with
+$DU=1$. The acceleration of this gradient there is
+$2\nabla F=-F'(0)D$. GC-028b gives coefficient
+$-2\kappa/\rho$ for the same acceleration in the
+first solution, and the first jets agree. Constants
+below may depend on $U_p$ and the fixed positive
+$\kappa$.
 
-It follows that $P'',F''$ are bounded and ${\cal Z}\gamma'=O(z^\alpha)$, with tangential derivatives. For an explicit count let $G$ denote the metric coefficients. Through $j=16$ the lists
-\[
- {\cal Z}^j(G,G'),\qquad {\cal Z}^j(P'',F'')
-\]
-are bounded through $62-2j$ tangential derivatives. To induct, $F/z=\int_0^1 F'(tz)\,dt$ has the previous order bounds with positive lower bound by (R7.3). Use ${\cal Z}^j$ on $(z/F)(F\gamma'')$ to bound ${\cal Z}^{j+1}\gamma'$, and on $z(P'',F'')$ for the other first derivatives. For the count keep $64-2j$ tangential derivatives on the first list and two fewer on the second. The Ricci expressions above then give the second list at the next order. The product rule gives $O(z^\alpha)$ for the positive logarithmic derivatives of $G'$ and $O(z)$ for those of $G$. In the first step use the vanishing trace just proved and the assumed transverse Hölder bound. At subsequent steps each differentiated term has a positive logarithmic derivative or the same vanishing factor. This also gives $F/z-F'(0)=O(z)$, $P-P(0)=O(z)$, $\gamma-\gamma(0)=O(z)$ with the indicated logarithmic and tangential derivatives, by the integral formula and the bounded second derivatives of $F$.
 
-Use $y=z$ initially at $U=-1$, propagating each cut by a null graph $z=Z(U,\xi,y)=yW(U,\xi,y)$. Nullness for (R7.1) is precisely
-\[
- W_U=-W(F/z)(U,yW,\xi)+P(U,yW,\xi)\cdot d_\xi W
-           -y|d_\xi W|_{\gamma(U,yW,\xi)}^2,\qquad W(-1,\xi,y)=1 .
-                                                               \tag{R7.4}
-\]
-On every compact positive $W$-range with bounded angular momentum the right side as a function of $(U,\xi,W,p)$, $p=d_\xi W$, differs in $C^{13}$ by $O(y)$ from
-$-2\kappa W/\rho+P(0)\cdot p$.
-The same difference estimate holds with up to two $y\partial_y$ derivatives at fixed $(U,\xi,W,p)$, since $W\partial_W$ on the metric factors and $y\partial_y$ there are ${\cal Z}$. The limiting solution is $W_0=\rho^{2\kappa}>0$.
+\step{Logarithmic derivatives from the vacuum equations.}
+To construct a common optical parameter we must
+differentiate metric components on variable cuts. Bounds
+on two pure transverse derivatives of the metric at
+$H$ are unavailable. We obtain the needed scaled bounds
+directly on a short exterior band.
 
-Here are details ensuring a single band up to $U_p$. For right side $\mathcal H$ solve the characteristic equations for angle, value and covector in local canonical coordinates, with derivatives in $U$ equal to
+Put $\mathcal Z=z\partial_z$, $A_A=\gamma_{AB}P^B$.
+Direct computation in the affine chart gives
 \[
-          -\mathcal H_p,\qquad \mathcal H-p\cdot\mathcal H_p,\qquad
-                        \mathcal H_\xi+p\mathcal H_W .
+ \begin{aligned}
+ t_A&=\Gamma^z_{zA}=-\gamma_{AB}(P^B)'/4,
+       &\Gamma^z_{zU}&=F'+P^A t_A,\\
+ \Gamma^B_{zU}&=\gamma^{BC}A'_C/2,
+       &\Gamma^B_{zA}&=\gamma^{BC}\gamma'_{AC}/2,\\
+ \Gamma^U_{z\mu}&=0,&\Gamma^\mu_{zz}&=0 .
+ \end{aligned}
 \]
-At $y=0$ these give the regular flow of $-P(0)$, $W_0$ and zero covector. On a compact tube around this flow the differences of the vector fields through twelve derivatives are $O(y)$. Gronwall gives $O(y)$ error for the solution for all $U$ when $y$ is small, excluding exit. The first variations have bounded inverses for the angular projection by closeness to the limiting ones. The sphere projection is onto and one-to-one by local inversion and degree one. Differentiating the ODE in initial angle and $\log y$ through total order eleven with at most two logarithmic slots gives $O(y)$ differences as well. At the highest variation the matrix is the bounded first derivative of the vector field, and each lower product in the difference has either a coefficient difference, a positive parameter derivative of a coefficient, or a lower variation difference. The same count allows a $U$ derivative by the equations. Inverting the projection preserves these estimates by differentiating the inverse identity. The covector equals $d_\xi W$, since along characteristics the difference of the initial-label differential of $W$ and the covector paired with the differential of the angle solves the homogeneous scalar equation with coefficient $\mathcal H_W$ and zero initial value. Thus (R7.4) holds and
+In $\Ric_{zi}$, $i=U,A$, the only second $z$ derivative
+is in $\partial_z\Gamma^z_{zi}$. The remaining derivative
+terms are
 \[
- Z_y=W+y\partial_y W=W_0+O(y),\qquad
- Z_{yy}=y^{-1}\big[(y\partial_y)^2+y\partial_y\big]W=O(1)
+        \partial_B\Gamma^B_{zi}
+                         -\tfrac12\partial_i\tr(\gamma^{-1}\gamma').
 \]
-through eight angular orders, with a bounded $U$ derivative of $Z_y$.
+Thus we solve first for $t'$, then for $P''$ and $F''$
+as smooth expressions in the metric, its inverse and
+jets of total order at most two with at most one
+$z$ derivative. In $\Ric_{AB}$ the only pure second
+transverse term is $-F\gamma''_{AB}/2$ by the coordinate
+principal part. Hence $F\gamma''$ has the same description.
+Every component has zero boundary value. Otherwise the
+corresponding $\gamma''_{AB}$ has fixed sign and
+magnitude at least $c/z$ by (R7.3), contradicting
+boundedness of $\gamma'_{AB}$.
 
-The new double-null lapse squared is $Z_y$, the shift is $-P+2\gamma^{-1}d_\xi Z$, and the metric on cuts is $\gamma(U,Z,\xi)$. All have bounded first derivatives through at least seven angular orders. For instance in a $y$ derivative use $\gamma'(U,yW,\xi)Z_y$, with each angular chain derivative on the first factor using a tangential derivative or ${\cal Z}$ times a derivative of $\log W$. The same bounds give the seven orders on all connection entries in GC-001. These statements are uniform for $0<y\le y_p$ for some $y_p>0$. The equations of GC-001 hold on the regular open rectangle and the required traces are the one-sided values, with the initial lapse and metric fixed on $U=-1$. On $y=0$ the common data are $\gamma(0),\,\Omega_y^2=W_0,\, b=-P(0)$, where $\Omega_y$ denotes the new lapse. At the corner the torsion agrees by the affine first jet, the common $Z_y$ and its angular gradient. Indeed $d_\xi Z=0$ there, and the formula for $\partial_y b$ uses just those values and $P'$. Thus GC-001 gives equality on the whole small rectangle. Integration of $Z_y$ from zero identifies $z$ itself. This is a common exterior neighborhood of $H$, compatible for all compact $U$-intervals. The construction uses no uniform lower bound for $y_p$ as $U_p\uparrow0$.
+In particular $P'',F''$ are bounded, while
+$\mathcal Z\gamma'=O(z^\alpha)$ with the available
+tangential derivatives. Take $0<\alpha\le1$ decreasing
+the assumed exponent if needed. Let $G$ stand for the
+metric coefficients. For $0\le j\le16$ we obtain bounds on
+\[
+                \mathcal Z^j(G,G'),\qquad
+                               \mathcal Z^j(P'',F'')
+\]
+through $64-2j$ and $62-2j$ tangential derivatives
+respectively.
+
+
+Indeed $F/z=\int_0^1 F'(tz)\,dt$ has the preceding
+order bounds and a positive lower bound by (R7.3).
+Apply $\mathcal Z^j$ to $(z/F)(F\gamma'')$ to bound
+$\mathcal Z^{j+1}\gamma'$ and to $z(P'',F'')$ for
+the remaining first derivatives. The Ricci expressions
+then recover the second list at the new order, using
+two fewer tangential derivatives. This proves the count.
+Positive logarithmic derivatives of $G'$ are
+$O(z^\alpha)$, and those of $G$ are $O(z)$. At the first
+step use the vanishing boundary value of $F\gamma''$
+and the transverse Hölder bound. Thereafter each term
+contains a positive logarithmic derivative or the same
+vanishing factor. In particular
+\[
+       F/z-F'(0)=O(z),\qquad P-P(0)=O(z),\qquad
+                                             \gamma-\gamma(0)=O(z)
+\]
+with the indicated logarithmic and tangential derivatives,
+using the integral formula and the bounded derivatives of
+$F''$ for the first estimate.
+
+\step{Propagating cuts from the prescribed cone.}
+Set $y=z$ at $U=-1$. Propagate each cut by a null
+graph $z=Z(U,\xi,y)=yW(U,\xi,y)$. Evaluating
+$g^{-1}$ on $d(z-Z)$ at fixed $y$ gives
+\[
+ \begin{aligned}
+ W_U&=-W(F/z)(U,yW,\xi)+P(U,yW,\xi)\cdot d_\xi W
+                     -y|d_\xi W|_{\gamma(U,yW,\xi)}^2,\\
+ W(-1,\xi,y)&=1 .
+ \end{aligned}                                                       \tag{R7.4}
+\]
+Denote the right hand side by $\mathcal H(U,\xi,W,p;y)$,
+$p=d_\xi W$. On compact positive $W$ ranges with bounded
+$p$ it differs from $-2\kappa W/\rho+P(0)\cdot p$
+by $O(y)$ in $C^{13}$ of $(U,\xi,W,p)$. This estimate
+also holds after up to two applications of $y\partial_y$
+at fixed arguments, since $W\partial_W$ and $y\partial_y$
+on the metric factors both give $\mathcal Z$.
+At most fifteen logarithmic derivatives are used.
+
+
+The limiting solution is $W_0=\rho^{2\kappa}>0$.
+To obtain a single band up to $U_p$, solve in local
+canonical coordinates the characteristic equations
+for angle, value and covector,
+\[
+           \dot\xi=-\mathcal H_p,\qquad
+           \dot W=\mathcal H-p\cdot\mathcal H_p,\qquad
+           \dot p=\mathcal H_\xi+p\mathcal H_W .
+\]
+At $y=0$ these are the regular angular flow of $-P(0)$,
+the value $W_0$ and zero covector. In a compact tube
+around this flow the vector field differences are
+$O(y)$ through twelve derivatives. Gronwall gives
+$O(y)$ errors throughout the $U$ interval for small
+$y$, excluding exit from the tube.
+
+The angular projection has uniformly invertible
+differential by comparison of first variations. It
+is a diffeomorphism by degree one. Differentiate the
+ordinary system in initial angle and $\log y$ through
+total order eleven with at most two logarithmic slots.
+The highest variation has bounded linear coefficient
+given by the first derivative of the vector field.
+In every lower product in the difference there is
+either a coefficient difference, a positive parameter
+derivative of a coefficient or a lower variation
+difference. Induction gives $O(y)$ differences at all
+these orders, allowing also a $U$ derivative by the
+equations. Differentiation of the inverse identity
+preserves the estimates under inversion of the projection.
+With $d_0$ denoting differential in the initial labels,
+$d_0 W-p\cdot d_0\xi$ solves the homogeneous scalar
+equation with coefficient $\mathcal H_W$ and zero
+initial value. Hence $p=d_\xi W$ in the projected
+coordinates and (R7.4) holds.
+
+Consequently, through eight angular orders,
+\[
+ \begin{aligned}
+       Z_y&=W+y\partial_y W=W_0+O(y),\\
+       Z_{yy}&=y^{-1}\big[(y\partial_y)^2+y\partial_y\big]W=O(1).
+ \end{aligned}
+\]
+Also $Z_y$ has a bounded $U$ derivative. Shrink
+the common width to $y_p>0$ so $Z_y$ has a uniform
+positive lower bound on $0\le y\le y_p$.
+
+
+\step{The inputs of fixed-gauge uniqueness.}
+The graph equation gives the double-null chart
+$(U,y,\xi)$, with
+\[
+             \Omega_y^2=Z_y,\qquad b=-P+2\gamma^{-1}d_\xi Z,
+                 \qquad \gamma_{\rm new}=\gamma(U,Z,\xi).
+\]
+Here $\Omega_y$ denotes the lapse and $P,\gamma$ on
+the right are evaluated at $z=Z$. Indeed the transformed
+entries are $g_{Uy}=-2Z_y$, $g_{UA}=\gamma_{AB}P^B-2Z_A$,
+and $g_{UU}=|b|^2$ by (R7.4). All three fields have
+bounded first derivatives through at least seven
+angular orders. For instance
+$\partial_y\gamma_{\rm new}=\gamma'(U,yW,\xi)Z_y$.
+An angular chain derivative of the first factor uses
+a tangential derivative at fixed $z$ or $\mathcal Z$
+times a derivative of $\log W$. The worst lapse
+derivative is $Z_{yy}/(2Z_y)$ in $\partial_y\log\Omega_y$.
+The incoming second form uses eight angular derivatives
+of $b$, hence nine of $Z$, covered by the eleven
+variations. Thus all the connection entries required
+by GC-001 lie in $L^\infty H^7$ on the open rectangle.
+The equations hold there and the required face traces
+are one-sided. No trace of $Z_{yy}$ is needed.
+
+On $U=-1$ the cut $y$ has marked distance
+$\lambda=\Lambda_H(\xi)+y$. Tangent variations of
+the marked cut add only radical vectors. The two cut
+metrics thus agree, and $Z_y=1$ there. On $y=0$
+the data are
+\[
+                   \gamma(0),\qquad b=-P(0),\qquad
+                                     \Omega_y^2=W_0=\rho^{2\kappa}.
+\]
+The common affine first jet gives the same corner
+torsion. Indeed $d_\xi Z=0$ at $y=0$ and
+\[
+                \partial_y b=-P'(0)W_0+2\gamma(0)^{-1}d_\xi W_0
+                            =-4\Omega_y^2\zeta^\sharp
+\]
+there.
+
+
+GC-001 gives equality on this whole rectangle. Since
+the lapses agree, integration of $Z_y$ from $Z=0$
+identifies $z$ itself. This gives common affine
+neighborhoods of $H$, compatible on overlaps for
+all compact $U$ intervals. No uniform width is needed
+as $U_p\uparrow0$.
 
 \subsubsection{MS-R7c. Onto comparison}
 
-Take the open exterior $A$ of either product with past faces
-$\Pi=H\cup(C\cap\{V_R\ge0\})$, restricted to the exterior range of $U$, where $C$ denotes the marked cone. The relative topology includes the corner. The preceding identification and the regular marked collar argument of MS-R4 give a common relative neighborhood $O$ of $\Pi$. For the latter argument start at a small positive affine cut within the common neighborhood, then use the identical marked data to every finite distance. The tangential connections are determined from that starting cut by the regular constraints. The timelike gauge is fixed by the normalized null normals on the marked cuts. Hence the identifications coincide on the overlap by geodesic uniqueness on the regular side. To use an ordinary marked cut there one can instead use $z=\lambda-\Lambda_H(\xi)$ on $C$, a common affine origin on each ray, and start at constant small $z>0$.
-
-For clarity we check the past and escape conditions for the argument of MS-R4 now that the punctured spatial face is replaced by $H$. Both $U,V_R$ are nondecreasing to the future. A past from any fixed point is in a compact product including the faces, locally uniformly up to those faces. On regular rectangles the causal inequality gives
+\step{A relative neighborhood of the two past faces.}
+Let $A$ be the open exterior of either product with
+attached past faces
 \[
- |d\xi-b\,dU|_\gamma\le 2\Omega\sqrt{dU\,dV_R}
+                    \Pi=H\cup(C\cap\{V_R\ge0\})
 \]
-in the future orientation. Near $H$ use the same inequality with $y$ and the bounded lapse and shift of MS-R7b. Once sufficiently near $H$ a past curve stays in this band, since $y$ is nonincreasing to the past and the band covers all smaller $U$ through $-1$. The speed bounds in $U+V_R$ or $U+y$ give endpoints for all inextendible past curves, necessarily on the faces. Closed compact diamonds and global hyperbolicity in $A$ follow directly from the positive regular rectangles between interior endpoints and the temporal function there. A limiting past segment from a point of $\Pi$ stays in $\Pi$ by the same optical inequalities, including at the corner.
+in the exterior range of $U$, including the corner.
+The preceding identification provides a common band
+about $H$. Start the regular marked collar comparison
+of MS-R4 on $C$ at a constant small $z>0$ within that
+band. This is a common affine cut, even if no constant
+$\lambda$ cut lies in the band. The regular constraints
+determine the tangential connections from the initial
+cut by the identical marked data to any finite distance.
+The timelike gauge uses the normalized null normals to
+the cuts. Thus geodesic uniqueness on the regular side
+makes the identifications coincide on the overlap.
+Shrinking the resulting germs as in MS-R4 gives a single
+common relative neighborhood $O$ of $\Pi$.
 
-Thus $W=\operatorname{int}_A\{p:K_p\subset O\}$, in the notation of MS-R4, contains a full relative interior collar of every point of $\Pi$ and is a past set in both exteriors. In the compactness argument for this assertion pass to the limit on the regular rectangles and the common band, cutting curves at a fixed small $y$ if needed. The part outside this band in a compact product is separated from $V_R=0$. A common spacelike Cauchy graph in $W$ and PC therefore give the paired spacetime, as in MS-R4. Only the regular open parts enter PC.
+\step{Causality of each open exterior.}
+Both $U,V_R$ are nondecreasing to the future. In particular
+the past from any fixed point is in a compact product
+with faces attached, locally uniformly up to $\Pi$.
+On regular rectangles the future causal inequality is
+\[
+             |d\xi-b\,dU|_\gamma\le 2\Omega\sqrt{dU\,dV_R}.
+\]
+It gives bounded speed in the temporal parameter $U+V_R$.
+Near $H$ use $U+y$ and the corresponding inequality in
+the bounded lapse and shift of MS-R7b. A past curve
+entering a sufficiently small such band stays in it,
+since $y$ is nonincreasing to the past and the band
+covers all smaller $U$ down to $-1$. Outside this band
+a compact product is separated from $V_R=0$.
 
-Neither exterior can have a first future timelike exit in the paired spacetime. Indeed the initial segment after the common Cauchy surface has $U$ and $V_R$ bounded away from their past endpoints, so escape forces $U\uparrow0$ or $V_R\to\infty$ along a subsequence. In the first case take past generators at fixed $U,\xi$ to $H$. In the second take the past generators of constant $V_R$ to the marked cone. Each of these past curves has endpoint escaping every compact subset of $\Pi$. Their intersections with the common Cauchy surface lie in its compact intersection with the causal past of the proposed exit point. The locally uniform compact past bound contradicts the escape of the endpoints. Both embeddings are therefore onto. The common isometry already agrees with MS-R7a in the joined affine collars, so the isometry across $H$ has the required differentiability. This proves the product identification. It implies no uniqueness for arbitrary rough developments. $\square$
+
+These speed and compactness bounds give endpoints
+for every past-inextendible causal curve of $A$,
+necessarily on $\Pi$. Between interior endpoints all
+curves in the diamond lie in a compact regular rectangle.
+Here the temporal function and bounded speeds give the
+closedness of the diamond by the limit-curve argument.
+Thus $A$ is globally hyperbolic.
+
+\step{A common Cauchy surface.}
+Write $K_p$ for the closure of $J^-_A(p)$ in $A\cup\Pi$
+and set
+\[
+                    W=\operatorname{int}_A\{p:K_p\subset O\}.
+\]
+This contains an interior collar of each point of
+$\Pi$. Indeed suppose $p_j\to p_0\in\Pi$ and take
+$q_j\in K_{p_j}\setminus O$. By local uniform
+compactness in the product, some subsequence has a
+limit $q$ outside $O$. If $p_0\in H$ then
+$0\le V_R(q_j)\le V_R(p_j)\to0$, so $q\in H$.
+If $p_0\in C$ then $-1\le U(q_j)\le U(p_j)\to-1$,
+so $q\in C$. These arguments include the corner and
+contradict $\Pi\subset O$.
+
+As in MS-R4, $W$ is a past set. Its image in the other
+exterior is again a past set, since a past curve in the
+common collar from an image point stays in the image
+of the compact $K_p\subset O$ and therefore cannot have
+a first interior exit from the collar. Thus $W$ is
+globally hyperbolic. Its components all meet a connected
+sufficiently thin collar of the connected base $\Pi$ by
+past continuation. Take a smooth spacelike Cauchy
+surface in $W$ as in MS-R4. Every inextendible causal
+curve in either exterior has an initial component
+in $W$, by its past endpoint. The component is
+inextendible in $W$ and cannot return after leaving.
+Hence the surface is Cauchy in both open exteriors.
+Apply PC on these regular open portions to get the
+paired spacetime, with the identified surface Cauchy.
+
+
+\step{No proper inclusion.}
+The two images agree on $W$, which contains the past
+of the common Cauchy surface in each image. Suppose
+there were a first future timelike exit from one image
+in the paired spacetime. On the approach to that exit
+both $U$ and $V_R$ stay bounded away from their past
+endpoints. Escape from compact subsets therefore forces
+$U\uparrow0$ or $V_R\to\infty$ along a subsequence.
+
+In the former case take past generators at fixed
+$U,\xi$ to $H$. In the latter take past generators
+of constant $V_R$ to the marked cone. In either case
+the endpoints escape every compact subset of $\Pi$.
+But these past curves meet the common Cauchy surface
+in its compact intersection with the causal past
+of the proposed exit point, by PC. The local uniform
+compact past bound from that surface confines their
+endpoints to a compact subset of $\Pi$, a contradiction.
+
+If there were any point in the future of the surface
+outside either image, a timelike curve from the surface
+would have such a first exit. Hence both embeddings
+are onto. Their common isometry already agrees with
+the interior identification of MS-R7a in the joined
+affine collars, giving the asserted regularity through
+$H$. This proves the result in the specified product
+class.
+\end{proof}
+
 
 \section{GC-029. Which SR and RSR data and conclusions are realized}
 
-\textbf{Scope.} This is an application statement for the geometric construction, not an invocation of the original existence proofs. It uses GC-027--028, MS-6--7, UE-014, UE-016 and the reference-development argument MS-R1--5, including its regularity upgrade for an arbitrary prescribed finite order. Source lines below refer to the TeX of SR, arXiv:2204.09891, and RSR, arXiv:1912.08478v2. We distinguish the two existence assertions below and the stronger identification of a preassigned solution.
+The distinction between the two boundary prescriptions
+is geometric. One fixes two projected scalars in the
+unit sphere of vertex directions. The other prescribes
+the coexact part of a vector field in a conformal chart.
+We state exactly how these constructions compare with
+SR, \arxiv{2204.09891v1}, and RSR, \arxiv{1912.08478v2}.
+Line numbers refer to the TeX of these versions.
+
+The existence and regularity arguments used here are
+GC-027--028, MS-6--7, UE-014, UE-016 and MS-R1--5.
+They include a lift to each preassigned finite order.
+Comparison with a separately given solution involves
+additional hypotheses, specified below.
 
 \subsubsection{The two prescriptions}
 
-Fix the finite orders first, including any desired SR seed order $N_1$, a sufficiently large fixed $\ell_0$, and, for the normalized tuple, the RSR integers $N_0\gg1,\ M_0,M_1\gg N_0$. Increase the construction orders with reserve as in GC-027j. Take $0<\gamma\ll\delta_{\rm RSR}\ll1$, $a_0=\underline v<1/100$ with the required fixed margins, then a sufficiently small nonzero shape amplitude $\epsilon=d_\gamma\epsilon_{\rm SR}$ with $d_\gamma>0$ fixed, including $\epsilon^{\delta_{\rm RSR}/500}\gamma^{-200}\ll1$. See RSR 1497--1504,1550--56 and SR 565--77. The constants in the incoming Hawking mass and normalized shear comparisons are independent of the amplitude as it decreases at fixed shape and orders. The angular-flow prefactor, stationary shear inverse and estimates at the common affine trace may depend on the fixed nonzero amplitude. No uniformity in the cutoff width is claimed.
-
-Write $q$ for the round metric, $S_g B=\mathcal L_Bg-(\operatorname{div}_gB)g$, and $Z_*=\epsilon\big(\int_{\pi/2}^{\theta}a(t)/\sin t\,dt\big)\partial_\phi$, where the integral is the scalar coefficient of the axial Killing field and $a$ is the fixed symmetric plateau cutoff of RSR 1518--31. At the cut $u=-1,v=0$ let $(g_0,B)$ denote the normalized metric and shift, and $\Theta$ the map \textbf{from vertex directions to conformal labels}. In the actual vertex chart set $(\tilde g,\tilde B)=\Theta^*(g_0,B)$. The SR boundary operators are
+\step{Parameters.}
+First prescribe the finite orders, including the
+desired SR seed order $N_1$, a sufficiently large
+fixed $\ell_0$ and, for the normalized tuple, RSR
+integers $N_0\gg1$, $M_0,M_1\gg N_0$. Increase the
+construction orders with the reserve in GC-027j.
+Choose
 \[
- {\cal T}(g,B)=
- \left(\Pi_{1\le\ell\le\ell_0}\operatorname{curl}_g B,\
- \Pi_{\ell>\ell_0}\operatorname{curl}_g\operatorname{div}_g S_g B\right)
+     0<\gamma\ll\delta_{\rm RSR}\ll1,\qquad
+     0<a_0=\underline v<1/100
 \]
-with round projections in the chosen marking. Both direct constructions have zero first harmonic by axial symmetry and the proper half-turn. Thus SR 2972--78 and 3309 agree on them. The separate tests for supplied interiors require no vanishing of their raw first harmonic.
+with the required fixed margins. Finally take
+$\epsilon=d_\gamma\epsilon_{\rm SR}>0$ sufficiently small,
+where $d_\gamma>0$ is fixed. In particular impose
+$\epsilon^{\delta_{\rm RSR}/500}\gamma^{-200}\ll1$.
+These choices implement RSR lines 1497--1504, 1550--56
+and SR lines 565--77.
 
-\par\noindent\hspace{.5em}\textbullet\enspace \textbf{Prescribed SR inputs.} GC-027a--h gives exactly ${\cal T}(\tilde g,\tilde B)={\cal T}(q,Z_*)$. The seed pair is the latter pair divided by $\epsilon_{\rm SR}$, fixed independently of the solution. In conformal labels the azimuthal part is $Z_*+O_\gamma(\epsilon^2)$ at the required lower orders. This does not establish the much higher-power error bound at RSR 1530.
-\par\noindent\hspace{.5em}\textbullet\enspace \textbf{Prescribed RSR normalized tuple.} GC-027i instead gives $g_0=e^{2\varphi}q,\ B=Z_*+\nabla_q f,\ W_0=1,\ \kappa>0$, with $\int f=0$. The constraint at RSR 1513 holds exactly. The coexact error and additive constant are zero, and $\|\varphi\|_{H^{N_0}}+\|f\|_{H^{N_0+2}}\lesssim_\gamma\epsilon^2$, with identically vanishing azimuthal Lie derivatives. These imply the literal regular tuple conditions of RSR 1518--56. The induced SR inputs ${\cal T}(\tilde g,\tilde B)/\epsilon_{\rm SR}$ satisfy the required supports and $H^{N_1-3}$ bounds by GC-027i. They can depend on the solution and amplitude. Equality to the first prescribed pair is not asserted.
 
-The relabeling $\Theta^{-1}$ is extended constantly in both null variables. In the second construction it gives both tensor identities of SR 5998--99. The separate technical definition at SR 5977,5996--99 requires a single autonomous time-one flow and the witness produced by that paper's theorem. Neither that representation nor equality with such a witness follows from the relabeling. No use is made of SR's auxiliary-variable hierarchy or of the erroneous upper integration endpoint in SR 6188.
+The mass and shear comparisons below are uniform as
+the amplitude decreases at fixed shape and orders.
+The prefactor for angular transport, the inverse
+in the stationary shear equation and the estimates
+at the common affine trace may depend on the fixed
+nonzero amplitude. We require no uniformity in the
+width of the cutoff.
+
+\step{Charts and boundary operators.}
+Write $q$ for the round metric and
+$S_gB=\mathcal L_Bg-(\dv_g B)g$. Use the cutoff $a$
+of GC-017a satisfying RSR lines 1518--31. Put
+\[
+ \beta(\theta)=\int_{\pi/2}^\theta\frac{a(t)}{\sin t}\,dt,
+   \qquad J=\partial_\phi,\qquad Z_*=\epsilon\beta J .
+\]
+At $u=-1,v=0$ denote the normalized metric and shift
+in the conformal chart by $g_0,B$. The map $\Theta$
+goes from vertex directions to conformal labels, so
+the actual vertex chart has
+$(\widetilde g,\widetilde B)=\Theta^*(g_0,B)$.
+In either chart the two SR boundary operators are
+\[
+ \mathcal T(g,B)=\left(
+     \Pi_{1\le\ell\le\ell_0}\operatorname{curl}_gB,\,
+     \Pi_{\ell>\ell_0}\operatorname{curl}_g\dv_g S_gB
+                   \right).
+\]
+Projections use the round sphere of the specified
+labels. In both direct constructions axial symmetry and
+the proper half-turn kill the first harmonic. Thus
+SR lines 2972--78 and 3309 agree on these examples.
+The separate tests for supplied interiors do not
+require a vanishing raw first harmonic.
+
+
+\begin{proposition}[Scope of the exact prescriptions]
+The two direct arguments realize the following data.
+\begin{enumerate}
+\item GC-027a--h gives
+\[
+                \mathcal T(\widetilde g,\widetilde B)
+                               =\mathcal T(q,Z_*) .
+\]
+The SR seed pair $\mathcal T(q,Z_*)/\epsilon_{\rm SR}$
+is fixed independently of the solution. In conformal
+labels the azimuthal part is
+$Z_*+O_\gamma(\epsilon^2)$ at the required lower orders.
+This bound does not imply the much higher power of
+$\epsilon$ in RSR line 1530.
+\item GC-027i gives
+\[
+      g_0=e^{2\varphi}q,\qquad
+      B=Z_*+\nabla_q f,\qquad W_0=1,\qquad \kappa>0,
+      \qquad \int_{\Sph} f\,dA_q=0.
+\]
+It realizes the regular tuple of RSR lines 1518--56
+with coexact error and additive constant zero.
+The induced inputs
+$\mathcal T(\widetilde g,\widetilde B)/\epsilon_{\rm SR}$
+obey the stated SR support and $H^{N_1-3}$ bounds.
+They may depend on the solution and amplitude.
+There is no identification of these inputs with the
+first prescribed pair.
+\end{enumerate}
+\end{proposition}
+
+Indeed the first equality is the fixed point of the
+two projected equations. In the second case the
+constraint of RSR line 1513 holds exactly. By GC-027i,
+\[
+          \|\varphi\|_{H^{N_0}}+\|f\|_{H^{N_0+2}}
+                            \lesssim_\gamma\epsilon^2 .
+\]
+The azimuthal Lie derivatives in the additional norm
+all vanish. The induced low and high scalar estimates
+are those after GC-027 (27).
+
+
+Extend $\Theta^{-1}$ constantly in both null variables.
+In the second construction this gives both tensor
+pullbacks of SR lines 5998--99. The definition in
+SR lines 5977, 5996--99 separately asks for a single
+autonomous time-one flow and the particular solution
+produced by that paper's theorem. Neither conclusion
+follows from a fixed near-identity change of labels.
+We use no auxiliary-variable hierarchy from SR and
+no formula with the erroneous upper endpoint at
+SR line 6188.
 
 \subsubsection{Geometric content of the two theorem statements}
 
-\textbf{Interior and junction.} In both prescriptions the centre proper time is $2u$. Its regular rays give the actual $u$-cones. The opposite optical family gives $u<v<0$, with the centre at $u=v$, and $u\partial_u+v\partial_v$ acts by homotheties. The homogeneous smooth wave core covers the stated timelike subcone $|\mathbf x|/(-t)\le1/\sqrt2$ in a near-model homogeneous identification, with the regular centre included. On approach to the incoming null boundary $H$, use $z=\int_0^v\Omega^2\,dv'$ on both sides. The joined metric has $C^{1,s}_z C^N_{u,\theta}$ regularity locally for some $s>0$, with common first jet, locally integrable second derivatives and distributional vacuum curvature without a surface measure. The homothety reads $u\partial_u+z\partial_z$ inside. These are the geometric properties in SR Theorem 1.1, lines 196--229, and the identification in 254--59,6426--29,6495--6503. They concern affine regularity, not boundedness of the original singular optical lapse. The third entry of the tuple at SR 6496 is $2(-u)\Omega\underline\omega=\kappa$ on $H$, equivalently $2\Omega\underline\omega$ at $u=-1$.
+\step{Interior and junction.}
+For each direct prescription the proper time on the
+centre is $2u$. The regular vertex rays are the actual
+$u$-cones. The opposite optical family gives $u<v<0$,
+with centre at $u=v$ and homothety generated by
+$u\partial_u+v\partial_v$. The smooth homogeneous wave
+core includes the regular centre and covers the timelike
+subcone $|\mathbf x|/(-t)\le1/\sqrt2$ in the near-model
+homogeneous identification.
 
-\textbf{Exterior.} The regular optical product is $-r_*\le u<0,\ 0<v<\infty$, $r_*=a_0^2$, with angles transported on outgoing rays, as in RSR Theorem 1, lines 193--232. Dilating lengths by $r_*^{-1}$ gives SR Theorem 1.2, lines 232--49. In old units set $Y=v^{1-2\kappa}/(1-2\kappa)$. At $H$ the lapse for $Y$ is $r^\kappa$, the metric $r^2g_0$, and $b^A=B^A/r,\ b_A=r(B^\flat_{g_0})_A$, $r=-u$. Thus $\tilde b=-B^\flat_{g_0}$ at RSR 219; using $v^{1-2\kappa}$ as in 4318 multiplies the lapse by $(1-2\kappa)^{-1/2}$. The induced metric on $H$ scales with degree two under $u\partial_u$. For the ambient first jet use the extension $u\partial_u+(1-2\kappa)Y\partial_Y$. The extra normal derivative gives the factor $2\kappa+1+(1-2\kappa)=2$ in the mixed lapse component of the Lie derivative at $H$. The positive-side power chart has $C^{1,c\epsilon^2}$ regularity with numerical $c>0$ independent of $N,\epsilon$ (e.g. $1/128$ by GC-018 (2), (9)--(10) and the frozen-flow margin), and the boundary metric and its transverse derivative have the chosen tangential orders. Ordinary $C^N$ away from $H$ uses the preassigned order reserve and MS-R5b. These regularities are local, not unweighted global growth bounds. With only the baseline $C^{10}$ limiting chart, GC-028e directly gives $C^8$ in the optical product.
-
-\textbf{Mass and shear.} Set $D=\operatorname{div}_{g_0}B$, $\mu=-2+D$, $C=r\Omega^{-1}\operatorname{tr}\chi$, and $\eta=\eta_0$ on $H$. Let $R$ be the area radius of a cut. RSR 4320--24 and the integrated expansion equation GC-028b give, with integrals on $g_0$,
+Use on both sides of the incoming null boundary $H$
+the signed variable
 \[
- \frac{8\pi m}{R}
- =\int(K_{g_0}+C\mu/4)
- =\kappa\int C+\int|\eta|^2+\tfrac14\int D(C-2).
+              z=\int_0^v\Omega^2\,dv'.
 \]
-Indeed $\int BC=-\int DC,\ \int D=0$ and $\int K=4\pi$. Here $\kappa=\epsilon^2\int_0^\pi a^2\sin\theta\,d\theta/16+o_\gamma(\epsilon^2)$, $D=O_\gamma(\epsilon^2)$, $\eta=O_\gamma(\epsilon)$. The direct constructions have $C-2=O_\gamma(\epsilon^2)$. In either supplied test $C-2=O_\gamma(\epsilon)$ suffices, since $\int D(C-2)=O_\gamma(\epsilon^3)$ by GC-017 (9). Hence $m/\sqrt{\mathrm{Area}}\asymp_\gamma\epsilon^2$ on \textbf{every} such cut. The incoming trace-free form has norm $|S_{g_0}B|/(2r)$ in the SR convention, twice that for RSR 227--31. The comparison function $|S_{g_0}B|/(\sqrt2\epsilon)$ is $1+o_\gamma(1)$ on the plateau, with sublevel set below $1/2$ of area $O(\gamma^2)$, also after the bounded marked relabeling. This verifies SR 225--26 and RSR 223--31. The amplitude in these formulas is the geometric amplitude; replacing it by the SR input parameter changes fixed comparison constants. The mass estimate concerns the incoming front only.
+The homothety on the interior reads
+$u\partial_u+z\partial_z$. The joined metric is locally
+$C^{1,s}_z C^N_{u,\theta}$ for some $s>0$, with a
+common first jet and locally integrable second derivatives.
+Its distributional Ricci tensor vanishes and no component
+of curvature has a surface measure. These give the
+geometric properties in SR Theorem~1.1, lines 196--229,
+and the identification at lines 254--59, 6426--29 and
+6495--6503. This regularity uses the affine chart. The
+original singular optical lapse can be unbounded. Read
+the third tuple entry in SR line 6496 at the unit cut,
+where $2\Omega\underline\omega=\kappa$. On the other
+cuts it is $2(-u)\Omega\underline\omega$ that equals
+$\kappa$.
+
+
+\step{Exterior.}
+The regular optical product with angles transported
+on outgoing rays is
+\[
+             -r_*\le u<0,\qquad 0<v<\infty,\qquad r_*=a_0^2 .
+\]
+In old units let $Y=v^{1-2\kappa}/(1-2\kappa)$.
+Writing $r=-u$, on $H$ we have
+\[
+  \Omega_Y=r^\kappa,\qquad \gamma=r^2g_0,\qquad
+       b^A=B^A/r,\qquad b_A=r(B^\flat_{g_0})_A .
+\]
+Thus $\widetilde b=-B^\flat_{g_0}$ at RSR line 219.
+Using instead $v^{1-2\kappa}$ as at line 4318
+multiplies the lapse by $(1-2\kappa)^{-1/2}$.
+
+The induced metric on $H$ has degree two under
+$u\partial_u$. For the Lie derivative of the ambient
+metric at $H$ extend the field by
+$u\partial_u+(1-2\kappa)Y\partial_Y$. In the mixed
+lapse component the normal derivative of this
+extension contributes the last term in
+$2\kappa+1+(1-2\kappa)=2$.
+
+In the positive power chart we have local
+$C^{1,c\epsilon^2}$ regularity, with a numerical
+$c>0$ independent of $N,\epsilon$. For instance take
+$c=1/128$ by GC-018 (2), (9)--(10) and the margin
+in the frozen transport estimate. The trace metric
+and its transverse derivative have the chosen
+tangential orders. The baseline $C^{10}$ limiting
+chart yields $C^8$ in the regular optical product by
+GC-028e. For ordinary $C^N$ away from $H$ use the
+preassigned order reserve and MS-R5b.
+
+
+These are the coordinate and regularity conclusions of
+RSR Theorem~1, lines 193--232. Dilating lengths by
+$r_*^{-1}$ and using the full lapse-renormalized range
+gives those of SR Theorem~1.2, lines 232--49.
+No unweighted global growth estimate on the metric is
+implicit in the differentiability assertions.
+
+\begin{lemma}[Incoming Hawking mass and shear]
+On every cut $u=\mathrm{const}$ of $H$, in either direct
+family and in either supplied test, the ratio of the
+Hawking mass to the square root of the area is comparable
+to $\epsilon^2$ at fixed shape. In the SR convention the
+limiting norm of the incoming trace-free form is
+$|S_{g_0}B|/(2r)$. In RSR lines 227--31 it is twice
+this value.
+\end{lemma}
+
+\begin{proof}
+Put
+\[
+ D=\dv_{g_0}B,\qquad \mu=-2+D,\qquad
+          C=r\Omega^{-1}\tr\chi,\qquad \eta=\eta_0
+\]
+on $H$. Let $R$ be the area radius of the cut.
+With all integrals on $g_0$, RSR lines 4320--24 and
+the expansion equation GC-028 (2) give
+\[
+ \begin{aligned}
+       \frac{8\pi m}{R}
+        &=\int (K_{g_0}+C\mu/4)\\
+        &=\kappa\int C+\int|\eta|^2+\tfrac14\int D(C-2).
+ \end{aligned}
+\]
+Indeed $\int BC=-\int DC$, $\int D=0$ and
+$\int K_{g_0}=4\pi$, so
+$2\int K_{g_0}=(1+2\kappa)\int C+2\int|\eta|^2$.
+
+
+Now
+\[
+ \kappa=\frac{\epsilon^2}{16}\int_0^\pi a^2\sin\theta\,d\theta
+                 +o_\gamma(\epsilon^2),\qquad
+ D=O_\gamma(\epsilon^2),\qquad \eta=O_\gamma(\epsilon).
+\]
+The direct solutions have $C-2=O_\gamma(\epsilon^2)$.
+In the supplied tests $C-2=O_\gamma(\epsilon)$ is
+enough to bound the last integral by
+$O_\gamma(\epsilon^3)$, as in GC-017 (9). This gives
+both mass inequalities uniformly on the incoming cuts.
+
+The shear is the trace-free part of the Lie derivative
+of $r^2g_0$ by $\partial_u+b$, with an extra factor
+$1/2$ in the SR convention. The comparison function
+$|S_{g_0}B|/(\sqrt2\epsilon)$ is $1+o_\gamma(1)$ on
+the plateau. Its sublevel set below $1/2$ therefore
+has area $O(\gamma^2)$, also after the bounded marked
+relabeling.
+\end{proof}
+
+This verifies SR lines 225--26 and RSR lines 223--31.
+Here $\epsilon$ is the geometric amplitude. Replacing
+it by the SR input parameter changes the fixed comparison
+constants. The mass assertion is confined to $H$.
 
 \subsubsection{Actual outgoing data and the end}
 
-The geometric auxiliary prescription starts at $u=-1$, with $v^\kappa\Omega=1$ there, the symmetrized actual shear, constant-bracket profile and terminal zero at $a_0$ of RSR 2365--71,2457--68. Use the vacuum coefficients of GC-028b--c: $\tfrac12\operatorname{div}S B$ in 2324, $-CS B/4$ in 2368, and the sign $-4\Omega\underline\omega$ on the left at SR 6407,6414. The printed uncorrected data cannot coexist for nonzero shear. The actual auxiliary solution extends through the larger spatial collar $r=v\le48r_*$. The \textbf{physical} cone $u=-r_*$ is retained from the vertex through the entire shifted overlap $a_0/2\le v\le a_0$ of RSR 3681--91,3733--45,3771--79,4312. Use the geometric nonaffinity $\omega=-\tfrac12\Omega^{-1}(\partial_v+b^o)\log\Omega$, correcting 3741. GC-024d chooses the remaining free input with triple $(q,1,0)$ for $v\ge2$, giving physical metric $(\alpha v+r_*)^2q$ there. This is an exactly round affine end, with no uniform unweighted physical-metric assumption from 3753.
+\step{The two outgoing sheets.}
+First use the auxiliary sheet $u=-1$, with
+$v^\kappa\Omega=1$. Take the symmetrization with
+the actual metric, the constant bracket and the
+terminal value $H_*(a_0)=0$ as specified in GC-028c,
+following RSR lines 2365--71 and 2457--68.
 
-The constants in RSR 4299--4307 require attention. In (5) of GC-024d one has $Q=r_*/\alpha,\ H=\alpha^2$ in the notation of that passage. Thus $Q\to a_0^2$ as the amplitude tends to zero at fixed $a_0$. Even the flat cone $u=-a_0^2$ has this value. The estimate $|Q-a_0|\lesssim\epsilon^{1-\delta}$ in that proof does not follow for this clock. The positive-order angular estimates in 3775,3779 are insensitive to this discrepancy. For the actual conclusion of 4288--92 simply use $\tilde v=\alpha v+r_*$ on the late end. If the particular offset $a_0$ is desired, the very same marked cone admits it by changing the late clock only. Write $v=v'+(a_0-r_*/\alpha)\chi(v')$ with a nondecreasing step from zero on $v'\le7/4$ to one near $v'\ge2$. Its derivative is positive. Compose the raw outgoing triple with this change and multiply the squared lapse and the outgoing shift by $dv/dv'$. The shift vanishes in the transition and the triple is still $(q,1,0)$ for $v'\ge2$. The late physical metric is now $\alpha^2(v'+a_0)^2q$. The integral of the squared lapse along each generator is unchanged at the corresponding events. This optional clock need not obey the zeroth-order smallness in the transition. Indeed its late delay is $d+(a_0-r_*/\alpha)/r_*$, no longer close to one at fixed $a_0$. We retain the original fixed clock of GC-024d throughout.
 
-With $s=r_*\Lambda$ the old marked length, $l=ds/dv=\Omega^2$ evaluated along each actual ray, the late clock is $\Lambda=v/r_*+d(\xi)$, $d=\Lambda_H+r_*^{-1}\int_0^\infty(l-1)\,dv$. This is independent of the shifted sphere chart. The generator map and (5) of GC-028d determine the whole marked metric, not just its slope. Other prescribed extensions need their own verified bounds. No assertion about a different free extension follows.
+Matching requires the vacuum coefficients derived
+in GC-028b--c, in particular $\tfrac12\dv S B$ at
+RSR line 2324, $-C S B/4$ at line 2368 and the term
+$-4\Omega\underline\omega$ on the left at SR lines
+6407, 6414. Imposing the printed incompatible coefficients
+as well is impossible for nonzero shear.
 
-For RSR Definition 1.1, lines 182--90, take the \textbf{inward null normal to the affine cut} paired to $-2$ with its generator. Pairing and transversality alone would not give uniqueness. MS-R1 gives uniformly bounded maximal lengths at a sequence of points on arbitrarily late cuts. MS-R2--3 give extension maximality for globally hyperbolic $C^1$ interiors with the same closed marked past cone, past endpoints there and collared marked extensions. This is the sense of nakedness and maximality used for SR 259. No universal rough maximal development or regularity-independent maximality is inferred. A preassigned later development with the same entire marked data and earlier geometry, regular crossing germ, $C^8$ metric to the later faces, $C^7$ full-rank marking and the past condition of MS-R4 embeds over that piece, with equality if itself maximal in this class. For a second \textbf{full product} with the same earlier geometry, entire prescription and clocks, and GC-001 regularity after undoing the gauge changes, MS-R5a identifies the products onto each other by regular rectangles, regardless of a separate maximality assertion. Bare existential theorem statements do not fix that whole data set.
+The auxiliary solution extends through the larger
+spatial collar $r=v\le48r_*$. For the actual data on
+$u=-r_*$ retain the solution from the vertex through
+the entire shifted overlap $a_0/2\le v\le a_0$ of RSR
+lines 3681--91, 3733--45, 3771--79 and 4312. Use the
+geometric nonaffinity
+\[
+       \omega=-\tfrac12\Omega^{-1}(\partial_v+b^o)\log\Omega
+\]
+of GC-028d in place of RSR line 3741.
+GC-024d chooses the remaining free input. For
+$v\ge2$ the triple is $(q,1,0)$ and the physical
+metric in shifted angles is
+\[
+                         (\alpha v+r_*)^2 q.
+\]
+This gives an exactly round affine end without using
+the unweighted estimate at RSR line 3753.
 
-For each direct reference and each separately supplied case of GC-023 or GC-037, MS-R7 gives equality onto a second full product with the same entire marked cone and the geometric and regularity requirements there. It recovers the rough cut and earlier geometry. The first solution uses its own quantitative estimates in UE-024 and GC-040. The second needs no seed estimates. No such comparison identifies a solution from a seed pair alone.
+
+\step{Late clocks.}
+In the notation of RSR lines 4299--4307, GC-024d (5)
+has
+\[
+                     Q=r_*/\alpha,\qquad H=\alpha^2 .
+\]
+Thus $Q\to a_0^2$ at fixed $a_0$ as the amplitude
+tends to zero. Even the flat cone $u=-a_0^2$ has this
+offset. The estimate
+$|Q-a_0|\lesssim\epsilon^{1-\delta}$ in that proof
+does not follow for this clock. Positive angular
+derivatives as in lines 3775, 3779 are insensitive to
+this discrepancy. For the conclusion of lines 4288--92
+take $\widetilde v=\alpha v+r_*$ on the late end.
+
+In the old marked length $s=r_*\Lambda$ the speed
+$l=ds/dv$ is $\Omega^2$ evaluated along the actual ray.
+On the tail, independently of the shifted sphere chart,
+\[
+ \Lambda=v/r_*+d(\xi),\qquad
+           d=\Lambda_H+r_*^{-1}\int_0^\infty(l-1)\,dv .
+\]
+The lower endpoint is the crossing with $H$. The
+integral there converges because $2\kappa<1$. The
+generator map and GC-028d (5) determine the entire
+marked metric. A different free extension needs its
+own verified bounds.
+
+\begin{remark}[Reproducing the alternative offset]
+The same marked cone also realizes $Q=a_0$ in a
+different late clock. Take a smooth nondecreasing step
+$\chi$ from zero on $v'\le7/4$ to one near $v'\ge2$
+and set
+\[
+             v=v'+(a_0-r_*/\alpha)\chi(v').
+\]
+
+
+The derivative is positive. Compose the raw outgoing
+triple with this change and multiply the squared lapse
+and the outgoing shift by $dv/dv'$. The shift is zero
+in the transition. For $v'\ge2$ the triple is still
+$(q,1,0)$, now giving physical metric
+$\alpha^2(v'+a_0)^2q$. The integral of the squared lapse
+is unchanged at corresponding events. On the other hand
+the delay becomes $d+(a_0-r_*/\alpha)/r_*$, which does
+not approach one. This optional clock need not obey
+zeroth-order smallness through the transition. The proof
+retains the original clock of GC-024d throughout.
+\end{remark}
+
+\step{The incomplete end and comparison.}
+For RSR Definition~1.1, lines 182--90, use the inward
+null normal to the affine cut, paired to $-2$ with
+its generator. Transversality and pairing alone do not
+give uniqueness. MS-R1 gives uniformly bounded maximal
+lengths from a sequence of points on arbitrarily late
+cuts. MS-R2--3 give extension maximality for globally
+hyperbolic $C^1$ interiors with the same closed marked
+past cone, past endpoints there and collared marked
+extensions. This specifies the senses of nakedness
+and maximality used for SR line 259. We draw no
+regularity-independent maximality or universal rough
+development conclusion.
+
+A separately given later development with the same
+entire marked data and earlier geometry, regular
+crossing germ, $C^8$ metric to the later faces,
+$C^7$ full-rank marking and the past condition of
+MS-R4 embeds over that piece, with equality if itself
+maximal in this class.
+
+
+For a second full product with the same earlier
+geometry, entire prescription and clocks, and
+GC-001 regularity after undoing the gauge changes,
+MS-R5a gives an onto identification by regular
+rectangles. No separate maximality assertion is
+needed. For each direct reference and each supplied
+case of GC-023 or GC-037, MS-R7 gives a further
+comparison with a second full product having the same
+entire marked cone and meeting the geometric and
+regularity conditions there. It recovers the rough
+cut and the earlier geometry. Here only the first
+solution needs the quantitative estimates in UE-024
+and GC-040. The second needs no seed estimates.
+Neither a bare existence theorem nor a seed pair
+alone fixes the full comparison data.
 
 \section{GC-030. The short completion (F) does not recover the actual old cone}
 
-\textbf{Claim.} For either direct reference of GC-027 or a supplied one in GC-023 or GC-037, at every sufficiently small positive amplitude with fixed estimate constants the physical sheet $u=-r_*$, $r_*=a_0^2$, has nonzero outgoing shear somewhere on $1.1r_*<v<1.2r_*$. This is in the retained old solution before any \S{}8 free choice, but beyond $A_2$ of (F) in the given marking. We use tensor components in a fixed coordinate frame.
-
-Use the original vertex labels on $H$ extended along outgoing rays. Put $t=-\cos\theta,\ J=\partial_\phi,\ Z=tJ,\ T=S_q Z$. Then $Z^\flat_q$ is coexact of degree two and $\operatorname{div}_q T=-4Z^\flat_q$. Use round component projections $[\,\cdot\,]_Z,[\,\cdot\,]_T$ by pairing with the indicated tensor and dividing by its squared norm. By GC-017 (4), GC-037 and the direct verifications in GC-027, $B=\epsilon(\beta+c_\epsilon)J+O_\gamma(\epsilon^2)$ with bounded $c_\epsilon$, and $g_0-q,C-2,\eta_0=O_\gamma(\epsilon)$ at the required orders. The auxiliary rule is tensorial under this fixed change of angles. Since $S_qJ=0$, one has $S_{g_0}B=\epsilon S_q(\beta J)+O_\gamma(\epsilon^2)$. Errors from replacing $g_0,C$ by $q,2$ in the torsion and forcing equations multiply a first-order field. In particular $b_2=[\beta J]_Z>0$ since $(1-t^2)t\beta(t)$ has positive integral. By (2) of GC-028 the coefficients of the normalized incoming shear, torsion and frozen forcing, divided by $\epsilon$, are
+\begin{proposition}[A shear component before the free extension]
+For either direct reference of GC-027 or a supplied
+one meeting GC-023 or GC-037, the physical sheet
+$u=-r_*$, $r_*=a_0^2$, has nonzero outgoing shear
+somewhere on
 \[
-          y_0=b_2/2,\qquad n_0=-b_2,\qquad f=n_0-y_0=-3b_2/2
+                       1.1r_*<v<1.2r_* .
 \]
-up to $O_\gamma(\epsilon)$. Indeed $2\eta_0=\epsilon\operatorname{div}_q S_q(\beta J)/2+O_\gamma(\epsilon^2)$ since $d_0=O_\gamma(\epsilon^2)$, and $[S_q\alpha]_T=[\alpha]_Z$ by angular integration by parts, identifying one-forms and vectors with $q$.
+Here the positive amplitude is sufficiently small at
+fixed estimate constants. The interval is in the
+retained old solution before the free choice of
+\S{}8, but beyond the cut $A_2$ of (F) in the given
+marking. Hence (F) cannot reproduce the actual marked
+data for any extension retaining the old overlap.
+\end{proposition}
 
-Take $r=-u,\ \tau=-\log r,\ R=1+v/r,\ m=\Omega^2$ on $0\le\tau\le-\log r_*,\ 0<v<v_m$ with $1.2r_*<v_m<a_0/2$. Use $X,Y,\theta,\mu$ of GC-028b in \textbf{physical coordinate indices}. Define
+
+\begin{proof}
+We extract one magnetic harmonic from the transports,
+retaining the errors after division by the amplitude.
+Only the resulting linear limiting mode will need
+analyticity.
+
+\step{The harmonic at the incoming cut.}
+Use the original vertex labels extended on outgoing
+rays and physical coordinate components throughout.
+Put
 \[
- h=\frac{[\widehat X]_T}{\epsilon rR^2},\qquad
- y=\frac{[\widehat Y]_T}{\epsilon rR^2},\qquad
- n=\frac{[\eta]_Z}{\epsilon R}.
+      t=-\cos\theta,\qquad Z=tJ,\qquad T=S_q Z .
 \]
-Their limiting system is
+The form $Z^\flat_q$ is coexact of degree two. Thus
+$\dv_qT=-4Z^\flat_q$. Denote by $[\,\cdot\,]_Z$ and
+$[\,\cdot\,]_T$ the round $L^2$ pairings with these
+fields divided by their respective squared norms,
+identifying forms with vectors by $q$. In particular
+\[
+                   [S_q\zeta]_T=[\zeta]_Z
+\]
+since $\int\langle S_q\zeta,T\rangle\,dA_q
+=8\int\langle\zeta,Z\rangle\,dA_q$ and this holds
+also with $\zeta=Z$.
+
+By GC-017 (4), GC-037 and the direct verifications
+in GC-027, in the actual directions
 \[
  \begin{aligned}
- h_\tau+(1-1/R)h&=(n-y)/R,\qquad h(0,v)= f\log(v/a_0),\\
- (r+v)y_v&=h-y-n,\qquad (r+v)n_v=-4h-3n,\\
- y(\tau,0)&=y_0,\qquad n(\tau,0)=n_0 .                         \end{aligned}\tag{1}
+  B&=\epsilon(\beta+c_\epsilon)J+O_\gamma(\epsilon^2),
+                             &|c_\epsilon|&\lesssim_\gamma1,\\
+  g_0-q,\ C-2,\ \eta_0&=O_\gamma(\epsilon),
+                             &d_0&=O_\gamma(\epsilon^2)
+ \end{aligned}
 \]
-All errors in these equations and data for the actual projections are bounded by $C_{\gamma,a_0}\epsilon v^{-.06}$ on the open side and $C_{\gamma,a_0}\epsilon$ in the last line.
+through the required orders. The auxiliary rule is
+tensorial under the fixed change of labels. As
+$S_qJ=0$, we have
+$S_{g_0}B=\epsilon S_q(\beta J)+O_\gamma(\epsilon^2)$.
 
-To check this use the first shear transport (1) of GC-028, its opposite obtained by interchanging $D=\partial_u+b,L=m^{-1}\partial_v$ with $\partial_v,m^{-1}D$, and the torsion identity there. The last two equations take the exact form
+
+Set $b_2=[\beta J]_Z$. It is positive since
+$\int_{-1}^1(1-t^2)t\beta\,dt>0$. In the torsion and
+forcing identities of GC-028 (2), replacing $g_0,C$
+by $q,2$ only changes terms of second order. In
+particular
 \[
-\begin{aligned}
- \partial_v\widehat Y_{AB}
-     -2m X_{(A}{}^C\widehat Y_{B)C}+(m\theta/2)\widehat Y_{AB}
-     &=m(S_\gamma\bar\eta+\bar\eta\widehat\otimes\bar\eta-\mu\widehat X/2)_{AB},\\
- \partial_v\eta&=\operatorname{div}_\gamma(m\widehat X)
-                            -\tfrac12 d(m\theta)+m\theta\bar\eta,\qquad
- \bar\eta=d\log m-\eta .
-\end{aligned}
+       2\eta_0=\tfrac12\epsilon\dv_q S_q(\beta J)
+                                      +O_\gamma(\epsilon^2).
 \]
-The derivative of $m^{-1}\widehat Y$ cancels the outgoing nonaffinity in the first equation. Use the flat coefficients $\gamma=(r+v)^2q,\ \theta=-\mu=2/(r+v),\ m=1$ multiplying the variations. Round gradients and their deformations have zero projection. In the incoming equation $r\partial_u\log(rR^2)=1-2/R$, the two tensor slots contribute $2/R$, the trace adds $-1/R$, and the source is $(n-y)/R$ after normalization. In the other two equations the derivative of $rR^2$ cancels the two outgoing slots, and $\partial_v\log R=1/(r+v)$ gives the third copy of $-n$. This proves (1) to first order. More precisely GC-010 (24)--(25) with the consistency cancellation GC-027h, and the regular wedge bounds, give deviations of every coefficient used above, including their required angular derivatives, at most $C_{\gamma,a_0}\epsilon v^{-.02}$. Thus products omitted after division are within the asserted error. In GC-028 (3) the angular term $(\mathscr L-2\kappa)H_*=O_{\gamma,a_0}(\epsilon^2v^{-.001})$ by GC-010 (4), using one spare angular derivative. Integrate $v\partial_v H_*=\mathcal F-(\mathscr L-2\kappa)H_*$ from $a_0$, then use its symmetrization against $\gamma$, which at flat order multiplies by $R^2$. This gives the stated initial error. The cancellation uses only the corner equations and frozen transports, valid in all cases. No differentiation of a solution choice in amplitude occurs.
+Thus the coefficients of the normalized incoming
+shear, torsion and frozen forcing, respectively in
+$T,Z,T$ and divided by $\epsilon$, are, up to
+$O_\gamma(\epsilon)$,
+\[
+                y_0=b_2/2,\qquad n_0=-b_2,\qquad
+                    f=n_0-y_0=-3b_2/2 .
+\]
 
-For completeness solve (1) in the holomorphic norm $\sup |v|^{.1}|h(v)|$ on $0<|v|<v_m,\ |\arg v|<\pi/3$. At fixed $\tau$ integrate the last two transports radially from zero. Since $|r+v|\ge r_*$, they give bounded holomorphic $y,n$ of norm at most $C_{a_0}(1+\|h\|)$ by the integral equations, affine in $h$. The first row is now a bounded affine ODE in that Banach space with continuous coefficients. Its usual integral series converges on the finite time interval. On the real interval the same integral estimates and Gronwall give $O_{\gamma,a_0}(\epsilon)$ convergence in the weighted norm from the displayed equation and data errors. Since $1-1/R=O(v)$ as $v\downarrow0$, integration yields $h(\tau,v)=f\log(v/a_0)+O_{a_0,\gamma}(1)$ for the limiting mode. At $\tau=-\log r_*$ analyticity forbids vanishing throughout the asserted interval. A single fixed nonzero limiting value there therefore persists for the actual shear.
+\step{Extraction on the wedge.}
+Take
+\[
+ r=-u,\qquad \tau=-\log r,\qquad R=1+v/r,\qquad m=\Omega^2
+\]
+on $0\le\tau\le-\log r_*$ and $0<v<v_m$, where
+$1.2r_*<v_m<a_0/2$. With $X,Y,\theta,\mu$ as in
+GC-028b, define
+\[
+ h_\epsilon=\frac{[\widehat X]_T}{\epsilon rR^2},
+ \qquad
+ y_\epsilon=\frac{[\widehat Y]_T}{\epsilon rR^2},
+ \qquad
+ n_\epsilon=\frac{[\eta]_Z}{\epsilon R}.
+\]
 
-Finally $\Lambda=1+v/r_*+O_{\gamma,a_0}(\epsilon)$ there by the actual affine clock, uniformly in direction. This exceeds $A_2=2+3c_*<2.03$ in MS-4F. The prescription (F) has $c=q$ and zero shear from $A_2$ onward. Nonvanishing of shear survives angular relabeling, change of cut and positive rescaling of the generator. Thus the \textbf{marked} data cannot agree, for either prescription and any extension retaining the old overlap.
+
+We claim that the limiting system is
+\[
+ \begin{aligned}
+      h_\tau+(1-1/R)h&=(n-y)/R,
+                   & h(0,v)&=f\log(v/a_0),\\
+          (r+v)y_v&=h-y-n,
+                   & y(\tau,0)&=y_0,\\
+          (r+v)n_v&=-4h-3n,
+                   & n(\tau,0)&=n_0 .
+ \end{aligned}                                                       \tag{1}
+\]
+More precisely the actual fields with subscript
+$\epsilon$ satisfy these equations and the $\tau=0$
+datum with errors bounded by
+$C_{\gamma,a_0}\epsilon v^{-.06}$. In the data at
+$v=0$ the errors are bounded by $C_{\gamma,a_0}\epsilon$.
+
+To verify the equations, use the last transport of
+GC-028 (1) with $D=\partial_u+b$, $L=m^{-1}\partial_v$.
+For its opposite and the torsion equation use
+$\partial_v,m^{-1}D$ in place of $D,L$. The latter
+transports give
+\[
+ \begin{aligned}
+ \partial_v\widehat Y_{AB}
+       -2m X_{(A}{}^C\widehat Y_{B)C}
+                       +\tfrac12m\theta\widehat Y_{AB}
+   &=m\big(S_\gamma\bar\eta+\bar\eta\hh\bar\eta
+                                  -\mu\widehat X/2\big)_{AB},\\
+ \partial_v\eta&=\dv_\gamma(m\widehat X)
+                  -\tfrac12 d(m\theta)+m\theta\bar\eta,
+                    \qquad\bar\eta=d\log m-\eta .
+ \end{aligned}
+\]
+Here $S_\gamma$ on a one-form uses its $\gamma$-dual.
+
+
+Indeed the derivative of $m^{-1}\widehat Y$ cancels
+the nonaffinity $\partial_v\log m$ in the first
+calculation. In the second,
+$\partial_v\bar\eta=d(\partial_v\log m)-\partial_v\eta$
+cancels its differential.
+
+Use the flat coefficients
+$\gamma=(r+v)^2q$, $\theta=-\mu=2/(r+v)$ and $m=1$
+multiplying the variations. Round gradients have
+zero projection in $Z$ and their deformations have
+zero projection in $T$. For the incoming transport
+$r\partial_u=\partial_\tau$ at fixed $v$, and
+\[
+  r\partial_u\log(rR^2)=1-2/R .
+\]
+The two tensor slots add $2/R$, the trace term
+adds $-1/R$ and the source becomes $(n-y)/R$.
+In the $\widehat Y$ equation the derivative of $rR^2$
+cancels the two outgoing tensor slots. The trace gives
+$y$ after multiplication by $r+v$, and the source
+becomes $h-n$. In the $\eta$ equation the divergence
+gives $-4h$ by $\dv_qT=-4Z^\flat_q$. The term
+$m\theta\bar\eta$ contributes $-2n$ and
+$\partial_v\log R=1/(r+v)$ gives the remaining $-n$.
+
+\step{Errors.}
+Throughout this compact range of $r$, GC-010
+(24)--(25), the consistency cancellation of GC-027h
+and the regular wedge estimates bound deviations of
+the coefficients just used by
+$C_{\gamma,a_0}\epsilon v^{-.02}$, with the required
+angular derivatives. The passage from the parallel
+screen to coordinate indices uses the bounds for
+$U$ in those same estimates.
+
+
+The inverse sphere metric and its angular derivatives
+are uniformly bounded there. Each omitted product has
+at least two first-order factors. In the two outgoing
+equations one can lose the indicated power for each of
+$m$ and the two remaining first-order fields. In the
+incoming equation the drift differentiates only
+angularly. Thus after division by $\epsilon$ the stated
+error power suffices. The cancellation in GC-027h
+uses only the corner equations and frozen transports,
+valid for the supplied cases as well.
+
+For the initial shear use GC-028 (3).
+With one spare angular derivative GC-010 (4) gives
+\[
+          (\mathscr L-2\kappa)H_*
+                     =O_{\gamma,a_0}(\epsilon^2v^{-.001}) .
+\]
+Integrate
+$v\partial_vH_*=\mathcal F-(\mathscr L-2\kappa)H_*$
+from $a_0$, where $H_*=0$. The symmetrization
+against $\gamma$ multiplies by $R^2$ at flat order.
+The first-order coefficient of $\mathcal F$ computed
+above therefore gives $f\log(v/a_0)$, with the
+claimed divided error. The errors at $v=0$ follow
+from the incoming calculation. This proves the claim
+about (1) without differentiating the solution in
+amplitude.
+
+
+\step{Propagation of the logarithmic coefficient.}
+Use the space of holomorphic functions on
+\[
+     0<|v|<v_m,\qquad |\arg v|<\pi/3,\qquad
+                      \|h\|_*=\sup |v|^{.1}|h(v)|<\infty .
+\]
+This is a Banach space by local uniform convergence.
+The prescribed initial logarithm belongs to it.
+For fixed $\tau$, the two radial equations give
+\[
+ \begin{aligned}
+ n(v)&=\frac{r^3n_0-4\int_0^v(r+w)^2h(w)\,dw}{(r+v)^3},\\
+ y(v)&=\frac{ry_0+\int_0^v(h(w)-n(w))\,dw}{r+v}.
+ \end{aligned}
+\]
+The radial integrals converge at zero and give
+holomorphic functions, by the integrable power bound.
+Since $|r+v|\ge r_*$, the supremum norms of $n,y$
+are bounded by $C_{a_0}(1+\|h\|_*)$ and their
+dependence on $h$ is affine. The first row of (1) is
+therefore an affine ODE on this space with continuous
+bounded coefficients in $\tau$. The usual integral
+series converges on the whole finite time interval.
+
+On the real interval the same integrations apply to
+the actual equations with their errors. The fields
+$h_\epsilon$ have finite real weighted norm by
+GC-010 (24). Subtracting the integral formulas
+bounds the errors in $n,y$ in supremum norm by
+$C_{\gamma,a_0}(\epsilon+\|h_\epsilon-h\|_*)$,
+now using the real norm.
+
+
+Since $.06<.1$, time integration and Gronwall for
+the first row give
+\[
+       \sup_{0\le\tau\le-\log r_*}\|h_\epsilon-h\|_*
+                                     \le C_{\gamma,a_0}\epsilon .
+\]
+These estimates can also be applied first to the
+pointwise integrals and then to their weighted suprema,
+without any differentiability assertion at $v=0$.
+
+As $v\downarrow0$, $1-1/R=O_{a_0}(v)$. The weighted
+bound on $h$ and the uniform bounds on $n,y$ show by
+integration in $\tau$ that
+\[
+          h(\tau,v)=f\log(v/a_0)+O_{a_0,\gamma}(1).
+\]
+Since $f\ne0$, the holomorphic function at
+$\tau=-\log r_*$ cannot vanish throughout the test
+interval by the identity theorem. Fix one nonzero value
+there. The real weighted convergence preserves its
+nonvanishing for all sufficiently small positive
+amplitudes. A nonzero projection gives nonzero
+physical shear somewhere on that cut.
+
+\step{Location in the marking.}
+The actual affine clock satisfies
+$\Lambda=1+v/r_*+O_{\gamma,a_0}(\epsilon)$ uniformly
+in direction there. Thus $\Lambda>2.03$, while
+$A_2=2+3c_*<2.03$ in MS-4F. The prescription (F) has
+$c=q$ and zero shear from $A_2$ onwards. Nonvanishing
+of the shear is preserved by angular relabeling, a
+change of cut through an event and positive rescaling
+of the generator. This proves the claimed distinction
+of the marked data.
+\end{proof}

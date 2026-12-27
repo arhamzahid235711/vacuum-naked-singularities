@@ -1,7 +1,7 @@
-19 TeX files, 374092 bytes zipped, 1033451 unpacked
-b22aa942e43ddafad0aa3dc52f1099878086fb0c1104158867b2332c4760f457  source.zip
+19 TeX files, 378256 bytes zipped, 1044966 unpacked
+7b119867c6dc81058eeb586162d7ab60f0d6604f31184a5790dbb1d389e17ca7  source.zip
 pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)
 51 labels, 21 cited bibliography entries
-Output written on main.pdf (226 pages, 1955330 bytes).
-fa54e3a8a032608d2285c4440ff6976676b3c324698d5c96442bfac8fbfc1fe2  main.pdf
+Output written on main.pdf (231 pages, 1969803 bytes).
+8410edbadd3173f2d848d2d50158359a73e38b83c8e5b4a3d24be52f50bf1162  main.pdf
 Reproduced the committed PDF byte for byte.
