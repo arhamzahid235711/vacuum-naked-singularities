@@ -12,6 +12,8 @@ Fix $k\ge 80$, $0<\alpha<1$, $0<d_0<1$, and an outer comparison scale $V_b>0$. T
 \]
 Here $e$ is the Euclidean metric and entries are evaluated in Cartesian coordinates. The regularity reserve ensures actual smooth approximations even when the original metric has only finitely many derivatives. Either time orientation is allowed with the corresponding sign of $K$.
 
+The numerical application below takes $k=300,\ m=314,\ V_b=3,\ L=24$, so $4L=96$. One can use $J\ge600$ usable ordinary spatial orders from the background estimate. In particular the $C^{317,\alpha}\times C^{316,\alpha}$ hypothesis follows by elementary interpolation on each rescaled annulus from the uniform scaled Cartesian bounds through 318. A finite cover by interior balls in slightly wider annuli gives the same Hölder constants on the prescribed domains. Near the outer edge use a fixed small extra margin in the background bounds or the corresponding one-sided regular bound on the ball.
+
 Then for all sufficiently small $a>0$ there are smooth exact vacuum data $(g_a,K_a)$ on $|x|<L$. On scales $a\le r<L/2$ they satisfy the displayed bounds with one fewer derivative and right side $C\epsilon_0$, with the ball replacing the annulus at $r=a$. Their difference from the original data on $4a\le r<L/2$ satisfies the lower-order bound with right side $C\epsilon_0(a/r)^{d_0}$. For any fixed large $M$, provided $\epsilon_0$ is sufficiently small depending on $M$, they launch the following smooth developments.
 
 1. Uniform collars of the spatial annuli through $v=r/2\le V_b$ and a little beyond, close in rescaled $C^{k+5}$ to flat space at size $C\epsilon_0$. This includes the null geodesic coordinate and frame preparation of MS-2f.
