@@ -46,3 +46,7 @@ The [preliminary GC-008/009 checks](../archive/workspaces/gravitational-focusing
 ## Revisions after the first complete assembly
 
 The sector authors checked the new direct calculations in isolation. The checks cover [UE-020](multiscale/direct/UE-020-clock-r6.md) on the two restarts and the singularity of the marked curvature, [GC-034](multiscale/direct/GC-034-affine-extreme.md) on the curvature lower bound and [GC-035](multiscale/direct/GC-035-r5-range-and-lift.md) on the lapse range and product regularity. The derivation of the actual spherical lapse splitting and the order count of the individual interior test are in [GC-036](multiscale/direct/GC-036-direct-normalization.md) and [UE-021](multiscale/direct/UE-021-gc023-rates.md). These are technical checks by contributors, separate from review of the assembled text.
+
+## Revised assembly
+
+The [191-page draft at f97a898](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/f97a8982c2f4b06cec520f8b6fd9eb58e891e61d) received an [independent internal change review](multiscale/f97a898/referee.md) relative to the 188-page manuscript. The reviewer reported no blocking gap in the changed implications for either fixed prescription and recommended specifying the entire rough cut in the joint curvature divergence statement. [Reproduction and scope](multiscale/f97a898/README.md) includes a page comparison and the source identifiers. All reports are internal AI assessments.

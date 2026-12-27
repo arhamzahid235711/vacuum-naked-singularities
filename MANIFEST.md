@@ -10,7 +10,7 @@
 | Proofs and working arguments | [Multiscale](research/multiscale), [singular PDE](research/singular-pde), [focusing](research/gravitational-focusing), [causality](research/global-causality), [working copies](archive/workspaces) |
 | Referee reports and coverage tables | [Report index](audit/README.md), [baseline](audit/4453d31), [multiscale](audit/multiscale) |
 | Open problems, negative results and counterexamples | [Obligations](research/open-lemmas), [failed approaches](research/failed-approaches), [counterexamples](research/counterexamples), [programme ledger](research/synthesis/ledger.md) |
-| Lean sources, toolchain and Lake configuration | [Formalization](formalization), [compilation transcript](verification/1e077bc/local/lean-ms.log) |
+| Lean sources, toolchain and Lake configuration | [Formalization](formalization), [latest compilation transcript](verification/f97a898/lean.log), [earlier transcript](verification/1e077bc/local/lean-ms.log) |
 | Symbolic and numerical checks | [Experiment suite](experiments), [scripts and results](verification/README.md) |
 | Sources and authorship | [Literature](references/README.md), [research provenance](PROVENANCE.md) |
 

@@ -8,6 +8,13 @@
 * **MS-5f.** Zero Cauchy values propagate in the scalar null equation for the conformal factor with bounded coefficient. The proof uses a weighted sum of squares.
 * **MS-5f–g.** The reciprocal-square affine integral has an explicit divergent lower bound for every continuous positive factor bounded above by a constant times remaining parameter and every positive fixed normalization.
 
+[SignedFront.lean](SignedFront.lean) checks two integration steps using the real-line measure. The [compilation log](../verification/f97a898/lean.log) includes the axiom checks.
+
+* **MS-6c–d.** A continuous density on a strip bounded off its center by $C |x-c|^{\alpha-1}$, with $\alpha>0$, has absolute integral at most $2C h^\alpha/\alpha$ on the strip of half-width $h$. This tends to zero for arbitrary moving centers and widths tending to zero, with fixed $C,\alpha$. Apply with $\alpha=\sigma$ or to the $p$th power with $\alpha=1-p(1-\sigma)>0$.
+* **MS-R6.** For $0<6\kappa<1$, the power $z^{-1+2\kappa}$ is integrable on a bounded interval from zero. A scalar density bounded below by a positive multiple of $z^{-2+6\kappa}$ on that interval is not integrable.
+
+The uniform geometric upper and lower bounds are hypotheses of these deductions. Their derivation and the identification of curvature and the common first jet remain analytic arguments.
+
 The identification of the null frame, the causal limit curve and extension arguments, the Einstein system and the assertion that every null geodesic encounters one of the classified endpoints are conventional proofs. No Lean claim about all geodesics or cosmic censorship is made.
 
 Use the project toolchain Lean 4.19.0. The Mathlib release v4.19.0 is commit `c44e0c8ee63ca166450922a373c7409c5d26b00b`. With Elan and a network connection run from this directory

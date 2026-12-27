@@ -1,0 +1,5 @@
+Python 3.12.14
+SymPy 1.14.0
+MS-6 and GC-017c: real coefficient, skew slots, angular divergence and axial leading coefficient agree.
+MS-R6: Lie-screen Riccati identity and marked exponents -2+6κ and -1+2κ agree.
+MS-R5a: null graph Hamiltonian and inverse squared lapse 1/(V0 J) agree.

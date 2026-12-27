@@ -37,6 +37,10 @@ The last comparison applies to the papers at `1e077bc` and requires compatible P
 
 To update the integrity list as a maintainer, stage the intended files and run `python3 verification/manifest.py --record`, then stage `verification/files.sha256`. The manifest covers indexed bytes, with a separate command to check worktree bytes. This avoids including untracked files or incidental changes to PDFs.
 
+## Updated MS assembly
+
+The [checks on f97a898](f97a898/README.md) cover the revised 191-page manuscript. See the [three Lean modules](f97a898/lean.log), [signed-front calculation](f97a898/signed-front.log), [frame and interface checks](f97a898/interface.log) and [targeted GitHub readback](f97a898/github-files.txt).
+
 ## GitHub comparison
 
 [Recorded verification of 3164529](github-3164529.txt) checked both public branch heads, every checkpoint up to that commit, the mode, object ID and size of all 503 files in GitHub's recursive tree and 30 actual file payloads read via GitHub's blob API. These include the PDF and every TeX include, Lean modules and configurations, referee reports and the theorem and dependency list. A second checkout also verified every tracked checksum against the independently fetched files. To compare the current local commit to the live heads using Git and the authenticated GitHub CLI, run `python3 verification/github.py --contents`. This reads the repository without pushing. The head checks intentionally fail for an older checkout after new research commits have been pushed.
