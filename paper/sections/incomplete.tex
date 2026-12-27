@@ -197,30 +197,134 @@ end without requiring $\partial_U$ to be affine in a
 shifted double-null gauge.
 \end{proof}
 
-\subsection{MS-R2. A shrinking-loop obstruction at the centre}
+\subsection{MS-R2. The obstruction at the centre}
+\label{sec:centre-obstruction}
 
-\begin{lemma}
-Let $p(T)$ be the centre of the regular homothetic interior,
-with $T>0$ decreasing to zero towards the missing point. No
-$C^1$ Lorentzian extension by a $C^2$ interior isometry can
-give $p(T)$ an interior endpoint as $T\downarrow0$.
+An ambient connection need only be continuous. Curvature bounds in
+an extension chart are therefore unavailable. We instead use the
+fact that a homothety with constant factor preserves the connection.
+If the centre had an endpoint, suitably normalized differentials of
+the contractions would converge locally to a parallel coframe.
+
+\begin{lemma}[Flatness at a homothetic end]\label{lem:centre}
+Let $A$ be a time-oriented $C^1$ Lorentzian manifold and
+$U\subset A$ a connected open set. Suppose that, for all sufficiently
+small $t>0$, there are $C^2$ maps $H_t:U\to A$ with
+$H_t^*g_A=t^2 g_A$. In a fixed chart suppose that $o\in U$ has
+coordinates $r$, that $p(t)=H_t(o)$ has coordinates $tr$, and that
+$\dd H_t(o)=tI$. Suppose also that $r$ is past timelike at $o$ and
+for some $\rho>0$ and all such $t$
+\[
+    -r+u\ \text{is future timelike at }tr
+       \quad(\|u\|\le\rho),\qquad
+    4t\|\Gamma_A(tr)(r,r)\|\le\rho .
+\]
+If the image of $p(t)$ under a time-oriented $C^2$ isometric open
+embedding $\phi:A\to N$ into a $C^1$ Lorentzian manifold converges
+to $q\in N$ as $t\downarrow0$, then $A$ is flat on every open
+subset of $U$ where the connection is $C^1$.
 \end{lemma}
 
 \begin{proof}
-Use the homogeneous regular coordinates of UE-014
-\S\S B--D for the direct constructions or of GC-015 for
-a supplied solution. The centre line is a straight timelike
-ray in these coordinates. On a compact timelike subcone
-the metric is close to Minkowski and its first derivatives
-are bounded by $C\varepsilon/T$. Homogeneity gives an
-orthonormal frame $E_a(T)$ along $p$ with constant components
-in the regular coordinates. Thus
+\step{A bound independent of the extension.}
+Use coordinates about $q$ and a constant linear functional $\ell$
+which is strictly positive on nonzero past causal vectors at $q$.
+By compactness of the unit section of this cone, in a smaller chart
+$\|v\|\le L\ell(v)$ for all past causal vectors and some fixed $L$.
+Set $P(t)=\phi(p(t))$, $s=\ell(P)$ and $J=\dd\phi(tr)$. We have
+$s'>0$. For $\|u\|\le\rho$ the vectors $J(r\pm u)$ are past timelike,
+so their sum and difference give
 \[
-          \nabla_{\dot p}E_a=A_a{}^b(T)E_b,\qquad
-          |A(T)|\le C\varepsilon/T .
+       |\ell(Ju)|\le s',\qquad \|Ju\|\le Ls'.
 \]
+In particular $\|J\|\le Ls'/\rho$. The connection identity gives
+\[
+ s''=\ell(J\Gamma_A(r,r))-\ell(\Gamma_N(P)(P',P'))
+          \ge -s'/(4t)-C(s')^2 .
+\]
+For the first term use the bound on $|\ell(Ju)|$ with
+$u=4t\Gamma_A(r,r)$. The coefficient $1/4$ is thus independent of
+the ambient chart. The second bound follows from $\|P'\|\le Ls'$
+and boundedness of the ambient connection. Consequently
+$4\log s'+\log t+4Cs$ is nondecreasing. As $s$ is bounded,
+$t(s')^4$ stays bounded near zero, whence $t\|J\|^3\to0$.
 
-\step{A loop with fixed nontrivial transport.}
+\step{Propagation.}
+Write $F_t=\phi\circ H_t$ and $J_t=t^{-1}\dd F_t$ in fixed
+source coordinates wherever the image is in the ambient chart.
+The maps preserve orientation in time at $o$, hence throughout $U$.
+By the metric identity, the torsion-free connection pulled back
+by $F_t$ is compatible with $t^2g_A$, so it is the source connection.
+In coordinates this says
+\begin{equation}\label{eq:scale-jet}
+   \dd J_t(v)w=J_t\Gamma_A(v,w)-t\Gamma_N(F_t)(J_t v,J_t w).
+\end{equation}
+At $o$ we have $J_t=J$. Let $S$ be the set of points where
+$F_t\to q$ and $t\|J_t\|^3\to0$. Membership is independent of the
+fixed source chart.
+
+Around each point take a relatively compact convex coordinate ball
+$B\Subset U$. Bound both connections by $M\ge1$ on the closure of
+$B$ and on a fixed closed ambient chart ball about $q$, respectively.
+Shrink $B$ so its diameter $d$ satisfies $6Md<1/2$.
+If $a\in B\cap S$, set $L_t=1+\|J_t(a)\|$. We have $tL_t^3\to0$.
+While $\|J_t\|<2L_t$ and $F_t$ stays in the ambient ball, the
+right side of \eqref{eq:scale-jet} is bounded in norm by $6ML_t$
+for $tL_t<1$. Also $\|\dd F_t\|\le2tL_t$. On every segment in $B$
+from $a$ the changes in $J_t,F_t$ are thus bounded by $L_t/2$ and
+$2dtL_t$. For small $t$ both margins are strict at a proposed
+first exit, since $F_t(a)\to q$ and the closed ambient ball lies
+inside the chart. This proves the bounds on the entire ball
+uniformly in the endpoint. Thus $B\subset S$. It follows that
+$S$ is both open and closed in $U$. Since $o\in S$, we have $S=U$.
+
+\step{A parallel coframe.}
+Take a point $z$ where $\Gamma_A$ is $C^1$ on a neighborhood.
+Use the preceding bounds with $a=z$ on a sufficiently small closed
+ball of radius $b$ in this neighborhood and set
+$Q_t(y)=J_t(z)^{-1}J_t(y)$.
+The isometry of the tangent metrics under $J_t(z)$ yields
+$J_t(z)^{-1}=g_A(z)^{-1}J_t(z)^\top g_N(F_t(z))$, so
+$\|J_t(z)^{-1}\|\le C L_t$. By \eqref{eq:scale-jet},
+\[
+    Q_t(z)=I,\qquad
+    \|\dd Q_t-Q_t\Gamma_A\|_\infty\le C tL_t^3=:e_t\to0 .
+\]
+The mean value inequality gives
+\[
+ \|Q_t-Q_h\|_\infty\le b\big(M\|Q_t-Q_h\|_\infty+e_t+e_h\big).
+\]
+For $bM<1/2$ the matrices and then their derivatives are uniformly
+Cauchy. The limit satisfies $Q(z)=I$ and $\dd Q=Q\Gamma_A$ in
+the interior. It is $C^2$ there. Commuting its second derivatives
+on constant vectors $u,v,w$ at $z$ gives
+\[
+ 0=(\partial_u\Gamma_A)(v,w)-(\partial_v\Gamma_A)(u,w)
+       +\Gamma_A(u,\Gamma_A(v,w))-\Gamma_A(v,\Gamma_A(u,w)).
+\]
+This is the curvature applied to $u,v,w$.
+\end{proof}
+
+\begin{corollary}\label{cor:no-centre}
+The centre of the homothetic interior has no future endpoint in
+any $C^1$ Lorentzian extension by a $C^2$ interior isometry.
+\end{corollary}
+
+\begin{proof}
+Use the regular homogeneous coordinates of UE-014 \S\S B--D
+for the direct constructions and of GC-015 for supplied data.
+Normalize scale at a fixed centre point so that the past radial
+vector is $r=(1,O(\varepsilon))$. The time of the missing point
+is zero. On the timelike subcone the metric is within
+$C\varepsilon$ of Minkowski and
+$t\|\partial g_A(tr)\|\le C\varepsilon$. Thus one may first fix
+$\rho=1/16$ in the coordinate maximum norm and then take the
+seed sufficiently small. Indeed $r+u$ has time component at least
+$7/8$ and spatial components bounded by $1/8$ for $\|u\|\le\rho$.
+The inverse metric is uniformly bounded, so the Christoffel bound
+in Lemma~\ref{lem:centre} follows with the same choice of $\rho$.
+
+
 There is a regular compact cell in the interior with nonzero
 curvature. For the direct constructions use UE-014 \S B
 or the computation (8) of GC-017b in the incoming frame on
@@ -240,61 +344,24 @@ regular vertex cones are linear in affine distance in
 parallel frames, so their shear vanishes even in the
 one-sided trace.
 
-Choose a small coordinate parallelogram at a point of nonzero
-curvature in two directions giving a nonzero curvature
-endomorphism. Integrating the parallel transport equation
-on its four sides in a frame normal at that point gives
-the identity plus the signed area times that endomorphism,
-up to an error of smaller order in the area for fixed
-shape. Join the loop to a centre point $p(T_*)$ by a path
-and its reverse, which conjugates the matrix. The resulting
-transport $\mathcal H$ in $E(T_*)$ is nonidentity. The
-loop is contained in a compact part of the regular interior.
-
-Dilate by $T/T_*$. The resulting loop based at $p(T)$
-has exactly the matrix $\mathcal H$ in $E(T)$. Indeed
-the metric changes by a constant multiple, preserving the
-connection, and the differential of the dilation takes
-$E(T_*)$ to $(T/T_*)E(T)$. In a frame parallel along
-the loop starting at $E(T)$, the integral of the Euclidean
-norm of the velocity components is $O(T)$. This follows by
-the same dilation, without estimating coordinate speeds
-by Lorentzian lengths.
-
-\step{The estimate in an extension chart.}
-Suppose $p(T)$ converges to an interior event. Take a
-relatively compact time chart about it, with bounded
-metric, inverse and Christoffel symbols. On the tail of $p$
-the Euclidean coordinate length is finite by the causal
-speed bound in chart time. Let $\mathbf E(T)$ be the
-matrix of $E(T)$ in this chart. The embedding preserves
-the Levi-Civita connection by differentiation of the metric
-identity. The equation for $\mathbf E$ therefore has
-coefficients bounded by $C|\dot p|$ from the coordinate
-connection and by $C_1\varepsilon/T$ from $A(T)$. Gronwall
-and the metric transpose formula for the inverse give
-\[
-       \|\mathbf E(T)\|+\|\mathbf E(T)^{-1}\|
-                \le C T^{-\beta},\qquad
-       \beta=C_1\varepsilon<1/3 .
-\]
-Here $C_1$ comes from the original frame bound, so this
-smallness condition is imposed before considering extensions.
-
-Follow the dilated loop until its first exit from a smaller
-fixed chart ball or until its accumulated coordinate length
-reaches one. The parallel frame then has coordinate norm
-at most $C T^{-\beta}$ by its connection equation. The
-component integral bounds the coordinate length by
-$C T^{1-\beta}$. For small $T$ neither stopping event can
-occur. Coordinate transport around the whole loop thus
-differs from the identity by $O(T^{1-\beta})$.
-Conjugating back to $E(T)$ yields
-\[
-                         |\mathcal H-I|\le C T^{1-3\beta},
-\]
-contrary to the fixed nonidentity matrix.
+Take the cell on the regular interior side of the incoming
+characteristic. By homogeneity shrink it to a scale with
+$0<-U<1$ in the earlier region of MS-R1. Join it to a centre point
+there by a path within that region, for instance on a regular
+outgoing sheet from the centre. A relatively compact connected
+open neighborhood of this path can be chosen on the same side,
+with $-U<1$ throughout. In the homothetic cap the rays from the
+centre are carried to the rays from the dilated centre. The
+incoming characteristic is invariant and $-U$ is multiplied by
+the scale factor. Hence every contraction with factor at most
+one stays in the retained interior. This also follows directly
+in the supplied optical coordinates. At the centre the
+contractions act by scalar multiplication in the regular
+homogeneous chart. We have verified all the hypotheses of
+Lemma~\ref{lem:centre} except for the proposed endpoint.
+Such an endpoint would force vanishing curvature at our cell.
 \end{proof}
+
 
 \subsection{MS-R3. Excluding other future exits}
 

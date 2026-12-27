@@ -1,467 +1,1410 @@
 % SPDX-License-Identifier: CC-BY-4.0
-\subsection{GC-023. Interior input and normalization}
+\subsection{GC-023. Individual conditions on a supplied interior}
 
-Fix the shape, orders and smallness as in GC-017a,c and GC-023 below. Take any single self-similar double-null metric of SR on $u<0,\ u<v<0$, vacuum in the classical sense on this entire open set, including across $v/u=1/2$. Require only the individual estimates displayed below from SR Theorem 9.1(1), with the indicated spherical lapse splitting and one constant $\kappa$, the two prescribed projections of Theorem 9.1(3) at the true trace in the original angles, and axial invariance of $g_0,B_0$. The last condition is the consequence used from (4). For $X=\partial_\phi$ the round metric and both seeds are invariant. Applied to the fields $g-(1+v)^2q,b$ at zeroth angular order, the (4) estimates on this same solution hold for all $0<\hat\epsilon<\epsilon_{\rm SR}$ with constants independent of $\hat\epsilon$, hence give invariance. All smallness requirements are relative to the fixed estimate constants and orders. The SR source locations for homogeneity, projections, symmetry and vacuum are respectively lines 2554--71, 3308--10, 3312--18 with 574--77, and 5137--42 with 5619--22. We use the specified hypotheses for a supplied solution, without invoking their existence proof, the unused norm terms with ambiguous indices, SR Lemma 16.1, SR Proposition 17.1 or \S{}18. No value for the rotational $\ell=1$ output or half-turn symmetry is needed.
+We specify which estimates suffice if an interior is already
+given. The two direct existence arguments in Appendix II are
+independent of the existence proof in SR. For a supplied solution
+we use neither the unused terms of the source norms with
+ambiguous indices, nor SR Lemma 16.1, Proposition 17.1 or
+\S{}18 as existence or regularity inputs.
 
-Let $x=-v,\ R=1+v,\ T=v\partial_v,\ B=b,\ g=\gamma,\ l=\log\Omega=t+h,\ m=\Omega^2$ with $t=\log\Omega_{\rm sing}$ spherical, and set $E=\epsilon_{\rm SR}\|(T_{\rm low},T_{\rm high})\|_{H^{N_1-3}}$. Let $K_*$ exceed all desired orders including those on the original characteristic data. Choose $N_1$ sufficiently large with $N_2=\lfloor3N_1/4\rfloor\ge4(K_*+20)$, $\check\delta<1/4$, and $\check p$ sufficiently small, as permitted by SR lines 566--77. At lines 1008, 1019 and 1026--27 the tensor length uses $R^2q$, with fixed round area. The weights in the supremum terms of $\mathscr S,\check{\mathscr S}$ are $R^{p_1}x^{p_2}$, $R^{p_1}x^{p_2+|\alpha|p_3}$, respectively. The rotation Lie derivatives span ordinary angular derivatives with a finite atlas and lower order terms. Thus the $\mathscr B_{00},\mathscr B_{01},\mathscr B_1,\mathscr B_2$ terms of Theorem 9.1(1), specifically lines 1081--82, 1088--89, 1091, 1100--01, 1105 and 1107--09, give for $s\le N_2-5$, with norms in $C^s(q)$ unless indicated, on $0<x\le1/2$
+\begin{assumption}[The first supplied prescription]
+Take a single self-similar double-null metric of SR on
+$u<0$, $u<v<0$, solving the classical vacuum equations on
+this whole open set, including across $v/u=1/2$. Assume the
+individual bounds below with the indicated spherical splitting
+and one constant $\kappa$. Require the two projections of SR
+Theorem 9.1(3) for GC-017 (1) at the actual trace in the
+original angular directions, and axial symmetry of $g_0,B_0$
+in those directions.
+\end{assumption}
+
+The SR source locations for homogeneity, projections, symmetry
+and vacuum are respectively lines 2554--71, 3308--10,
+3312--18 with 574--77, and 5137--42 with 5619--22.
+Axial invariance here is precisely the consequence needed
+from Theorem 9.1(4). The round metric and both seeds are
+invariant under $\partial_\phi$. Applying (4) at zeroth
+angular order to $g-(1+v)^2q,b$ on the same solution and
+letting the auxiliary $0<\hat\epsilon<\epsilon_{\rm SR}$
+decrease to zero gives invariance when the estimate constants
+are independent of $\hat\epsilon$. We impose no value of the
+rotation mode $\ell=1$ and no half-turn symmetry. All
+smallness thresholds are relative to the fixed orders and
+estimate constants.
+
+\step{Orders, weights and split lapse.}
+At $u=-1$ write
 \[
-\begin{aligned}
- &|\kappa|+|t+\kappa\log x|+|T(t+\kappa\log x)|+\|h\|_{C^0}
-                 +\|g-R^2q\|+\|B\|\lesssim E,\\
- &\|h\|+\|Th\|\lesssim E x^{-\epsilon_{\rm SR}^{9/10}},
-          \qquad \|(-T-B)h\|\lesssim E x^{1/4},\\
- &\|\partial_v(g-R^2q)\|\lesssim E x^{-\check p-2\kappa},
-          \qquad\|\partial_v B\|\lesssim E x^{-50\check p(s+3)-2\kappa}.
-\end{aligned}
+ \begin{gathered}
+ x=-v,\quad R=1+v,\quad T=v\partial_v,\quad B=b,\quad
+ g=\gamma,\quad l=\log\Omega=t+h,\quad m=\Omega^2,\\
+ E=\epsilon_{\rm SR}
+                 \|(T_{\rm low},T_{\rm high})\|_{H^{N_1-3}(q)} .
+ \end{gathered}
 \]
-The last exponent allows two spare angular derivatives for Sobolev. On $0<R\le1/2$, $j=0,1$, the same definitions give
-\[
- \|\partial_v^j l\| + R\|\partial_v^j B\|
-          +R^{-2}\|\partial_v^j(g-R^2q)\|\lesssim E R^{1-\check\delta-j}.
-\]
-The weighted estimates concern one vacuum solution on the whole open interval. The cut $v=-1/2$ is an ordinary interior cut.
+Here $t=\log\Omega_{\rm sing}$ is spherical. The splitting of
+SR line 1128 is $-Tt=2\Pi_0(\Omega\underline\omega)$ and
+$(-T-B)h=2(1-\Pi_0)(\Omega\underline\omega)$, with $\Pi_0$
+the round mean and $B$ acting by angular differentiation.
+We use sphericity and the following individual bounds.
 
-Put $X=(2m)^{-1}\partial_vg=Cg/2+H,\ Y=-g+\mathcal L_B g/2+vmX,\ \mu={\rm tr}_gY,\ \eta=d_\theta l-g(\partial_vB,\cdot)/(4m),\ \bar\eta=2d_\theta l-\eta,\ 2P=(-T-B)l$. These are the normalized fields by self-similarity and the standard null equations. With $\rho=-K_g-C\mu/4+H\cdot\widehat Y/2$, those same equations give the closed system
+Let $K_*$ exceed all the desired orders, including those on
+the auxiliary characteristic data and in the frozen angular
+flow at fixed seed. Choose $N_1$ large enough that
+$N_2=\lfloor3N_1/4\rfloor\ge4(K_*+20)$,
+$\check\delta<1/4$ and $\check p$ sufficiently small in
+terms of these orders and the desired losses, as in SR
+lines 566--77. At lines 1008, 1019 and 1026--27 tensor
+lengths are computed with $R^2q$ and the area measure is
+the fixed round one. The weights for the supremum terms of
+$\mathscr S,\check{\mathscr S}$ before squaring are
+$R^{p_1}x^{p_2}$ and $R^{p_1}x^{p_2+|\alpha|p_3}$.
+The rotation Lie derivatives generate ordinary angular
+derivatives in a fixed finite atlas up to lower orders.
+
+Use the individual terms of
+$\mathscr B_{00},\mathscr B_{01},\mathscr B_1,\mathscr B_2$
+in Theorem 9.1(1), at lines 1081--82, 1088--89, 1091,
+1100--01, 1105 and 1107--09. For $s\le N_2-5$, write
+$\|\cdot\|$ for $C^s(q)$ unless marked otherwise. The
+required bounds on $0<x\le1/2$ are
 \[
-\begin{aligned}
- T l&=-B l-2P,\qquad
- \partial_v g=2mX,\qquad \partial_v B=-4m(\eta-d_\theta l)^\sharp,\\
+ \begin{aligned}
+ |\kappa|+|t+\kappa\log x|+|T(t+\kappa\log x)|
+       +\|h\|_{C^0}+\|g-R^2q\|+\|B\|&\lesssim E,\\
+ \|h\|+\|Th\|&\lesssim E x^{-\epsilon_{\rm SR}^{9/10}},\\
+ \|(-T-B)h\|&\lesssim E x^{1/4},\\
+ \|\partial_v(g-R^2q)\|&\lesssim E x^{-\check p-2\kappa},\\
+ \|\partial_v B\|&\lesssim E x^{-50\check p(s+3)-2\kappa}.
+ \end{aligned}
+\]
+The last exponent allows two spare angular derivatives for
+Sobolev embedding, since the shift weight there has exponent
+$50\check p(1+|\alpha|)+2\kappa$.
+On $0<R\le1/2$ we use, for $j=0,1$,
+\[
+ \|\partial_v^j l\|+R\|\partial_v^j B\|
+             +R^{-2}\|\partial_v^j(g-R^2q)\|
+                               \lesssim E R^{1-\check\delta-j}.
+\]
+The factors $R$ and $R^{-2}$ come respectively from the
+length of a vector and of a covariant two-tensor in $R^2q$.
+Both sets of estimates concern the same solution and the
+cut $v=-1/2$ is regular.
+
+\step{Null equations at unit scale.}
+In coordinate indices put
+\[
+ \begin{aligned}
+ X&=(2m)^{-1}\partial_vg=Cg/2+H,&
+ Y&=-g+\tfrac12\mathcal L_Bg+vmX,\qquad \mu=\tr_gY,\\
+ \eta&=d_\theta l-g(\partial_vB,\cdot)/(4m),&
+ \bar\eta&=2d_\theta l-\eta,\qquad 2P=(-T-B)l .
+ \end{aligned}
+\]
+These are the normalized fields by self-similarity and the
+null equations. Put
+$\rho=-K_g-C\mu/4+H\cdot\widehat Y/2$. The closed equations
+are
+\[
+ \begin{aligned}
+ T l&=-B l-2P,\\
+ \partial_v g&=2mX,\qquad
+ \partial_v B=-4m(\eta-d_\theta l)^\sharp,\\
  \partial_v C&=-m(C^2/2+|H|_g^2),\\
- \partial_v\eta&=\operatorname{div}_g(mH)-\tfrac12 d_\theta(mC)+mC\bar\eta,\\
+ \partial_v\eta&=\dv_g(mH)-\tfrac12 d_\theta(mC)+mC\bar\eta,\\
  \partial_v P&=m(\rho/2+|\eta|_g^2/2-\eta\cdot\bar\eta),\\
- T H&=-\mathscr L_{g,B}H+4PH+\nabla_g\widehat\otimes\eta+
-          \eta\widehat\otimes\eta-\tfrac14 C S_g B+vm|H|_g^2 g .
-\end{aligned}
+ T H&=-\mathscr L_{g,B}H+4PH+\nabla_g\hh\eta+\eta\hh\eta
+                            -\tfrac14 C S_g B+vm|H|_g^2g .
+ \end{aligned}
 \]
-Here use the coordinate torsion equation of GC-001 after Codazzi, Gauss for the equation of $P$, and GC-017 (11) for $H$, which is a self-similar identity independent of any limiting estimates.
+The torsion row uses the coordinate equation of GC-001 after
+Codazzi. The $P$ equation uses Gauss and the last equation
+is GC-017 (11), a homogeneous identity independent of the
+limiting estimates.
 
-On the first half the deviations of all these variables and $m^{\pm1}$ from the full flat fields have bounds $O(E x^{0-})$ in the convention of GC-011b. Indeed $|l+\kappa\log x|\lesssim E$, and all powers in the differentiated products can be made arbitrarily small by the parameter choices. Subtract the exact flat equations. The five $\partial_v$ equations have right sides differing by $O(E x^{0-})$ at two fewer angular orders. Integrating gives traces differing from the flat traces by $O(E)$, with differences of increments $O(E x^{1-})$. In particular $2P=(-T)t+(-T-B)h$ has a limit. The second term tends to zero, so the limit is constant. Since $t+\kappa\log x$ is bounded, integrating its logarithmic derivative shows $2P_0=\kappa$. For higher conormals multiply the $\partial_v$ equations by $v$ and repeatedly apply $T$ to the system. At most two angular derivatives occur on the right, all at the preceding conormal orders. The five equations retain the factor $v$ after each differentiation. This proves the same increment and weak-power estimates through $K_*+3$ conormal orders with at least $K_*+10$ angular orders. Subdivide the permitted power loss among the finitely many product factors first. On compact regular intervals the same argument uses $1/v$ bounded. These are all the interior estimates required before GC-011 (3), including the normalization of $P_0$.
+\step{Traces and conormal derivatives.}
+On $0<x\le1/2$ the differences from the full flat fields,
+including $m^{\pm1}-1$, are $O(E x^{0-})$ in the convention
+of GC-011b. Indeed $|l+\kappa\log x|\lesssim E$, and all
+losses in the differentiated products can be chosen small
+in advance. The flat fields here have $l=B=H=0$, $m=1$,
+$g=R^2q$, $X=Rq$, $Y=-Rq$, $C=2/R$, with vanishing
+torsions and $P$. Subtract their full equations.
+The five $\partial_v$ rows for $g,B,C,\eta,P$ have right
+sides differing by $O(E x^{0-})$ at two fewer angular orders.
+Integration gives traces within $O(E)$ of the flat traces,
+and differences of increments of order $O(E x^{1-})$.
 
-On the axis side use the Cartesian chart of GC-015 at unit time. The weaker $R$ bounds above give $|g_{(4)}-\eta_{\rm M}|\lesssim E|z|^{1-\check\delta}$, $|\partial g_{(4)}|\lesssim E|z|^{-\check\delta}$ near $z=0$. Each $d\omega$ costs an inverse radius, and one Cartesian derivative costs at most one further inverse radius. Extension by the flat value is continuous with the given weak derivatives. This is a $W^{1,12}$ bound since $12\check\delta<3$. In Step 2 of GC-015 the lower coefficients of the reduced wave operator are now small in $L^{12}$, which still gives an $O(E)$ operator from $W^{2,12}$ to $L^{12}$ by $W^{2,12}\hookrightarrow C^1$. The same Neumann series therefore gives the $W^{2,12}$ coordinate estimates, and the wave metric has the needed $W^{1,12}$ estimate by composition with the bi-Lipschitz change and the product rule. Steps 3--4 of GC-015 are unchanged. In particular the original Cartesian marking is $C^1$ relative to a smooth chart at the vertex and $\Omega\to1$, so the outgoing affine velocities there are exactly the normalized ones in GC-017e.
+In particular $2P=-Tt+(-T-B)h$ has a limit. The second
+term tends to zero, so the limit is constant on the sphere.
+The logarithmic derivative of $t+\kappa\log x$ therefore
+has a limit. Boundedness of this function forces that limit
+to be zero, proving $2P_0=\kappa$.
 
+Multiply the five $\partial_v$ rows by $v$ and apply $T$
+repeatedly to the system. At each step the right sides take
+at most two angular derivatives of fields at previous
+conormal orders. The identity $T(vF)=v(T+1)F$ retains
+the factor $v$ in those five rows. The increment and weak
+power bounds therefore persist through $K_*+3$ conormal
+orders with at least $K_*+10$ angular orders in reserve.
+For instance $N_2-11-2(K_*+3)>K_*+10$ under the stated
+choice. Subdivide each prescribed loss among the finite
+number of factors before choosing the parameters.
+On compact regular intervals the same equations can be
+used directly with $1/v$ bounded. This gives the input
+estimates before GC-011 (3).
 
-First, passing to the stationary torsion equation does not require a trace of $d_\theta l$. In coordinate indices the incoming Codazzi equation gives
+There is no need for a trace of $d_\theta l$ in passing to
+the stationary torsion equation. Incoming Codazzi in
+coordinate indices gives
 \[
- (T+\mathcal L_B)\bar\eta=\mu\eta+\operatorname{div}\widehat Y-\tfrac12 d_\theta\mu.
+       (T+\mathcal L_B)\bar\eta
+                 =\mu\eta+\dv\widehat Y-\tfrac12 d_\theta\mu .
 \]
-Since $(T+\mathcal L_B)d_\theta l=-2d_\theta P$, the left side is $-4d_\theta P-(T+\mathcal L_B)\eta$. Now the conormal increments give $T\eta\to0,\ d_\theta P\to0$. This yields GC-017 (7). The trace equation there follows after Gauss cancellation of the $H$ term. Second, $K_*$ must include all demanded orders on the \emph{auxiliary characteristic data}, including the orders used for the angular flow at fixed seed. Choose $N_2\ge4(K_*+20)$ and sufficiently small $\check p$ in terms of those counts and the prescribed losses. The estimates do not upgrade an arbitrary low-order or large-weight-loss realization. These exact qualifications suffice for GC-017b--e. Neither a quadratic estimate on $C_0-2$ nor a prescribed normalized interior lapse limit is used.
+Since $(T+\mathcal L_B)d_\theta l=-2d_\theta P$, the left hand
+side is $-4d_\theta P-(T+\mathcal L_B)\eta$. The conormal
+increments imply $T\eta\to0$ and $d_\theta P\to0$.
+This proves the first equation of GC-017 (7), and the second
+follows by Gauss cancellation of the $H$ term in the trace
+equation.
 
-\subsection{GC-037. A supplied interior with the prescribed conformal twist}
-
-There is also a test for a supplied solution with the second twist instead of the first prescribed projections. Retain the classical homogeneous solution, the individual estimates, the splitting and the axial invariance of $g_0,B_0$ in the true directions from GC-023. Replace only the projections. Suppose $E\lesssim_\gamma\epsilon$ and that the fixed change from conformal to original labels satisfies
+\step{The end near the axis.}
+Use the unit-time Cartesian coordinates of GC-015. The weaker
+$R$ estimates above give
 \[
- F^*g_0=e^{2\varphi}q,\qquad \operatorname{curl}_q F^*B_0=
-        \operatorname{curl}_q Z_*,\qquad
- Z_*=\epsilon\beta J,\quad F^{\pm1}-\mathrm{Id}=O_\gamma(\epsilon)
+  |g_{(4)}-\eta_{\rm M}|\lesssim E|z|^{1-\check\delta},\qquad
+  |\partial g_{(4)}|\lesssim E|z|^{-\check\delta}
 \]
-at the needed orders. Use $K_*$ of GC-023 covering the MS-0 data and frozen flow orders with reserve for two more differentiations and Sobolev embedding. For instance an $H^{N_1}$ generator of size $O(\epsilon_{\rm SR})$ as in SR 5977--85, 5992--99 would give the map estimates through $N_1-2$ by embedding and differentiation of the flow in both directions. The test uses just the map. In the direct second family use $F=\Theta^{-1}$ by MS-7e and GC-027i,k. Here and in the supplied case $\epsilon\lesssim_\gamma E$ follows from the nonzero fixed curl and the raw shift bound.
+near $z=0$. Each $d\omega$ costs one inverse radius, and one
+Cartesian derivative at most one more. Extension by the
+flat value is continuous with the indicated weak derivatives.
+These bounds give $W^{1,12}$ since $12\check\delta<3$.
+In Step 2 of GC-015 the lower coefficients of the reduced
+wave operator are therefore small in $L^{12}$. They define
+an $O(E)$ perturbation from $W^{2,12}$ to $L^{12}$ by
+$W^{2,12}\hookrightarrow C^1$. The same Neumann series
+gives the $W^{2,12}$ coordinate estimates, and the wave
+metric is controlled in $W^{1,12}$ by composition with
+the bi-Lipschitz change and the product rule. Steps 3--4
+of GC-015 then apply unchanged. Thus the original Cartesian
+marking is $C^1$ in a smooth chart at the vertex and
+$\Omega\to1$ there, giving the normalized outgoing velocities
+in GC-017e.
 
-GC-023 through the trace equations gives GC-017 (3),(7) and the $O_\gamma(\epsilon)$ raw estimates. Integrating (3) first gives $\kappa=O_\gamma(\epsilon^2)$, then (3) gives $D=\operatorname{div}_{g_0}B_0=O_\gamma(\epsilon^2)$ with one spare derivative. With $\bar B=F^*B_0$ one has $\bar B,\varphi=O_\gamma(\epsilon)$. Hodge inversion gives
+These verifications suffice for GC-017b--e at the chosen
+orders. They require neither a quadratic estimate on $C_0-2$
+nor a prescribed limiting value of the normalized interior
+lapse. The conditions on orders and losses cannot be
+discarded for an arbitrary supplied solution.
+
+
+\subsection{GC-037. A supplied interior with the specified conformal twist}
+
+For the second test retain the single classical homogeneous
+solution, the individual estimates and spherical splitting,
+and the axial invariance of $g_0,B_0$ in the true directions
+from GC-023. Replace only the two projections. Suppose
+$E\lesssim_\gamma\epsilon$, using the supplied input size,
+and let the fixed change $F$ from conformal to original labels
+satisfy at the required orders
+\[
+ \begin{gathered}
+   F^*g_0=e^{2\varphi}q,\qquad
+   \operatorname{curl}_q F^*B_0=\operatorname{curl}_q Z_*,\qquad
+   Z_*=\epsilon\beta J,\\
+                   F^{\pm1}-\mathrm{Id}=O_\gamma(\epsilon).
+ \end{gathered}
+\]
+Use $K_*$ in GC-023 covering the MS-0 data and frozen flow
+orders with reserve for two more differentiations and Sobolev
+embedding. For example an $H^{N_1}$ generator of size
+$O(\epsilon_{\rm SR})$ as in SR lines 5977--85, 5992--99
+would give the map bounds through $N_1-2$ by embedding and
+differentiation of the flow in both directions. The test
+requires only the map. In the direct second construction
+$F=\Theta^{-1}$ by MS-7e and GC-027i,k. In both cases
+$\epsilon\lesssim_\gamma E$ follows from the nonzero prescribed
+curl and the raw shift bound.
+
+\begin{lemma}[Transfer to the actual vertex directions]
+Under these hypotheses GC-017 (4) holds in the true directions
+with $c_\epsilon=0$. In particular the conclusions of
+GC-017b,c apply in those directions.
+\end{lemma}
+
+\begin{proof}
+The trace calculations of GC-023 give GC-017 (3), (7)
+and the $O_\gamma(\epsilon)$ bounds in the original chart.
+First integrate (3) to get $\kappa=O_\gamma(\epsilon^2)$.
+Then (3), with one spare angular derivative, gives
+$D=\dv_{g_0}B_0=O_\gamma(\epsilon^2)$.
+Put $\bar B=F^*B_0$. We have $\bar B,\varphi=O_\gamma(\epsilon)$.
+The curl prescription and the absence of harmonic one-forms
+on the sphere give
 \[
  \bar B=Z_*+\nabla_q f,\qquad \int f\,dA_q=0,\qquad
- \Delta_q f=F^*D-2\bar B\varphi=O_\gamma(\epsilon^2).
+   \Delta_q f=F^*D-2\bar B\varphi=O_\gamma(\epsilon^2).
 \]
-Hence $\nabla_q f=O_\gamma(\epsilon^2)$, and pushing back using the map bound on the fixed smooth profile yields (4) of GC-017 in true directions with $c_\epsilon=0$. This is a leading coefficient, without an exact projection claim in these directions. Now (5)--(14) hold in those directions, including the drift with a possibly displaced middle zero. All estimates transfer by the fixed conjugacy. MS-R6 uses just this lower bound for $\|S_{g_0}B_0\|_2$, (7) and the geometric prescription.
+Here $\bar B\varphi$ is a directional derivative and the
+last identity is the divergence transformation in dimension
+two. Elliptic inversion gives $\nabla_q f=O_\gamma(\epsilon^2)$.
+Pushing the fixed smooth profile $Z_*$ back by the near-identity
+map costs $O_\gamma(\epsilon^2)$, including its amplitude.
+This proves the leading expansion (4). It does not give an
+exact projection prescription in the true directions.
+Now (5)--(14) there apply with the possible displacement of
+the middle zero. The flow and tensor estimates transfer by
+the fixed conjugacy. In particular MS-R6 has the lower bound
+for $\|S_{g_0}B_0\|_2$, the equations (7) and the geometric
+prescription that it needs.
+\end{proof}
 
-Apply GC-028b,c and GC-017d to the solution's own trace with its own lapse integral. All operations in the wedge, including symmetrization, are geometric, and the common affine first jet follows as in GC-017d. For the entire cone use GC-028d,e with $\Theta=F^{-1}$ and the \textbf{supplied} interior optical parameter. Thus the old length at the front is $\int_{-r_*}^0\Omega^2(-r_*,v,\Theta(\xi))\,dv$ in conformal labels. The fixed angle change, small at the mixed orders, preserves the regular overlap estimates. Apply the free rule of GC-024d to this actual overlap in its prescribed labels. The round elliptic choice in that rule need not commute with arbitrary relabelings. This supplies the inputs for the approximation and end proofs for each such realization. For product identification we will also use UE-024 and GC-040. Inferring the additional literal regular-tuple label would require the stronger bound on $\varphi$ at RSR 1550--56. The direct second family proves it by its own normalization. The test here needs only the linear bound.
-
-\section{GC-011. Past annuli of the unperturbed singular solution}
-
-The one-sided exterior estimates use only GC-010. The interior estimates here test a given reference with the bounds of GC-023. For the directly constructed interiors use instead the cap estimate and MS-6c. When (4) below is needed for those interiors after the fixed point, its initial conormal bounds follow from GC-027g and the same null equations.
-
-\subsection{GC-011a. Claim}
-
-Use the notation $r=-u_{\rm old},\ \lambda=v_{\rm old}/r,\ m_0=\Omega^2$ on each side of the past light cone, so $\lambda>0$ in the exterior and $\lambda<0$ in the interior. In what follows $m_0$ means the original lapse squared, not a boundary value or the complex screen vector $m$. Time is reversed. There is a common affine null coordinate system
+Apply GC-028b,c and GC-017d with this solution's own traces
+and lapse integral. The wedge equations, including the
+symmetrization, are geometric, and the matching of the affine
+first jet follows from GC-017d. For the entire cone use
+GC-028d,e with $\Theta=F^{-1}$ and the supplied interior
+optical parameter. In conformal labels the old length to
+the front on the design cone is
 \[
- v=r,\quad I(\tau,\lambda,\theta)=\int_0^\lambda m_0(\tau,x,\theta)\,dx,
- \quad u=-r I,\quad w=|u|/v=|I|,\quad N=-2\nabla v=\partial_u.
-                                                               \tag{1}
+                 \int_{-r_*}^0\Omega^2(-r_*,v,\Theta(\xi))\,dv .
 \]
-It uses the same angle labels as GC-010. These coordinates agree with the lapse-renormalized coordinates in SR \S{}18 after the sign changes. Work on any shell $1\le v/v_*\le2$, measured in shell units, with $-1/3\le u/v\le1/3$. Here $2v_*$ must be within the original exterior range through the slice $\lambda=1$. One may reach further out on the exterior side to that slice or a fixed relative smooth collar thereof. In statements below $O_k$ denotes bounds for all words through order $k$ in $(v\partial_v|_{u},u\partial_u,\partial_\theta|_{u,v})$ on the two punctured halves separately, using fixed nested angular charts. The size $e$ may be a small positive power of the original RSR parameter. All constants are independent of the shell and the distance from the front. Choose a sufficient reserve in GC-010 and SR in terms of $k$.
+The fixed small change of labels preserves the required mixed
+estimates on the regular overlap. Apply the free rule of
+GC-024d to this actual overlap in its prescribed labels.
+The round elliptic choice in that rule need not commute with
+an arbitrary relabeling. This supplies the approximation and
+end arguments for each such realization. Product identification
+also uses UE-024 and GC-040.
 
-Choose a real screen frame $e_i$ orthonormal on $u=0$ and the conjugate null $L$ tangent to the front there, then parallel along $N$. The orientation is specified below. Set
+For the additional literal regular-tuple assertion one would
+need the stronger bound for $\varphi$ in RSR lines 1550--56.
+The direct second construction establishes it by its own
+normalization. The supplied-solution test above uses only
+the linear bound.
+
+
+\section{GC-011. Past annuli of the singular reference}
+
+The exterior half of the estimates below uses only GC-010.
+For a supplied reference the interior half uses GC-023, with
+the replacement of GC-037 when appropriate. For the direct
+constructions the cap estimate and MS-6c give the interior.
+When one needs (4) below for those interiors after the fixed
+point, use GC-027g and the same null equations for the initial
+conormal bounds.
+
+\subsection{GC-011a. Estimates in the reversed affine chart}
+
+On both sides of the past light cone put
+$r=-u_{\rm old}$, $\lambda=v_{\rm old}/r$,
+$\tau=-\log r$ and $m_0=\Omega^2$. Thus $\lambda>0$ on
+the exterior and $\lambda<0$ on the interior. Here $m_0$
+is the original lapse squared, with no limiting operation
+intended. Reverse the time orientation and use
 \[
-  L=\partial_v+b^A\partial_A+a\partial_u,\qquad
-  e_i=E_i^A\partial_A+c_i\partial_u.
+ \begin{aligned}
+ v&=r,\qquad I(\tau,\lambda,\theta)
+                          =\int_0^\lambda m_0(\tau,x,\theta)\,dx,\\
+ u&=-r I,\qquad w=|u|/v=|I|,\qquad N=-2\nabla v=\partial_u .
+ \end{aligned}                                                       \tag{1}
 \]
-With the model flat polar frame at radius $v-u$, the following bounds hold in shell units.
-\par\noindent\hspace{.5em}\textbullet\enspace $b,\ a/u,\ E-E^\circ,\ c/u$ are $O_k(e)$. The metric volume density is within $O(e)$ of the flat density.
-\par\noindent\hspace{.5em}\textbullet\enspace All frame connection coefficients minus their model values are $O_k(e)$ except for the trace-free part of $n_{ij}=g(\nabla_{e_i}N,e_j)$ and the same coefficients with indices interchanged by metric compatibility. Its trace-free part is $O_k(e w^{-.04})$, while its trace minus the model trace is $O_k(e)$. The screen part of $\nabla_L L$ is $O_k(e w^{.90})$.
-\par\noindent\hspace{.5em}\textbullet\enspace With the Weyl components $W_h$ of MS-2a--c, ordered from the singular $R_{mNmN}$ end to the regular $R_{\bar m L\bar m L}$ end,
+The angle labels are those of GC-010. This is the signed
+version of the lapse-renormalized coordinate of SR \S{}18.
+
+Measure a shell $1\le v/v_*\le2$ in shell units and use
+$-1/3\le u/v\le1/3$, requiring the exterior range through
+$\lambda=1$ at $2v_*$. On the exterior one can go farther
+to that slice or a fixed relative smooth collar.
+The subscript $k$ in $O_k$ denotes bounds after every word
+through order $k$ in $v\partial_v|_u,u\partial_u$ and
+$\partial_\theta|_{u,v}$ on the two open halves separately,
+in fixed nested angular charts. The size $e$ may be a small
+positive power of the original parameter. Constants are
+independent of the shell and the distance to the front,
+with the requisite reserve of finite orders in GC-010
+and in the interior hypotheses.
+
+\begin{proposition}[Shell bounds in the parallel frame]
+Choose a real orthonormal screen $e_i$ on the cuts of $u=0$
+and its conjugate null $L$ tangent to the front, normalized by
+$g(N,L)=-2$. Extend by parallel propagation along $N$ and set
+\[
+ L=\partial_v+b^A\partial_A+a\partial_u,\qquad
+                    e_i=E_i^A\partial_A+c_i\partial_u .
+\]
+Use the orientation described below, with the model flat
+polar frame at radius $v-u$. In shell units the following
+estimates hold.
+\begin{enumerate}
+\item $b,a/u,E-E^\circ,c/u$ are $O_k(e)$. The volume density
+is within $O(e)$ of its flat value.
+\item The frame connection coefficients minus the model ones
+are $O_k(e)$ except for the trace-free part of
+$n_{ij}=g(\nabla_{e_i}N,e_j)$ and the equivalent entries
+under metric compatibility. This part is $O_k(e w^{-.04})$.
+The trace differs from its model by $O_k(e)$ and the screen
+part of $\nabla_L L$ is $O_k(e w^{.90})$.
+\item Order the Weyl components of MS-2a--c from the
+$R_{mNmN}$ end to the $R_{\bar mL\bar mL}$ end. Then
 \[
  |W_0|=O_k(e w^{-1-.04}),\qquad
- |W_1|+|W_2|=O_k(e w^{-.04}),\qquad
- |W_3|+|W_4|=O_k(e).                                      \tag{2}
+ |W_1|+|W_2|=O_k(e w^{-.04}),\qquad |W_3|+|W_4|=O_k(e).          \tag{2}
 \]
-The last two have common tangential traces across $u=0$ of size $O_k(e)$. The small $f,z$ of the tilted outer comparison in MS-2e are given explicitly below. The trace variable $H$ there is $O_k(e)$ at $u=0$.
+The last two have common tangential traces of size $O_k(e)$
+across $u=0$.
+\end{enumerate}
+The tilt and translation $z,f$ in MS-2e have the specified
+small bounds, and its trace variable $H$ is $O_k(e)$ on
+$u=0$.
+\end{proposition}
 
-It follows that the reference solution obeys the norms (7)--(10) of MS-2d and the extra angular and trace bounds in UE-002. For (7), the worst $W_0$ square has exponent $4/3-2-.08>-1$, and for the regular components the worst weighted square has exponent $-1/2-.08>-1$. For (8)--(9) use $1/6>.04$ and $.90>3/4$. For (10) take one additional conormal order in the above estimates. Each derivative of $C_{\bar m}B_m$ costs $O(e^2 w^{-.04})$, square integrable. The trace of $n$ and all $l_{ij}=g(\nabla_{e_i}L,e_j)$ have their extra angular derivative estimates by the same bounds at one higher order. A common angular orientation can be chosen by the fixed $q$ isometry in GC-010. Trace and norm assertions at the front are understood as stated limits or weighted almost-everywhere estimates. No unweighted $L^2$ of $W_0$ or small supremum of the incoming shear is inferred.
+It follows that the reference satisfies MS-2d (7)--(10)
+and the additional angular and trace bounds of UE-002.
+For (7) the worst weighted square of $W_0$ has exponent
+$4/3-2-.08>-1$. For the other components the worst exponent
+is $-1/2-.08>-1$. For (8)--(9) use $1/6>.04$ and
+$.90>3/4$. For (10) allow one extra conormal order.
+The derivatives of $C_{\bar m}B_m$ are
+$O(e^2 w^{-.04})$, square integrable. The extra angular
+derivatives of $\tr n$ and of
+$l_{ij}=g(\nabla_{e_i}L,e_j)$ follow from the same estimates
+at one higher order. The assertions at the front concern
+the indicated limits or weighted almost-everywhere bounds.
+They give no unweighted $L^2$ bound on $W_0$ or uniform
+small supremum of the incoming shear.
 
 \subsection{GC-011b. Interior estimates in the original gauge}
 
-Here all geometric quantities $X,Y,\eta,\bar\eta,P,B,U,\mathfrak a,\mathfrak c,A,p,R,Q,F$ have the meanings of GC-010 in the original, unreflected foliation and frame. In particular $B=rb_{\rm old}$. The discussion below separates the interior lapse from the exterior $W$. On the interior, exact self-similarity makes the normalized fields independent of $\tau$ at fixed $\lambda$, and $D=T=\lambda\partial_\lambda$ on them. Use $-1/2\le\lambda<0$. It suffices to work first at $r=1$.
+Use $X,Y,\eta,\bar\eta,P,B,U,\mathfrak a,\mathfrak c,A,p,R,Q,F$
+as in GC-010 in the original, unreflected foliation and frame,
+so $B=rb_{\rm old}$. The normalized fields in the interior
+are independent of $\tau$ at fixed $\lambda$ by exact
+self-similarity, and $D=T=\lambda\partial_\lambda$ on
+these fields. We may take $r=1$, $-1/2\le\lambda<0$.
 
-For the required finite number of original conormal and angular derivatives we use an arbitrarily small power loss in this subsection. The notation $O_{\rm sm}(e x^{a-})$, $x=|\lambda|$, means that one can use $C_\delta e x^{a-\delta}$ for any \emph{preassigned} $\delta>0$ by taking the SR regularity parameters sufficiently large, the allowed weight $\check p$ sufficiently small in terms of them, and then $\epsilon$ sufficiently small. This is a finite-order choice, not simultaneous uniformity over all derivative orders or over $\delta$. Finite sums, products and integrations of powers strictly above $-1$ respect this convention by subdividing the loss in advance. See SR source lines 570--574 for the parameter ordering. We take enough derivatives for the subsequent finite changes of frame and coordinates.
+Write $x=|\lambda|$. The notation $O_{\rm sm}(e x^{a-})$
+means a bound $C_\delta e x^{a-\delta}$ for any
+\emph{preassigned} $\delta>0$ at the required finite
+orders. Take the regularity parameters sufficiently large,
+the allowed weight $\check p$ sufficiently small in terms
+of them and then the amplitude sufficiently small, as at
+SR lines 570--74. Constants need not be uniform in the
+choice of $\delta$ or in the number of derivatives.
+By subdividing the loss first, this convention is stable
+under the finite sums, products and integrations of powers
+strictly above $-1$ needed here.
 
-Use the conormal estimates of GC-023. In particular $g-(1+\lambda)^2q,\ B,\ C-2/(1+\lambda),P,\eta$ are $O(e)$, their deviations have one $\partial_\lambda$ derivative of size $O_{\rm sm}(e x^{0-})$, and $\Omega\hat\chi$ has the latter weak bound including any needed scaled derivatives. On $\lambda=-1/2$, $\log\Omega=O(e)$. These are one-sided hypotheses and can be used in any fixed smooth angular marking with the asserted order reserve.
-
-The lapse equation $(T+B)\log\Omega=-2P$ yields a logarithmic bound by integration along each characteristic. For its angular derivatives use differentiated transport with coefficients $O_k(e)$, allowing any fixed small loss before taking e small. On $\lambda=-1/2$ use the regular interior values. Thus $m_0^{\pm1}=O_{\rm sm}(x^{0-})$, $m_0^{\pm1}-1=O_{\rm sm}(e x^{0-})$. The conormal derivatives in GC-023 are already in coordinate indices.
-
-In particular one has $\Omega\hat\chi=mH$ directly, with weak losses, and the same bounds on $\zeta=\eta-d_\theta l$ and $\bar\eta$. The frame solves $\partial_v U=-mUX$ in the pulled-back screen, with positive isometry $U_0$ at zero. Subtract its flat equation and integrate, including angular derivatives, using the integrable weak powers of $m,X$. This gives $O_{\rm sm}(E x^{1-})$ for the difference of increments, also with positive conormal derivatives by the equation. The angular connection and GC-010 (9) give the same conclusion for $\mathfrak a,\mathfrak c$, because $D=T$ on normalized fields. Use (3)--(4) first on the interior only. Agreement with the exterior is concluded after GC-017d.
-
-Now $H=m_0^{-1}\Omega\hat\chi$ at $r=1$. The equations for $g,U,B$ in GC-010b recover their normalized increments and all conormal derivatives using integrable sources. By the self-similar metric relation,
+By GC-023,
 \[
- Y=-I+\tfrac12 U^*({\cal L}_{B} g)+\lambda m_0 X                 \tag{3}
+      g-(1+\lambda)^2q,\quad B,\quad
+               C-2/(1+\lambda),\quad P,\quad\eta
 \]
-in the orthonormal frame. This follows also by substituting $Dg=\lambda Vg$ in $Dg+{\cal L}_B g=2g+2Y$, with $Y$ there in angular covariant components. Use the angular definitions and GC-010 (9) for $\mathfrak a,\mathfrak c$. Apply Codazzi, Gauss and the torsion curl equation (GC-010 (7)) to $p,Q,R$, and the Sachs equations for $VH,\mathcal D Y$ to $A,F$. In particular $\mathcal D Y$ here is obtained from $T Y$ and angular differentiation of known fields. The resulting list is
+are $O(e)$, and their deviations have a $\partial_\lambda$
+derivative of size $O_{\rm sm}(e x^{0-})$. The latter weak
+bound also holds for $\Omega\widehat\chi$, including the
+needed scaled derivatives. At $\lambda=-1/2$ we have
+$\log\Omega=O(e)$. These one-sided bounds are valid in any
+fixed smooth angular marking with the stated order reserve.
+In particular, integrating
+$(T+B)\log\Omega=-2P$ along the characteristics gives at
+most logarithmic growth. Differentiated transport for the
+angular derivatives has coefficients $O_k(e)$ and allows
+any prescribed small power loss after decreasing $e$.
+Thus
 \[
-\begin{aligned}
- G-G_0-(G^\circ-G^\circ_0)&=O_{\rm sm}(e x^{1-}),\qquad
- G=U,\mathfrak a,\mathfrak c,B,\eta,Y,C,P,Q,F,\\
- H,\bar\eta,p,R&=O_{\rm sm}(e x^{0-}),\qquad A=O_{\rm sm}(e x^{-1-}).
-\end{aligned}                                                      \tag{4}
+ m_0^{\pm1}=O_{\rm sm}(x^{0-}),\qquad
+ m_0^{\pm1}-1=O_{\rm sm}(e x^{0-}) .
 \]
-All these assertions include the stated original conormal derivatives. Flat quantities are evaluated at signed $\lambda$. For example $Q$ uses only $Y,\eta,U,\mathfrak a$ and their angular derivatives, and the flat part in $F$ cancels since $T Y^\circ=-Y^\circ-(Y^\circ)^2$. The boundary values $G_0$ for these fields differ from their flat values by $O(e)$ and are the same as the corresponding exterior boundary values. Indeed the metric, shift, $\eta,C,P$ have the geometric boundary identification verified independently in GC-017 \S{}\S{}a--d for the raw family, $Y_0$ is given by (3), and $Q_0,F_0$ are then forced by the two equations just used. Formula (4) puts no uniform bound on $H$ at zero, even though for the fine-tuned solution it has a finite trace for each fixed parameter.
+The relations $\Omega\widehat\chi=m_0H$,
+$\zeta=\eta-d_\theta\log\Omega$ and $\bar\eta=2d_\theta\log\Omega-\eta$
+give the corresponding weak powers for $H,\zeta,\bar\eta$.
+
+In the pulled-back screen solve $\partial_\lambda U=-m_0UX$
+from the positive isometry $U_0$ at zero. Subtract the flat
+equation and integrate, including angular derivatives, using
+the integrable weak powers of $m_0,X$. This gives
+$O_{\rm sm}(E x^{1-})$ for the difference of increments
+with the input size of GC-023. For positive conormal orders
+use the same equation. The metric and shift equations give
+the corresponding increments of $g,B$. The angular
+connection definition and GC-010 (9), with $D=T$ on the
+normalized fields, give the estimates for $\mathfrak a,
+\mathfrak c$.
+
+Self-similarity gives the following in the orthonormal frame,
+\[
+             Y=-I+\tfrac12 U^*(\mathcal L_B g)+\lambda m_0 X .    \tag{3}
+\]
+Here $I$ on the right denotes the identity. Indeed use
+$Dg=\lambda Vg$ in $Dg+\mathcal L_B g=2g+2Y$, where the
+form $Y$ in the latter formula has coordinate indices.
+Now use Codazzi, Gauss and curl in GC-010 (7) for $p,Q,R$,
+and the Sachs equations for $VH,\mathcal D Y$ for $A,F$.
+In particular $\mathcal D Y$ is computed from $TY$ and angular
+derivatives of known fields. We obtain
+\[
+ \begin{aligned}
+ G-G_0-(G^\circ-G^\circ_0)&=O_{\rm sm}(e x^{1-}),\\
+     &\qquad G\in\{U,\mathfrak a,\mathfrak c,B,\eta,Y,C,P,Q,F\},\\
+ H,\bar\eta,p,R&=O_{\rm sm}(e x^{0-}),\qquad
+                            A=O_{\rm sm}(e x^{-1-}).
+ \end{aligned}                                                       \tag{4}
+\]
+These estimates include the specified original conormal
+derivatives. Evaluate the flat fields at signed $\lambda$.
+For example $Q$ uses only $Y,\eta,U,\mathfrak a$ and their
+angular derivatives. In $F$ the flat terms cancel by
+$T Y^\circ=-Y^\circ-(Y^\circ)^2$.
+
+So far (3)--(4) apply on the interior alone. The boundary
+values $G_0$ differ from the flat ones by $O(e)$. Their
+agreement with the exterior uses the independent boundary
+identification of $g,B,\eta,C,P$ in GC-017a--d. Equation
+(3) then gives $Y_0$ and the two equations just used force
+$Q_0,F_0$. Estimate (4) makes no claim of uniform boundedness
+of $H$ down to zero, even though the prescribed solution
+has a finite trace for each fixed amplitude.
 
 
 \subsection{GC-011c. Affine gauge and cancellation of the lapse}
 
-On the exterior side GC-010 (25) gives the analogous bounds, with a $.50$ gain on the increments in the first line of (4) and exponent $-.02$ on $H,p,R$. For the $C$ increment use $VC=-m_0(C^2/2+|H|^2)$ and integrate the commuted equations, using (26) of GC-010 for pure $D$ derivatives. It gains $\lambda^{.94}$ after subtraction of the flat increment. On this side $\bar\eta$ is uniformly small. The leading $A$ has size $O_k(e\lambda^{-1-.001})$ and its residual is better. The original exterior estimate of $m_0=\lambda^{-2\kappa}W^2$ gives $I\asymp\lambda m_0$. Hereafter the interval separated from zero is regular by GC-010g or the regular part of the SR lemma, so we only need these singular-end estimates.
+\step{Orders in the new variables.}
+The exterior analogue of (4) follows from (25) of GC-010.
+The first line has the increment power $.50$ and $\bar\eta$
+is uniformly small. The weak power for $H,p,R$ is $-.02$.
+For $C$, integrate
+$VC=-m_0(C^2/2+|H|^2)$, subtracting the flat equation.
+Use (26) of GC-010 for the pure $D$ derivatives and the
+differentiated equation for any derivative containing $T$.
+The resulting increment gains $\lambda^{.94}$ after the
+flat subtraction. The exterior $A_*$ has size
+$O_k(e\lambda^{-1-.001})$ and the residual is better.
+Moreover $m_0=\lambda^{-2\kappa}W^2$, so that
+$I\asymp\lambda m_0$ there. We can restrict to small $x$
+in what follows by the regular estimates of GC-010g and
+the interior bounds on compact regular intervals.
 
-In (1), for $x=|\lambda|$, one has on both sides
+For $x=|\lambda|$ on either side, (1) gives
 \[
- c_\delta x^{1+\delta}\le |I|\le C_\delta x^{1-\delta},\qquad
- I-\lambda=O_{\rm sm}(e x^{1-}).                             \tag{5}
+ c_\delta x^{1+\delta}\le |I|\le C_\delta x^{1-\delta},
+ \qquad I-\lambda=O_{\rm sm}(e x^{1-}).                            \tag{5}
 \]
-The second statement includes the original conormal derivatives, with a loss as small as needed by the parameter choices. Use the integral formula for $I$, with $m_0-1$ in the difference. In particular the new strip $|u|/v\le1/3$ is covered within $|\lambda|<1/2$ for small data. The conormal differential operators in the new chart are
+In the last assertion, integrate $m_0-1$ with the original
+conormal derivatives. On the exterior one uses here the
+explicit factor $\lambda^{-2\kappa}$ and the conormal bounds
+of $W-1$, decreasing $\kappa$ as necessary.
+In particular $|u|/v\le1/3$ lies within $|\lambda|<1/2$
+for sufficiently small data. In these coordinates
 \[
  \begin{aligned}
- u\partial_u &=\frac{I}{\lambda m_0}T,\\
+ u\partial_u&=\frac I{\lambda m_0}T,\\
  \partial_A|_{u,v}&=\partial_A-\frac{\partial_A I}{\lambda m_0}T,\\
  v\partial_v|_u&=-\partial_\tau|_\lambda+
-       \frac{\partial_\tau I-I}{\lambda m_0}T.
- \end{aligned}                                                  \tag{6}
+                        \frac{\partial_\tau I-I}{\lambda m_0}T.
+ \end{aligned}                                                       \tag{6}
 \]
-On the exterior the three displayed coefficients and all their original conormal derivatives are bounded, since $W,W^{-1}$ and their conormal derivatives are bounded and $\kappa$ is small. On the interior these coefficients are $O_{\rm sm}(x^{0-})$ by (5) and (4). After any fixed $k$ derivatives this loses at most another arbitrarily small power, by choosing the original losses small depending on $k$. On a field constant in $\lambda,\tau$ the new angular derivatives are just the original ones and $v\partial_v|_u,u\partial_u$ give zero. Therefore all the bounds on \emph{increments} in (4) retain positive powers, and the leading angular functions themselves remain uniformly bounded. For example an $O_{\rm sm}(e x^{1-})$ remainder gives $O_k(e w^{.95})$, and an $O_{\rm sm}(e x^{-1-})$ bound gives $O_k(e w^{-1-.04})$. It is unnecessary here to replace the irregular lapse by its limit or to assume its angular derivatives are uniformly bounded.
+On the exterior the three coefficients of $T$ have bounded
+original conormal derivatives by the bounds on $W,W^{-1}$.
+On the interior they are $O_{\rm sm}(x^{0-})$ by (4)--(5).
+Any finite iteration thus costs at most another preassigned
+small power. A boundary function of $\theta$ alone is simply
+differentiated in $\theta$, and its two new radial
+derivatives vanish. Apply (6) to the increments separately.
+For instance $O_{\rm sm}(e x^{1-})$ gives
+$O_k(e w^{.95})$, and $O_{\rm sm}(e x^{-1-})$ gives
+$O_k(e w^{-1-.04})$. No uniform angular bounds for the
+interior lapse down to the front are needed.
 
-Write the original physical frame from GC-010b as $E_i^d=r^{-1}U_i$, where $U_i=U(\mathring e_i)$ for a local round orthonormal frame $\mathring e_i$. Put
+\step{The parallel frame.}
+Write $E_i^d=r^{-1}U_i$ for the physical screen of GC-010b,
+where $U_i=U(\mathring e_i)$ in a fixed local round frame.
+Define
 \[
- N=-\Omega^{-1}e_4,\qquad L^d=-\Omega e_3,\qquad
- t_i(\tau,\lambda,\theta)=\int_0^\lambda m_0(\tau,x,\theta)\bar\eta_i(\tau,x,\theta)\,dx.
+ \begin{aligned}
+ N&=-\Omega^{-1}e_4,\qquad L^d=-\Omega e_3,\\
+ t_i(\tau,\lambda,\theta)
+             &=\int_0^\lambda m_0(\tau,x,\theta)
+                                   \bar\eta_i(\tau,x,\theta)\,dx .
+ \end{aligned}
 \]
-Then
+Then the parallel frame is
 \[
- e_i=E_i^d+t_i N,\qquad L=L^d+2t_i E_i^d+|t|^2N.               \tag{7}
+ e_i=E_i^d+t_i N,\qquad L=L^d+2t_i E_i^d+|t|^2N .               \tag{7}
 \]
-This frame is parallel along $N$. In fact $N=-2\nabla r=-m_0^{-1}\partial_{v_{\rm old}}$ is affine, $\nabla_N E_i^d=(\bar\eta_i/r)N,\ Nt_i=-\bar\eta_i/r$, and $L$ follows by the null pair identities. Its unrotated frame is tangent to the original cuts. At $u=0$, $t_i$ and the angular derivatives of $I$ tend to zero, so $e_i$ is tangent to the new cuts as well and $L$ generates the front. The frame of the two half-strips agrees there by the common angular and null normalization. The $C^1$ glued metric gives uniqueness of parallel transport for the continuous connection along each affine generator. On either side $t_i=O_k(e w^{.95})$, and it is $O_k(e w)$ on the exterior.
+Indeed $N=-2\nabla r=-m_0^{-1}\partial_{v_{\rm old}}$
+is affine, and
+$\nabla_N E_i^d=(\bar\eta_i/r)N$, $Nt_i=-\bar\eta_i/r$.
+The parallelism of $L$ follows from the null pair identities.
+The original screen is tangent to the old cuts. At $u=0$,
+$t_i$ and $\partial_\theta I$ tend to zero. Thus $e_i$
+there is tangent to the new cuts and $L$ generates the
+front. On both halves $t_i=O_{k+1}(e w^{.95})$, and on the
+exterior $t_i=O_{k+1}(e w)$. For a joined solution the
+normalizations in (7) agree on both sides. Parallel transport
+along a given affine generator is unique for its continuous
+connection by the $C^1$ junction of GC-017d. Each estimate
+of the frame can first be made separately on an open half
+using the indicated boundary normalization.
 
-The coefficients of (7) are explicitly
+\step{The coefficients transverse to the front.}
+Applying (7) to the coordinate functions yields
 \[
- E_i^A=U_i^A/r,\qquad b^A=(-B^A+2t_i U_i^A)/r,\qquad
- c_i=t_i-U_i I,\qquad a=D_B I-I-2t_i U_i I+|t|^2,               \tag{8}
+ \begin{aligned}
+ E_i^A&=U_i^A/r,\qquad b^A=(-B^A+2t_i U_i^A)/r,\\
+ c_i&=t_i-U_i I,\qquad
+ a=D_B I-I-2t_i U_i I+|t|^2 .
+ \end{aligned}                                                       \tag{8}
 \]
-where $U_i I$ uses the old angular derivative at the endpoint $(\tau,\lambda)$. For $E_i,b$ this gives the desired conclusion at once by (4)--(6) and the corresponding exterior estimates. For the other two it is important to use exact cancellations. A bound $O(e w^{1-\delta})$ by itself would lose a factor $w^{-\delta}$ in $c_i/u$ or $a/u$.
+Here $U_i I$ uses the old angular derivative at the endpoint.
+For $E_i,b$ the bounds follow from (4)--(6) and the exterior
+estimates, using (5) also for the change of flat radii.
+For $c_i,a$ one must divide by $u$ without losing any weak
+power of $w$. The exact cancellation follows from
+$\eta_i+\bar\eta_i=U_i\log m_0$ and $D_B m_0=-4P m_0$.
+In fact
+\[
+ \begin{aligned}
+ c_i
+ &= -\int_0^\lambda m_0(x)\eta_i(x)\,dx\\
+ &\quad+\int_0^\lambda m_0(x)(U_i(x)-U_i(\lambda))
+                                             \log m_0(x)\,dx,\\
+ D_B I-I
+ &=\int_0^\lambda m_0(x)\big[-4P(x)
+                   +(B(\lambda)-B(x))\log m_0(x)\big]\,dx .
+ \end{aligned}                                                       \tag{9}
+\]
+The vector differences act by angular differentiation. The
+integrals are oriented, also when $\lambda<0$. For the
+second identity use
+$D\int_0^\lambda h=\int_0^\lambda(D+1)h$.
 
-The identity $\eta_i+\bar\eta_i=U_i\log m_0$ and the lapse equation $D_B m_0=-4P m_0$ imply
-\[
-\begin{aligned}
- c_i&=-\int_0^\lambda m_0(x)\eta_i(x)\,dx
-      +\int_0^\lambda m_0(x)(U_i(x)-U_i(\lambda))\log m_0(x)\,dx,\\
- D_B I-I&=\int_0^\lambda m_0(x)
-       \big[-4P(x)+(B(\lambda)-B(x))\log m_0(x)\big]\,dx .
-\end{aligned}                                                     \tag{9}
-\]
-The vector differences act by angular differentiation, and integrals are oriented also on the negative side. To get the second identity use $D\int_0^\lambda h=\int_0^\lambda(D+1)h$. In the first integral for $c_i$ pull out $\eta_{0,i}$ as the main term. In the second line pull out $P_0$. Then every remaining term includes an increment, with at least an $x^{.50}$ gain on the exterior and $x^{1-}$ on the interior, including endpoint terms with $|\lambda|$ replacing $|x|$. The $U_i$ increment also includes the ordinary flat $O(x)$ increment. All angular derivatives of $\log m_0$ are small at the cost of arbitrarily weak powers. The two quadratic terms in $a$ are $O_k(e^2 w^{1.90})$. Thus (5)--(6) give
+Take $\eta_{0,i},P_0$ out of the two principal integrals.
+Every other integrand now includes an increment, at $x$ or
+at the endpoint. The gain is at least the power $.50$ on
+the exterior and $1-$ on the interior. The $U_i$ increment
+also contains the flat $O(x)$ part. Angular logarithmic
+derivatives of $m_0$ are small at the cost of arbitrarily
+weak powers. The quadratic terms in $a$ have size
+$O_k(e^2w^{1.90})$ by (5)--(6). Consequently
 \[
  c_i=-\eta_{0,i} I+O_k(e w^{1.40}),\qquad
  a=-4P_0 I+O_k(e w^{1.40}).
 \]
-Since $u=-rI$, this proves the coefficient bounds. The volume assertion also follows by the frame determinant $E_i^A$, or by changing variables in the old volume density using $\partial_{v_{\rm old}}u=-m_0$.
+Since $u=-rI$, this proves the two quotient bounds. The
+volume comparison follows from the determinant of $E_i^A$
+or by using $\partial_{v_{\rm old}}u=-m_0$ in the original
+density.
 
-For the boundary comparison fix $y=-v$ on the face $\lambda=1$, $Ny=1$, and choose the initially tangent screen orientation to be $E_i^d|_{\lambda=1}$. Then
+\step{The spatial marking.}
+Fix $y=-v$ at $\lambda=1$, $Ny=1$. Use first the screen
+orientation $E_i^d|_{\lambda=1}$ there. The translation
+and tilt of (G7) are
 \[
- y=u+f,\qquad f(v,\theta)=v\big(I(\tau,1,\theta)-1\big),\qquad
- z_i(v,\theta)=t_i(\tau,1,\theta).
+ y=u+f,\qquad f=v\big(I(\tau,1,\theta)-1\big),\qquad
+ z_i=t_i(\tau,1,\theta).
 \]
-Indeed the screen parallel from that face is $E_i^d+(t_i(\lambda)-t_i(1))N$. Integral bounds above and the regular collar of GC-010 therefore give $f/v,z_i=O_k(e)$ in $(v\partial_v,\partial_\theta)$ at all required orders.
+Indeed the initially tangent frame parallel from $\lambda=1$
+is $E_i^d+(t_i(\lambda)-t_i(1))N$. The integral bounds and
+the regular collar of GC-010 yield $f/v,z_i=O_k(e)$ in
+$v\partial_v,\partial_\theta$ at all required orders.
+To use instead the positive isometry at the spatial cut
+as in UE-001 and Section~\ref{sec:signed}, apply the unique
+screen rotation between the two spatial frames along the
+whole ray, including the same rotation on both halves of a
+joined ray. It is a function of $v,\theta$, within $O(e)$
+of the identity with the required derivatives by the same
+bounds. This rotates $z$ accordingly and preserves all the
+estimates, allowing one more derivative for the screen
+connection. The traces of $b,h_L,\tr l$ are unchanged.
 
 
 \subsection{GC-011d. Connection and Weyl estimates}
 
-We give details so that a loss from the unrotated incoming torsion is not hidden in a gauge change. With the torsion sign of RSR,
+In the RSR torsion convention, rescaling the original
+frame gives
 \[
-\begin{array}{ll}
- \nabla_{E_i^d} N=-(\eta_i/r)N+n_{ij}E_j^d,&n_{ij}=-X_{ij}/r,\\
- \nabla_{E_i^d} L^d=(\eta_i/r)L^d-(Y_{ij}/r)E_j^d,&
- \nabla_{L^d}N=-(4P/r)N+(2\eta_i/r)E_i^d,\\
- \nabla_{L^d}L^d=(4P/r)L^d,&
- \nabla_NL^d=(2\bar\eta_i/r)E_i^d .
-\end{array}                                                      \tag{10}
+ \begin{aligned}
+ \nabla_{E_i^d} N&=-(\eta_i/r)N+n_{ij}E_j^d,\qquad n_{ij}=-X_{ij}/r,\\
+ \nabla_{E_i^d} L^d&=(\eta_i/r)L^d-(Y_{ij}/r)E_j^d,\\
+ \nabla_{L^d}N&=-(4P/r)N+(2\eta_i/r)E_i^d,\\
+ \nabla_{L^d}L^d&=(4P/r)L^d,\qquad
+ \nabla_N L^d=(2\bar\eta_i/r)E_i^d .
+ \end{aligned}                                                       \tag{10}
 \]
-These follow by rescaling the original frame, for example the angular logarithmic derivative of the lapse combines with $\zeta_i$ to give $\eta_i$. The singular $\bar\eta$ in the last entry will be multiplied by $t$ or $t^2$. For a direction $Z$, write $\nabla_Z N=h_Z^d N+n_{Zi}E_i^d$, $P^d_{Zij}=g(\nabla_Z E_i^d,E_j^d)$, and $l^d_{Zi}=g(\nabla_Z L^d,E_i^d)$. The letters $P^d_{Zij}$ denote screen connection components here. They have no relation to the scalar $P$. In directions $E_i^d$ and $L^d$ they are obtained from the round connection, $\mathfrak a,\mathfrak c,U,B$ in GC-010b with the $1/r$ normalization. In direction $N$ they vanish. Their differences from the flat polar coefficients are $O_k(e)$ in those directions. Direct substitution of (7) gives
+For example the angular logarithmic derivative of the lapse
+combines with $\zeta_i$ to give $\eta_i$. To track the
+weaker bound on $\bar\eta$ in the last equation write
 \[
-\begin{aligned}
+ \nabla_Z N=h_Z^d N+n_{Zi}E_i^d,\quad
+ P^d_{Zij}=g(\nabla_Z E_i^d,E_j^d),\quad
+ l^d_{Zi}=g(\nabla_Z L^d,E_i^d).
+\]
+The screen connection $P^d_{Zij}$ is unrelated to the
+scalar $P$. In directions $E_i^d,L^d$ use the round
+connection, $\mathfrak a,\mathfrak c,U,B$ of GC-010b
+with the $1/r$ normalization. The differences from the
+flat polar values are $O_k(e)$, and $P^d_{Nij}=0$.
+
+Substitution of (7) gives, for $Z=e_j$ or $L$,
+\[
+ \begin{aligned}
  h_Z&=h_Z^d-t_j n_{Zj},\qquad g(\nabla_Z N,e_i)=n_{Zi},\\
  P_{Zij}&=P^d_{Zij}+t_i n_{Zj}-t_j n_{Zi},\\
  l_{Zi}&=l^d_{Zi}+2t_i h_Z^d+2Zt_i+2t_jP^d_{Zji}
-              -2t_it_j n_{Zj}+|t|^2 n_{Zi}.
-\end{aligned}                                                      \tag{11}
+                         -2t_it_j n_{Zj}+|t|^2 n_{Zi}.
+ \end{aligned}                                                       \tag{11}
 \]
-Here $Z$ can be $L$ or $e_j$. In particular $n_{e_i j}=n_{ij}$. The $n$ trace bound follows from $C$ and its conormal estimates, while the trace-free part uses the weak power estimate on $H$. For the $L$ direction $n_{Li}=2\eta_i/r+2t_j n_{ji}$ is uniformly small. In (11) the remaining direction terms are
+We have $n_{e_i j}=n_{ij}$, so its trace is bounded by
+the estimates on $C$ and the trace-free part by the weak
+power for $H$. Also $n_{Li}=2\eta_i/r+2t_j n_{ji}$
+is uniformly small. In the remaining terms
 \[
  l^d_{e_j i}=-Y_{ji}/r+2t_j\bar\eta_i/r,\qquad
- l^d_{L i}=-2t_j Y_{ji}/r+2|t|^2\bar\eta_i/r .
+ l^d_{Li}=-2t_j Y_{ji}/r+2|t|^2\bar\eta_i/r .
 \]
-Thus $l_{e_ji}$ differs from the flat value by $O_k(e)$ and $l_{Li}=O_k(e w^{.90})$, since by (8)--(9) the operators $r e_j,rL$ have bounded conormal coefficients and $t_i=O_{k+1}(e w^{.95})$. The terms with $h,P_{Zij}$ have the same asserted regular bounds. This proves the connection claim by metric compatibility. On the front the tangential values $l_{ij}=-Y_{0,ij}/r,\ h_i=-\eta_{0,i}/r$ determine the trace variable $H_i=e_i\operatorname{tr}l+(\operatorname{tr}l)h_i$ of MS-2e, with the required small angular and tangential derivatives.
-
-The Weyl components in the unrotated frame are fixed linear combinations, respecting index $h$, of $r^{-2}(A,p,R,Q,F)$. Under a null rotation fixing $N$, $W_h$ changes by a sum of terms homogeneous of degree $h-j$ in the real rotation parameters $t_1,t_2$ times the unrotated $W_j$, for $j<h$. This follows by replacing $q$ by $q+\zeta_{\rm rot}p$ in the symmetric spinor, with $\zeta_{\rm rot}$ linear in the rotation parameters. On the interior each power of $t$ gains $w^{1-}$, with the loss as small as needed. In particular in the $W_1$ term $t W_0$ choose the exponent loss in both fields below $.01$ before applying this product. On the exterior $t=O_k(e w)$. The unrotated exterior bounds on $p,R$ follow also from (25); $\lambda^{-.02}\lesssim w^{-.03}$ for sufficiently small $\kappa$. The leading $A_*$ bound there gives $\lambda^{-1+2\kappa-.001}\lesssim w^{-1-.003}$. These facts establish (2) including the gains on $W_3,W_4$ from the rotation factors. The latter two have the same traces as the normalized $Q_0,F_0$ projections, since all new terms vanish. Their differentiated tangential traces agree as well by (4) and the exterior increment bounds.
-
-\subsection{GC-011e. Consequences and limits for comparison}
-
-All functions occurring in the weighted norms in GC-011a have small norms also on a shrinking layer $0<w<\delta$ whenever the norm integrates transversely and the associated power has positive integral margin. For example
+Thus each occurrence of $\bar\eta$ gains a power of the
+tilt. By (8)--(9), $r e_j,rL$ have bounded conormal
+coefficients and $t_i=O_{k+1}(e w^{.95})$. It follows that
+$l_{e_j i}$ differs from the model by $O_k(e)$ and
+$l_{Li}=O_k(e w^{.90})$. The first two lines of (11)
+give the regular bounds for $h_Z,P_{Zij}$, and metric
+compatibility recovers the whole connection. In particular
+the front values are
 \[
+ v h_L=-4P_0,\quad v h_i=-\eta_{0,i},\quad
+ v l_{ij}=-Y_{0,ij},\quad v\tr l=2-D,\qquad v b=-B_0
+\]
+in the original screen, with $D=\dv_{g_0}B_0$. They
+determine the trace variable
+$H_i=e_i\tr l+(\tr l)h_i$ of MS-2e, with the required
+angular and tangential estimates.
+
+Finally, in the unrotated frame the Weyl components are
+constant linear combinations of
+$r^{-2}(A,p,R,Q,F)$ at the corresponding index $h$.
+A null rotation fixing $N$ adds to $W_h$ terms of degree
+$h-j$ in $t_1,t_2$ times the unrotated $W_j$ with $j<h$.
+Indeed in the symmetric spinor this rotation replaces $q$
+by $q+\zeta_{\rm rot}p$ with $\zeta_{\rm rot}$ linear in
+the two real parameters. On the interior each factor of
+$t$ gains $w^{1-}$. For $t W_0$ in $W_1$ take the losses
+in the two factors smaller than $.01$ each. On the exterior
+$t=O_k(e w)$, $\lambda^{-.02}\lesssim w^{-.03}$ for
+$p,R$, and the leading $A_*$ satisfies the sharper
+power bound
+$\lambda^{-1+2\kappa-.001}\lesssim w^{-1-.003}$
+by its defining equation. This proves (2). In $W_3,W_4$
+all added terms have positive powers. The tangential traces
+are exactly those of the normalized $Q_0,F_0$ projections,
+including after differentiation by (4) and the corresponding
+exterior estimates. This completes the proof of the shell
+bounds.
+
+\subsection{GC-011e. Estimates on shrinking layers}
+
+The bounds just proved become small on $0<w<\delta$ in
+all the transversely integrated norms with positive power
+margin. For instance, using $D^I$ for a conormal word,
+\[
+ \begin{aligned}
  \|w^{2/3}D^I W_0\|_{L^\infty_v L^2_u L^\infty_\theta(0<w<\delta)}
-  \lesssim_k e\,\delta^{\,1/6-.04},\qquad
+                &\lesssim_k e\,\delta^{1/6-.04},\\
  \|\widehat n\|_{L^\infty_v L^2_u L^\infty_\theta(0<w<\delta)}
-  \lesssim_k e\,\delta^{\,1/2-.04}.
+                &\lesssim_k e\,\delta^{1/2-.04}.
+ \end{aligned}
 \]
-The same conclusion holds for the terms with $w^{-1/4}W_h$, $h\ge2$, with exponent at least $1/4-.04$. Thus the reference solution by itself carries no fixed portion of these norms in a layer collapsing to the front. This is useful for cutting off estimates away from $u=0$. To pass to a different solution one still needs either a corresponding uniform margin or a comparison in weaker norms.
+The terms with $w^{-1/4}W_h$ for $h\ge2$ have a margin
+of at least $1/4-.04$. Hence removing a shrinking layer
+changes these norms of the reference by a quantity tending
+to zero. To compare to another solution one still needs a
+corresponding uniform margin or weaker norms.
 
-There is a distinct issue for the \emph{energy identity through the front}. On each punctured side the classical identity holds. For a current built from the five original components, the transverse fluxes through $u=\pm\delta v$ involve regular and mixed components as well as the weighted extreme. A bound such as $W_1=O(e w^{-.04})$ suffices for spacetime integration, not automatically for convergence of these fluxes. For the fixed fine-tuned glued solution one can use its stronger parameter-dependent trace information. For a regularization family the above bounds do not give such traces by themselves. A proof using cross-front flux cancellation must check this separately.
+There is a separate issue in integrating the energy identity
+through $u=0$. On each punctured half it holds classically.
+The transverse fluxes through $u=\pm\delta v$ include regular
+and mixed terms. For example $W_1=O(e w^{-.04})$ implies
+spacetime integrability but does not imply the convergence
+of its cut values. We next verify the cancellation for the
+corrected current of the singular reference. Uniform trace
+estimates for a family of repairs require their own proof.
 
 
-\subsection{GC-011f. Strong traces of the corrected flux on the singular solution}
+\subsection{GC-011f. Strong traces of the corrected flux}
 
-The concern at the end of GC-011e can be resolved for the transverse current in UE-002 as follows. It is useful to make explicit one choice in the commutator of MS-2c. For a word $I$ of lifted symmetries write $Z^I$ for the composition of their underlying scalar vector fields in the same order.
+Write $\mathcal P=C_{\bar m}B_m$ for the spin product of
+MS-2c to distinguish it from the lapse coefficient $P$.
+The distinction between the corrected and uncorrected fields
+matters even for the uncommuted current.
 
-\textbf{Scalar correction.} The operator $P_I$ there can be taken to be exactly $Z^I$. Indeed for an infinitesimal Lorentz motion plus dilation write the unprimed spin action in the polar frame as
+\begin{lemma}
+In the parallel frame of (7) the corrected field
+$W_2-\mathcal P$ and its tangential derivatives through the
+required orders have common traces of size $O_k(e)$.
+The two cut fluxes of the commuted current of UE-002
+agree in the limit as the cuts $u=\pm\delta v$ approach
+the front.
+\end{lemma}
+
+\begin{proof}
+\step{The intrinsic identity.}
+First take a null pair $N,L^d$ of inner product $-2$
+adapted to two-surfaces, with tangent screen $e_i$ and
+$m=e_1+i e_2$. In this calculation use
 \[
- p\longmapsto A p+B q,\qquad q\longmapsto C p-A q
+ n_{ij}=g(\nabla_{e_i}N,e_j),\quad
+ l_{ij}=g(\nabla_{e_i}L^d,e_j),\quad
+ h_i=-g(\nabla_{e_i}N,L^d)/2 .
 \]
-at first order, and the infinitesimal dilation by $\sigma$. The diagonal zeroth-order coefficient of the curvature lift on component two is zero, since it contains two slots of each kind. The second equation of $h=1$ has the remaining unprimed slots $p,p,q$ and primed slot $\bar p$. Its diagonal coefficient is $A+\bar A+\sigma=\partial_u Z^u$. To see the last equality, push the flat $N=\partial_u=p\bar p$ by the homothety in the polar frame. Its $N$ coefficient changes by $2\operatorname{Re} A+\sigma$ from the spin action and by $\partial_u Z^u$ from differentiating its coordinate $u$ component. Thus
+Both second forms are symmetric. In the conventions of
+MS-2a--c,
+$4\operatorname{Re}W_2=R_{NL^dNL^d}$ and
+$2\operatorname{Im}W_2=R_{12NL^d}$ by the two spinor
+blocks, using $R_{m\bar m NL^d}=-2iR_{12NL^d}$.
+Also
 \[
- (Z+\partial_u Z^u)NP=N(ZP)-(\partial_u Z^\theta)\partial_\theta P,
+ \mathcal P=\tfrac12\widehat l\cdot\widehat n
+          +\tfrac i2(l_{1j}n_{2j}-l_{2j}n_{1j}) .
 \]
-using $\partial_u Z^v=0$. The term with an ordinary angular derivative has no $N$. Every path starting from that equation and returning to it through another component of the lift has an $O(u)$ factor. A step into higher $h$, or replacing the primed $\bar q$ by $\bar p$ in the input of a first-row output, has such a coefficient since the flat generator $q$ is preserved on the cone. A path through the lower second-row component $h=0$ needs a subsequent increase to return. Conormal differentiation preserves the $O(u)$ factors. Thus exactly the remainder permitted in MS-2c results, with at most $|I|-1$ derivatives on a leaked $NP$ or $uNP$. No zeroth-order multiple of $P$ has to be added to $Z^I P$.
+We claim
+\[
+ W_2-\mathcal P=-K_{\rm cut}
+             -\tfrac14\tr n\,\tr l+i(dh)(e_1,e_2) .               \tag{12}
+\]
+The real part is Gauss. For the imaginary part substitute
+$\nabla_{e_i}N=h_iN+n_{ij}e_j$ and
+$\nabla_{e_i}L^d=-h_iL^d+l_{ij}e_j$ in the curvature
+commutator. This gives
+$R_{12NL^d}=2(dh)_{12}+l_{1j}n_{2j}-l_{2j}n_{1j}$.
+Conjugate the scalar formulas if using the opposite complex
+screen convention.
 
-\textbf{Intrinsic cancellation.} Work first in any adapted null pair $N,L^d$ normalized by $g(N,L^d)=-2$ with screen tangent to two-surfaces, and $m=e_1+i e_2$. Let
+For the original cuts this reads
 \[
- n_{ij}=g(\nabla_{e_i}N,e_j),\quad l_{ij}=g(\nabla_{e_i}L^d,e_j),
- \qquad h_i=-g(\nabla_{e_i}N,L^d)/2.
+ (W_2-\mathcal P)^d=r^{-2}(-K_g-C\mu/4-i\operatorname{curl}\eta).
 \]
-Both forms are symmetric here. With the conventions of MS-2a--c, $4\operatorname{Re}W_2=R_{NL^dNL^d}$ and $2\operatorname{Im}W_2=R_{12NL^d}$. These follow by the two spinor blocks, using $R_{m\bar m NL^d}=-2i R_{12NL^d}$. The product $P=C_{\bar m}B_m$ is
+By GC-011b--c the fields on the right have common bounded
+traces. Their increments decay with positive powers, also
+after conormal differentiation. The sum is $O_k(e)$ since
+the flat combination vanishes. In (7) the change of $W_2$
+is $O(t W_1^d)+O(t^2W_0^d)$ and thus $O_k(e^2w^{.80})$.
+The screen form $n$ is unchanged, and the screen form $l$
+changes by $O_k(e w^{.90})$ by (11). Thus $\mathcal P$
+also changes by $O_k(e^2w^{.80})$. The common trace in
+the actual parallel frame is
 \[
- \tfrac12\widehat l\cdot\widehat n+
-  \tfrac i2(l_{1j}n_{2j}-l_{2j}n_{1j}).
+       r^{-2}(-K_0-C_0\mu_0/4-i\operatorname{curl}_0\eta_0).     \tag{13}
 \]
-Gauss gives the real part of the following identity, and the normal connection curvature gives its imaginary part:
-\[
- W_2-P=-K_{\rm cut}-\tfrac14\operatorname{tr}n\operatorname{tr}l
-           +i(dh)(e_1,e_2).                                   \tag{12}
-\]
-For the latter, use $\nabla_{e_i}N=h_iN+n_{ij}e_j$ and $\nabla_{e_i}L^d=-h_iL^d+l_{ij}e_j$ in the curvature commutator. This yields $R_{12NL^d}=2(dh)_{12}+l_{1j}n_{2j}-l_{2j}n_{1j}$. With the opposite convention for the complex screen vector conjugate all scalar identities.
+No small pointwise bound on the two uncorrected traces
+separately entered this calculation.
 
-For the original cuts (12) becomes
+\step{Commutation.}
+For a lifted word let $Y_h^I=(\mathcal Z^I W)_h$ and write
+$Z^I$ for the corresponding word of underlying scalar vector
+fields in the same order. The exact correction of MS-2c is
+$Z^I\mathcal P$. Recall that the unprimed lift
+$p\mapsto A p+Bq,\ q\mapsto Cp-Aq$ acts diagonally on the
+$ppqq$ slots with coefficient zero. On the second equation
+of pair one the slots are $ppq,\bar p$ and the infinitesimal
+dilation contributes $\sigma$. The diagonal coefficient
+$A+\bar A+\sigma=\partial_u Z^u$ is determined by the push
+forward of $N=p\bar p=\partial_u$ in flat space. Hence
 \[
- (W_2-P)^d=r^{-2}(-K_g-C\mu/4-i\operatorname{curl}\eta).
+ (Z+\partial_u Z^u)N\mathcal P
+       =N(Z\mathcal P)-(\partial_u Z^A)\partial_A\mathcal P
 \]
-Every term on the right has a common bounded trace on both sides, of size $O_k(e)$ in the sum since the flat combination vanishes. The difference from this trace has positive power decay including all the prescribed conormal derivatives by GC-011b--c. In the rotated frame (7), $W_2$ changes by $O(t W_1^d)+O(t^2 W_0^d)$, so by $O_k(e^2 w^{.80})$. The tensor $n$ is unchanged and $l$ changes by $O_k(e w^{.90})$ in the screen directions by (11). Hence $P$ changes by $O_k(e^2 w^{.80})$ as well. We conclude that for the actual parallel frame the trace of the \emph{difference} $W_2-P$ is precisely
+since $\partial_u Z^v=0$. Every return to that equation
+through another component has an $O(u)$ factor. In fact an
+increase in the unprimed index or a move of the second
+equation into the first uses preservation of the generator
+line on $u=0$. A path through the lower second equation of
+pair zero must increase the index to return. This accounts
+for the error terms of MS-2c, with at most $|I|-1$ conormal
+derivatives on any leaked $N\mathcal P$ or $uN\mathcal P$.
+
+Thus the leading term of $Y_2^I-Z^I\mathcal P$ is exactly
+$Z^I(W_2-\mathcal P)$. Contributions returning from
+component two through another component are $O(u)$ times
+conormal derivatives of $W_2$. Those from one and zero
+carry factors $O(u)$ and $O(u^2)$, respectively. Conormal
+differentiation preserves these vanishings. The contributions
+from three and four have common traces by (2). On a boundary
+function each scalar field restricts to its tangential
+part, and conormal differentiation preserves the positive
+powers in the remainders. We obtain common $O_k(e)$ traces
+for the corrected component and, by the same argument,
+$Y_3^I,Y_4^I$. This includes tangential derivatives within
+the regularity reserve.
+
+\step{Cut flux.}
+The transverse density is
+$\mathcal J u\mp\delta\mathcal J v$ on $u=\pm\delta v$.
+Keep $v$ bounded above and below in shell units. The most
+singular term of pair zero has size at most
 \[
- r^{-2}(-K_0-C_0\mu_0/4-i\operatorname{curl}_0\eta_0).             \tag{13}
+ C e^2 w^{4/3}(w+w)w^{-2-.08}\le C e^2 w^{.25}.
 \]
-This conclusion did not require a small pointwise bound on either uncorrected trace.
-
-\textbf{Lifted variables and transverse flux.} Let $Y_h^I=(\mathcal Z^I W)_h$. The lifted variable $Y_2^I-Z^I P$ has leading term $Z^I(W_2-P)$. Every other term returning to component two from component two uses at least one off-diagonal loop and has a factor $O(u)$. Terms from components one and zero have respectively $O(u),O(u^2)$ coefficients. Terms from three and four have common traces by (2). This proves a common $O_k(e)$ trace of the corrected component, including all tangential derivatives allowed by the reserve. The same reasoning gives common $O_k(e)$ traces of $Y_3^I,Y_4^I$. On boundary functions a scalar conormal vector field restricts to its tangential part. All powers of $u\partial_u$ on the decaying remainders retain the positive decay margin.
-
-For the current of UE-002, evaluate the transversal density on $u=\pm\delta v$ as $\mathcal J u\mp\delta\mathcal J v$, with $v$ bounded above and below in shell units. In pair zero the singular term has size at most
+The two terms in the parentheses come from $a$ and from the
+tilt of the cut. The mixed term has the additional $O(w)$
+screen coefficient and also tends to zero. The second
+entry of this pair carries the vanishing weight. In the
+other rows the $L$ and mixed terms vanish since
+$a,c_i=O(w)$ and the worst remaining fields are
+$O(e w^{-.04})$. Only the second entries of pairs $1,2,3$
+survive. Before the common volume factor, their limiting
+density is
 \[
- C e^2 w^{4/3}\,(w+w)\, w^{-2-.08}\le C e^2 w^{.25}.
+ v\sum_I\left(|Y_2^I-Z^I\mathcal P|^2+2|Y_3^I|^2+|Y_4^I|^2
+                                                    \right)\Big|_{u=0}.
 \]
-Here the two factors of order $w$ in the sum are from $a$ and the tilt of the cut. The mixed term has the $O(w)$ coefficient of the screen and tends to zero as well. In all other rows the $L$ and mixed terms vanish since $a,c_i=O(w)$ and the worst remaining fields are $O(e w^{-.04})$. Only the second entries in rows $1,2,3$ survive. Their common limiting flux density, before multiplication by the common smooth volume factor, is
+This proves equality of the limiting fluxes.
+\end{proof}
+
+The classical divergence identities on the two truncated
+halves now pass to the limit against a compactly supported
+test function on each bounded annulus. The current is
+locally integrable. Rewrite the pair containing the
+$N\mathcal P$ correction first, as in UE-002. Its divergence
+terms and the remaining lower-order terms are absolutely
+integrable by the estimates there. The two cut terms cancel
+with opposite orientations. There is thus no measure on
+the front in this divergence identity for the reference.
+A difference field requires its own argument, as does
+exclusion of a curvature measure for the metric itself.
+
+
+\section{GC-015. The regular Cartesian core of a supplied interior}
+
+This section gives the fixed-domain version of the homogeneous
+wave coordinate argument of SR \S{}17, using the individual
+estimates of GC-023. The directly constructed interior has
+its own Cartesian chart by UE-014.
+
+\begin{proposition}[Regularity through the timelike axis]
+For a supplied interior there are homogeneous Cartesian
+coordinates $Y=(Y^0,\mathbf Y)$ in the time-reversed region
+$|\mathbf Y|/Y^0\le .80$, with a margin through $.82$.
+On the overlap $|\mathbf Y|/Y^0\ge .65$ they are precisely
 \[
- v\sum_I\left(|Y_2^I-Z^I P|^2+2|Y_3^I|^2+|Y_4^I|^2\right)\Big|_{u=0}.
+                    Y=(v+u,(v-u)\omega)
 \]
-Thus the interior and exterior boundary contributions cancel in integration across the front. The classical divergence identity on the two truncated halves passes to the limit on each bounded annulus. Its lower-order terms are absolutely integrable by the same estimates as UE-002 (the only pair using an ordinary $NP$ correction is first rewritten before estimating). Equivalently this follows by testing the truncated divergence identities against a smooth compactly supported multiplier, since the current is locally integrable and the limiting cut terms agree. There is no delta contribution on $u=0$ for this reference current. Control of a \emph{difference} of two such currents or of the current for a difference field is a separate issue.
+in the reversed affine chart of GC-011. On every scaled
+fixed-ratio shell the metric is $O(e)$ from Minkowski in
+$C^3$, with curvature and one covariant derivative $O(e)$
+in the same units. One can take any prescribed higher finite
+order by increasing the reserve first. The bound $e$ tends
+to zero with the supplied smallness parameter uniformly in
+the shell.
+\end{proposition}
 
-\section{GC-015. Uniform Cartesian core for the RSR reference}
+\subsection{1. Initial Cartesian estimates}
 
-\textbf{Claim.} For the time-reversed SR self-similar interior there are Cartesian coordinates $Y=(Y^0,\mathbf Y)$ through the regular timelike region $|\mathbf Y|/Y^0\le .80$ which coincide with
+Use the original angles at the axis and set
 \[
- Y=(v+u,(v-u)\omega)
+ t=-(u_{\rm old}+v_{\rm old}),\qquad R=v_{\rm old}-u_{\rm old},
+ \qquad \mathbf x=R\omega_{\rm old},\quad z=\mathbf x/t .
 \]
-for $|\mathbf Y|/Y^0\ge .65$ on the regular overlap, where $(u,v,\omega)$ are the reflected affine coordinates of GC-011. On every fixed-ratio shell in this region the metric has scaled $C^3$ distance $O(e)$ from Minkowski and scaled curvature and one covariant derivative $O(e)$. One can use any prescribed larger finite order by taking the reserve in SR large first. Here $e\to0$ with the SR smallness parameter, uniformly over all shells. These estimates also hold in a slightly larger core region, say through ratio $.82$. They require no uniform smallness of the unrenormalized lapse near the past light cone.
-
-This tests the given interior of GC-023. Compare SR \S{}17 for the homogeneous wave gauge. The directly produced interior already has its own Cartesian chart by UE-014.
-
-\subsection{1. A uniform timelike chart before using the elliptic equation}
-
-Write
+Any additional angular relabeling will be made on a regular
+annulus. Extending a general sphere diffeomorphism radially
+through the origin could destroy differentiability there.
+The metric components in these Cartesian coordinates are
+homogeneous of degree zero. By GC-023 and regularity on
+the intervening compact subintervals,
 \[
- t=-(u_{\rm old}+v_{\rm old}),\qquad R=v_{\rm old}-u_{\rm old},\qquad
- \mathbf x=R\omega_{\rm old},\quad z=\mathbf x/t .
+              \|g-\eta_{\rm M}\|_{W^{1,12}(B_{.95})}\le Ce
+                           \qquad (t=1).
 \]
-Use the original regular-axis angles. Do not extend any nonrotational angular change radially to the origin. In these coordinates the metric components are homogeneous of degree zero. GC-023 at the axis and the regular interior estimates on compact subintervals give
-\[
- \|g-\eta_{\rm M}\|_{W^{1,12}}\le Ce
-\]
-on $|z|<.95,\ t=1$, including the time derivative by homogeneity. Indeed the local bounds for the deviation and first derivatives are $Ce|z|^{1-\check\delta}$ and $Ce|z|^{-\check\delta}$ after extending by the flat value. The derivative is integrable to the twelfth power since $12\check\delta<3$.
+Indeed the pointwise estimates near the centre are
+$Ce|z|^{1-\check\delta}$ for the deviation and
+$Ce|z|^{-\check\delta}$ for its derivatives, after extension
+by the flat value. We have $12\check\delta<3$. The time
+derivative is controlled by homogeneity.
 
-\subsection{2. Quantitative homogeneous wave coordinates}
+\subsection{2. Homogeneous wave coordinates with uniform estimates}
 
-Use $p=12$. Seek homogeneous degree-one wave functions $y^\alpha=t f^\alpha(z)$ on $|z|<.94$, with boundary values $(1,z)$ for $f$. For any degree-one scalar $t f(z)$ the second derivatives are
+Let $p=12$ and solve for the degree-one wave coordinates
+$y^\alpha=t f^\alpha(z)$ on $|z|<.94$ with Dirichlet
+values $(1,z)$ for $f$. The principal part is explicit,
+since for each scalar component
 \[
- \partial_{ij}(tf)=t^{-1} f_{ij},\qquad
- \partial_{ti}(tf)=-t^{-1} z_j f_{ij},\qquad
- \partial_{tt}(tf)=t^{-1} z_i z_j f_{ij}.
+ \partial_{ij}(tf)=t^{-1} f_{ij},\quad
+ \partial_{ti}(tf)=-t^{-1}z_j f_{ij},\quad
+ \partial_{tt}(tf)=t^{-1}z_i z_j f_{ij}.
 \]
-Thus the reduced wave operator has principal matrix
+The reduced principal matrix and its flat value are
 \[
  A^{ij}=g^{ij}-g^{0i}z_j-g^{0j}z_i+g^{00}z_i z_j,\qquad
- A_*^{ij}=\delta^{ij}-z_i z_j
+ A_*^{ij}=\delta^{ij}-z_i z_j .
 \]
-and lower coefficients $O_{L^p}(e)$ for $p=12$, since the Christoffel symbols at $t=1$ have that bound. They multiply derivatives of order at most one, controlled in supremum by $W^{2,p}$. The matrix $A_*$ is uniformly positive on the fixed ball, and $A-A_*=O_{L^\infty}(e)$. The Dirichlet inverse of $A_*^{ij}\partial_{ij}$ from $L^p$ to $W^{2,p}\cap W^{1,p}_0$ is bounded by classical uniformly elliptic Dirichlet theory on a smooth ball. In this norm the operator perturbation is $O(e)$, so the inverse persists by a Neumann series. The error of $(1,z)$ is $O_{L^p}(e)$. Consequently
+At $t=1$ the Christoffel symbols are $O(e)$ in $L^p$.
+Hence the lower-order coefficients have that bound and
+multiply derivatives of $f$ of order at most one.
+The matrix $A_*$ is uniformly positive on the fixed ball
+and $\|A-A_*\|_\infty\lesssim e$ by Sobolev embedding.
+Use the standard bounded Dirichlet inverse of
+$A_*^{ij}\partial_{ij}$ from $L^p$ to
+$W^{2,p}\cap W^{1,p}_0$ on this smooth ball. The whole
+perturbation has operator norm $O(e)$ from $W^{2,p}$ to
+$L^p$ since $W^{2,p}$ controls $C^1$. A Neumann series
+and the $O(e)$ residual of $(1,z)$ give
 \[
- \|f-(1,z)\|_{W^{2,p}(B_{.94})}\le C e .
+           \|f-(1,z)\|_{W^{2,p}(B_{.94})}\le Ce .
 \]
-Sobolev gives a $C^1$-small change of coordinates, and the rays are mapped by $z\mapsto Z=\mathbf f/f^0$, a near-identity bi-Lipschitz map on the ball covering $B_{.92}$. The inverse is $W^{2,p}$ with norm of its deviation bounded by $Ce$, by differentiating the inverse identity and using the bounded Jacobians. This proves the estimates of SR Lemma 17.3 used here with fixed domains. On any fixed closed subannulus away from the old axis the functions are $O(e)$-close in the corresponding higher orders by ordinary interior elliptic estimates with the regular coefficients already controlled there.
+In particular $f^0>0$. The direction map
+$z\mapsto Z=\mathbf f/f^0$ is $C^1$ close to the identity.
+It is bi-Lipschitz on the ball with image containing
+$B_{.92}$. Differentiating the inverse identity and using
+the Jacobian bounds gives the same $O(e)$ deviation in
+$W^{2,p}$ for the inverse. These are the estimates of
+SR Lemma 17.3 needed here. On fixed closed subannuli away
+from the old axis ordinary interior elliptic estimates give
+the corresponding higher orders from the regular coefficients.
 
-\subsection{3. Quantitative removal of the axis singularity}
+\subsection{3. Removing the point in the wave metric equation}
 
-Let $G(Z)$ be the wave-coordinate metric components. They are independent of $y^0$ at fixed $Z=\mathbf y/y^0$ by homogeneity. The preceding inverse bounds and the original $W^{1,p}$ estimate imply
+Let $G(Z)$ be the wave-coordinate metric components.
+At fixed $Z=\mathbf y/y^0$ they are independent of $y^0$
+by homogeneity. The inverse estimates of Step 2, the product
+rule and the original $W^{1,p}$ bound give
 \[
- \|G-\eta_{\rm M}\|_{W^{1,p}(B_{.92})}\le C e.
+          \|G-\eta_{\rm M}\|_{W^{1,p}(B_{.92})}\le Ce .
 \]
-The axis now corresponds to one point $Z_a=\mathbf f(0)/f^0(0)$, which need not be the origin. On its complement the vacuum equation in wave coordinates gives
+The potentially missing point is
+$Z_a=\mathbf f(0)/f^0(0)$, which may be displaced from
+the origin. On its complement the vacuum equation in wave
+coordinates gives
 \[
- A^{ij}(G,Z)\partial_{ij}G
- =F(G,Z,\partial G),\qquad
- \|F\|_{L^{p/2}}\le C e.                                        \tag{1}
+ A^{ij}(G,Z)\partial_{ij}G=F(G,Z,\partial G),\qquad
+                      \|F\|_{L^{p/2}}\le Ce .                      \tag{1}
 \]
-The principal matrix is as above using $G^{-1}$ and $Z$. In fact for a degree-zero function the reduced second derivatives contribute the additional first-order term $2(G^{00}Z_i-G^{0i})\partial_i G$ at $y^0=1$. All other terms on the right are quadratic in first derivatives with smooth bounded coefficients. This gives the displayed bound by Hölder. Also $\|A-A_*\|_{W^{1,p}}\le Ce$ on this ball.
+Use the matrix of Step 2 with $G^{-1},Z$. For a scalar
+of degree zero the wave principal part at $y^0=1$
+also produces $2(G^{00}Z_i-G^{0i})\partial_i G$.
+After moving this term to the right all other terms there
+are quadratic in first derivatives with smooth bounded
+coefficients. This proves the stated bound by Hölder.
+Moreover $\|A-A_*\|_{W^{1,p}}\le Ce$.
 
-Equation (1) holds weakly through the missing point. Write the left side as $\partial_i(A^{ij}\partial_jG)-(\partial_i A^{ij})\partial_jG$ and test off a ball of radius $\delta$ around $Z_a$. The cutoff derivative costs at most $C\delta^{2-3/p}\|\partial G\|_{L^p}$, which tends to zero. The other terms converge by integrability. This is the normalized version of SR (621)--(622).
+Equation (1) holds weakly on the whole ball. Write the
+left side as
+$\partial_i(A^{ij}\partial_jG)-(\partial_i A^{ij})\partial_jG$.
+Cut a test function off within radius $\delta$ of $Z_a$.
+The term with the cutoff derivative costs
+$C\delta^{2-3/p}\|\partial G\|_{L^p}$, tending to zero.
+All other terms pass by integrability. This is the
+unit-scale version of SR (621)--(622).
 
-For a quantitative strong estimate choose a smooth cutoff $\chi$ supported in $B_{.92}$, equal to one on $B_{.89}$. For $H=\chi(G-\eta_{\rm M})$ the right side of $A^{ij}\partial_{ij}H=F_\chi$ is $O(e)$ in $L^{p/2}$, including the cutoff terms. Use the same Dirichlet inverse perturbation as before at exponent $p/2$ to solve this equation for $H_0$ with zero boundary and $W^{2,p/2}$ norm $O(e)$. To identify the weak and strong solutions, set $X=H-H_0\in W^{1,p}_0$. In dimension three the weight
+\step{The strong estimate.}
+Choose $\chi\in C_c^\infty(B_{.92})$ equal to one on
+$B_{.89}$. For $H=\chi(G-\eta_{\rm M})$ the equation
+$A^{ij}\partial_{ij}H=F_\chi$ has right side of size
+$O(e)$ in $L^{p/2}$, including the cutoff terms.
+The same inverse perturbation at exponent $p/2$ gives a
+strong solution $H_0$ with zero boundary value and
+$\|H_0\|_{W^{2,p/2}}\le Ce$.
+
+To identify the two solutions set
+$X=H-H_0\in W^{1,p}_0$. In dimension three
 \[
- \rho=(1-|Z|^2)^{-2}
- \quad\text{satisfies}\quad \partial_i(\rho A_*^{ij})=0.
+ \rho=(1-|Z|^2)^{-2}\qquad\text{satisfies}\qquad
+                        \partial_i(\rho A_*^{ij})=0 .
 \]
-Consequently $\|\partial_i(\rho A^{ij})\|_{L^p}\le Ce$. Multiply the weak equation by $\rho$ and use $X$ as test function by density. Ellipticity and Sobolev give
+Indeed $\partial_i A_*^{ij}=-4Z_j$ and
+$(\partial_i\rho)A_*^{ij}=4\rho Z_j$.
+Thus $\|\partial_i(\rho A^{ij})\|_{L^p}\le Ce$.
+Use $\rho X$ as test function by density. Ellipticity
+and Sobolev give
 \[
  c\|\partial X\|_2^2
- \le C e \|\partial X\|_2\,\|X\|_{2p/(p-2)}
- \le C'e\|\partial X\|_2^2 .
+       \le Ce\|\partial X\|_2\|X\|_{2p/(p-2)}
+       \le C'e\|\partial X\|_2^2 .
 \]
-Thus $X=0$. We obtain $\|G-\eta_{\rm M}\|_{W^{2,p/2}(B_{.89})}\le Ce$. Since $p/2>3$, this controls $C^{1,\alpha}$ for some fixed $\alpha>0$. Schauder estimates in (1), first with these coefficients and then after differentiation on nested balls, yield for every prescribed finite $J$
+It follows that $X=0$ and
+$\|G-\eta_{\rm M}\|_{W^{2,p/2}(B_{.89})}\le Ce$.
+Since $p/2>3$, this gives a fixed $C^{1,\alpha}$ estimate.
+Apply Schauder estimates to (1), first with these coefficients
+and then to its derivatives on nested balls. For every
+prescribed finite $J$,
 \[
- \|G-\eta_{\rm M}\|_{C^J(B_{.86})}\le C_J e .
+                  \|G-\eta_{\rm M}\|_{C^J(B_{.86})}\le C_J e .
 \]
-At each step the right side vanishes at the constant flat solution, so the estimates retain the small factor. The ball radii are fixed and all time derivatives at scale one are recovered by degree-zero homogeneity. This also shows classical vacuum through the axis by continuity.
+At each stage the right side vanishes at the flat constant
+metric, retaining the small factor. Homogeneity recovers all
+time derivatives in scaled units. Classical vacuum holds
+through the former missing point by continuity.
 
-\subsection{4. Compatibility with the affine chart}
+\subsection{4. Matching the affine chart}
 
-For the raw family there is no change in angular labels. If using a relabeled chart, take the prescribed $O(e)$-small change only on the regular overlap $0.42\le|\mathbf x|/t\le.84$, independent of both optical parameters. The reflected affine coordinates of GC-011 obey $v=-u_{\rm old},\ u=-v I,\ I-\lambda=O(e)$ with all required scaled derivatives on this interval, by the differentiated integral and the bounds of GC-011, where $\lambda=v_{\rm old}/v$ stays away from zero and the axis. Thus $(v+u,(v-u)\omega)$ differs by $O(e)$ in the corresponding scaled classical norms from the original $(t,\mathbf x)$, and hence from the wave coordinates on this band.
+On the band $.42\le|\mathbf x|/t\le.84$ the angular labels
+are either the same or related by a fixed $O(e)$
+diffeomorphism independent of the optical parameters. The
+new affine coordinates satisfy
+\[
+          v=-u_{\rm old},\qquad u=-vI,\qquad I-\lambda=O(e)
+\]
+with all required scaled derivatives. This follows by
+differentiating the integral in GC-011 and using the regular
+estimates at the endpoint, since $\lambda=v_{\rm old}/v$
+stays away from zero and the axis on this band. Hence
+$(v+u,(v-u)\omega)$ differs by $O(e)$ from the original
+$(t,\mathbf x)$, and thus from the wave coordinates, in
+the corresponding classical norms.
 
-Use the wave chart inside and interpolate to the affine Cartesian expression by a smooth function of $|\mathbf y|/y^0$ vanishing up to $.49$ and equal to one from $.62$ onwards. This interpolation is a smooth homogeneous coordinate change $O(e)$-close to the identity through $J+1$ derivatives in scale units, including the inverse, taking the derivative reserve one larger above. The direction map is injective by closeness in $C^1$ to the identity on a convex ball, and coverage of a smaller ball follows from that same margin and continuity. The resulting $Y$ agrees with the desired affine Cartesian coordinates throughout $.65\le |\mathbf Y|/Y^0\le .82$ with room at both ends. The scaled metric estimate follows by the tensor change of coordinates, and the curvature conclusions follow by differentiation. This gives a regular core chart eligible for the reference in GC-014, independently of the coordinate choices used to construct the approximating timelike caps.
+Use the wave chart inside and interpolate to this affine
+Cartesian expression by a smooth function of
+$|\mathbf y|/y^0$ vanishing up to $.49$ and equal to one
+from $.62$ on. The resulting homogeneous change and its
+inverse are $O(e)$ from the identity through $J+1$ orders
+in scale units, taking the reserve one larger above.
+The direction map is injective by $C^1$ closeness on a
+convex ball, and the boundary margin gives coverage of the
+smaller ball. We obtain the exact affine expression for
+$.65\le|\mathbf Y|/Y^0\le.82$ with room at both ends.
+The metric estimates follow by the tensor change of
+coordinates and the curvature estimates by differentiation.
+This proves the proposition. The construction supplies the
+regular core required by GC-014 without any uniform estimate
+of the unrenormalized lapse near the light cone.
+
 
 \section{GC-017d--e. Verification of the reference junction and cone}
 
-\subsection{GC-017d. The matched exterior and the affine junction}
+\subsection{GC-017d. Matching in a common affine chart}
 
-We use the original $u,v$ now on both sides, with $r=-u,\lambda=v/r$. All powers below are local on compact $u<0$ intervals. The uniform scaled bounds separately hold by GC-010 and GC-011. Use the incoming data of GC-016c with $W_0=1,\ g_0,B,\ \zeta=\eta_0$ at the corner, and the outgoing prescription (15) and GC-016 (2) with $C_0$ from the interior. Equation (3) is the incoming constraint. Both remaining equations (7) are the stationary equations (2) in GC-010. At scale $r=1$ the incoming trace of $\widehat Y_0$ is $S_{g_0}B/2$, so (15) is exactly (3) of GC-010. All angular data required there are small except for the stationary shear, for which only a qualitative finite value and the uniform weighted estimate (4) of GC-010 were used. Consequently GC-018, using the a priori estimates of GC-010 and GC-016 \S{}e, gives the required vacuum exterior through any fixed ratio $L>1$, $v<a_0$, with the stated dyadic estimates to the chosen order. This application uses only smooth characteristic and spacelike existence. The argument makes no subsequent use of an exactly stationary exterior away from the boundary.
+Use the original $u,v$ on both sides, $r=-u$ and
+$\lambda=v/r$. In this subsection all powers refer to
+compact intervals of $u<0$. The uniform shell estimates
+are separately those of GC-010 and GC-011.
 
-We check the positive Hölder margin in an actual affine coordinate, including high tangential derivatives. This matters because the smallness estimates with arbitrarily weak negative powers in GC-011 do not, by themselves, give a loss smaller than a fixed multiple of $\epsilon^2$ after changing coordinates.
+\step{The characteristic data.}
+Use GC-016c with $W_0=1$, incoming fields $g_0,B$ and
+corner torsion $\zeta=\eta_0$. On $u=-1$ impose (15)
+and GC-016 (2) with this interior value of $C_0$.
+The incoming constraint is (3) of GC-017 and the remaining
+two stationary equations (7) are (2) of GC-010.
+At $r=1$ we have $\widehat Y_0=S_{g_0}B/2$, so that (15)
+is precisely (3) of GC-010. The stationary shear is
+only required to have a finite limit at fixed seed.
+For the uniform estimates one uses the weighted bound
+GC-010 (4) and the small angular data. Thus GC-018, by
+the estimates of GC-010 and GC-016e, gives the exterior
+on $v\le a_0$, $\lambda\le L$ for any prescribed fixed
+$L>1$, with the stated finite-order shell estimates.
+This uses smooth characteristic and spacelike local
+existence. There is no stationarity assumption in the
+open exterior. In the direct construction this exterior
+argument is applied first using the prescribed $C_0$
+of GC-027a, and the identification with the actual
+interior value follows only after the fixed point.
 
-\textbf{Lapse at fixed seed.} At $r=1$ in the interior put $x=-v,\ s=-\log(2x)$ and $\psi=\log\Omega+\kappa\log x$. Then
+\begin{proposition}[Regularity of the junction]
+On the two sides use the same angular and incoming labels
+and the affine parameter
+\[
+ \widehat v=r I,\qquad
+ I(\tau,\lambda,\theta)=\int_0^\lambda m(\tau,z,\theta)\,dz,
+                \qquad m=\Omega^2 .
+\]
+For fixed seed and $\sigma=\epsilon^2/32$ the joined metric
+is $C^{1,\sigma}_{\widehat v}C^j_{u,\theta}$ to the
+prescribed finite tangential order. Its Riemann tensor is
+locally integrable and is given by the piecewise classical
+curvature. In particular the metric is vacuum in distributions
+and has no impulsive curvature on the front.
+\end{proposition}
+
+\begin{proof}
+We need a positive power after all the tangential changes
+of variables. The weak power bounds of GC-011 alone do not
+give losses smaller than a prescribed multiple of $\epsilon^2$.
+
+\step{The interior lapse at fixed seed.}
+At $r=1$ put $x=-v$, $s=-\log(2x)$ and
+$\psi=\log\Omega+\kappa\log x$. Then
 \[
  \partial_s\psi=B\psi+R_\psi,\qquad
- R_\psi=2(P-P_0)+(b-B)\log\Omega .
+ R_\psi=2(P-P_0)+(b-B)\log\Omega ,
 \]
-The vector difference acts by angular differentiation. The weak power bounds give $R_\psi=O_\gamma(\epsilon x^{3/4})$ with the needed angular and conormal orders. In particular $\psi$ is bounded at fixed seed by the scalar characteristic formula. For every preassigned $\alpha_*>0$, (12) and the commuted scalar version of the proof of (14) yield
+where the vector difference acts by angular differentiation.
+The weak power bounds give
+$R_\psi=O_\gamma(\epsilon x^{3/4})$ with the needed angular
+and conormal derivatives. The scalar characteristic formula
+first bounds $\psi$ at fixed seed. Given $\alpha_*>0$,
+choose the angular growth exponent of (12) with
+$J\beta_*<\alpha_*/2$. We obtain
 \[
- |\partial_\theta^a \partial_s^j \psi|
-         \le C_{\epsilon,\gamma,J} x^{-\alpha_*\epsilon^2}
-                    \quad (a+j\le J).                         \tag{18}
+ |\partial_\theta^a\partial_s^j\psi|
+        \le C_{\epsilon,\gamma,J}x^{-\alpha_*\epsilon^2}
+                                            \qquad (a+j\le J).     \tag{18}
 \]
-To see the order of choices, take $\beta_*J<\alpha_*/2$ in (12). The differential on the $a$ slots then costs at most $C_{\epsilon,\gamma}e^{a\beta_*\epsilon^2s}$ and the lower-order commutators give only finite polynomial losses in $s$. Absorb the latter with the remaining exponent. The same estimate for $s$-derivatives follows by trading them for angular derivatives. This uses a smaller choice of the fixed $\gamma$ when required, \textbf{before} choosing $\epsilon$. There is no inverse power of $\epsilon$ in the exponent comparison. The qualitative prefactor in (18) may depend on $\epsilon$.
+Indeed commute as in (14) for a scalar. The homogeneous
+operator on the $a$ derivative slots costs at most
+$C_{\epsilon,\gamma}e^{a\beta_*\epsilon^2s}$. Lower-order
+commutators give a finite polynomial in $s$ by induction.
+The integrable forcing is harmless and the remaining
+exponent absorbs the polynomial. Use the equation for each
+$s$-derivative, trading it for an angular derivative or a
+derivative of the forcing. The growth threshold affects the
+choice of fixed $\gamma$ before choosing $\epsilon$.
+The prefactor in (18) may depend on the seed.
 
-\textbf{Coordinate change.} Write $m=\Omega^2,\ I=\int_0^\lambda m(\tau,z,\theta)\,dz$, and
+\step{Affine differentiation.}
+On the interior
+$m=x^{-2\kappa}e^{2\psi}$ with $x=|\lambda|$ by homogeneity.
+Hence $|I|\asymp_\epsilon x^{1-2\kappa}$. On any fixed
+finite list of orders the dimensionless quantities
 \[
-                       \widehat v=r I .
+    x^{2\kappa}m,\qquad x^{-2\kappa}m^{-1},\qquad
+                          x^{-1+2\kappa}I
 \]
-In the interior $m=x^{-2\kappa}e^{2\psi}$, $x=|\lambda|$. Thus $|I|\asymp_\epsilon x^{1-2\kappa}$. On any required finite list of orders the dimensionless factors $x^{2\kappa}m,\ x^{-2\kappa}m^{-1},\ x^{-1+2\kappa} I$ and their inverses where used have conormal and angular derivatives $O_\epsilon(x^{-\alpha\epsilon^2})$ for any preassigned $\alpha>0$, by taking $\alpha_*$ in (18) small enough. This follows by finite product expansion using the bounded undifferentiated $\psi$, and integrating $x^{-2\kappa-\alpha\epsilon^2}$ from zero. Conormal differentiation of the integral can use integration on the fixed interval after putting $z=\lambda y$. Inverses use the lower bounds above. In the exterior the same assertions hold with bounded derivatives by the corresponding $W$ estimates and $m=\lambda^{-2\kappa}W^2$.
+and the inverses used below have angular and conormal
+derivatives $O_\epsilon(x^{-\alpha\epsilon^2})$ for any
+preassigned $\alpha>0$. Choose $\alpha_*$ in (18) small
+enough for the finite product expansion, using the bounded
+undifferentiated $\psi$. For the integral put $z=\lambda y$
+and differentiate under the integral on the fixed interval
+$0\le y\le1$, using integrability of the power
+$-2\kappa-\alpha\epsilon^2$. For inverses use the lower
+bounds just proved. On the exterior we have the corresponding
+bounded derivatives by $m=\lambda^{-2\kappa}W^2$.
 
-On compact $r>0$ intervals, differentiation in the new tangential variables and with $\widehat v\partial_{\widehat v}$ is given by
+The actual tangential and conormal operators are
 \[
  \begin{aligned}
- \widehat v\partial_{\widehat v}&=\frac{I}{\lambda m}T,\qquad
- \partial_{\widehat\theta^A}=\partial_{\theta^A}
-                   -\frac{\partial_{\theta^A}I}{\lambda m}T,\\
+ \widehat v\partial_{\widehat v}&=\frac I{\lambda m}T,
+ &\partial_{\widehat\theta^A}
+          &=\partial_{\theta^A}-\frac{\partial_{\theta^A}I}{\lambda m}T,\\
  r\partial_r\big|_{\widehat v}
-      &=-\partial_\tau\big|_\lambda+
-                    \frac{\partial_\tau I-I}{\lambda m}T ,
- \qquad T=\lambda\partial_\lambda .
- \end{aligned}                                                    \tag{19}
+          &=-\partial_\tau\big|_\lambda+
+                      \frac{\partial_\tau I-I}{\lambda m}T,
+ &T&=\lambda\partial_\lambda .
+ \end{aligned}                                                       \tag{19}
 \]
-These are also GC-011 (6) after undoing time reversal. At fixed seed the finite number of factors in any prescribed composition of (19) have combined loss $<\epsilon^2/32$, by choosing the preceding $\alpha$ sufficiently small. No such loss acts on leading functions independent of $\lambda$, since the $T$-part then vanishes. The order choices are finite, so (12), (14) and (18) can be imposed together.
+These are GC-011 (6) with the time reversal undone.
+Choose $\alpha$ so that the combined loss of all factors
+in each required composition of (19) is less than
+$\epsilon^2/32$. The $T$ term vanishes on every leading
+function independent of $\lambda$, so no such loss occurs
+on these functions. In particular (12), (14) and (18)
+are simultaneous finite choices. The frozen flow order
+in MS-0 covers these applications.
 
-\textbf{Conormal traces in the original variables.} The bounds in (17) on the interior imply the needed convergence of the normalized $X=r\Omega^{-1}\chi$ in the physical orthonormal frame and in normalized coordinate indices, since all the angular isometries have regular increments. On the exterior, (15), the initial comparison and the uniform estimates give $X-X_0=O_\epsilon(\lambda^{\epsilon^2/8})$. Here $X_0$ denotes its normalized boundary value in the parallel screen. For clarity, GC-010 (25) alone only asserted a weaker estimate for conormal derivatives of this particular field. To obtain the positive power for these derivatives, write $X_*=C_0{\rm Id}/2+H_*$ in that fixed screen and use
+\step{Positive powers for the second form.}
+On the interior (17) gives the convergence of
+$X=r\Omega^{-1}\chi$ with power $x^{\epsilon^2/8}$ in the
+physical orthonormal frame, as well as in normalized
+coordinate indices. The angular isometries have regular
+increments. On the exterior the initial comparison in
+GC-010, (15) and the undifferentiated estimate for
+$X-X_*$ give
+$X-X_0=O_\epsilon(\lambda^{\epsilon^2/8})$.
+Here $X_*=C_0\mathrm{Id}/2+H_*$ and $X_0$ is its
+normalized limit in the parallel screen.
+
+The conormal estimate (25) of GC-010 for $X$ needs to be
+strengthened for this purpose. Use the identity
 \[
- T(X-X_*)=-\lambda m(X^2+A-A_*)-\lambda(m-m_*)A_* ,
- \qquad m_*=\lambda^{-2\kappa}W_0^2.
+ T(X-X_*)=-\lambda m(X^2+A-A_*)-\lambda(m-m_*)A_*,
+                         \qquad m_*=\lambda^{-2\kappa}W_0^2 .
 \]
-Here $A$ on the right is the curvature field of GC-010, not the cutoff integral in (5). By GC-010 (4), (11), (25), the right side is $O_\epsilon(\lambda^{.40})$ including the needed lower conormal derivatives. This proves every estimate containing one $T$, after adding back the rapidly converging $T H_*$. For pure $D_{\rm null}=r\partial_u|_v$ derivatives, use the incoming $X$ equations (6) of GC-010 with Gauss substituted. After subtracting the stationary equation each difference gains the desired power by induction, using the already controlled regular increments of $Y,P,B,\eta,\mathfrak c,U,\mathfrak a$. This procedure costs finitely many spare angular derivatives. Since $D_{\rm null}-T=\partial_\tau|_\lambda$, it controls all tangential derivatives used in (19).
+The letter $A$ on the right denotes the extreme curvature.
+By GC-010 (4), (11), (25) this right side is
+$O_\epsilon(\lambda^{.40})$ with the needed lower conormal
+derivatives. In particular the two terms involving curvature
+have powers at least $1-2\kappa-.56$ and $.50-.001$
+respectively, using $A_*=-m_*^{-1}VH_*$. Adding back
+$T H_*$ proves the desired estimates containing $T$.
+For pure $D_{\rm null}=r\partial_u|_v$ derivatives use
+the incoming equations (6) of GC-010 with Gauss substituted.
+After subtracting the stationary equation each term gains
+the required power by induction, using the regular increments
+of $Y,P,B,\eta,\mathfrak c,U,\mathfrak a$. The angular
+derivatives of lower conormal orders cost finitely many
+reserve derivatives. Since $D_{\rm null}-T=\partial_\tau|_\lambda$,
+this proves all the estimates required in (19).
 
-\textbf{Metric and its first transverse derivative.} The original cut metric components are denoted by $\gamma_{AB}$. In the new coordinates the exact identities are
+
+\step{The first transverse jet of the metric.}
+Write $\gamma_{AB}$ for the original cut metric. The
+metric components and their transverse derivatives in
+the new chart are
 \[
  \begin{aligned}
- g_{u\widehat v}&=-2,\qquad g_{\widehat v A}=g_{\widehat v\widehat v}=0,
- \qquad g_{AB}=\gamma_{AB},\\
- g_{uA}&=2\,\partial_A^{\rm old}\widehat v-b_A,\qquad
- g_{uu}=4\,\partial_u^{\rm old}\widehat v+|b|^2_\gamma,\\[2pt]
+ g_{u\widehat v}&=-2,\qquad
+          g_{\widehat v A}=g_{\widehat v\widehat v}=0,
+          \qquad g_{AB}=\gamma_{AB},\\
+ g_{uA}&=2\partial_A^{\rm old}\widehat v-b_A,\qquad
+ g_{uu}=4\partial_u^{\rm old}\widehat v+|b|_\gamma^2,\\[2pt]
  \partial_{\widehat v}\gamma_{AB}&=2\Omega^{-1}\chi_{AB},\\
- \partial_{\widehat v}g_{uA}&=4\eta_A-b^B\partial_{\widehat v}\gamma_{AB},\\
- \partial_{\widehat v}g_{uu}&=-16\Omega\underline\omega-8b^A\eta_A
+ \partial_{\widehat v}g_{uA}
+    &=4\eta_A-b^B\partial_{\widehat v}\gamma_{AB},\\
+ \partial_{\widehat v}g_{uu}
+    &=-16\Omega\underline\omega-8b^A\eta_A
                          +b^A b^B\partial_{\widehat v}\gamma_{AB}.
- \end{aligned}                                                    \tag{20}
+ \end{aligned}                                                       \tag{20}
 \]
-For instance $\partial_{\widehat v}=m^{-1}\partial_v$ and $\partial_v b^A=-4m\zeta^A$, so the old angular lapse derivative combines with $\zeta_A$ to give $\eta_A$. The factor on the mixed component's metric variation is $-1$, not $-1/4$ as on the final line of SR's computation near 6482. For the last line use $(\partial_u+b)\log\Omega=-2\Omega\underline\omega$. These formulas also show directly that the first derivatives are independent of any ambiguity in the old singular lapse.
+Indeed $\partial_{\widehat v}=m^{-1}\partial_v$,
+$\partial_v b^A=-4m\zeta^A$ and
+$(\partial_u+b)\log\Omega=-2\Omega\underline\omega$.
+In the mixed component the angular lapse derivative thus
+combines with $\zeta_A$ to give $\eta_A$. Differentiating
+$-b_A=-\gamma_{AB}b^B$ gives the coefficient $-1$ of
+$b^B\partial_{\widehat v}\gamma_{AB}$, correcting the
+coefficient $-1/4$ near SR line 6482.
 
-The old derivatives of $\widehat v$ in the second line tend to zero on each side by the integral estimates. The remaining quantities determining the metric and its transverse derivative have the same traces by (2), (7), (15)--(17) and the matched $P_0$. Equations (18)--(19) transfer the convergence with powers, including all preassigned tangential orders and one further $\widehat v\partial_{\widehat v}$. In particular, for $\sigma=\epsilon^2/32$ and each such tangential word $J'$,
+The old derivatives of $\widehat v$ in the second line of
+(20) tend to zero by the integral estimates. Equations
+(2), (7), (15)--(17) and the equality of $P_0$ give common
+traces for the other quantities determining the metric and
+its transverse derivative. By (18)--(19) these convergences
+retain positive powers, also with the prescribed tangential
+orders and one more $\widehat v\partial_{\widehat v}$.
+For each such tangential word $J'$ we have
 \[
  \begin{aligned}
- \left|\partial_{\tan}^{J'}(\partial_{\widehat v}g
-                       -\partial_{\widehat v}g|_0)\right|
-                       &\le C_{\epsilon,J'}|\widehat v|^\sigma,\\
+ \left|\partial_{\tan}^{J'}\big(\partial_{\widehat v}g-
+                   \partial_{\widehat v}g|_0\big)\right|
+                &\le C_{\epsilon,J'}|\widehat v|^\sigma,\\
  \left|\partial_{\tan}^{J'}\partial_{\widehat v}^2g\right|
-                       &\le C_{\epsilon,J'}|\widehat v|^{-1+\sigma}.
- \end{aligned}                                                    \tag{21}
+                &\le C_{\epsilon,J'}|\widehat v|^{-1+\sigma}.
+ \end{aligned}                                                       \tag{21}
 \]
-Indeed $x^{\epsilon^2/8-\epsilon^2/32}=O_\epsilon(|\widehat v|^\sigma)$ for $\kappa>0$ small. Integrating the second line between two points on one side gives $C^{0,\sigma}$ continuity of $\partial_{\widehat v}g$ there. Equality of traces gives the same modulus across the junction. Thus the matched metric is $C_{\widehat v}^{1,\sigma}C^m_{u,\theta}$ to the prescribed finite tangential order.
+In fact $x^{\epsilon^2/8-\epsilon^2/32}
+=O_\epsilon(|\widehat v|^\sigma)$ for $\kappa>0$ small.
+Integrating the second estimate between points on the same
+side gives the Hölder modulus for the derivative there.
+The common traces give the same modulus through the junction.
 
-The coordinate Christoffel symbols are continuous, with weak first derivatives locally $L^1$, by (21). The mixed-index Riemann tensor is therefore locally $L^1$ and is the piecewise classical tensor. Indeed integration by parts across either side has cancelling boundary terms because the traces agree. The product of Christoffel symbols is continuous. The Ricci tensor vanishes as a distribution. In particular there is no impulsive curvature sheet supported on the front. This is also an independent verification of the no-defect reference junction, avoiding products of separately singular expressions in the old frame.
+The coordinate Christoffel symbols are continuous and their
+first weak derivatives are locally integrable. Integration
+by parts on the two sides has cancelling boundary terms,
+and the quadratic Christoffel products are continuous.
+Consequently the mixed-index curvature is locally integrable
+and equals the two classical values almost everywhere.
+Taking the Ricci contraction gives zero in distributions.
+This verifies absence of a curvature measure also in the
+extreme component. It uses the actual shear identification
+in (15)--(17), independently of the corrected flux trace.
+\end{proof}
 
 
-\subsection{GC-017e. The marked vertex, the spatial collar and explicit tame free data}
+\subsection{GC-017e. The marked vertex, the spatial collar and the free data}
 
-Let $a_0>0$ be small and take the design cone $u_{\rm old}=-a_0^2$. Dilate the old coordinates by $a_0^{-2}$ and the metric by $a_0^{-4}$, so the design cone is now $U=-1$ and the other original null coordinate is $V$. The original region has a strict margin on every fixed punctured spatial annulus $U+V=0,\ 0<V\le R$ needed in the argument, by choosing $R a_0^2<a_0$ with room to spare. Use $V_b=3,\ L=24$ in UE-001. Thus the required spatial ball has radius $4L=96$, i.e. $V\le48$ on $U+V=0$, and choose $48a_0^2<a_0$ with a strict margin. The large ball, including the region $U<-1$, is an auxiliary pre-truncation region for repair and comparison. In the physical time orientation the design cone $U=-1$ is the \textbf{past} null boundary of the retained portion $U\ge-1$, since $U$ is nondecreasing on future causal curves. Before the spatial face this portion has $-1\le U<0,\ U\le V\le -U$, with $V=U$ the regular centre. Its spatial boundary in the punctured face has $0<V=-U\le1$. The larger spatial ball does not become part of the marked cone's past boundary. In the reversed evolution the same cone is an upper boundary only after restricting the already constructed comparison domain. The smallness estimates of GC-010 hold at the required finite orders on a fixed relative two-sided collar of the spatial slice. For the $C^{j,\alpha}$ norms of the data one takes an extra bounded derivative on slightly enlarged scaled annuli and applies the mean value bound. The original timelike interior extends to every positive homothetic scale. These facts provide the margins required in the comparison and the marked vertex argument.
+\step{The design cone and the larger construction domain.}
+Take $a_0>0$ small, put $r_*=a_0^2$ and use
+$u_{\rm old}=-r_*$ for the design cone. Dilate the original
+coordinates by $r_*^{-1}$ and the metric by $r_*^{-2}$.
+The old null labels in the new units will be denoted by
+$U,V$, and the design cone is $U=-1$. Every required
+punctured spatial annulus $U+V=0$, $0<V\le R$ has a
+strict margin provided $R a_0^2<a_0$ with room.
+For $V_b=3$, $L=24$ of UE-001 the spatial ball has radius
+$4L=96$. Thus $V\le48$ there, and we take
+$48a_0^2<a_0$ with a strict margin.
 
-Return to physical time $t=U+V$. In the original angular gauge there is no fixed relabeling of the direction sphere to account for. Use the regular Cartesian coordinate tetrad at $p$, the point $U=V=-1$ in the interior, as in GC-015. The metric is Minkowski at the axis in that original Cartesian marking. The transition to the regular wave chart is $C^1$ there. The curves $U=-1,\theta=\text{constant}$ are null geodesics with affine velocity $\Omega^{-2}\partial_V$. Since $\Omega\to1$ at the vertex, their marked initial velocities in the Cartesian chart are $\partial_t+\omega^i\partial_{x^i}$ for $\omega\in S^2$. In the regular chart the geodesic equation extends them to $p$. The affine length variable $\Lambda$, zero at $p$, is
+The larger ball, including $U<-1$, is used before truncation
+for repair and comparison. In physical time the design cone
+is the past null boundary of the retained portion $U\ge-1$,
+since $U$ is nondecreasing along future causal curves.
+Before the spatial face this portion has
 \[
-                \Lambda=\int_{-1}^V\Omega^2(-1,z,\omega)\,dz.
-                                                                  \tag{22}
+                -1\le U<0,\qquad U\le V\le -U .
 \]
-This is a normalized vertex clock, not the local affine coordinate with zero at the singular front. The front intersects the ray at $\Lambda_H(\omega)=1+O(e)$. On every regular compact part out to any fixed $V>1$ in the chart, $\Lambda=V+1+O(e)$. Here $e$ is an arbitrarily small bound on the scaled reference estimates, possibly a small power of the seed amplitude $\epsilon$. The assertions include as many angular derivatives in the old marking as needed by the subsequent regular extension. Indeed the integrated lapse estimate on the interior follows from GC-011b on $[-1/2,0]$ and the $O(E R^{1-\check\delta})$ bounds on the differentiated deviations of $\Omega^2$ from GC-023 on the remaining piece. The exterior uses $m=\lambda^{-2\kappa}W^2$ with differentiated integrable estimates. On compact positive $V$ intervals separated from zero all ordinary derivatives of the clock at the required orders obey the corresponding smallness. For uniformity of high angular derivatives of the integral one differentiates before integration, with the preassigned small power losses. No upper bound for a derivative of the \emph{inverse} of the old clock at the singular cut is used.
+The centre is $V=U$, and on the punctured spatial face
+we retain $0<V=-U\le1$. The larger ball contributes no
+additional past data to the marked cone. In reversed time
+the same cone becomes an upper boundary after restricting
+the already constructed comparison domain.
 
-For the free data on an outgoing ray chart use
+GC-010 gives the required finite-order bounds on a fixed
+relative two-sided collar of the spatial slice. Use one
+extra bounded derivative on enlarged scaled annuli and
+the mean value bound for the $C^{j,\alpha}$ norms.
+The original timelike interior is available at every
+positive homothetic scale. These margins apply both to the
+comparison and to the identification at the vertex.
+
+\step{The affine clock from the true vertex.}
+Return to physical time $t=U+V$ and use the actual vertex
+angles $\omega$. For the supplied interior use the regular
+Cartesian tetrad at $p$, the point $U=V=-1$, as in
+GC-015. The metric is Minkowski in this marking at the axis,
+and the transition to the smooth wave chart is $C^1$ there.
+For a fixed relabeling use the original angles here and
+transport them by the stated map to the other chart.
+In the direct case the corresponding regular marking and
+double-null labels are provided by MS-7 and GC-027g.
+
+The curves $U=-1$, $\omega=\mathrm{const}$ are null
+geodesics with affine velocity $\Omega^{-2}\partial_V$.
+As $\Omega\to1$ at $p$, the marked initial velocities in
+the original Cartesian chart are
+$\partial_t+\omega^i\partial_{x^i}$, $\omega\in\Sph$.
+The regular geodesic equation extends the curves to $p$.
+The normalized affine parameter vanishing there is
 \[
-  \gamma_C=\phi^2 c,\quad
-  \phi=(\det\gamma_C/\det q)^{1/4},\quad \det c=\det q,\qquad
-  S=\tfrac12 c^{-1}\partial_\Lambda c .
+              \Lambda=\int_{-1}^V\Omega^2(-1,z,\omega)\,dz .       \tag{22}
 \]
-The norm $|S|^2$ is $\operatorname{tr}(S^2)$, equivalent to any fixed round component norm when $c$ is close to $q$. Switching from $V$-cuts to $\Lambda$-cuts does not change the cut components at the same events because the tangent corrections are multiples of the null kernel. At the vertex $\phi(0)=0,\ \partial_\Lambda\phi(0)=1$, $c(0)=q$ in this marking. On the segment out to any fixed regular terminal cut,
+Its value on the front is $\Lambda_H(\omega)=1+O(e)$.
+The local coordinate of GC-017d along this cone, in these
+units, is $\Lambda-\Lambda_H(\omega)$.
+
+On every regular compact portion out to any fixed
+$V>1$ in the chart one has $\Lambda=1+V+O(e)$, with
+the angular derivatives required by the regular extension.
+On $[-1,-1/2]$ use the $O(E R^{1-\check\delta})$ bounds
+for the differentiated deviations of $\Omega^2$ in GC-023,
+where here $R=1+V$. On $[-1/2,0]$ use GC-011b. On the
+exterior use $m=\lambda^{-2\kappa}W^2$. Differentiating
+before integration is allowed by the integrable weak powers
+fixed for the requisite orders. On compact positive $V$
+intervals away from zero all required ordinary derivatives
+also satisfy the smallness estimates. This gives no bound
+on high derivatives of the inverse of the old clock at the
+singular cut, and none is needed.
+
+\step{The marked metric.}
+On an outgoing ray chart put
 \[
- \sup|c-q|\le Ce,\qquad
- \sup_\omega\int \Lambda |S|^2\,d\Lambda\le C e^2.             \tag{23}
+ \gamma_C=\phi^2 c,\qquad
+ \phi=(\det\gamma_C/\det q)^{1/4},\quad
+ \det c=\det q,\qquad S=\tfrac12 c^{-1}\partial_\Lambda c .
 \]
-For a proof, on a sufficiently short vertex segment the Jacobi matrix in a parallel screen is $J=\Lambda{\rm Id}+O(e\Lambda^3)$, $J'={\rm Id}+O(e\Lambda^2)$, by integrating $J''=-R_{\cdot L\cdot L}J$ with the regular curvature bound of GC-015. This proves (23) there and precludes a zero of the area. On a compact regular subannulus the same estimates follow from the original metric bounds with radius bounded below. At the front use (1)--(4) of GC-011. The physical shear in the normalized affine parameter is the trace-free part of $X$ divided by $r=1$, up to sign of time orientation. It is at most $Ce\,w^{-.04}$, where on this cone $w=|\Lambda-\Lambda_H(\omega)|$. The angular metric is uniformly close to $(V+1)^2q$. Thus the square is integrable uniformly on each ray; the shift $\Lambda_H(\omega)$ is inside the ray integral. Positivity and embedding follow from the double-null chart and regular axis marking. Equation (21) gives a genuine continuous affine shear at fixed seed. Estimates in (23) are uniform even when that pointwise value is large.
+The squared norm is $\tr(S^2)$, equivalent to a round
+component norm squared for $c$ close to $q$.
+Switching from the $V$ cuts to the $\Lambda$ cuts leaves
+the cut components unchanged at the same events. The
+corrections to the tangent vectors lie in the null kernel.
+In this marking
+\[
+              \phi(0)=0,\qquad
+              \partial_\Lambda\phi(0)=1,\qquad c(0)=q .
+\]
+Out to any fixed regular terminal cut in the chart,
+\[
+ \sup |c-q|\le Ce,\qquad
+             \sup_\omega\int \Lambda |S|^2\,d\Lambda\le Ce^2 .      \tag{23}
+\]
+Indeed in a short vertex segment the angular Jacobi matrix
+in a parallel screen is
+$J=\Lambda\mathrm{Id}+O(e\Lambda^3)$,
+$J'=\mathrm{Id}+O(e\Lambda^2)$ by integration of
+$J''=-R_{\cdot L\cdot L}J$ with the regular curvature bound.
+This proves (23) there and positivity of the area away from
+the vertex. On compact regular subannuli use the ordinary
+metric bounds with radii bounded from below.
+
+At the front the physical affine shear is the trace-free
+part of $X$ divided by $r=1$, up to time orientation.
+GC-011 (1)--(4) bound it by $Ce w^{-.04}$, where on each
+ray $w=|\Lambda-\Lambda_H(\omega)|$. The metric is uniformly
+close to $(V+1)^2q$ in this region. Integrate the square
+on each ray with the moving cut inside the integral to
+obtain (23). Positivity and embedding follow from the
+double-null chart and regular axis marking. Equation (21)
+gives a continuous affine shear at each fixed amplitude,
+while (23) remains uniform even when this pointwise value
+is large.
