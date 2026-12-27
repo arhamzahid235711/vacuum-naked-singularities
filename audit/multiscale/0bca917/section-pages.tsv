@@ -1,0 +1,204 @@
+multiscale	1-87	1-188	\documentclass[10pt,a4paper]{article}
+introduction	1-1	3-4	\chapterline{I. Statement and scope}
+introduction	2-12	4-4	\section{The nonlinear question}
+introduction	13-43	4-4	\step{Comparison with other questions.}
+introduction	44-57	4-4	\step{Which reference is approximated.}
+introduction	58-92	4-5	\step{How to read the proof.}
+body	1-4	4-5	\section{MS. Approximation with nondegenerate limiting area}
+body	5-31	5-5	\subsection{Initial data, topology and comparison classes}
+body	32-44	5-6	\subsection{The fixed reference family}
+body	45-72	6-7	\subsection{Theorem MS}
+body	73-116	7-10	\subsection{Assembly of the proof}
+body	117-118	10-11	\chapterline{II. Evolution of the repaired spatial data}
+body	119-122	11-11	\section{UE-001. Uniform smooth launch from a punctured Cauchy ball}
+body	123-141	11-11	\subsection{Statement}
+body	142-160	11-12	\subsection{Proof of the smooth repair}
+body	161-176	12-13	\subsection{Proof of the launch and the marked coordinates}
+body	177-178	13-13	\section{MS-2. A conformal current and parallel frame}
+body	179-216	13-14	\subsection{MS-2a. Null pair equations and the offending term}
+body	217-251	14-15	\subsection{MS-2b. Flat conformal flux and its local modification}
+body	252-290	15-16	\subsection{MS-2c. The algebra of conormal commutation}
+body	291-326	16-16	\subsection{MS-2d. Norms on a single rescaled annulus}
+body	327-376	16-17	\subsection{MS-2e. Exact parallel transport identities}
+body	377-401	17-18	\subsection{MS-2f. Spacelike outer boundary and the choice of frame}
+body	402-405	18-18	\section{UE-002. Uniform continuation estimates on the mixed tops}
+body	406-425	18-19	\subsection{Formulation and domains}
+body	426-450	19-20	\subsection{Bootstrap}
+body	451-471	20-20	\subsection{Algebra required before improvement}
+body	472-533	20-22	\subsection{Curvature estimate}
+body	534-602	22-25	\subsection{Geometric recovery and remaining curvature suprema}
+body	603-614	25-26	\subsection{Chart improvement}
+body	615-616	26-26	\section{UE-003. Existence past a mixed characteristic and spacelike top}
+body	617-626	26-26	\subsection{Uniform existence theorem}
+body	627-655	26-28	\subsection{1. Finite unweighted regularity}
+body	656-681	28-29	\subsection{2. Start the characteristic strip strictly before the limiting face}
+body	682-697	29-30	\subsection{3. Overlap, angular domains and the spacelike cap}
+body	698-703	30-30	\subsection{4. Closing continuation and the orientation of the spatial seam}
+body	704-705	30-31	\chapterline{III. Limiting comparison and the marked cone}
+body	706-709	31-31	\section{UE-004. Identification and strong transverse convergence}
+body	710-748	31-32	\subsection{Reference assumptions and choice of scales}
+body	749-754	32-32	\subsection{Compactness and identification on the spacelike side of the front}
+body	755-756	32-32	\section{GC-013. Characteristic interface, compactness and absence of a vacuum defect}
+body	757-797	32-34	\subsection{GC-013a. Spaces and estimates}
+body	798-837	34-35	\subsection{GC-013b. Uniform margin for the extreme curvature at lower orders}
+body	838-888	35-36	\subsection{GC-013c. Distributional vacuum and nonlinear limits}
+body	889-890	36-36	\section{GC-014. The two sides of the front}
+body	891-931	36-38	\subsection{GC-014a. Causality of the punctured exterior}
+body	932-994	38-40	\subsection{GC-014b. Comparison on the positive annulus}
+body	995-1087	40-43	\subsection{GC-014c. Comparison through the regular centre}
+body	1088-1091	43-43	\section{GC-019. The corrected trace and exclusion of impulsive Weyl curvature}
+body	1092-1111	43-43	\subsection{1. What the trace does}
+body	1112-1128	43-44	\subsection{2. Why a trace-free impulse requires a separate argument}
+body	1129-1136	44-44	\subsection{3. The conclusion after identifying the two sides}
+body	1137-1147	44-45	\subsection{UE-004. Strong transverse topology}
+body	1148-1155	45-45	\section{UE-005. Strong marked cone convergence and the enclosed compact solution}
+body	1156-1173	45-46	\subsection{1. Genuine vertices and the regular first segment}
+body	1174-1204	46-46	\subsection{2. Crossing the rough cut without an unweighted curvature bound}
+body	1205-1249	46-47	\subsection{3. The induced data and the two small contributions}
+body	1250-1303	47-49	\subsection{4. The enclosed domain up to the future mixed top}
+body	1304-1335	49-50	\section{MS-4F. A single continuation fixed before repair}
+body	1336-1337	50-50	\section{UE-006. Constraint-preserving continuation of the actual cone and preparation for MS-5
+body	1338-1354	50-51	\subsection{Statement and hypotheses}
+body	1355-1365	51-52	\subsection{1. Choice of regular completionfor a constructed RSR reference}
+body	1366-1409	52-53	\subsection{2. A smooth approximation of the full preassigned profile}
+body	1410-1460	53-55	\subsection{3. The future clock, optical overlap and compactified regularity}
+body	1461-1470	55-55	\subsection{4. A different preassigned regular marking}
+body	1471-1476	55-55	\section{MS-6. Signed transport of the extreme curvature in the smooth repairs}
+body	1477-1494	55-56	\subsection{MS-6a. An estimate at all scales outside a multiple of the repair radius}
+body	1495-1547	56-57	\subsection{MS-6b. A positive integrability margin}
+body	1548-1571	57-58	\subsection{MS-6c. Strong traces, curvature and junction}
+body	1572-1600	58-59	\subsection{MS-6d. Consequence for the actual marked data}
+body	1601-1602	59-60	\chapterline{IV. The future end and maximality}
+body	1603-1604	60-60	\section{GC-012. Conformal slab identities for MS-5}
+body	1605-1656	60-60	\subsection{Regular equations}
+body	1657-1679	60-61	\subsection{Extra angular derivative on the outgoing front}
+body	1680-1692	61-61	\subsection{Pair-one correction}
+body	1693-1702	61-61	\section{MS-5a--d. Uniform advance to a regular hyperboloidal cut}
+body	1703-1753	61-63	\subsection{MS-5a0. Verification of the inputs on the repaired cone}
+body	1754-1806	63-65	\subsection{MS-5a. Initial geometry and the outer collar}
+body	1807-1862	65-66	\subsection{MS-5b. Uniform curvature control in the shifted slab}
+body	1863-1949	66-69	\subsection{MS-5c. Geometric recovery}
+body	1950-1991	69-72	\subsection{MS-5d. Individual continuation and regularity at the endpoint}
+body	1992-2000	72-73	\section{MS-5e--h. Future null completeness from a regular compactified slab}
+body	2001-2030	73-73	\subsection{MS-5e. A cut behind the front}
+body	2031-2082	73-76	\subsection{MS-5f. Future of the ball}
+body	2083-2098	76-77	\subsection{MS-5g. Joining to the initial cone and passing to a maximal development}
+body	2099-2116	77-78	\subsection{MS-5h. Maximality even with weaker comparison regularity}
+body	2117-2120	78-79	\section{MS-R. The reference end and its maximality}
+body	2121-2142	79-80	\subsection{MS-R1. Taking only the regular side of the future limit}
+body	2143-2167	80-81	\subsection{MS-R2. A shrinking-loop obstruction at the centre}
+body	2168-2194	81-82	\subsection{MS-R3. Excluding other future exits}
+body	2195-2220	82-83	\subsection{MS-R4. Comparison with an already constructed far exterior}
+body	2221-2222	83-84	\chapterline{Appendix I. The characteristic problem and the prescribed data}
+body	2223-2226	84-84	\section{GC-028. Whole old data after either exact construction}
+body	2227-2233	84-84	\subsection{GC-028a. Which two objects are prescribed}
+body	2234-2320	84-85	\subsection{GC-028b. First-principles corner calculation}
+body	2321-2346	85-86	\subsection{GC-028c. The free auxiliary choice versus what the equations force}
+body	2347-2352	86-86	\section{GC-017. The axial data and signed frozen shear}
+body	2353-2383	86-87	\subsection{GC-017a. Prescribed inputs and raw seeds}
+body	2384-2461	87-88	\subsection{GC-017b. Boundary geometry, the twist and a nonflat regular cell}
+body	2462-2546	88-90	\subsection{GC-017c. The shear sign and a direct high-order transport argument}
+body	2547-2548	90-90	\section{GC-010. Dyadic spatial and conormal estimates for the RSR exterior}
+body	2549-2612	90-91	\subsection{GC-010a. Scope and data}
+body	2613-2709	91-93	\subsection{GC-010b. A closed angular system without losing frame derivatives}
+body	2710-2805	93-95	\subsection{GC-010c. Leaders, finite-strip justification and consistency identities}
+body	2806-2889	95-97	\subsection{GC-010d. Four weighted energies on the singular strip}
+body	2890-2971	97-99	\subsection{GC-010e. Closing the angular estimates}
+body	2972-3009	99-100	\subsection{GC-010f. Commuting the two null directions}
+body	3010-3038	100-101	\subsection{GC-010g. The regular region and Cartesian conversion}
+body	3039-3040	101-101	\section{GC-016. Background verification and local continuation for the geometric RSR prescript
+body	3041-3076	101-102	\subsection{GC-016a. Which hypotheses on a reference are actually needed}
+body	3077-3089	102-103	\subsection{GC-016b. Smallness constants and orders}
+body	3090-3109	103-103	\subsection{GC-016c. The outgoing constraint in the power chart}
+body	3110-3144	103-104	\subsection{GC-016e. An estimate on shrinking regular wedges}
+body	3145-3150	104-105	\section{GC-001. Double-null uniqueness with bounded shears}
+body	3151-3171	105-105	\subsection{Class and assertion}
+body	3172-3258	105-107	\subsection{Proof}
+body	3259-3277	107-107	\section{GC-018. A bounded-shear construction for the raw SR exterior on compact lower rectangl
+body	3278-3314	107-109	\subsection{GC-018a. Initial data, approximation, and the only characteristic existence input}
+body	3315-3377	109-110	\subsection{GC-018b. High angular estimates on a temporal sublevel under a low angular bound}
+body	3378-3430	110-112	\subsection{GC-018c. Ordinary derivatives, compactness and spacelike continuation}
+body	3431-3451	112-114	\subsection{GC-018d. First-hit argument and dependency closure}
+body	3452-3498	114-115	\subsection{GC-023. Interior input and normalization}
+body	3499-3502	115-115	\section{GC-011. Past annuli of the unperturbed singular solution}
+body	3503-3530	115-116	\subsection{GC-011a. Claim}
+body	3531-3557	116-117	\subsection{GC-011b. Interior estimates in the original gauge}
+body	3558-3619	117-118	\subsection{GC-011c. Affine gauge and cancellation of the lapse}
+body	3620-3649	118-119	\subsection{GC-011d. Connection and Weyl estimates}
+body	3650-3663	119-119	\subsection{GC-011e. Consequences and limits for comparison}
+body	3664-3716	119-120	\subsection{GC-011f. Strong traces of the corrected flux on the singular solution}
+body	3717-3726	120-121	\section{GC-015. Uniform Cartesian core for the RSR reference}
+body	3727-3739	121-121	\subsection{1. A uniform timelike chart before using the elliptic equation}
+body	3740-3758	121-121	\subsection{2. Quantitative homogeneous wave coordinates}
+body	3759-3791	121-122	\subsection{3. Quantitative removal of the axis singularity}
+body	3792-3797	122-122	\subsection{4. Compatibility with the affine chart}
+body	3798-3799	123-123	\section{GC-017d--e. Verification of the reference junction and cone}
+body	3800-3875	122-124	\subsection{GC-017d. The matched exterior and the affine junction}
+body	3876-3899	124-125	\subsection{GC-017e. The marked vertex, the spatial collar and explicit tame free data}
+body	3900-3901	125-126	\chapterline{Appendix II. The exact incoming prescriptions}
+body	3902-3920	126-126	\section{GC-027. Inverting the exact raw axial boundary prescription by a cut test}
+body	3921-4070	126-129	\subsection{GC-027a. Solving the unprimed tuple with an independent expansion}
+body	4071-4074	129-129	\section{UE-014. A homogeneous interior from exterior data, the genuine vertex cone and its spa
+body	4075-4103	129-130	\subsection{A. Inputs and assertion}
+body	4104-4178	130-132	\subsection{B. Extracting the cap and proving homogeneous front data}
+body	4179-4239	132-134	\subsection{C. Comparison to every dilation, including the central tube}
+body	4240-4269	134-135	\subsection{D. A regular homogeneous Cartesian core and a centre orbit}
+body	4270-4353	135-137	\subsection{E. Emitting genuine cones, crossing the front and the variable cut}
+body	4354-4385	137-138	\subsection{F. Signed charts, nesting, coverage and conjugate points}
+body	4386-4387	138-138	\section{UE-016. Stationary angular estimates}
+body	4388-4438	138-139	\subsection{1. Statement}
+body	4439-4486	139-140	\subsection{2. Intrinsic angular notation, exact correction and radial equations}
+body	4487-4517	140-141	\subsection{3. Uniform low curvature bound from the full current}
+body	4518-4538	141-142	\subsection{4. Curvature at the regular terminal cut}
+body	4539-4579	142-143	\subsection{5. Rotational regularization at one unknown order}
+body	4580-4649	143-145	\subsection{6. The regularized radial and geometry estimates}
+body	4650-4690	145-146	\subsection{7. The angular curvature equations and every unweighted source}
+body	4691-4740	146-147	\subsection{8. Fixed-h traces, flux, and induction}
+body	4741-4769	147-148	\subsection{9. Trace sizes for the GC-027 input ball}
+body	4770-4773	148-148	\section{MS-7. The expansion returned by the actual vertex rays}
+body	4774-4799	148-149	\subsection{MS-7a. Hypotheses and orders}
+body	4800-4838	149-150	\subsection{MS-7b. One angular derivative for the frame variables}
+body	4839-4951	150-153	\subsection{MS-7c. The actual null congruence and its angular orders}
+body	4952-5010	153-154	\subsection{MS-7d. Compactness with the full top-order estimate}
+body	5011-5062	154-156	\subsection{MS-7e. Quantitative size at a fixed point}
+body	5063-5133	156-158	\subsection{GC-026c. A global graph lemma in the parallel affine gauge}
+body	5134-5160	157-158	\subsection{GC-020b. A radial estimate with finite losses}
+body	5161-5162	158-158	\section{GC-027b--j. Testing the true cut and closing the inverse}
+body	5163-5223	158-159	\subsection{GC-027b. Measuring the cut by the emitted expansion}
+body	5224-5267	159-160	\subsection{GC-027c. Projected seed inverse in the true marking}
+body	5268-5287	160-161	\subsection{GC-027d. The low flat limit and its role in a compact construction}
+body	5288-5313	161-162	\subsection{GC-027e. Precise fixed-point interfaces}
+body	5314-5321	162-163	\subsection{GC-027f. The original auxiliary and physical sheets after inverse closure}
+body	5322-5397	163-165	\subsection{GC-027g. Original incoming optical coordinate, axis normalization and weak radial b
+body	5398-5490	165-167	\subsection{GC-027h. Quadratic conformal size and finite order choices}
+body	5491-5528	167-169	\subsection{GC-027i. Second prescription, the literal conformal RSR four-tuple}
+body	5529-5543	169-169	\subsection{GC-027j. Finite-order inventory}
+body	5544-5545	169-170	\chapterline{Appendix III. The entire outgoing cone and the exterior}
+body	5546-5547	170-170	\section{GC-024c--e. The long completion}
+body	5548-5589	170-171	\subsection{GC-024c. Actual old sheet, collar and clocks}
+body	5590-5653	171-172	\subsection{GC-024d. A fixed extension with exactly round \emph{physical} terminal spheres in t
+body	5654-5670	172-173	\subsection{GC-024e. Equality of the whole marked data, and the precise comparison with a secon
+body	5671-5672	173-173	\section{GC-028d--f. The exterior identification}
+body	5673-5713	173-175	\subsection{GC-028d. Shifted physical sheet and complete marked data}
+body	5714-5739	175-176	\subsection{GC-028e. Canonical gauge for compact mixed-rectangle comparison}
+body	5740-5782	176-177	\subsection{GC-028f. Verification of the product used in \S{}e}
+body	5783-5784	177-177	\section{MS-R5. The whole prescribed reference}
+body	5785-5799	177-178	\subsection{MS-R5a. Identity in the full product}
+body	5800-5827	178-179	\subsection{MS-R5b. Finite regularity on the open exterior}
+body	5828-5870	179-181	\section{GC-029. Which SR and RSR data and conclusions are realized}
+body	5871-5912	181-182	\section{GC-030. The short completion (F) does not recover the actual old cone}
+body	5913-5915	182-183	\chapterline{Appendix IV. Regular comparison}
+regular	1-6	183-183	\section{Maximal developments of the regular approximants}\label{sec:maximal}
+regular	7-24	183-183	\step{Class.}
+regular	25-67	183-183	\step{Affine equations used only in this appendix.}
+regular	68-108	183-184	\step{Recovering the tangential connection.}
+regular	109-162	184-184	\step{A common timelike gauge.}
+regular	163-238	184-185	\step{A flux argument.}
+regular	239-312	185-185	\step{A common Cauchy surface.}
+comparison	1-19	185-186	\subsection{A finite-regularity spacelike comparison}\label{ss:pair}
+comparison	20-44	186-186	\step{Spacelike restart.}
+comparison	45-68	186-186	\step{Common region.}
+comparison	69-147	186-187	\step{If a boundary pair existed.}
+comparison	148-160	187-187	\step{Common spacetime.}
+comparison	161-184	187-187	\subsection{Application to the marked cone}
+references	1-74	187-188	\begin{thebibliography}{99}
