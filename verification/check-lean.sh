@@ -13,6 +13,7 @@ trap 'rm -rf "$out"' EXIT
 lean --version
 lake --version
 lake build
+python3 ../verification/check-pins.py
 lake env lean ../verification/Audit.lean | tee "$out/axioms"
 python3 - "$out/axioms" <<'PY'
 from pathlib import Path
