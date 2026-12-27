@@ -28,9 +28,9 @@ In this gauge $D$ is proportional to the affine tangent and $\nabla_DD=2D(\log\O
 This explicitly controlled choice is stronger than the angular estimate as printed in the RSR proposition on compatible outgoing gluing data (arXiv:1912.08478v2, §8, source lines 3772–3790). That angular estimate by itself does not imply small high radial derivatives. A rapidly oscillating high-frequency radial profile can have small angular derivatives of all orders with no small $C^{80}$ radial bound. The argument here uses the freedom to make a controlled choice, or assumes a fixed reference for which those bounds have been verified. The early data and their rough cut are unchanged.
 
 
-## 2. Optional splice for a longer preassigned profile
+## 2. A smooth approximation of the full preassigned profile
 
-This paragraph is only for the longer variant. For (F) go directly to §3. Choose $c_*>0$ as the constant called $c$ in UE-005 §4, decreasing it initially so that the available open regular collar of the true cones and the unchanged part of the preassigned reference both contain
+Use this on the whole reference with the regularity verified in GC-024c–d. The short prescription (F) uses only the overlap and §3. Choose $c_*>0$ as the constant called $c$ in UE-005 §4, decreasing it initially so that the available open regular collar of the true cones and the unchanged part of the preassigned reference both contain
 \[
               2-4c_*\le\lambda\le 2+5c_*.
 \]
@@ -40,7 +40,7 @@ The small data are chosen after this fixed interval, in particular $\varepsilon\
 \]
 Keep all marked data through $A_1$, including the corner with the incoming face $v^+=V_0$ and a full neighborhood on both sides of it.
 
-Approximate $H=\log(q^{-1}c)$ in $C^{85}$ on $[A_1,L_b+2]\times\mathbb S^2$ by smooth trace-free $q$-symmetric endomorphisms $H_j^\sharp$, constant in $\lambda$ after $L_b+1$. To see this explicitly first choose a smooth approximation of the constant tail matrix on $\mathbb S^2$. Subtract the true constant matrix using a fixed cutoff on the nonconstant interval and mollify the resulting compactly supported field on an extended finite interval in finitely many bundle charts, with smooth cutoffs and projection to the symmetric trace-free subbundle. Restore the cut-off smooth tail. Ordinary finite-order density holds with the spare derivatives. The resulting norms on the entire half-line, through order 85, are $O(\varepsilon)$ for all sufficiently late terms. One can also arrange that the limiting conformal class on the tail is represented by a normalized round pullback, as explained below.
+Approximate $H=\log(q^{-1}c)$ in $C^{85}$ on $[A_1,L_b+2]\times\mathbb S^2$ by smooth trace-free $q$-symmetric endomorphisms $H_j^\sharp$, constant in $\lambda$ after $L_b+1$. To see this explicitly first choose a smooth approximation of the constant tail matrix on $\mathbb S^2$. Subtract the true constant matrix using a fixed cutoff on the nonconstant interval and mollify the resulting compactly supported field on an extended finite interval in finitely many bundle charts, with smooth cutoffs and projection to the symmetric trace-free subbundle. Restore the cut-off smooth tail. Ordinary finite-order density holds with the spare derivatives. The resulting norms on the entire half-line, through order 85, are $O(\varepsilon)$ for all sufficiently late terms. Use the normalized round pullback specified below for the tail. The index $j$ can stand for any sufficiently small repair radius $a$ with the mollifiers taken at scale $a$ in fixed charts, or with a prescribed approximation tolerance tending to zero with $a$. None of the interpolations depends on the choice of a converging subsequence.
 
 Choose a smooth $0\le\chi\le1$ equal to one near and below $A_1$ and zero near and above $A_2$. Define the new logarithm on this interval by
 \[
@@ -66,7 +66,7 @@ For the angular derivatives the highest unknown solves a linear equation with th
 \]
 where $A_j-1,B_j$ are $C^{83}$ small and converge to the reference coefficients. In particular $A_j>0$. Earlier positivity including the vertex follows from UE-005 and this compact estimate. This proves global nonsingularity of the cuts at the level of the null constraint. Since both shears vanish past $L_b+1$, (M4) and the regular interpolation imply (O1) and the additional $L^p$ conclusions. The affine linear tail also gives uniform convergence of $\phi_j/\lambda$ on the unbounded interval by the two coefficient limits.
 
-For exact round-cut asymptotic flatness one can use the following specific terminal approximation when the reference tail was made in §1. Its Lie labels are related by a fixed sphere diffeomorphism $\Theta_\infty$ to the raw final round labels. The normalized tail is
+For exact round-cut asymptotic flatness one can use the following specific terminal approximation for GC-024d or the option of §1. Its Lie labels are related by a fixed sphere diffeomorphism $\Theta_\infty$ to the raw final round labels. The normalized tail is
 \[
  c_\infty=(\det_q(\Theta_\infty^* q))^{-1/2}\Theta_\infty^*q .
 \]
@@ -74,19 +74,19 @@ The map is close to identity in the ample finite orders. Smooth its logarithm in
 
 ## 3. The future clock, optical overlap and compactified regularity
 
-On the true regular piece let $v_j^{\rm near}(\lambda,\xi)$ be the forward optical label $v^+$ restricted to $C_j$. Its difference from $\lambda-1$ is $O(\varepsilon)$ in $C^{86}$ in the indicated regular neighborhood, and $\partial_\lambda v_j^{\rm near}=1+O(\varepsilon)>0$. The optical and wave coordinate changes there are smooth with these bounds by UE-001–002 and the true geodesic estimates. On $[A_1,A_2]$ use, in the unscaled physical units,
+On the true regular piece let $v_j^{\rm near}(\lambda,\xi)$ be the forward optical label $v^+$ restricted to $C_j$. Its difference from $\lambda-1$ is $O(\varepsilon)$ in $C^{86}$ in the indicated regular neighborhood, and $\partial_\lambda v_j^{\rm near}=1+O(\varepsilon)>0$. The optical and wave coordinate changes there are smooth with these bounds by UE-001–002 and the true geodesic estimates. On the whole *reference* sheet from this neighborhood outwards take $V$ to be its old optical label $V_R$ in the dilated units, including the specified shifted clock on the appended portion. In the spatial collar $v^+=V_R$ in the limit. Their values on the spatial slice are both its Cartesian radius divided by two. Their future-increasing eikonal equations have the same root there and their gradient rays are the same normal exponential flow. The old collar is available also strictly beyond the crossing. This proves $v_j^{\rm near}\to V$ there by regular continuous dependence. By GC-024c–d, $V-\lambda+1$ is small through order 87 and constant in $\lambda$ past $L_b$ with value $1-d(\xi)$. On $[A_1,\infty)$ use the same finite-interval smoothing as for $H_j^\sharp$ to approximate this scalar in $C^{85}$ by $H_j^{\rm clk}$, constant $1-d_j(\xi)$ past $L_b+1$. Set
 \[
-       V_j(\lambda,\xi)=\lambda-1+
-                 \chi(\lambda)\big(v_j^{\rm near}(\lambda,\xi)-(\lambda-1)\big).
+ V_j=\chi v_j^{\rm near}+(1-\chi)(\lambda-1+H_j^{\rm clk})
+                         \quad(A_1\le\lambda\le A_2).
 \]
-Use the exact $v_j^{\rm near}$ before the cutoff and $\lambda-1$ afterwards. The derivatives of the fixed cutoff cost $C_{c_*}\varepsilon$, so the clock is strictly increasing. It agrees exactly with the true optical label on a full neighborhood of the desired joining cut, and is affine thereafter.
+Use the exact near label before this splice on the regular overlap, and the second clock afterwards. All derivatives of the fixed cutoff multiply small differences tending to zero. This clock is strictly increasing, agrees exactly with $v_j^{\rm near}$ on a neighborhood of the desired joining cut, and converges through order 85 to the selected reference clock. Only the regular part of the cone is being reparametrized. No uniform optical speed near the rough cut is required. The choice $H_j^{\rm clk}=0$ throughout gives the clock for (F) or the simpler auxiliary normalization of a regular completion. Only the choice converging to the original $V_R$ will be used for the full double-null identification in MS-R5.
 
 Now make the constant length rescaling by $V_0$, so the physical metric in these units is $g^\sharp=V_0^{-2}g$. Write
 \[
  v=V_j/V_0,\qquad \lambda^\sharp=\lambda/V_0,\qquad b_0=1/V_0,
  \qquad x=1-1/v,\qquad \Omega=1-x .
 \]
-Then $.9<b_0<1$ and on the regular part $\lambda^\sharp=v+b_0+O(\varepsilon)$ in $C^{85}$, exactly $\lambda^\sharp=v+b_0$ after the fixed cutoff. Use the true Lie labels $\xi$ throughout $C_j$. The nonaffinity of the vector $\partial_v$ is
+Then $.9<b_0<1$ and on the regular part $\lambda^\sharp=v+b_0+O(\varepsilon)$ in $C^{85}$, exactly $\lambda^\sharp=v+d_j(\xi)/V_0$ past the beginning of the fixed tail. Use the true Lie labels $\xi$ throughout $C_j$. The nonaffinity of the vector $\partial_v$ is
 \[
                  \kappa_{\rm ph}=\partial_v\log(\partial_v\lambda^\sharp).
 \]
@@ -107,7 +107,7 @@ On the compact interval before the constant tail the rescaled and compactified a
 \]
 It is $C^{80}$ close to $(1+b_0\Omega)^2q$ by the regular bounds and the clock inverse. Indeed $\lambda$ is the physical marked parameter, and moving the cuts by angle-dependent affine amounts contributes no additional terms to the induced metric. Fix $v_b$ large enough that both the affine and the constant conformal tails have begun for every $\xi,j$. It is independent of the repair. For $v\ge v_b$ the formula is exactly
 \[
- \bar\gamma_j=\big(A_j+\Omega(A_j b_0+B_j/V_0)\big)^2 c_{\infty,j}.
+ \bar\gamma_j=\big(A_j+\Omega(A_j d_j+B_j)/V_0\big)^2 c_{\infty,j}.
                                                                \tag{O2}
 \]
 This is smooth to $x=1$ for each fixed filling, with the claimed uniform $C^{80}$ small deviation. The constants used on the remaining compact portion may depend on $v_b$ and hence on the fixed reference parameters. They do not depend on $a_{\rm fill}$.

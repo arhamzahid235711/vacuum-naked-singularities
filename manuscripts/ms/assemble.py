@@ -86,6 +86,10 @@ def rawmath(m):
     a=m.group()
     if a.startswith(r'\['):
         assert '\n\n' not in a.strip(),a
+        if a.count(r'\tag{')>1:
+            content = a[2:-2].strip()
+            assert content.startswith(r'\begin{aligned}') and content.endswith(r'\end{aligned}')
+            return content.replace('{aligned}', '{align*}')
         return re.sub(r'(\\tag\{[^}]+\})\s*(\\end\{(?:aligned|split|gathered)\})', r'\2\1',a)
     if a.startswith(r'\('):
         return '$'+a[2:-2]+'$'
@@ -148,8 +152,7 @@ include('## UE-004. Strong transverse topology\n\n'+source('UE-004',after='## St
 include(source('UE-005',before='## 5.'))
 include(source('MS-4-fixed'))
 include(source('UE-006',before='## 1.'))
-include('## UE-006, optional variant. Longer controlled profiles\n\n'+source('UE-006',before='## 3.',after='## 1. Choice of regular completion for a constructed RSR reference'))
-include('## 3. The future clock, optical overlap and compactified regularity\n\nFor the fixed prescription (F) proceed directly with the following argument. In the longer variant the same argument uses its corresponding cutoff.\n\n'+source('UE-006',before='## 5.',after='## 3. The future clock, optical overlap and compactified regularity'))
+include("## 1. Choice of regular completion"+source('UE-006',before='## 5.',after='## 1. Choice of regular completion'))
 
 include(source('MS-6-damping'))
 
@@ -160,7 +163,8 @@ include(source('MS-5-end'))
 include(source('MS-R-reference'))
 
 send(r'\appendix')
-chapter('Appendices. Reference data and comparison')
+chapter('Appendix I. The characteristic problem and the prescribed data')
+include(source('GC-028',before='## GC-028d'))
 include(source('GC-017',before='## GC-017d'))
 include(source('GC-010',1,1)+'\n\n'+source('GC-010',5))
 include(source('GC-016',1,1)+'\n\n'+source('GC-016',5,before='## GC-016c'))
@@ -168,9 +172,26 @@ include('## GC-016c. The outgoing constraint in the power chart\n\nUse the affin
 include('## GC-016e'+source('GC-016',after='## GC-016e',before='## GC-016f'))
 include((root/'research/global-causality/GC-001-uniqueness.md').read_text())
 include(source('GC-018'))
-include(source('GC-011-shells',1,1)+'\n\n'+source('GC-011-shells',5))
+include(source('GC-023-condensed'))
+include(source('GC-011-shells'))
 include(source('GC-015'))
 include('# GC-017d–e. Verification of the reference junction and cone\n\n## GC-017d'+source('GC-017',before='Here is an explicit choice of the regular completion.',after='## GC-017d'))
+chapter('Appendix II. The exact incoming prescriptions')
+include(source('GC-027',before='## GC-027b'))
+include(source('UE-014-homogeneous',before='## G.'))
+include('# UE-016. Stationary angular estimates\n\n'+source('UE-016-stationary',5))
+include(source('MS-7'))
+include('## GC-026c'+source('GC-026',after='## GC-026c',before='The same statement holds across the finite compactified slab'))
+include('## GC-020b'+source('GC-020',after='## GC-020b',before='The exponent'))
+include('# GC-027b–j. Testing the true cut and closing the inverse\n\n## GC-027b'+source('GC-027',after='## GC-027b'))
+
+chapter('Appendix III. The entire outgoing cone and the exterior')
+include('# GC-024c–e. The long completion\n\n## GC-024c'+source('GC-024',after='## GC-024c',before='MS-R4 then yields'))
+include('# GC-028d–f. The exterior identification\n\n## GC-028d'+source('GC-028',after='## GC-028d',before='## GC-028g'))
+include(source('MS-R5'))
+include(source('GC-029'))
+include(source('GC-030'))
+chapter('Appendix IV. Regular comparison')
 send(r'\input{ms/regular}')
 (here/'body.tex').write_text('\n'.join(output))
 

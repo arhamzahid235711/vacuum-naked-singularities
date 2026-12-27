@@ -122,7 +122,7 @@ Angular derivatives in this equation are at fixed \(v\). No transverse derivativ
 \[
   A=va/u,\quad B=vb,\quad C=vc/u,\quad D=vE
 \]
-at \(u=F=\varsigma v_i e^\psi\). In this section the symbols \(A,B,C,D\) are frame coefficients, unrelated to the GC-025 data. Then
+at \(u=F=\varsigma v_i e^\psi\). In this section the symbols \(A,B,C,D\) are frame coefficients, unrelated to the original boundary data. Then
 \[
    \psi_s=\mathscr H(s,\omega,\psi,p)
          =A-B\cdot p-\varsigma w|C-Dp|^2,\qquad w=e^{\psi-s}.
