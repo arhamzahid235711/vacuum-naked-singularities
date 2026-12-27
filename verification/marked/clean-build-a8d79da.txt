@@ -1,0 +1,4 @@
+20 MS files agree with the recorded GitHub readback at a8d79daa6deddef71c213dc21c15c21997d53c88.
+MS reaches 41 of 42 ordered nodes. GIVEN is the additional supplied test.
+Local file links in the statement of the target and dependencies resolve.
+Clean build matched generated TeX and the text and rendered images on all 200 pages.

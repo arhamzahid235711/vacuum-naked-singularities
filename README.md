@@ -2,7 +2,7 @@
 
 **AI-generated mathematical research in progress.** This repository preserves a proposed nonlinear approximation theorem for a restricted family of vacuum spacetimes. No general resolution of Penrose's weak cosmic censorship conjecture is claimed.
 
-[Current manuscript (PDF)](manuscripts/multiscale.pdf) · [LaTeX](manuscripts/multiscale.tex) · [Included sources](manuscripts/ms) · [Theorem MS](research/multiscale/MS-theorem.md) · [Dependency graph](research/multiscale/DEPENDENCIES.md) · [Review index](audit/README.md) · [File manifest](MANIFEST.md)
+[Current manuscript (PDF)](manuscripts/multiscale.pdf) · [Source and reviews (ZIP)](archive/delivery/ms-a8d79da.zip) · [LaTeX](manuscripts/multiscale.tex) · [Included sources](manuscripts/ms) · [Theorem MS](research/multiscale/MS-theorem.md) · [Dependency graph](research/multiscale/DEPENDENCIES.md) · [Review index](audit/README.md) · [File manifest](MANIFEST.md)
 
 ## The problem
 

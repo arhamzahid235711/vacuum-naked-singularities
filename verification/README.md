@@ -47,4 +47,4 @@ The [checks on f97a898](f97a898/README.md) cover the revised 191-page manuscript
 
 ## Full marked cone
 
-[The marked comparison checks](marked/README.md) cover the 200-page revision and its direct predecessors. They include the [four Lean modules](marked/lean.log), the [ten experiments](marked/experiments.log), the exact manuscript hashes, and separate direct readbacks from GitHub. The research branch has moved beyond the archived main-branch snapshot. The old two-head test above is specific to its archive checkpoint.
+[The marked comparison checks](marked/README.md) cover the 200-page revision and its direct predecessors. They include the [four Lean modules](marked/lean.log), the [ten experiments](marked/experiments.log), the exact manuscript hashes, and separate direct readbacks from GitHub. The two-head test above applies when the research branch and main point to the same checkpoint and each ancestor has its checkpoint tag.
