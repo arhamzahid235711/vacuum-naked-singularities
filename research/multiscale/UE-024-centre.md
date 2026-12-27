@@ -1,64 +1,62 @@
 ## UE-024. Detecting the axis from the marked germ
 
-We will use the following fact to recover the location of the rough cut from the regular metric on the marked cone. For either direct prescription of GC-027, at every fixed point of the construction, in the parallel unit tetrad of MS-7e at the marked vertex \(p(1)\), the magnetic Weyl tensor satisfies
+We need a fact for identifying a second realization of the same data. Use the estimates and raw projections of GC-023 or the replacement GC-037. The two direct constructions have these inputs by GC-027k and MS-7e. In the actual unit vertex tetrad the magnetic Weyl tensor satisfies
 \[
-        |B_{\mathrm{mag}}(\mathbf e_3,\mathbf e_3)|(p(1))
-                               \ge c_\gamma\epsilon .
+        |B_{\rm mag}(\mathbf e_3,\mathbf e_3)|(p(1))\ge c_\gamma\epsilon
 \]
-Here \(\mathbf e_3\) is the axis of rotation. We use either time orientation since the claim is in absolute value. This holds for all sufficiently small positive amplitudes at fixed shape and orders. Homothety gives the same estimate with an additional factor \(\rho^{-2}\) at \(p(\rho)\). No comparison of two rough cuts enters.
+for all sufficiently small positive amplitudes at fixed shape, orders and estimate constants. Here \(\mathbf e_3\) is the specified axis in the sphere of directions. Either time orientation gives the same absolute value. By homothety the bound acquires a factor \(\rho^{-2}\) at \(p(\rho)\). No symmetry of the open interior or comparison of the rough cuts is used.
 
-**A moment on a fixed interior sphere.** Use reversed time and the homogeneous annulus, \(s=u/v,\ v=1\). Regard \(A_{ij}(s)=R_{iLjL}\) as a real STF tensor on the unit round sphere via the canonical parallel screen labels. It is equivalent to \(W_4\) by a fixed real-linear spin identification. Let \(z=-\omega_3=-\cos\theta,\ J=\mathbf e_3\times\omega=\partial_\phi,\ P=S_q(zJ)=dz\otimes J^\flat+J^\flat\otimes dz\). In the conformal labels \(B=\epsilon\beta J+O_\gamma(\epsilon^2)\), \(\sin\theta\,\partial_\theta\beta=a(\theta)\), for both families by GC-027h,i and MS-7e. The edge calculation in UE-014 “A nonflat positive-side cell” and \(S_{g_0}B=e^{2\varphi}S_qB\) in the unit identification give
+**Moment in the raw chart.** Use old \(u,v,\omega\), \(r=-u,\ x=-v/r=-\lambda\), and \(F=r^2\Omega^2\underline\alpha\) in the GC-010 unit screen \(r^{-1}U\), with the positive isometry at zero. Here \(U\) denotes the screen isometry and \(J=\mathbf e_3\times\omega=\partial_\phi\). At \(r=1\), GC-017 (4),(8) and GC-037 give
 \[
- I_\epsilon(0)=\int_{S^2}\langle A(0),P\rangle_q\,dA_q
-   =\epsilon m_\gamma+O_\gamma(\epsilon^2),\qquad
- m_\gamma=\int_{S^2}a(\theta)\sin^2\theta\,dA_q>0.
+ F_0=\tfrac12\epsilon S_q(\beta J)+O_\gamma(\epsilon^2)
 \]
-Indeed the two test off-diagonal entries in the polar unit frame are \(a\) and \(\sin^2\theta\). The factor two from contraction cancels the half in the Riccati formula.
+in these same original directions. The free rotation \(c_\epsilon J\) is killed by \(S_q\). In GC-037 the \(O_\gamma(\epsilon)\) diffeomorphism acts on the smooth leading profile with error \(O_\gamma(\epsilon^2)\) after including the amplitude. No such angle map is extended through the axis.
 
-For the modulus use (AR14) and (S8)–(S10) at order 4. The second equation for the last pair on the open side is
+For the interior half of GC-011 (4) use \(e=O(E)\) with \(E\lesssim_\gamma\epsilon\) as above, giving
 \[
- \partial_s W_4=(\bar c_m/s)X_3+\bar E_m\nabla_q W_3-T^q_{\bar m,3},
- \qquad X_3=s\partial_s W_3.
+                \|F-F_0\|_{C^0}\le C E x^{.90}.
 \]
-The algebraic terms use only regular \(A_{\bar m}^q,B_{\bar m}=\tau/2,C_{\bar m}\) against \(W_3,W_4,W_2\) respectively. These and \(c_m/s,E_m\) are bounded in angular \(C^3\) by (S2) and the low geometry bounds. All three curvature weights are \(s^{-1/4}\), also that of \(X_3\). Thus
+Indeed GC-023 gives the raw increments for \(g,B,P\) after subtraction of flat increments with \(O(E x^{1-})\), including angular derivatives and \(T=x\partial_x\), and deviations of \(m,X\) with \(O(E x^{0-})\). Integrate \(VU=-mUX\) for \(U\), then use GC-011 (3) for \(Y\). The same increment bound holds for the incoming spin \(\mathfrak c\). Explicitly, in the normalized cut metric,
 \[
- \|s^{-1/4}\partial_s W_4\|_{L^2_s H^3}\le C E_4\le C_\gamma\epsilon,\qquad
- \|A(s)-A(0)\|_{H^3}\le C_\gamma\epsilon s^{3/4}.
+ U\mathfrak c=\nabla^q_B U-(\nabla^q B)U+
+                 \tfrac12(g^{-1}\mathcal L_B g)U.
 \]
-Integrate first from positive \(s'\) and use the established trace. Choose a single \(0<s_*<.12\) small enough that \(I_\epsilon(s_*)\ge \epsilon m_\gamma/2\) for all such amplitudes. This avoids a possible collapse of a qualitative nonflat cell onto the front.
+This follows by commuting \(D_B\) with angular vectors and differentiating \(r^{-1}U\), since \(TU=-\lambda mUX\) cancels the last term of (3). Hence \(F=-\mathcal{D}Y-Y-Y^2-4PY\) has the stated increment, with zero flat part. The loss .10 is allotted before taking the amplitude small.
 
-
-**Common limit and orders.** Assume failure along a sequence \(\epsilon\to0\), so the absolute central magnetic component divided by \(\epsilon\) tends to zero. On the regular subcone use the reversed Fermi chart \((t,x)\) of MS-7e with \(p(1)=(2,0)\), including \(|x|/t\le .74\). This is strictly inside the model starting cut ratio \(.86/1.14\). On \(s_*/2<s<.19\) use the homogeneous polar-to-Cartesian chart
+Put \(z=-\omega_3,\ P_{\rm test}=S_q(zJ)=dz\otimes J^\flat+J^\flat\otimes dz\). The off-diagonal entries of \(S_q(\beta J)\) and \(P_{\rm test}\) in the polar round unit frame are \(a(\theta)\) and \(\sin^2\theta\), respectively. The factor two from contraction cancels the half above. Thus
 \[
-                    t=v+u,\qquad x=(v-u)\omega.
+ I_\epsilon(x)=\int_{\mathbb S^2}\langle F(x),P_{\rm test}\rangle_q\,dA_q,\qquad
+ I_\epsilon(0)=\epsilon m_\gamma+O_\gamma(\epsilon^2),\quad
+ m_\gamma=\int_{\mathbb S^2}a(\theta)\sin^2\theta\,dA_q>0 .
 \]
-The ratios \(.70<|x|/t<.73\) lie in the regular overlap \(.14<s<.19\). Identify the Fermi spatial basis by the same direction convention as \(\Theta\). On this overlap the transition is \(\mathrm{Id}+O_{\gamma,s_*}(\epsilon)\) in scaled \(C^7\) by the final two paragraphs of MS-7e. Indeed at \(v=1\) the points are precisely the rays of direction \(\Theta^{-1}\omega\) and length \(\Lambda(\omega)-s\) from \(p(1)\), with \(\Lambda-1,\Theta-\mathrm{Id}=O_\gamma(\epsilon)\) at these orders by (AR16) and MS-7e. The flat direction is \((-1,\omega)\) in reversed coordinates. For all other \(v\) use dilation. Both charts have exact dilation since a homothety preserves the affine connection, and on the centre \(\nabla F=\mathrm{Id}\) implies its differential carries the parallel tetrad to the scaled parallel tetrad.
+Choose one fixed \(0<x_*<.10\) small enough that \(I_\epsilon(x_*)\ge\epsilon m_\gamma/2\) for all sufficiently small amplitudes.
 
-On compact scale intervals the metric differs from the flat one by \(O_{\gamma,s_*}(\epsilon)\) in \(C^6\), and all-lowered Cartesian curvature is \(O_{\gamma,s_*}(\epsilon)\) in \(C^6\). On the inner chart this follows from (AR14) and the Fermi estimates of MS-7e, using the bounds for the covariant derivatives and the bounded chart connection. On the annulus use the MS-7e coefficient and curvature estimates away from zero, and the regular propagation from .14 to .19. For instance take \(j=48,\ i=j-3\) there, within \(8\le j\le k-8\). Seven angular and seven logarithmic derivatives with two initial losses and two for embedding use \(7+14+2+2=25<i\). Derivatives in scale are exact by homogeneity. Ordinary conversions on \(s\ge s_*/2\) have fixed constants. The regular Fermi Jacobi estimates may use (AR14) through order ten. There is no mixed high-order limit, nor a need to bound transverse derivatives on the front.
+**Common limit.** Suppose the bound fails along a sequence \(\epsilon\to0\) with absolute central component \(o(\epsilon)\). Set \(t=-u-v,\ \mathbf X=(v-u)\omega,\ z=\mathbf X/t\). Use raw Cartesian coordinates on \(.65<|z|<(1-x_*/2)/(1+x_*/2)\). On the closure of this annular range with a small margin, \(x=(1-|z|)/(1+|z|)\) stays in a compact subset of \((0,1/2)\). GC-023 conormals convert to scaled \(C^7\) deviations \(O_{x_*}(E)\) of the metric by ordinary differentiation and homogeneity. For instance \(K_*\ge12\) in the stated GC-023 reserve suffices for this local use. Inside use GC-015 steps 1–3 directly, \(y=t f(z)\), through \(|\mathbf y|/y^0<.82\). Its input is \(O(E)\) in \(W^{1,12}\) by \(12\check\delta<3\). The coordinate estimate is \(O(E)\) in \(W^{2,12}\) and \(C^1\), and the wave metric is \(O(E)\) from the model in \(C^7\) by the quantitative elliptic argument. On \(.68<|z|<.78\) the transition and inverse are \(\mathrm{Id}+O(E)\) through scaled \(C^7\) by the interior elliptic estimates for the coordinates on a slightly larger annulus. These orders exceed those needed for \(C^2_{\rm loc}\) compactness of all-lowered curvature divided by \(\epsilon\) and the flat limit of its vacuum equations. All charts have exact dilation. On compact scale intervals extract a \(C^2_{\rm loc}\) limit \(\mathcal R\) of \(\epsilon^{-1}{\rm Rm}\) with all indices down. The chart convergence identifies a single Cartesian tensor on the overlap. By exact dilation it is defined for all positive times through the required radius ratio with a margin. It is homogeneous of degree \(-2\), since the pullback curvature has weight two with four covariant slots. Applying the vacuum curvature wave identity of (S14) and dividing by \(\epsilon\) gives \(\Box_\eta\mathcal R=0\) componentwise. The quadratic term tends to zero and the connections and their first derivatives tend to the flat ones.
 
-Thus \(\epsilon^{-1}\mathrm{Rm}_{\alpha\beta\mu\nu}\) has a subsequential \(C^5_{\rm loc}\) limit \(\mathcal R\) in the flat Cartesian charts, agreeing on the overlap by the transition estimates. Work first on a compact range about \(t=2\), then dilate. This defines a single limit through \(|x|/t=(1-s_*)/(1+s_*)\) and a margin. It has degree \(-2\) since the curvature pullback has weight two and there are four covariant slots. The vacuum curvature wave identity used in (S14), divided by \(\epsilon\), gives \(\Box_\eta\mathcal R=0\) componentwise. The quadratic source tends to zero and the connection and its first derivatives tend to the flat Cartesian ones.
+The actual centre in wave coordinates is \(2f(0)=(2,0)+O(E)\). Its reversed orthonormal Cartesian marking in this chart is exactly \(f(0),\,\partial_i f(0)\), within \(O(E)\) of the standard tetrad, by the \(C^1\) transition and the flat continuous axis value in GC-023. Thus a sequence with physical magnetic \(33\) component \(o(\epsilon)\) yields limiting \(B_{33}(2,0)=0\). No rate for a derivative of curvature at the missing axis in the old chart is needed.
 
+Back at \(r=1,\ x=x_*\), \(t=1+x_*,\ |\mathbf X|=1-x_*\), the two repeated incoming slots of \(F\) are \(\Omega e_{\rm in}=\partial_u+b^A\partial_A=-(1,\omega)+O(E)\). The unit angular slots are \((0,\mathring e_i)+O_{x_*}(E)\) since \(U=(1-x_*)^{-1}\mathrm{Id}+O_{x_*}(E)\) in fixed round frames. The two minus signs cancel.
 
-In the limiting coordinates set
+In the remaining flat calculation write \(R=|\mathbf X|\), \(E\) for the electric part and \(B\) for the magnetic part. Set
 \[
  E_{ij}=\mathcal R_{i0j0},\qquad
  B_{ij}=\tfrac12\varepsilon_{ikl}\mathcal R_{klj0},\qquad
  e=\mathbf e_3,\quad \mu=e\cdot\omega,\quad p=-e+\mu\omega,\quad J=e\times\omega.
 \]
-Here \(B\) denotes magnetic curvature, distinct from the boundary shift. The vacuum algebraic and differential Bianchi equations pass to the limit, giving symmetric trace-free \(E,B\), zero spatial divergences, \(\partial_t B_{ij}=-\varepsilon_{ikl}\partial_k E_{lj}\), and \(\mathcal R_{ijkl}=-\varepsilon_{ijp}\varepsilon_{klq}E_{pq}\). By the assumption of failure and the tetrad normalization, \(B(e,e)(2,0)=0\), hence \(B(e,e)(t,0)=0\) for every \(t>0\) by homogeneity.
+The vacuum algebraic and differential Bianchi equations pass to the limit, giving symmetric trace-free \(E,B\), zero spatial divergences, \(\partial_t B_{ij}=-\varepsilon_{ikl}\partial_k E_{lj}\), and \(\mathcal R_{ijkl}=-\varepsilon_{ijp}\varepsilon_{klq}E_{pq}\). We have \(B(e,e)(2,0)=0\), hence \(B(e,e)(t,0)=0\) for every \(t>0\) by homogeneity.
 
-Use angular means \(\mathop{\rm Avg}\) on spheres at fixed \((t,r)\) throughout the open timelike subcone. The function \(r\mathop{\rm Avg} B(e,e)\) solves the one-space-dimensional wave equation and has both value and \(r\)-derivative zero at \(r=0\). Hence it vanishes by the characteristic formula, since the triangle with endpoints \(t\pm r\) on the axis stays in \(r'/t'\le r/t\). For each ball integrate \(\mathrm{div}\,B=0\) against the vectors
+Use angular means \(\mathop{\rm Avg}\) on spheres at fixed \((t,R)\) throughout the open timelike subcone. The function \(R\mathop{\rm Avg} B(e,e)\) solves the one-space-dimensional wave equation and has both value and \(R\)-derivative zero at \(R=0\). Hence it vanishes by the characteristic formula, since the triangle with endpoints \(t\pm R\) on the axis stays in \(R'/t'\le R/t\). For each ball integrate \(\mathrm{div}\,B=0\) against the vectors
 \[
-                 (e\cdot x)e,\qquad x,\qquad (e\cdot x)^2x .
+                 (e\cdot \mathbf X)e,\qquad \mathbf X,\qquad (e\cdot \mathbf X)^2\mathbf X .
 \]
-The volume contractions with their gradients are \(B(e,e),\ 0,\ 2(e\cdot x)B(e,x)\), respectively. The divergence theorem therefore gives, in order,
+The volume contractions with their gradients are \(B(e,e),\ 0,\ 2(e\cdot \mathbf X)B(e,\mathbf X)\), respectively. The divergence theorem therefore gives, in order,
 \[
          \mathop{\rm Avg}\mu B(e,\omega)=\mathop{\rm Avg} B(\omega,\omega)
            =\mathop{\rm Avg}\mu^2B(\omega,\omega)=0.
 \]
-Differentiate the vanishing ball integral of \(B(e,e)\) in time. The curl equation gives \(\mathop{\rm Avg} E(e,J)=0\). Integrating \(\mathrm{div}\,E=0\) against \((e\cdot x)(e\times x)\) gives \(\mathop{\rm Avg}\mu E(\omega,J)=0\), since its volume contraction is \(E(e,e\times x)\) by symmetry.
+Differentiate the vanishing ball integral of \(B(e,e)\) in time. The curl equation gives \(\mathop{\rm Avg} E(e,J)=0\). Integrating \(\mathrm{div}\,E=0\) against \((e\cdot \mathbf X)(e\times \mathbf X)\) gives \(\mathop{\rm Avg}\mu E(\omega,J)=0\), since its volume contraction is \(E(e,e\times \mathbf X)\) by symmetry.
 
-But writing \(L_0=(1,\omega)\), the limiting integrand of \(I_\epsilon(s_*)/\epsilon\) at \(t=1+s_*,r=1-s_*\) is twice
+Thus with \(L_0=(1,\omega)\), the limiting integrand of \(I_\epsilon(x_*)/\epsilon\) at \(t=1+x_*,\ R=1-x_*\) is twice
 \[
 \begin{aligned}
  \mathcal R((0,p),L_0,(0,J),L_0)

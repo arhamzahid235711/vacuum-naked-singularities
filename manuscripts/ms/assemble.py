@@ -192,6 +192,7 @@ include('# GC-028d–f. The exterior identification\n\n## GC-028d'+source('GC-02
 include(source('MS-R5'))
 include(source('MS-R6'))
 include(source('UE-024'))
+include(source('GC-040'))
 include(source('MS-R7'))
 include(source('GC-029'))
 include(source('GC-030'))
