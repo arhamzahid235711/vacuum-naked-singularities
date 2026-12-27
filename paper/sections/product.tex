@@ -63,41 +63,175 @@ The ordinary induction of GC-018c now applies to the solution itself. Here is a 
 
 The lapse-renormalized chart of MS-R5a on a compact positive-$V_R$ range loses at most one of these $n$ orders on the metric. Indeed in the defining integral the initial portion uses the old exterior, with $(U,\xi)$ derivatives of the integrand bounded by $C_{\rho_0} V_R^{-2\kappa}$ by GC-010 and GC-017. The rest uses $C^n$ here. Invert the strictly positive derivative in $V_R$ and pull back the metric. Thus $n\ge2N+3$ suffices on regular compact sets for the separate mixed orders $C^{1,s}_{\hat V} C^N_U C^N_\xi$. At the front itself use the affine estimates with the corresponding tangential reserve, taking $2N+2$ tangential orders in GC-017d and MS-6c in the preliminary construction. The affine parameter on $U=-1$ starts at the front in this chart and adds the marked distance $\Lambda_H$ for the original vertex clock. $\square$
 
-\subsection{MS-R6. The marked data really change at the rough cut}
+\subsection{MS-R6. Separation of the marked data at the rough cut}
+\label{sec:separation}
 
-Let $K\subset(0,\infty)\times\mathbb S^2$ be a compact neighborhood of the entire rough cut $\lambda=\Lambda_H(\xi)$. This cut lies at $v=0$ on the marked cone, before the regular spatial crossing. The reference and every smooth repair differ on $K$. In fact the reference curvature $\mathcal R$ of (MS.6) is not square integrable there in marked affine and angular measure. This holds for both fixed families and the axial inputs of GC-017a with the same auxiliary prescription.
+The shortfall in the exponent of the curvature estimate reflects
+a property of the data. Although the curvature is integrable on
+every generator, the angular integral of its square detects a
+singularity. To see it one must keep track of the motion of the
+angles under the incoming shift.
 
-Work at $r=r_*$, $v>0$, writing $z=v/r_*$ for the ratio called $\lambda$ in GC-010, and $\Lambda$ for marked affine length. Write $S_b=S_{g_0}B$, $D=\operatorname{div}_{g_0}B$ and use $g_0$ for contractions and area. The forcing $F_*$ in GC-017 (15) is nonzero. Indeed $\|S_b\|_2\ge c_\gamma\epsilon$ by GC-017 (4), or the prescribed azimuthal field in the conformal family. We have $D=O_\gamma(\epsilon^2)$ with one derivative, $B,\eta_0=O_\gamma(\epsilon)$ with one derivative and $C_0=2+O_\gamma(\epsilon)$. Thus by (7) there $\operatorname{div}_{g_0}S_b=4\eta_0+O_\gamma(\epsilon^2)$. Integration by parts gives
+\begin{proposition}[The square integral at the cut]\label{prop:separation}
+For either fixed family, or the axial data of GC-017a with the same
+auxiliary prescription, let $K\Subset(0,\infty)\times\Sph$ be a
+compact set containing the entire graph $\lambda=\Lambda_H(\xi)$ in
+its interior. In the marked measure $\dd\lambda\,\dd A_q$ the reference
+fields $\mathcal R$ and $\partial_\lambda^2 c$ are outside $L^2(K)$.
+No smooth marked cone agrees with the reference throughout $K$.
+The approximations satisfy
+\[
+     \lim_{a\downarrow0}\int_K |\mathcal R_a|_q^2
+                                \,\dd\lambda\,\dd A_q=\infty .
+\]
+\end{proposition}
+
+\begin{proof}
+\step{Excitation by the incoming constraint.}
+Use the metric $g_0$ on the incoming cut, write $S_b=S_{g_0}B$,
+$D=\dv_{g_0}B$, and put
+\[
+     r_b=\tfrac12|S_b|^2,\qquad
+     E=\dv_{g_0}S_b-4\eta_0,\qquad
+     J^i=S_b^{ij}(\eta_0)_j .
+\]
+In this paragraph the norm and all contractions use $g_0$.
+The torsion constraint (7) of GC-017b gives
+\[
+ E=\dd D-2D\eta_0-2\mathcal L_B\eta_0 .
+\]
+Thus $|E|^2\le\kappa$ for sufficiently small amplitude.
+Indeed $D=O_\gamma(\epsilon^2)$ and $B,\eta_0=O_\gamma(\epsilon)$
+with one derivative, while $\kappa\ge c_\gamma\epsilon^2>0$.
+Also $C_0\ge1$ and $\|S_b\|_{\mathrm{op}}\le2$.
+The first constraint (3) there, with $P_0=\kappa/2$, gives the
+pointwise identity
+\begin{equation}\label{eq:constraint-excitation}
+      r_b=D^2+8\kappa+\dv_{g_0}\big((2-4\kappa-2D)B\big).
+\end{equation}
+For a trace-free symmetric tensor put $|M|_\circ^2=|M|^2/2$.
+This is the sum of the squares of its two independent components
+in an orthonormal frame. Contract the forcing $F_*$ in (15) of
+GC-017c with $S_b$. With the unhalved trace-free product,
 \[
  \begin{aligned}
- \int\langle F_*,S_b\rangle
- &=-2\int\langle\eta_0,\operatorname{div}_{g_0}S_b\rangle
-     -\tfrac14\int C_0|S_b|^2+O_\gamma(\epsilon^3)\\
- &=-8\|\eta_0\|_2^2-\tfrac12\|S_b\|_2^2+O_\gamma(\epsilon^3)<0 .
+ \tfrac12\langle F_*,S_b\rangle
+   &=\dv J-4|\eta_0|^2-\langle E,\eta_0\rangle
+      +S_b(\eta_0^\sharp,\eta_0^\sharp)-\tfrac14 C_0 r_b\\
+   &\le \dv J+\tfrac12\kappa-\tfrac14 r_b .
  \end{aligned}
 \]
+The same pairing is bounded below by $-r_b/8-2|F_*|_\circ^2$.
+Integrate and use \eqref{eq:constraint-excitation}. Both divergence
+terms have zero integral, so
+\begin{equation}\label{eq:positive-frozen}
+    \int_{\Sph}|F_*|_\circ^2\,\dd A_0
+          \ge \tfrac14\kappa\,\mathrm{Area}_{g_0}(\Sph)>0 .
+\end{equation}
+In particular the forcing cannot vanish even if the leading
+azimuthal velocity contains an undetermined rotation.
 
-The angular distortion cancels exactly in the integrated square. With $t=\log(a_0/z)$, set $M(t)=z\partial_z H_*(z)$. By (15), $M(0)=F_*$ and $\partial_tM=\mathcal A M$. The skew action in GC-017 (13) drops out, giving
+\step{Exact decay in the moving angular frame.}
+Fix $r=r_*$ and put $z=v/r_*>0$, the ratio denoted by $\lambda$
+in GC-010. With $t=\log(a_0/z)$ and $M=z\partial_z H_*$, the
+stationarity of $\mathcal A$ in (15) gives
 \[
- \frac d{dt}\int |M|^2
-   =\int \left[B(|M|^2)+(D-4\kappa)|M|^2\right]
-   =-4\kappa\int |M|^2 .
+          M(0)=F_*,\qquad \partial_t M=\mathcal A M .
 \]
-Consequently the leading normalized curvature of GC-010, with $W_0=1$, obeys
+Here $\partial_t H_*=\mathcal A H_*-F_*$ and $H_*(0)=0$ in the
+$t$ coordinate. Differentiation is on finite time intervals, on
+which the angular and time derivatives used here are classical.
+The derivative of the norm involves no skew term by (13).
+Consequently
 \[
- \|A_*(z)\|_2^2
-   =z^{-2+4\kappa}\|M(t)\|_2^2
-   =a_0^{-4\kappa}z^{-2+8\kappa}\|F_*\|_2^2 .
+ \partial_t\big(e^{4\kappa t}|M|_\circ^2\big)
+            =\dv_{g_0}\big(B e^{4\kappa t}|M|_\circ^2\big).
 \]
-Identify the frozen tensor by the initial isometry $U_0$ of GC-010 and integrate in $dA_{g_0}$. The actual $A$ in the parallel screen has the same leading squared norm up to a relative $o(1)$ as $z\downarrow0$, by (23) there and equivalence of the positive area densities. Indeed $z^{-.10}=o(z^{-1+4\kappa})$. This estimate is available on the physical cone $r=r_*,\ 0<z\le a_0$ within the common bounded-ratio wedge. The angle labels are constant along its generators in this range.
+One can carry out both integrations by parts in polar coordinates.
+Orthonormalize $\partial_\theta,(\sin\theta)^{-1}\partial_\phi$
+for $g_0$ on the open polar rectangle. The resulting frame, viewed
+on the closed rectangle, has regular one-sided limits to the available
+orders, since the original vectors in the ambient round three-space
+are smooth there as functions of $\theta,\phi$. The density is
+$\sin\theta$ times a positive regular function. Thus multiplication
+by the density removes the azimuthal coordinate singularity. The
+azimuthal fluxes agree at the two ends of the period and the
+colatitude fluxes vanish at the poles. In particular angular
+distortion costs no power in the integrated square.
 
-After dilation the affine velocity is $r_*\Omega^{-2}\partial_v$, so the orthonormal screen components of $\mathcal R$ are, up to sign, $r_*^2\Omega^{-2}\alpha=A$. Changing cuts adds multiples of the generator to angular vectors, which disappear in this curvature contraction. The Lie screen norm of (MS.6) and the orthonormal one are uniformly equivalent on this band by cut nondegeneracy. The angular change to the marked directions is a fixed regular diffeomorphism. The change $(z,\xi)\mapsto(\Lambda,\xi)$ has triangular differential, even for a varying offset $\Lambda_H(\xi)$. Since $d\Lambda/dz=\Omega^2\asymp z^{-2\kappa}$, on any sufficiently short band $0<z<z_1$,
+Since $W_0=1$, the leading curvature in the initial isometry $U_0$
+is $A_*=-z^{-1+2\kappa}M$. We obtain
+\begin{equation}\label{eq:leading-square}
+   \int_{\Sph}|A_*(z)|_\circ^2\,\dd A_0
+        =a_0^{-4\kappa}z^{-2+8\kappa}
+             \int_{\Sph}|F_*|_\circ^2\,\dd A_0 .
+\end{equation}
+
+\step{Transfer to the marked affine measure.}
+On the physical cone $r=r_*$ the exterior comparison (23) of
+GC-010c and angular Sobolev embedding give
+$|A-A_*|\le C_\epsilon z^{-1/10}$ throughout the common ratio
+wedge. The marked affine velocity after dilation is
+$r_*\Omega^{-2}\partial_v$. The orthonormal screen components
+of the marked curvature are therefore, up to the curvature sign,
+$r_*^2\Omega^{-2}\alpha=A$. Adding multiples of the generator
+to change the cut does not affect this contraction. Nondegeneracy
+of the cut metric compares the orthonormal and marked norms.
+Write $\lambda=\Lambda(z,\omega)$ and $\xi=\xi(\omega)$ for the
+fixed identification of directions. We have
 \[
- \int |\mathcal R|_q^2\,d\Lambda\,dA_q
-       \ \ge\ c_\epsilon\int_0^{z_1} z^{-2+6\kappa}\,dz
-       \ =\ \infty .
+ \begin{split}
+ |A_*(z,\omega)|_\circ
+     &\le C_\epsilon\big(|\mathcal R(\Lambda(z,\omega),\xi(\omega))|_q
+                                      +z^{-1/10}\big),\\
+ \partial_z\Lambda&=\Omega^2\asymp z^{-2\kappa},\qquad
+ \Lambda(0,\omega)=\Lambda_H(\xi(\omega)).
+ \end{split}
 \]
-Here $6\kappa<1$, and the positive constant is for the fixed nonzero seed. The continuous first derivatives and cut positivity make $2(\phi'/\phi)S$ bounded here. Thus even the second affine derivative of $c$ is not in joint $L^2$. Compactness of the cut and the uniform bound $\Lambda-\Lambda_H\lesssim z^{1-2\kappa}$ put a whole such band in $K$. No smooth $D_a$ agrees with $D_0$ on $K$. No lower bound on every ray is asserted. On $K$ the $L^2$ norms of the smooth $\mathcal R_a$ tend to infinity, since a bounded subsequence would have an $L^2$ weak limit equal to $\mathcal R$ by (MS.6). This is consistent with the integrable majorant in MS-6 and with the absence of an impulse. $\square$
+The angular map is a fixed regular diffeomorphism. The pushforward
+of $\dd A_0$ thus has bounded density relative to $\dd A_q$.
+The bound on the clock gives uniform convergence to the graph,
+so a full band $0<z<b\le a_0$ maps into the interior of $K$.
+
+
+If $\mathcal R$ were square integrable on this neighborhood,
+changing variables on each generator and using Tonelli would give
+\[
+ \int_0^b z^{-2\kappa}\!\int_{\Sph}|A_*|_\circ^2\,\dd A_0\,\dd z
+ \ \le\ C_\epsilon\left(\int_K|\mathcal R|_q^2\,\dd\lambda\,\dd A_q
+                     +\int_0^b z^{-2\kappa-1/5}\,\dd z\right)<\infty .
+\]
+The left side is a positive constant times
+$\int_0^b z^{-2+6\kappa}\,\dd z$ by
+\eqref{eq:positive-frozen}--\eqref{eq:leading-square}. This contradicts
+$6\kappa<1$. The same argument uses just the interior of $K$.
+It makes no assertion of a lower bound along every generator.
+
+Off the graph, differentiating $\partial_\lambda c=2cS$ gives
+\[
+   \mathcal R=-\tfrac12 c^{-1}\partial_\lambda^2c
+                    +2S^2-2(\phi'/\phi)S .
+\]
+The coefficients and the last two terms are bounded on $K$ by
+Proposition~\ref{prop:marked-curvature} and positivity. The graph
+has zero product measure, so $\partial_\lambda^2c$ also fails
+to be square integrable. A smooth cut metric agreeing on $K$
+would give the same curvature in its interior, an impossibility.
+
+\step{Divergence for the approximations.}
+Since $\lambda$ is bounded below on $K$, \eqref{eq:sd-optical}
+implies joint $L^1$ convergence there by angular integration.
+For any integer $n>0$ the triangle inequality gives
+\[
+   \min(|\mathcal R|_q,n)^2
+     \le |\mathcal R_a|_q^2 + 2n\,|\mathcal R_a-\mathcal R|_q .
+\]
+The integral on the left tends to infinity by monotone convergence
+as $n\to\infty$. For any proposed bound choose $n$ first and
+then take $a$ sufficiently small. This proves the assertion for
+the entire family.
+\end{proof}
+
 
 \subsection{UE-024. Detecting the axis from the marked germ}
 

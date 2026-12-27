@@ -1,323 +1,1136 @@
 % SPDX-License-Identifier: CC-BY-4.0
-\section{UE-005. Strong marked cone convergence and the enclosed compact solution}
+\section{UE-005. Convergence of marked cones and the enclosed compact solution}
 
-Use the convergence of UE-004 with $k=300$. The evolution from the spacelike face into the physical past carries a superscript minus when confusion with the future evolution is possible. The old cone has $v^-=1$ on the incoming optical annulus in this evolution. Its marked affine parameter from the regular vertex is $\lambda$ and its true direction labels are $\xi$ for a fixed orthonormal tetrad there. On the reference annulus its equations are
+Use UE-004 with $k=300$. Distinguish the development from
+the spatial face into the physical past by a superscript
+minus, and that into the physical future by a plus.
+The marked null rays always point to the physical future.
+Let $\lambda$ be affine distance from the regular vertex
+and $\xi$ the direction in its fixed orthonormal tetrad.
+On the reference annulus the original cone has equations
 \[
- v^-=1,\qquad \omega^-=\Theta(\xi),\qquad \lambda=\lambda_F(\xi)-u^- ,
+        v^-=1,\qquad \omega^-=\Theta(\xi),\qquad
+                       \lambda=\lambda_F(\xi)-u^- .
 \]
-where $\lambda_F$ is the affine value at the old rough cut and $\Theta=\mathrm{id}$ for the original axis marking. In the relabeled version of UE-004, $\Theta$ accounts for the fixed SR angular change. In particular $\lambda_F=1+O(\varepsilon)$ with high angular derivatives in normalized units, by the regular core and affine equations below. Use the larger pre-truncation ball described in UE-004.
+Here $\lambda_F$ is the value at the old rough cut and
+$\Theta$ is the fixed change from actual directions to the
+angular labels on the punctured spatial face. It is the
+identity when those labels already agree. We shall also
+see from the regular segment that $\lambda_F=1+O(\varepsilon)$
+with high angular derivatives in the normalized units.
+
+We use the larger ball available before truncation.
+In a perturbed optical chart a fixed $v^-$ level alone
+would give no regular vertex. Instead we construct each
+cone by the actual null exponential map from a point of
+the corresponding smooth core.
 
 \subsection{1. Genuine vertices and the regular first segment}
 
-Write $j$ for a sequence of positive repair radii tending to zero along the convergence in UE-004. In the regular Cartesian core chart, take $p_j$ to have the same coordinates as the limiting vertex $p$. Use the comparison to take a tetrad converging to the marked tetrad at $p$, for example orthonormalise its coordinate components with the correct time sign. These choices are in the smooth vacuum solutions, with $V^-(p_j)=5/3+O(\varepsilon)$, strictly inside the region through $V^-=2$ with an extra open margin. The null exponential map with initial vector $T_j+\xi^i E_{j,i}$ defines the actual outgoing cone $C_j$ with its own affine parameter $\lambda\ge0$. Merely taking $v^-=1$ in a perturbed incoming chart would not prove the existence of such a vertex.
+Let $j$ index a subsequence of positive repair radii
+tending to zero as in UE-004. In the regular Cartesian
+chart identified by comparison take $p_j$ with the same
+coordinates as the limiting vertex $p$. Choose an
+orthonormal tetrad converging to the marked one, for
+example by orthonormalizing the limiting components with
+the correct time sign. Since $V^-(p_j)=5/3+O(\varepsilon)$,
+the points are strictly inside the domain through $V^-=2$
+with an extra open margin. Define $C_j$ by the affinely
+parametrized geodesics from $p_j$ with initial velocities
+$T_j+\xi^i E_{j,i}$.
 
-Consider first the compact regular portion to $u^-=.16$ on the original cone, with a small margin at that cut. For the reference this is a smooth family of rays in $Q<.8$, meeting $u^-=.16$ transversely because $du^-/d\lambda=-1$. This follows as well from $Q=(1-.16)/(1+.16)<.73$ there, regularity of the timelike chart and smallness from Minkowski in the intervening compact region. By the ordinary geodesic equation, variational equations and $C^{120}$ convergence in UE-004, the true families from $p_j$ through this cut converge in $C^{95}$ in their affine and angular variables. Here and below such statements on subarcs mean the arcs obtained by keeping fixed small margins at the initial and final cuts. The intersection affine values and the initial derivatives for the next paragraph converge in the corresponding lower norms by the implicit function theorem. In these units all regular deviations, including derivatives from their flat values at this cut, are $O(\varepsilon)$ for sufficiently late $j$. In the reference the affine value there plus $.16$ determines $\lambda_F$, so its angular estimates follow from this regular computation.
+Consider first the segment to $u^-=.16$ with a small
+margin there. The reference geodesics stay in $Q<.8$
+and meet the cut transversely since $du^-/d\lambda=-1$.
+Indeed at that cut $Q=(1-.16)/(1+.16)<.73$ and the
+intervening compact portion has the near-flat estimates
+in the regular timelike chart. By the geodesic and
+variational equations and $C^{120}$ convergence in UE-004,
+the true families from $p_j$ converge in $C^{95}$ in their
+affine and angular variables through this cut. Here and
+below keep a fixed small margin at regular endpoints when
+restricting the families. By the implicit function theorem
+the intersection affine values and starting derivatives for
+the next segment converge at the corresponding lower orders.
+The deviations from the flat quantities at the cut,
+including the stated derivatives, are $O(\varepsilon)$ for
+late $j$. Adding $.16$ to the reference affine value at
+the cut gives $\lambda_F$, proving its angular estimates.
 
-Near the vertex the estimates can be taken after division by the appropriate radial factors. For an angular variation $J_A$ with initial derivative the screen direction $\partial_A\xi$ in the tetrad, the Jacobi equation in parallel frames is
+\step{Division at the vertex.}
+In parallel frames a Jacobi field $J_A$ from angular
+variation with initial derivative $\partial_A\xi$ satisfies
 \[
- J_A(\lambda)=\lambda\partial_A\xi-
-    \int_0^\lambda (\lambda-z)R(J_A,\dot C)\dot C(z)\,dz
+ J_A(\lambda)=\lambda\partial_A\xi
+     -\int_0^\lambda(\lambda-z)\big(R(J_A,\dot C)\dot C\big)(z)\,dz .
 \]
-with the usual curvature sign, immaterial for the bounds. The first derivative satisfies the differentiated integral. Uniform $O(\varepsilon)$ bounds on the curvature and system derivatives in that compact region give
+Use also the first derivative of this equation. The uniform
+$O(\varepsilon)$ curvature bounds and the differentiated
+variation equations on this compact region yield
 \[
- \lambda^{-1}J_A=\partial_A\xi+O(\varepsilon\lambda^2),\qquad
- \partial_\lambda(\lambda^{-1}J_A)=O(\varepsilon\lambda)
+ \lambda^{-1} J_A=\partial_A\xi+O(\varepsilon\lambda^2),
+         \qquad \partial_\lambda(\lambda^{-1}J_A)=O(\varepsilon\lambda).
 \]
-and convergence including at zero by the same integral applied to the difference. This holds through ample lower angular derivatives. In particular $\gamma_j/\lambda^2=q+O(\varepsilon\lambda^2)$ for the induced angular metric, $\partial_\lambda(\gamma_j/\lambda^2)=O(\varepsilon\lambda)$, and the same holds for the reference. These estimates prove immersion near the vertex and uniform convergence of the normalized first segment. Here $q$ denotes the unit direction metric.
-
-\subsection{2. Crossing the rough cut without an unweighted curvature bound}
-
-Omit the minus sign from $u,v,\omega$ in this paragraph. On a product band $|u|\le .16$, $.95\le v\le1.05$ the old and approximate frame bounds give
+The difference equation gives convergence through zero
+with the required lower angular derivatives. In particular
 \[
- \Gamma_j\to\Gamma\quad\text{in }L^p_u C^{106}_{v,\omega},
-       \qquad 1\le p<6,\qquad
+       \gamma_j/\lambda^2=q+O(\varepsilon\lambda^2),
+              \qquad \partial_\lambda(\gamma_j/\lambda^2)
+                                      =O(\varepsilon\lambda),
+\]
+where $q$ is the unit direction metric. The same bounds
+hold on the reference. This proves immersion away from
+the vertex on a uniform short interval and convergence
+there in the normalized variables.
+
+
+\subsection{2. Crossing the rough cut in the affine chart}
+
+In this subsection omit the superscript minus on $u,v,\omega$.
+On $|u|\le .16$, $.95\le v\le1.05$, the coordinate
+Christoffel symbols satisfy
+\[
+ \begin{aligned}
+ \Gamma_j&\longrightarrow\Gamma
+                       &&\text{in }L^p_u C^{106}_{v,\omega},
+                                     \qquad 1\le p<6,\\
  \|\Gamma_j-\Gamma_{\rm flat}\|_{C^{106}_{v,\omega}}
-                       \le C\varepsilon(1+|u|^{-1/6})             \tag{M1}
+          &\le C\varepsilon(1+|u|^{-1/6}).
+ \end{aligned}                                                       \tag{M1}
 \]
-for coordinate Christoffels. Here $\Gamma_{\rm flat}$ is the flat polar Christoffel array on the same band. The argument of (D5) gives the stronger $p$ statement by deletion of the middle layer with cost $C_p\eta^{1/p-1/6}$. All comparisons in $C^{106}$ are tangential derivatives. There is no derivative of $\Gamma$ in $u$ in (M1).
+Here $\Gamma_{\rm flat}$ is the flat array on the same
+polar band. To extend (D5) to this range of $p$ use the
+same majorant with deletion cost $C_p\eta^{1/p-1/6}$.
+All 106 derivatives in (M1) are tangential.
 
-Take $u$ as the independent variable on the rays, starting at the regular cut $u=.16$ and decreasing it. Write $X^\alpha=(u,v,\omega)$, $P^\alpha=dX^\alpha/du$ with $P^u=1$, and $\lambda'=d\lambda/du$. For the non-$u$ components $\beta$ the affine geodesic equations are equivalent to
+\step{The coordinate for integrating the rays.}
+Start at $u=.16$ and take decreasing $u$ as independent
+variable. Write $X^\alpha=(u,v,\omega)$, $P^\alpha=dX^\alpha/du$,
+$P^u=1$, $\lambda'=d\lambda/du$. For an index $\beta$
+other than $u$ the affine equations become
 \[
- \frac{d X^\beta}{du}=P^\beta,\qquad
- \frac{dP^\beta}{du}=-\Gamma^\beta_{\mu\nu}P^\mu P^\nu+P^\beta A,
- \qquad
- \frac{d\lambda'}{du}=A\lambda',
- \qquad A=\Gamma^u_{\mu\nu}P^\mu P^\nu .                         \tag{M2}
+ \begin{aligned}
+ \frac{dX^\beta}{du}&=P^\beta,\qquad
+ \frac{dP^\beta}{du}=-\Gamma^\beta_{\mu\nu}P^\mu P^\nu+P^\beta A,\\
+ \frac{d\lambda'}{du}&=A\lambda',\qquad
+                            A=\Gamma^u_{\mu\nu}P^\mu P^\nu .
+ \end{aligned}                                                       \tag{M2}
 \]
-The initial $\lambda'$ is negative and close to $-1$. The reference solution is $(v,\omega)=(1,\Theta(\xi))$, $P^\beta=0$, $\lambda'=-1$, since $N=\partial_u$ is affine. On a small fixed tube about this solution, the right sides and derivatives in the dependent variables through 95 have a common $L^1_u$ bound by (M1), and the coefficients converge in the indicated $L^p$ norms. Use nested angular charts for the rays. The $L^1$ Gronwall estimate for the integral equations shows the perturbed solutions remain in the tube and converge uniformly in $u,\xi$. In particular $|\lambda'|$ remains between two positive fixed constants, so this parametrisation reaches the other regular side of the band.
+Indeed the $u$ equation after the parameter change is
+$\lambda''/\lambda'=A$. The initial $\lambda'$ is
+negative and close to $-1$. On the reference
+$(v,\omega)=(1,\Theta(\xi))$, $P^\beta=0$ and
+$\lambda'=-1$ since $N=\partial_u$ is affine.
 
-Differentiate (M2) in the initial angular label only. At order $m$ the new term is the linearization of the right side on the $m$th variation, with remaining terms combinations of previously bounded variations and derivatives of the coefficients in $(v,\omega)$. The latter have the same $L^1_u$ majorant. Subtracting the two integral equations uses the coefficient convergence in (M1) and one additional tangential derivative for evaluation at the moving positions. Induction yields
+On a small fixed neighborhood of this solution the right
+sides and their derivatives in the dependent variables
+through order 95 have a common $L^1_u$ bound by (M1).
+Their coefficients converge in the stated $L^p$ norms.
+Use nested angular charts and Gronwall for the integral
+equations. The perturbed solutions stay in this
+neighborhood and converge uniformly in $u,\xi$.
+Two fixed positive constants bound $|\lambda'|$ above
+and below. This proves that the parametrization reaches
+the other regular side of the band.
+
+\step{Angular variations at fixed $u$.}
+Differentiate in the initial angular label only. At order
+$m$ the highest variation solves the linearized system.
+Its source uses lower variations and derivatives of the
+coefficients in $(v,\omega)$ with the same $L^1_u$
+majorant. Subtracting equations at moving positions costs
+one additional tangential derivative to compare the same
+coefficient at the two points. For the remaining error use
+(M1). Induction gives
 \[
- (v_j,\omega_j,P_j,\lambda_j,\lambda_j')\to
-     (1,\Theta,P,\lambda_F-u,-1)
-                  \quad\hbox{in } C^0_u C^{92}_\xi ,
+ (v_j,\omega_j,P_j,\lambda_j,\lambda'_j)\longrightarrow
+             (1,\Theta,P,\lambda_F-u,-1)
+                  \qquad\text{in } C^0_u C^{92}_\xi .
 \]
-with convergence of their $u$ derivatives in $L^p_u C^{92}_\xi$ for every $p<6$. The $u$ derivative conclusion uses (M2) again. In particular all derivatives in the initial angular labels in this assertion are at \emph{fixed $u$}. For the first derivatives of the inverse parametrisation one can additionally use $\partial_\lambda u_j=1/\lambda_j'$ and $\partial_\xi u_j|_\lambda=-(\partial_\xi\lambda_j)|_u/\lambda_j'$. No high derivative of a moving singular point is used.
-
-After $u=-.16$ ordinary geodesic stability applies up to and beyond the spatial crossing. Indeed the remaining negative-side band to the initial collar is compact, separated from the front and available with high classical convergence by UE-004. The spatial collar extends a fixed distance on both physical sides by UE-001. By transversality to the spacelike slice, the crossing times, positions, and the geodesic family on a slightly larger fixed regular neighborhood converge in $C^{88}$ in affine and angular variables. For example the crossing affine time is $2+O(\varepsilon)$ with these derivatives in the reference and the approximations. High angular derivatives at this later regular segment are obtained by restarting the ordinary ODE from the \emph{fixed} cut $u=-.16$ with the already controlled angular functions $\lambda_j,\lambda_j',X_j,P_j$ there. No estimate for high fixed-affine angular derivatives in the middle band is required.
-
-\subsection{3. The induced data and the two small contributions}
-
-Let $\widetilde\gamma_j(u,\xi)$ be the induced metric on cuts at fixed $u$ in the band of (M2). It is the pullback of the spacetime metric by the angular derivatives of $X_j$ at fixed $u$. By UE-004 and (M2) it converges in $C^0_u C^{90}_\xi$ and its $u$ derivative in $L^p_u C^{90}_\xi$ for each $p<6$. In fact a derivative in $u$ differentiates the metric in the $N$ direction or the bounded tangential directions, or it differentiates a variation field, giving the corresponding derivative of $P_j$. The errors from evaluating at the moving $v_j,\omega_j$ are controlled by a further tangential derivative with the same majorant. The regular unit-scale cut matrices have uniformly positive eigenvalues there.
-
-On the actual marked cut of constant $\lambda$ the angular tangent differs from the fixed-$u$ one only by a multiple of the generator. The generator is null and orthogonal to the cone variations, by differentiating $g(\dot C,\dot C)=0$ along Jacobi variations that vanish at the vertex. Consequently the marked metric is exactly
+Using (M2) once more gives convergence of the $u$
+derivatives in $L^p_u C^{92}_\xi$ for every $1\le p<6$.
+The angular derivatives are all at fixed $u$. For first
+derivatives of the inverse parameter one may use
 \[
- \gamma_j(\lambda,\xi)=\widetilde\gamma_j(u_j(\lambda,\xi),\xi),
- \qquad
- \partial_\lambda\gamma_j
-    =(\partial_u\widetilde\gamma_j)(u_j(\lambda,\xi),\xi)/
-                               \lambda_j'(u_j(\lambda,\xi),\xi).   \tag{M3}
+       \partial_\lambda u_j=1/\lambda'_j,\qquad
+         \partial_\xi u_j|_\lambda=-(\partial_\xi\lambda_j)|_u/\lambda'_j .
 \]
-This formula avoids uncontrolled high angular derivatives of the variable affine cuts. To pass to the limit in the second expression, composition with $u_j$ costs a fixed factor in $L^p_\lambda$ for each $\xi$, since both Jacobians are bounded. The norm of a difference \emph{before} composition is controlled in $L^p_u C^0_\xi$. For the remaining composition of the single limiting derivative with $u_j$ and $u$, first approximate it by a continuous field in $L^p_u C^0_\xi$ by cutting off a small interval about zero. The cost tends to zero uniformly in $\xi$ by (M1). For the continuous field use uniform convergence of the inverse maps. This proves convergence in $\sup_\xi L^p_\lambda$ for every $p<6$. Work first on compact subbands of affine time with fixed margins, using the smooth neighboring regions for the two endpoints.
 
+\step{Restart in the regular region.}
+The negative-side band from $u=-.16$ to the initial collar
+is compact, away from the front, and available with high
+classical convergence by UE-004. The collar of UE-001
+extends a fixed distance on both physical sides.
+Restart the ordinary geodesic equations at the fixed cut
+$u=-.16$ with the controlled angular functions
+$\lambda_j,\lambda_j',X_j,P_j$ there. By regular stability
+and transversality to the spacelike slice, crossing times,
+positions and the family on a slightly larger neighborhood
+converge in $C^{88}$ in affine and angular variables.
+In particular the affine crossing time is $2+O(\varepsilon)$
+with these derivatives on the reference and the approximants.
+This regularity does not require high angular derivatives
+at fixed affine time in the middle band.
+
+
+\subsection{3. The induced metric and the two small intervals}
+
+Let $\widetilde\gamma_j(u,\xi)$ be the induced metric on
+cuts at fixed $u$ in the band of (M2). It is obtained by
+pulling back the spacetime metric by the angular derivatives
+of $X_j$ at fixed $u$. By UE-004 and (M2) it converges
+in $C^0_u C^{90}_\xi$ and its $u$ derivative converges in
+$L^p_u C^{90}_\xi$ for $1\le p<6$. In fact a $u$ derivative
+acts either on the metric in the $N$ direction or bounded
+tangential directions, or on a variation field, yielding
+the corresponding derivative of $P_j$. Evaluation at moving
+positions costs one more tangential derivative with the
+same majorant. The cut matrices have uniformly positive
+eigenvalues in this band.
+
+On a cut of constant $\lambda$ the angular tangent differs
+from the one at fixed $u$ by a multiple of the generator.
+The generator is null and orthogonal to the variations.
+Indeed $g(\dot C,J_A)$ is constant by differentiating
+$g(\dot C,\dot C)=0$ and vanishes at the vertex. Consequently
+\[
+ \begin{aligned}
+ \gamma_j(\lambda,\xi)
+      &=\widetilde\gamma_j(u_j(\lambda,\xi),\xi),\\
+ \partial_\lambda\gamma_j(\lambda,\xi)
+      &=\frac{(\partial_u\widetilde\gamma_j)(u_j(\lambda,\xi),\xi)}
+                       {\lambda'_j(u_j(\lambda,\xi),\xi)} .
+ \end{aligned}                                                       \tag{M3}
+\]
+Thus we change cuts before differentiating the metric.
+
+\step{Composition with the inverse clocks.}
+For each $\xi$ the change from $u$ to $\lambda$ has bounded
+Jacobian and inverse Jacobian. In the second equation of
+(M3) the error before composition is controlled in
+$L^p_u C^0_\xi$. For the remaining error we must evaluate
+one limiting derivative at $u_j$ and $u$. Approximate it
+by a continuous field in $L^p_u C^0_\xi$ by cutting off a
+small interval about zero. By (M1) the cost tends to zero
+uniformly in $\xi$. For the continuous field use uniform
+convergence of the inverse maps. This proves convergence in
+$\sup_\xi L^p_\lambda$ for $1\le p<6$. First work on
+compact subbands of affine time with fixed margins, using
+the neighboring regular regions at the two ends.
+
+
+\begin{proposition}[Marked data through the spatial collar]
 Define
 \[
- \phi_j=(\det_q\gamma_j)^{1/4},\quad c_j=\phi_j^{-2}\gamma_j,\quad
- S_j=\tfrac12 c_j^{-1}\partial_\lambda c_j
+  \phi_j=(\det_q\gamma_j)^{1/4},\qquad c_j=\phi_j^{-2}\gamma_j,
+             \qquad S_j=\tfrac12 c_j^{-1}\partial_\lambda c_j ,
 \]
-and use the same definitions for the reference. On any compact interval through the above spatial collar,
+and use the same definitions for the reference. On each
+compact interval through the spatial collar,
 \[
- \|\Delta c\|_\infty+\|\Delta(\gamma/\lambda^2)\|_\infty+
-       \sup_\xi\|\Delta S(\cdot,\xi)\|_{L^p_\lambda}\to0,
-                                     \qquad 1\le p<6.            \tag{M4}
+ \|\Delta c\|_\infty+\|\Delta(\gamma/\lambda^2)\|_\infty
+          +\sup_\xi\|\Delta S(\cdot,\xi)\|_{L^p_\lambda}\to0,
+                                    \qquad 1\le p<6 .              \tag{M4}
 \]
-The first two quotients at zero are read by the Jacobi limits. At the vertex, uniformly for all small $\eta>0$,
+Also $\phi_j'\to\phi'$ uniformly and both derivatives are
+$1+O(\varepsilon^2)$ for small data.
+\end{proposition}
+
+\begin{proof}
+For (M4) use (M3), the regular convergence and the
+Jacobi limits for the two quotients at zero.
+We give the separate small-interval estimates.
+At the vertex $S_j,S=O(\varepsilon\lambda)$, so
 \[
- \sup_\xi\int_0^\eta \lambda(|S_j|^2+|S|^2)d\lambda
-                                      \le C\varepsilon^2\eta^4.
+ \sup_\xi\int_0^\eta\lambda\big(|S_j|^2+|S|^2\big)\,d\lambda
+                                        \le C\varepsilon^2\eta^4 .
 \]
-At the rough cut, if $\lambda_{F,j}(\xi)=\lambda_j(0,\xi)$, the separate estimate is
+At the moving cut put $\lambda_{F,j}(\xi)=\lambda_j(0,\xi)$.
+Then
 \[
  \sup_\xi\int_{|\lambda-\lambda_{F,j}(\xi)|\le\eta}
-                    \lambda |S_j|^2 d\lambda
-                   \le C\varepsilon^2\eta^{2/3}                 \tag{M5}
+                  \lambda|S_j|^2\,d\lambda
+                           \le C\varepsilon^2\eta^{2/3},           \tag{M5}
 \]
-and analogously for the reference. Indeed the fixed-$u$ metric derivative differs from the flat pure-expansion derivative by $O(\varepsilon(1+|u|^{-1/6}))$ using the frame estimates and (M2) with its first angular variation. The inverse cut map has bounded Jacobian. The shear is zero in that flat comparison. Integration gives (M5). These bounds distinguish a shrinking vertex neighborhood and the front layer. The initial \emph{spatial} repair core made a weighted flux contribution of at most $C_M\epsilon_0^2(Ma_{\rm fill}/R)^\delta$ in UE-002. It is separated from this actual marked cone near its spatial crossing and does not supply a third unresolved interval of marked rays.
+and the same holds for the reference. Indeed the $u$
+derivative of the cut metric differs from the flat
+pure-expansion derivative by
+$O(\varepsilon(1+|u|^{-1/6}))$ by the frame bounds and
+the first angular variation in (M2). The flat shear vanishes,
+the inverse Jacobian is bounded and $|u|\le C\eta$ on the
+interval in (M5). Integration of the squared bound proves
+the estimate. The initial spatial repair core already
+contributed at most
+$C_M\epsilon_0^2(Ma_{\rm fill}/R)^\delta$ to the weighted
+flux in UE-002. That core is separated from the cone near
+the spatial crossing and leaves no further interval of
+marked rays to estimate.
 
-Finally $\phi_j(0)=0,\phi_j'(0)=1$ and the affine Raychaudhuri equation is
+
+Use the affine constraint
 \[
-       \phi_j''=-\tfrac12\operatorname{tr}(S_j^2)\phi_j .
+       \phi_j''=-\tfrac12\tr(S_j^2)\phi_j,\qquad
+                       \phi_j(0)=0,\quad \phi_j'(0)=1 .
 \]
-The determinant-normalized matrix gives the mixed shear, so its squared norm in the cut metric is $\operatorname{tr}(S_j^2)$. Under the uniform positive normalized metric comparisons the squared trace difference is bounded by $C(|S_j|+|S|)|\Delta S|$ in a fixed $q$ norm. By (M4), the uniform metric convergence and Cauchy--Schwarz, integration of the equation gives uniform convergence of $\phi_j'$ to $\phi'$ on the compact interval. The reference equation here can also be obtained by this limit: the old metric and its first derivative are continuous at the rough cut, and the source is integrable. For all sufficiently small fixed input, $\phi_j'=1+O(\varepsilon^2)$ and similarly for the reference, by the integrated estimates on shear and $\phi_j\lesssim\lambda$ there. Throughout (M4) the supremum is \textbf{outside} the one-variable $L^p$ norm. Uniform boundedness of the affine shear at the moving rough cuts is not asserted.
-
-
-\subsection{4. The enclosed domain up to the future mixed top}
-
-The following construction specifies the compact vacuum region, not just its data. Use the smooth developments in both orientations of UE-003, joined over the same regular Cauchy collar, and a common physical temporal function $\tau$ increasing to the future as in that note. It equals $-Y^{-0}$ on the past side and $Y^{+0}$ on the future side outside the initial interpolation, and the physical wave time on a smaller neighborhood of the spatial seam. Constants for ordinary derivatives in this paragraph can depend on the chosen smooth filling, although all low metric comparisons are uniform. Choose a small fixed $c>0$ inside the regular collar margin, for example with $10c<1-c_o$, then the data size sufficiently small compared with $c$. For the continuation (F) this $c$ is exactly $c_*$ of MS-4F, chosen to satisfy all these margins. Put $V_0=1+c$ in the units of the old cone.
-
-\subsubsection{Past side to the spatial cut}
-
-Away from the initial core one can use Cartesian spatial coordinates $\mathbf X=\mathbf Y^-$, adjusted to the wave coordinates at the spacelike face by the same interpolation as $\tau$. For precision the only required range on this side is $0.4\le V^-\le 2$, with a fixed initial collar past the spatial face. Outside that collar the Cartesian coordinates are the polar Cartesian pair in the annulus joined to the $Y$ chart at the centre. They are coordinates on the parameter domain. In the collar the change from the signed pair $(-Y^{-0},\mathbf Y^-)$ to the physical wave chart is $O(\varepsilon)$ in scaled $C^1$, by the tilt and initial collar estimates. Multiply the difference by a smooth cutoff equal to one on the spatial face and zero off the collar. On this fixed regular range it extends by another cutoff to a compactly supported $C^1$ perturbation of the identity in $\mathbb R^4$ with derivative size $C\varepsilon$. Such a map is injective by the Lipschitz difference estimate and has a smooth inverse onto its image with the same low bounds. This gives the claimed common coordinate pair $(\tau,\mathbf X)$ there, with $\tau=0$ and $\mathbf X$ the original spatial Cartesian labels at the seam. No global polar coordinates at the small filling centre are needed.
-
-Let $(\tau_p,\mathbf X_p)$ be the coordinates of $p_j$. Thus $\tau_p=-2+O(\varepsilon),\ \mathbf X_p=O(\varepsilon)$. For the true outgoing geodesics from $p_j$ through the spatial crossing, $\tau$ is a strictly increasing parameter. At fixed $\tau>\tau_p$ the spatial directions
+The determinant normalization gives the mixed shear and
+$\tr(S_j^2)$ is its squared norm for the cut metric.
+With the uniform normalized metric comparison we have
 \[
-  \Xi(\tau,\xi)=
-   \frac{\mathbf X(\tau,\xi)-\mathbf X_p}
-        {|\mathbf X(\tau,\xi)-\mathbf X_p|}
+       |\tr(S_j^2)-\tr(S^2)|\le C(|S_j|+|S|)|\Delta S|
 \]
-give a diffeomorphism of the sphere close to the identity in $C^1$. Also the denominator is $(\tau-\tau_p)(1+O(\varepsilon))$, and its derivative with respect to $\tau$ at fixed $\Xi$ is $1+O(\varepsilon)$. Here is the justification. On the regular portion from the vertex, compare the velocity and its first angular variation to the flat values by the geodesic and Jacobi equations in the $C^2$-small Cartesian chart. Integrating the error gives the correct factor $\tau-\tau_p$ for position and angular derivative, including near zero. On the annular band the equations at fixed $u$ in \S{}2 have $P^v,P^\omega$ and their first angular derivatives small, with $(v,\omega)$ close to $(1,\Theta(\xi))$ and $\Theta$ close to identity. Since $\tau=-(v+u)$ there, $\partial_u\tau=-1+O(\varepsilon)$ and $\partial_\xi\tau|_u=O(\varepsilon)$. Thus the change to fixed $\tau$ uses only controlled first derivatives. The Cartesian position is $(v-u)\omega$, and $\tau-\tau_p$ is bounded below by a fixed positive number here. On the remaining regular collar the same estimates follow by ordinary geodesic stability and the small coordinate interpolation. The derivative and position bounds make $\Xi$ a local diffeomorphism of degree one by closeness to the identity, hence a diffeomorphism. These estimates prove global embedding of the marked cone up to the seam and identify its inside as the smaller-radius side of a smooth radial graph $R_j(\tau,\Xi)$ centred at $\mathbf X_p$.
+in a fixed $q$ norm. The reference obeys the same integrated
+constraint since its first metric derivative is continuous
+at the cut and its source is integrable. One can also obtain
+this equation by the limit. Integration, Cauchy--Schwarz,
+(M4) and uniform metric convergence give uniform convergence
+of the slopes. Since $\phi_j\lesssim\lambda$ and the weighted
+shear integral is $O(\varepsilon^2)$ by the regular estimates
+and the two small-interval estimates, the claimed bounds
+on both slopes follow.
+\end{proof}
 
-In the portion $V^-\ge.5$ retain the closed region
+The supremum in (M4) is outside the radial integral. These
+estimates make no pointwise uniform assertion on the shear
+at the moving cuts.
+
+
+\subsection{4. Enclosing the smooth solution up to the mixed top}
+
+The two smooth developments of UE-003 have a common
+regular spacelike collar. Use the physical temporal
+function $\tau$ constructed there, increasing toward the
+physical future. Outside the initial interpolation it is
+$-Y^{-0}$ in the past and $Y^{+0}$ in the future. In a
+smaller neighborhood of the seam it equals the physical
+wave time. The low metric bounds below are uniform, whereas
+constants for ordinary derivatives may depend on the
+individual smooth filling.
+
+Choose a small fixed $c>0$ within the regular collar margin,
+for instance with $10c<1-c_o$, and subsequently take the
+data small relative to $c$. The continuation (F) uses
+exactly this $c=c_*$ of MS-4F with all the margins below.
+Set $V_0=1+c$ in the units of the original cone.
+
+\subsubsection{The past side up to the spatial cut}
+
+In the fixed range $.4\le V^-\le2$ take Cartesian spatial
+coordinates $\mathbf X=\mathbf Y^-$ with the same kind
+of interpolation to the wave chart as for $\tau$.
+Off the collar these are polar Cartesian coordinates in
+the annulus and the joined $Y$ chart in the centre.
+In the regular collar the coordinate change from
+$(-Y^{-0},\mathbf Y^-)$ to physical wave coordinates is
+$O(\varepsilon)$ in scaled $C^1$ by the initial and tilt
+estimates. Multiply the difference by a smooth cutoff
+equal to one near the spatial face and zero off the collar.
+On the fixed range in question this difference extends,
+by a further cutoff in an enlarged collar, to a compactly
+supported $C^1$ perturbation of zero on $\mathbb R^4$
+with derivative bounded by $C\varepsilon$. Adding it to
+the identity gives an injective map by the Lipschitz
+bound and a smooth inverse on the image with the same
+low estimates. Hence the pair $(\tau,\mathbf X)$ gives
+coordinates with $\tau=0$ and $\mathbf X$ the original
+Cartesian labels on the seam. We will need no global
+polar coordinates at the small spatial filling centre.
+
+Let $(\tau_p,\mathbf X_p)$ be the coordinates of $p_j$.
+We have $\tau_p=-2+O(\varepsilon)$ and
+$\mathbf X_p=O(\varepsilon)$. Along the true outgoing
+geodesics the parameter $\tau$ increases strictly.
+For fixed $\tau>\tau_p$ up to the crossing, write
 \[
-  \tau_p\le\tau\le0,\qquad |\mathbf X-\mathbf X_p|\le R_j(\tau,\Xi),
+ r(\tau,\xi)=|\mathbf X(\tau,\xi)-\mathbf X_p|,\qquad
+             \Xi(\tau,\xi)=
+                      \frac{\mathbf X(\tau,\xi)-\mathbf X_p}
+                           {r(\tau,\xi)} .
 \]
-including the centre and the vertex by continuity. Retain the entire part of the past development $V^-<.5$ down to the spatial seam. This latter piece is strictly inside the radial graph on the overlap: in the model $V^-=.5$ implies $-\,\tau\le.6$ and $|\mathbf X|\le1$, while the cone radius is at least $1.4$, and these strict margins persist on a small band. The upper bound $V^-=2$ creates no boundary. Indeed $-\,\tau\le 2+O(\varepsilon)$ and the graph encloses only radii at most $2+\tau+O(\varepsilon)$, so $V^-\le5/3+O(\varepsilon)$ on this part. This also verifies coverage by the given coordinate range. At $\tau=0$ the retained portion is exactly the spatial ball enclosed by the marked crossing sphere. The only nonspatial boundary of this past piece is the cone including its apex.
+We claim that $\xi\mapsto\Xi$ is a diffeomorphism of the
+sphere close to the identity in $C^1$, that
+$r=(\tau-\tau_p)(1+O(\varepsilon))$, and that the radial
+derivative in $\tau$ at fixed $\Xi$ is $1+O(\varepsilon)$.
 
-\subsubsection{Future side from the spatial cut}
 
-In the forward development $(u^+,v^+,\omega^+)$ near the spatial crossing, the very same true null hypersurface computed above in the common regular collar is a graph
+To prove these estimates near $p_j$ compare the velocity
+and its first angular variation to the flat values by
+the geodesic and Jacobi equations in the $C^2$-small
+Cartesian chart. Integration gives a factor $\tau-\tau_p$
+in the errors of both position and angular derivative.
+In the band of (M2), $P^v,P^\omega$ and their first
+angular derivatives are small, with $(v,\omega)$ close to
+$(1,\Theta(\xi))$ and $\Theta$ close to the identity.
+There $\tau=-(v+u)$ and
+$\partial_u\tau=-1+O(\varepsilon)$ along the geodesics,
+$\partial_\xi\tau|_u=O(\varepsilon)$. The change to fixed
+$\tau$ thus uses only controlled first derivatives.
+The position is $(v-u)\omega$ and $\tau-\tau_p$ has a
+strict positive lower bound in this band. On the remaining
+regular collar use ordinary geodesic stability and the
+small coordinate interpolation.
+
+These bounds make $\Xi$ a local diffeomorphism of degree
+one by $C^1$ closeness, hence a diffeomorphism. For the
+radial derivative at fixed $\Xi$ include the contribution
+of the inverse angular map. Its $\tau$ derivative is
+$O((\tau-\tau_p)^{-1})$ at worst, whereas
+$\partial_\xi r=O(\varepsilon(\tau-\tau_p))$.
+This proves the claim. It gives global embedding to the
+seam and identifies the inside as the smaller-radius side
+of the smooth radial graph $R_j(\tau,\Xi)$ about $\mathbf X_p$
+away from the apex.
+
+For $V^-\ge.5$ retain the closed region
 \[
-                   u^+=U_j(v^+,\omega^+).
+       \tau_p\le\tau\le0,\qquad
+                    |\mathbf X-\mathbf X_p|\le R_j(\tau,\Xi),
 \]
-For $1-2c\le v^+\le1+2c$ this follows by the inverse function theorem from the flat model $u^+=-1$ with $v^+=\lambda-1$ and $\omega^+=\xi$. Use a slightly smaller $c$ at the outset to keep that entire band in the known collar, including the slight extensions across the spatial seam. The angular map on the cuts is a diffeomorphism by the same degree-one argument. The graph and its parametrisation have $C^{86}$ deviations $O(\varepsilon)$ by \S{}2, the collar and the high tangential bounds on $f^+$. The true cone embedding and the unshifted labels $v^+,y^+,\omega^+$ there converge in the corresponding lower norms. The shifted graph contains the future-front shift $f^+$, for which only the uniform estimate is needed. No distinguished limiting future-front shift is asserted. The value $v^+=1$ need not be exactly the crossing for the approximants. On the initial cut $u^+=-v^+-f^+(v^+,\omega^+)$ the difference $-v^+-f^+-U_j$ has derivative $-1+O(\varepsilon)$ at fixed $\omega^+$. Its unique zero lies in $|v^+-1|\le C\varepsilon$. This is the same sphere as the one bounding the preceding spatial ball, since both calculations are in the identical solution on the seam.
+including the centre and vertex by continuity. Retain
+the entire portion $V^-<.5$ down to the spatial seam.
+This latter portion is strictly inside on the overlap.
+Indeed in the model at $V^-=.5$ one has
+$-\tau\le.6$, $|\mathbf X|\le1$, and the cone radius is
+at least $1.4$. The strict margins persist on a small band.
+At the opposite end $\tau\ge-2-O(\varepsilon)$ and the
+retained radii are bounded above by $2+\tau+O(\varepsilon)$.
+Thus $v^-\le1+O(\varepsilon)$ in the annulus and
+$V^-\le5/3+O(\varepsilon)$ on the cap. No boundary arises
+from $V^-=2$. The retained portion at $\tau=0$ is exactly
+the ball enclosed by the true crossing sphere. Its only
+nonspatial past boundary is the cone with its vertex.
 
-Keep the forward region up to $V^+=V_0$. In its incoming chart where $v^+\ge1-2c$ take the portion
+
+\subsubsection{The future side from the spatial cut}
+
+In the common regular collar the very same hypersurface,
+now in the forward chart, is a graph
 \[
-                          u^+\ge U_j(v^+,\omega^+).
+                     u^+=U_j(v^+,\omega^+).
 \]
-At $v^+=1-2c$ the entire initial-to-interior segment satisfies this with strict margin. For smaller $v^+$ and throughout the central chart retain all points. This gives precisely the smaller-radius side of the cone in the shared spatial collar. The graph lies strictly in its regular part, with no interaction with the positive-$u^+$ central interface. The only new lateral boundary is the actual piece of $C_j$ from the spatial crossing to $v^+=V_0$. The future top consists of the two faces
+Use the inverse function theorem for $1-2c\le v^+\le1+2c$
+about the flat values $u^+=-1$, $v^+=\lambda-1$,
+$\omega^+=\xi$. Choose $c$ small enough in advance to
+keep this band within the collar, including the small
+extensions across the seam. The angular map on every cut
+is a diffeomorphism by the same degree-one argument.
+By the restart above, the collar and the tangential
+estimates on $f^+$, the graph and parametrization have
+$C^{86}$ deviations $O(\varepsilon)$. The cone embedding
+and the unshifted labels $v^+,y^+,\omega^+$ converge at
+the corresponding lower orders. The shifted graph contains
+$f^+$, for which only the uniform estimate is used here.
+We need no prescribed limiting future shift.
+
+On the initial face $u^+=-v^+-f^+(v^+,\omega^+)$.
+At fixed $\omega^+$ the difference $-v^+-f^+-U_j$
+has derivative $-1+O(\varepsilon)$. Its unique zero
+satisfies $|v^+-1|\le C\varepsilon$ and need not have
+$v^+=1$. The sphere is the same as the boundary of the
+preceding spatial ball because both descriptions use the
+identical solution on the seam.
+
+Keep the forward region up to $V^+=V_0$. In its incoming
+chart for $v^+\ge1-2c$ take
+\[
+                         u^+\ge U_j(v^+,\omega^+).
+\]
+At $v^+=1-2c$ the whole initial-to-interior segment
+satisfies the strict inequality. For smaller $v^+$ and
+in the central chart retain everything. This selects
+the inside of the same cone in the shared spatial collar.
+The graph stays strictly in the regular part, away from
+the positive-$u^+$ central interface. The only new
+lateral boundary is the true cone from the spatial
+crossing to $v^+=V_0$.
+
+The top has the two faces
 \[
  \begin{aligned}
  I_j&=\{v^+=V_0,\quad U_j(V_0,\omega^+)\le u^+\le V_0/5\},\\
  B_j&=\{Y^{+0}=6V_0/5,\quad |\mathbf Y^+|\le(2/3)Y^{+0}\}.
- \end{aligned}                                                     \tag{M6}
+ \end{aligned}                                                       \tag{M6}
 \]
-They meet at the common regular rim. After division of lengths by $V_0$ this is the full old portion through the normalized incoming face $v=1$, with its nominal outer corner $u=-1/V_0$ perturbed by $O(\varepsilon)$. The full spacelike disk in (M6) is part of the solution. The two directions of construction supply a common spacelike collar across the seam, so there is neither a missing interior wedge nor an additional boundary at the seam.
+They meet at a common regular rim. After dividing lengths
+by $V_0$ we obtain the full old region through $v=1$
+with outer corner $u=-1/V_0+O(\varepsilon)$. The entire
+spacelike disk in (M6) belongs to the solution. The
+two evolutions agree in a spacelike collar, so there is
+no additional boundary or missing wedge at their seam.
 
-\subsubsection{Causal and affine continuation on this compact part}
 
-The preceding closed region is compact at every chosen positive filling. The only past characteristic boundary is the genuine $C_j$ from the regular vertex through the indicated corner. It is a one-sided future barrier for causal curves starting on the inside. For example use a local defining function $F$ positive on the outside. Its null gradient gives $dF(Z)\le0$ at the boundary for future causal $Z$, with the orientation fixed by the flat radial graph. The same orientation holds along the whole regular cone by continuity. In a smooth compact collar away from the vertex, maximizing $dF(Z)$ over the causal directions $d\tau(Z)=1$ gives a locally Lipschitz function of position, by the smooth metric and the uniform temporal margin. Its value is zero on the boundary. Hence $dF/d\tau\le C|F|$ near the boundary, and Gronwall prevents crossing outward or reaching the boundary in finite time from a strictly interior point. At the vertex use the regular local null exponential cone. In particular a null normal directed into the region cannot leave on a different generator of the past cone. The same argument uses $U_j-u^+$ on its forward collar. No global boundary of the construction other than (M6) lies to the future.
+\subsubsection{Causal and affine continuation in the compact region}
 
-A causal curve still in the compact region has bounded coordinate speed when parametrized by $\tau$ on finitely many compact charts, equivalently bounded speed in a smooth auxiliary Riemannian metric. Thus it has an endpoint as its bounded time increases to a supremum. An interior endpoint allows continuation. For an affinely parametrised null geodesic set $Z=\dot\gamma/\dot\tau$. Then
+The preceding closed region is compact for every fixed
+positive filling. Its only past characteristic boundary
+is $C_j$ from the regular vertex to the indicated corner.
+This boundary is a one-sided future barrier for causal
+curves starting inside.
+
+Indeed take a local defining function $F$ positive on the
+outside. At the boundary $dF(Z)\le0$ for future causal
+$Z$, by nullness and the orientation of the radial graph.
+This orientation persists by continuity on the entire
+regular cone. Away from the vertex, maximize $dF(Z)$
+over causal vectors with $d\tau(Z)=1$ in a smooth
+collar. This maximum is locally Lipschitz in the base
+point by the smooth metric and the strict temporal
+margin, for instance by parametrizing these vectors by
+a closed unit ball in a smooth orthonormal frame.
+The maximum is zero on the boundary. Hence
+$dF/d\tau\le C|F|$ near it, and Gronwall keeps $F$
+strictly negative for a curve starting inside on any
+finite such interval. In the forward collar use
+$F=U_j-u^+$. At the vertex use the ordinary local null
+exponential cone. Thus even a null normal first directed
+into the region cannot leave on a different generator of
+its past boundary. The only future boundary is (M6).
+
+For a causal curve in the compact region, parametrization
+by $\tau$ bounds the speed in an auxiliary Riemannian
+metric by compactness and the strict temporal margin.
+There is an endpoint when the bounded time tends to
+its supremum, with continuation at any interior endpoint.
+For an affinely parametrized null geodesic let
+$Z=\dot\gamma/\dot\tau$. Then
 \[
-                  \frac{d}{d\tau}\log\dot\tau
-                               =\nabla^2\tau(Z,Z).
+           \frac{d}{d\tau}\log\dot\tau=\nabla^2\tau(Z,Z).
 \]
-This has a finite uniform bound on that fixed smooth compact region. Consequently a finite affine endpoint has finite limiting velocity as well as position by the geodesic equation, and the geodesic extends in a smooth continuation across (M6). Bounds on the Hessian here need not be independent of $j$. At a null part of (M6) a tangent future geodesic can follow its generator to the rim; that segment is also in the fixed compact region. These assertions isolate the further future completeness problem to the extension past (M6).
+The right side is bounded on this fixed smooth compact
+region. Hence at a finite affine endpoint the geodesic
+has bounded speed, bounded away from zero, and the
+geodesic equation gives a limiting velocity. It extends
+in a smooth continuation across (M6). The Hessian bound
+here may depend on $j$. A geodesic tangent to the null
+part of the top can follow a generator to the rim, still
+in the compact region. This reduces the rest of the
+completeness proof to the extension beyond (M6).
 
-\section{MS-4F. A single continuation fixed before repair}
 
-Here is a particular continuation for which the application to the conformal problem can be made without smoothing any separately prescribed far profile. This is the shorter choice from the earlier draft. The main application uses the actual prescribed interval and UE-006 instead. The compact older solution in a neighborhood of the spatial crossing is the same in either construction.
+\section{MS-4F. A shorter continuation fixed before repair}
 
-Fix the pre-truncation region of the reference, $k=300$, the Cauchy collar and $c_o$ of UE-002. Before choosing any filling fix
+The main application uses the full outgoing sheet of
+GC-024c--e and the next section. Here is a separate
+continuation that uses only the cone germ through a
+regular neighborhood of the spatial crossing. It needs
+no smoothing of a separately prescribed far profile.
+The compact solution in that neighborhood is the same
+for both constructions.
+
+Fix the reference before truncation, $k=300$, the Cauchy
+collar and $c_o$ of UE-002. Before any filling take
 \[
+ \begin{gathered}
  0<c_*<\min(1/100,(1-c_o)/10),\quad
- V_0=1+c_*,\quad \rho=c_*/40,\quad
- A_1=2+2c_*,\qquad A_2=2+3c_* .
+ V_0=1+c_*,\quad \rho=c_*/40,\\
+                      A_1=2+2c_*,\qquad A_2=2+3c_* .
+ \end{gathered}
 \]
-Decrease $c_*$ once, if necessary, so the regular neighborhood in UE-005 contains the closed affine interval $[2-4c_*,2+5c_*]$ in the natural marking. This is possible from the fixed spatial collar in the flat model, with strict margins. All smallness bounds are imposed afterwards. With $t=(\lambda-A_1)/(A_2-A_1)$ take
+Decrease $c_*$ once if needed to make the regular
+neighborhood of UE-005 contain the closed affine interval
+$[2-4c_*,2+5c_*]$ in the natural marking. This can be
+done with strict margins in the flat spatial collar.
+Choose all data smallness thresholds afterwards.
+With $t=(\lambda-A_1)/(A_2-A_1)$ put
 \[
  d(s)=\begin{cases}\exp(-1/s),&s>0,\\0,&s\le0,\end{cases}
- \qquad \chi(\lambda)=\frac{d(3/4-t)}{d(3/4-t)+d(t-1/4)} .
+ \qquad
+ \chi(\lambda)=\frac{d(3/4-t)}{d(3/4-t)+d(t-1/4)} .
 \]
-The following prescription is a map of the actual regular cone germ. Use it first on the \textbf{unrepaired} reference and fix that entire reference once and for all. Use the same map on each true repaired cone. The latter cones are supplied only after choosing the vertices in UE-005. Use the original affine and direction labels and leave everything through $A_1$ unchanged. On $[A_1,A_2]$ put
+
+Apply the following rule first to the unrepaired reference.
+Fix that entire reference, then apply the same rule to
+each true cone obtained from UE-005. Keep the original
+affine and direction labels and all data through $A_1$.
+On $[A_1,A_2]$ put
 \[
- c=q\exp\!\left(\chi\log(q^{-1}c^{\rm true})\right),\qquad
- V=\lambda-1+\chi\big(v^{\rm near}(\lambda,\xi)-\lambda+1\big).
- \tag{F}
+ \begin{aligned}
+ c&=q\exp\big(\chi\log(q^{-1}c^{\rm true})\big),\\
+ V&=\lambda-1+\chi\big(v^{\rm near}(\lambda,\xi)-\lambda+1\big).
+ \end{aligned}                                                       \tag{F}
 \]
-Here $v^{\rm near}$ is the incoming optical label $v^+$ on the true cone in the regular spatial collar. For the reference it is the old $V_R$, since that function is optical with the prescribed value and sign on the spatial slice. Continue $c=q$, $V=\lambda-1$ on $\lambda\ge A_2$. These two functions then agree \textbf{exactly} on the entire common tail for all repairs and the reference. Equation (MS.1) determines $\phi$ from the true value and derivative at $A_1$. We do not prescribe identical full cut metrics or transverse data on the tail.
+Here $v^{\rm near}$ is the incoming optical label $v^+$
+on the true cone in the regular collar. For the reference
+it is $V_R$ by the eikonal equation with the prescribed
+value and sign at the spatial face. Continue $c=q$ and
+$V=\lambda-1$ on $\lambda\ge A_2$ for every cone. The
+full physical metric still has its own area factor
+$\phi$, determined by (MS.1) with the true value and
+derivative at $A_1$.
 
-The logarithm in (F) is symmetric and trace free relative to $q$. On this interval $c^{\rm true}-q$ and $v^{\rm near}-\lambda+1$ are $O(\varepsilon)$ in $C^{86}$ by UE-005 and the regular collar. For the reference one has the additional spare derivatives from GC-010 and GC-017e. In particular, composing with the fixed cutoff costs only a constant depending on $c_*$. The determinant stays normalized and $V_\lambda=1+O_{C^{85}}(\varepsilon)>0$. With $S=c^{-1}c'/2$ the coefficient in (MS.1) is $O(\varepsilon^2)$ in $C^{84}$ here and is zero after $A_2$. The integral formula for the solution on the transition is
+
+The matrix logarithm in (F) is symmetric and trace free
+relative to $q$. On the transition the deviations
+$c^{\rm true}-q,v^{\rm near}-\lambda+1$ are
+$O(\varepsilon)$ in $C^{86}$ by the regular collar and
+UE-005, with the extra reference orders from GC-010 and
+GC-017e. The fixed cutoff costs constants depending on
+$c_*$. We retain determinant normalization and
+$V_\lambda=1+O_{C^{85}}(\varepsilon)>0$. With
+$S=c^{-1}c'/2$ the coefficient in (MS.1) is
+$O(\varepsilon^2)$ in $C^{84}$ on this interval and
+zero beyond it. We have
 \[
- \phi(\lambda)=\phi(A_1)+(\lambda-A_1)\phi'(A_1)
- -\tfrac12\int_{A_1}^\lambda(\lambda-z)\operatorname{tr}(S^2)(z)\phi(z)\,dz .
+ \begin{aligned}
+ \phi(\lambda)
+   &=\phi(A_1)+(\lambda-A_1)\phi'(A_1)\\
+   &\quad-\tfrac12\int_{A_1}^\lambda
+                   (\lambda-z)\tr(S^2)(z)\phi(z)\,dz .
+ \end{aligned}
 \]
-Take angular derivatives first. The terms with the highest derivative on $\phi$ have the original bounded kernel. Every other term contains only lower angular derivatives of $\phi$, so iteration or Gronwall bounds the differentiated errors by the initial errors and $C\varepsilon^2$. One affine derivative removes the factor $\lambda-z$. Higher affine derivatives use (MS.1). Subtraction gives convergence at the same lower orders from UE-005. Thus $\phi-\lambda,\phi'-1=O_{C^{84}}(\varepsilon)$ on the transition, and $\phi=A(\xi)\lambda+B(\xi)$ after it, with $A-1,B=O_{C^{83}}(\varepsilon)$ and both coefficients converging in $C^{83}$. The reference has the higher orders required in UE-006. Each repaired profile is smooth, with every derivative agreeing at the two splice boundaries because $\chi$ is locally constant there. The estimates (O1) now follow exactly by the integrals of UE-005, the fixed transition and the common zero shear on the tail. Late cuts $\widetilde v=A(\xi)\lambda+B(\xi)$ give exactly $\widetilde v^2 q$ on the cuts, so that the characteristic initial hypersurface is asymptotically flat. This last clock is used solely to exhibit round cuts.
+Take angular derivatives first. At every order the highest
+derivative of $\phi$ has the original bounded kernel.
+All other terms involve only lower derivatives of $\phi$,
+so induction and Gronwall control the errors by the initial
+errors and $C\varepsilon^2$. The first affine derivative
+removes $\lambda-z$, and further derivatives use (MS.1).
+Subtraction gives convergence at the same lower orders.
 
-The reference obtained from (F) is a choice of controlled outgoing characteristic continuation of the matched interior and bounded-ratio exterior. Its incompleteness and maximality require MS-R1--3. They are not a consequence of retaining a singular germ inside some larger spacetime. For a preassigned reference, including one retaining a longer regular RSR collar, use the longer variant of UE-006 \S{}\S{}1--3 in place of (F) only after fixing its free data independently of the repair and verifying the stated radial bounds. In that variant smooth approximations to the fixed free data are allowed and there need not be a common exact conformal tail. Both prescriptions are fixed independently of the final sequence. The earlier construction of the homogeneous cap uses its own limiting argument for the chosen front.
+Thus $\phi-\lambda,\phi'-1=O_{C^{84}}(\varepsilon)$ on
+the transition. Beyond it $\phi=A(\xi)\lambda+B(\xi)$
+with $A-1,B=O_{C^{83}}(\varepsilon)$ and both coefficients
+converging in $C^{83}$. The reference has the additional
+regular orders needed in UE-006. Every repaired profile is
+smooth, agreeing to all orders at the two splice boundaries
+by constancy of $\chi$ there. The integrals in UE-005,
+the fixed transition and the common zero shear on the
+tail prove (O1) below. Late cuts of
+$\widetilde v=A(\xi)\lambda+B(\xi)$ have metric
+$\widetilde v^2q$, giving the required round foliation.
+This last clock is only used to exhibit such cuts.
 
-\section{UE-006. Constraint-preserving continuation of the actual cone and preparation for MS-5}
+The short choice (F) still requires MS-R1--3 for the
+incompleteness and maximality of its reference. Retaining
+a singular germ alone would not prove those assertions.
+For the full prescription, including a preassigned longer
+regular collar, we instead fix all free data independently
+of the final repairs and verify the radial bounds below.
+There need be no common exact conformal tail across repairs
+in that case. The earlier construction of a homogeneous
+cap has its own limiting argument with the chosen front.
+
+
+\section{UE-006. Continuation of the complete cone and preparation for MS-5}
 
 \subsection{Statement and hypotheses}
 
-Take the smooth genuine cones and the enclosed domains of UE-005. Work in the natural near-Minkowski marking until the final comparison. Assume that the chosen reference cone has a controlled regular completion after the spatial crossing, in the following precise sense. In the true marked affine parameter $\lambda$ and direction labels $\xi$, on a fixed segment from a neighborhood of the crossing through $\lambda=L_b+2$, its determinant-normalized metric $c$, with $\det_q c=1$, is $C^{87}$ close to the unit direction metric $q$ with size $C\varepsilon$. The affine factor $\phi$ is close to $\lambda$ there in $C^{86}$ with the same size. Require $c$ independent of $\lambda$ on $[L_b,\infty)$, with $\phi'$ positive there. Constants may depend on the chosen fixed $L_b$ and on the earlier parameters of the reference. Here $L_b$ is taken larger than the regular overlap. One can replace these assumptions by the equivalent controlled free conformal data on that finite interval and trace values of $\phi,\phi'$ from the preceding regular segment. Below we explain the choice of such a completion in the RSR construction. This is a choice on constructing the reference. Unspecified appended profiles with only angular smallness require separate verification of the radial estimates.
+Use the smooth genuine cones and compact solutions of UE-005.
+Work first in the natural near-Minkowski marking. The
+full prescription of GC-024c--d satisfies the following
+conditions. We also state them for testing an independently
+fixed regular completion.
 
-There are smooth outgoing free data from the true marked vertex, agreeing with the compact vacuum solution on an open crossing and corner overlap, with exact affine Raychaudhuri, a shear-free affine tail starting at a fixed parameter and positive slopes everywhere. They have
+\begin{assumption}[Regular completion]
+In marked affine distance $\lambda$ and directions $\xi$,
+on a fixed regular segment from a neighborhood of the
+spatial crossing through $\lambda=L_b+2$ assume
+\[
+ \det_q c=1,\qquad
+ \|c-q\|_{C^{87}}+\|\phi-\lambda\|_{C^{86}}\le C\varepsilon .
+\]
+Here $L_b$ exceeds the regular overlap. On $[L_b,\infty)$
+require $c$ independent of $\lambda$ and $\phi'>0$.
+Preserve the genuine germ on the overlap below and use the
+strictly increasing regular clock of \S{}3 with its stated
+bounds. Constants may depend on $L_b$ and the earlier
+parameters of the fixed reference.
+\end{assumption}
+
+The metric conditions also follow from the controlled
+conformal data on the finite interval and the two initial
+values $\phi,\phi'$ on the preceding regular segment
+by (MS.1). A profile with only angular estimates would
+require further checks.
+
+\begin{proposition}[Continuation of the actual rays]
+There are smooth outgoing free data from the true vertices
+agreeing with the compact vacuum solutions on an open
+crossing and corner overlap. They satisfy affine Raychaudhuri
+exactly, have positive slopes everywhere and are shear free
+past a fixed affine parameter. In the original marking
 \[
  \begin{aligned}
- &\sup_{\lambda,\xi}\big(
-          |c_j-c|+|\phi_j/\lambda-\phi/\lambda|+
-               |\phi_j'-\phi'|\big)\longrightarrow0,\\
- &\sup_\xi\int_0^\infty\lambda\,|S_j-S|_q^2\,d\lambda
-                  \longrightarrow0,\qquad
-     \|\phi_j'(\infty)-\phi'(\infty)\|_{C^0_\xi}\longrightarrow0 .
- \end{aligned}                                                    \tag{O1}
+ &\sup_{\lambda,\xi}\big(|c_j-c|+
+     |\phi_j/\lambda-\phi/\lambda|+|\phi_j'-\phi'|\big)\to0,\\
+ &\sup_\xi\int_0^\infty \lambda|S_j-S|_q^2\,d\lambda\to0,
+     \qquad \|\phi_j'(\infty)-\phi'(\infty)\|_{C^0_\xi}\to0 .
+ \end{aligned}                                                       \tag{O1}
 \]
-In fact $\sup_\xi\|S_j-S\|_{L^p_\lambda}\to0$ for $1\le p<6$. The topology here is that of the cone itself. These are characteristic data compatible with the vacuum corner and with the old compact solution. A solution of the further characteristic problem, such as the one required in MS-5, is needed to realize the entire future end. This note supplies its inputs, including a fixed two-sided overlap.
+Also $\sup_\xi\|S_j-S\|_{L^p_\lambda}\to0$ for
+$1\le p<6$.
+\end{proposition}
 
-\subsection{1. Choice of regular completion for a constructed RSR reference}
-
-Before the final constant dilation let $a_0$ denote the outgoing gluing parameter and write $U=-a_0^2$ for the cone being completed. On the compact overlap $a_0/2\le V_R\le a_0$ the ratio $V_R/(-U)$ is bounded above by the fixed number $a_0^{-1}$. The regular-strip estimates of GC-010 through this finite ratio, with sufficiently large derivative reserve, give small deviations from the flat values in any of the fixed orders required here. The change to the RSR angular gauge with shift along the other null direction is an ordinary transport on a compact regular region. Along $V_R$ fixed its trajectories run from $U=-V_R$ to $U=-a_0^2$. All ratios there are between $1$ and $a_0^{-1}$. The transport and its variational equations therefore give small high finite derivatives of the change and its inverse, allowing the constants to depend on $a_0$. Use also a few extra derivatives for the shift transformed by a first derivative of this map. Thus on the overlap the lapse, angular shift, and angular metric divided by $(V_R+a_0^2)^2$ have the requisite high-order smallness from $1,0,q$ in that gauge. This includes radial derivatives on this regular interval.
-
-One can arrange the free appended profiles of RSR \S{}8 as follows. Keep all data on the overlap. In this paragraph use the angular labels in which the outgoing generator is $D=\partial_{V_R}+b\partial_\theta$. Split the raw angular metric as $R^2c_0$ with $R=(\det_q\gamma)^{1/4}$ and $\det_q c_0=1$. Extend the logarithm $\log(q^{-1}c_0)$, the deviation $\log\Omega$, the shift $b$, and $R/(V_R+a_0^2)-1$ past $a_0$ in high finite $C^m$, with $m$ chosen larger than the orders being used. A finite linear combination of reflections with matching Taylor coefficients and a fixed-width cutoff gives such extensions, at cost depending on $a_0,m$. The logarithm is symmetric and trace-free in the reference metric $q$. Cut the first three deviations to zero on a fixed subsequent regular interval. Use the logarithm and exponential to preserve the normalized positive angular metric and lapse. For the raw conformal representative one can multiply the normalized metric by the square of any positive extension of $R$ agreeing on the original interval and equal to one after the cutoff; for example first extend $R/(V_R+a_0^2)-1$ as above and then use a separate positive radial transition of the background factor. Thus the raw gluing data agree exactly with the preceding solution and take the values $(q,1,0)$ beyond a fixed terminal parameter, which can be taken $\le2$ before dilation. Angular derivatives of the raw conformal factor remain controlled. The physical area factor is solved by the null constraint and is distinct from this arbitrary raw conformal representative.
-
-In this gauge $D$ is proportional to the affine tangent and $\nabla_DD=2D(\log\Omega)D$: the null gradient of the retarded coordinate is affine and equals $\Omega^{-2}D$ up to its fixed normalization. The Lie labels are recovered by $d\theta/dV_R=b$, and $d\lambda/dV_R$ is a positive ray constant times $\Omega^2$ fixed from the old affine normalization. These are ODEs over a fixed compact interval with small high derivatives of their coefficients. The initial angular identification and clock are the ones from the preceding regular portion. In the original shift gauge $d\lambda/dV_R=\Omega^2$ with the unit vertex normalization of UE-004, unchanged by a pure angular coordinate change. This gives $1+O(\varepsilon)$ speed in scaled units, with high angular derivatives of its deviation, and the Lie-label map remains close to the identity. After the raw shift and lapse deviations vanish, the speed is constant on each ray and the Lie angular map is fixed. Pulling back the conformal class and normalizing its determinant gives precisely a $C^{87}$-small deviation in the marked variables on the required compact interval, with constant $c$ thereafter. Derivatives of the pullback require one additional derivative of the angular map. The affine origin at the crossing and its angular derivatives were fixed by the preceding regular geometry, including (R). Finally integrate $\phi''=-(1/2)\operatorname{tr}(S^2)\phi$ from the earlier regular segment. Gronwall and its differentiated equations on this fixed interval give the asserted regular bounds and positive radial derivative, by choosing the original small parameter sufficiently small after fixing $a_0,L_b$. The derivative remains constant thereafter.
-
-This explicitly controlled choice is stronger than the angular estimate as printed in the RSR proposition on compatible outgoing gluing data (arXiv:1912.08478v2, \S{}8, source lines 3772--3790). That angular estimate by itself does not imply small high radial derivatives. A rapidly oscillating high-frequency radial profile can have small angular derivatives of all orders with no small $C^{80}$ radial bound. The argument here uses the freedom to make a controlled choice, or assumes a fixed reference for which those bounds have been verified. The early data and their rough cut are unchanged.
+These are statements about the data of the whole cone,
+including their compatibility with the compact solution.
+Realizing the entire future end requires the additional
+characteristic evolution and spacelike continuation in
+MS-5. We next verify the inputs, including the two-sided
+optical overlap.
 
 
-\subsection{2. A smooth approximation of the full preassigned profile}
+\subsection{1. The regular completion of a constructed RSR reference}
 
-Use this on the whole reference with the regularity verified in GC-024c--d. The short prescription (F) uses only the overlap and \S{}3. Choose $c_*>0$ as the constant called $c$ in UE-005 \S{}4, decreasing it initially so that the available open regular collar of the true cones and the unchanged part of the preassigned reference both contain
+\step{The actual old overlap.}
+Before the constant dilation put $U=-a_0^2$ for the cone
+to be completed. On $a_0/2\le V_R\le a_0$ in those units
+the ratio $V_R/(-U)$ is bounded by the fixed number
+$a_0^{-1}$. The regular estimates of GC-010 through this
+ratio with a sufficiently large reserve give all the
+fixed orders required here. The change to the RSR angular
+gauge with shift in the other null direction is a regular
+transport at fixed $V_R$, from $U=-V_R$ to $U=-a_0^2$.
+All ratios on those trajectories lie in $[1,a_0^{-1}]$.
+The transport and its variations give the small mixed
+derivatives of the change and its inverse, with constants
+depending on $a_0$. Allow additional derivatives for the
+transformed shift, which uses a first derivative of the
+map. The lapse, angular shift and metric divided by
+$(V_R+a_0^2)^2$ are close to $1,0,q$ in the new gauge,
+including radial derivatives.
+
+On the full sheet in the theorem use exactly the choice
+of GC-024d, including the angular map and late lapse
+chosen there to make the physical terminal spheres round
+in the shifted coordinates. That construction uses only
+ordinary mixed derivatives on the regular interval. In
+particular its output for $L_b=3/a_0^2+4$ in dilated units
+has the stated bounds. The verification below explains
+the role of each of its regularity properties. We allow
+a different controlled completion only if it is the one
+fixed for the comparison.
+
+\step{Regular free profiles.}
+For clarity an alternative controlled choice in RSR
+\S{}8 can be made directly in the angular labels in
+which $D=\partial_{V_R}+b\partial_\theta$ generates the
+outgoing sheet. Retain the exact overlap. Write the raw
+angular metric as $R^2 c_0$, $R=(\det_q\gamma)^{1/4}$,
+$\det_q c_0=1$. Extend
 \[
-              2-4c_*\le\lambda\le 2+5c_*.
+   \log(q^{-1}c_0),\qquad \log\Omega,\qquad b,\qquad
+                                  R/(V_R+a_0^2)-1
 \]
-The small data are chosen after this fixed interval, in particular $\varepsilon\ll c_*$. Set $V_0=1+c_*$. Write $c_j^{\rm true}$ for the normalized cone metric from the genuine null exponential map through that interval. By UE-005 this converges to the uncut reference germ in $C^{86}$ there. In the variant at issue here this is exactly the preassigned profile on this whole interval. In the sequel use
+past $a_0$ in finite $C^m$ of higher order than needed.
+A finite linear combination of reflected dilations with
+matching Taylor coefficients and a fixed-width cutoff
+gives such extensions, at cost depending on $a_0,m$.
+Cut the first three deviations to zero on a fixed
+subsequent interval, keeping the logarithm of the
+conformal part symmetric and trace free relative to $q$.
+Exponentiation preserves the positive normalized metric
+and lapse.
+
+
+The raw conformal representative may have any positive
+scalar extension multiplying the normalized metric,
+provided it agrees on the original interval. For example,
+extend the fourth deviation to zero as above and
+transition the background factor $V_R+a_0^2$ separately
+to one. Squaring the resulting positive factor gives the
+desired representative. The free triple is exactly
+$(q,1,0)$ beyond a fixed terminal parameter, which we may
+take at most $2$ before dilation. This controls angular
+derivatives of the raw factor. The physical area density
+must still be solved for. This simple version alone makes
+no claim that the late \emph{physical} spheres in those
+raw coordinates are round, or that the RSR weighted
+estimates there hold in an arbitrary tensor norm.
+
+\step{Change to the true affine marking.}
+In the old units use $s$ for the affine length from the
+vertex with the original normalization of UE-004.
+The null gradient $-2\nabla U$ is affine and equals
+$\Omega^{-2}D$, with precisely the marked speed by the
+regular vertex normalization. A pure angular change
+preserves this identity. Thus
 \[
-              A_1=2+2c_*,\qquad A_2=2+3c_* .
+ \nabla_DD=2D(\log\Omega)D,\qquad
+ \frac{d\theta}{dV_R}=b,\qquad
+ \frac{ds}{dV_R}=\Omega^2 .
 \]
-Keep all marked data through $A_1$, including the corner with the incoming face $v^+=V_0$ and a full neighborhood on both sides of it.
+Use the initial angular identification and the affine
+value at the crossing from the preceding regular segment,
+including (R). The two ODEs and their variations give
+high mixed derivatives on this compact interval, the
+Lie-label map close to the identity and speed
+$1+O(\varepsilon)$. The map becomes fixed and the speed
+one after the shift and lapse deviations vanish. Dividing
+both length variables by $r_*=a_0^2$ gives the same
+identity for the derivative. Henceforth $V_R$ is the
+dilated label and $\lambda=s/r_*$.
 
-Approximate $H=\log(q^{-1}c)$ in $C^{85}$ on $[A_1,L_b+2]\times\mathbb S^2$ by smooth trace-free $q$-symmetric endomorphisms $H_j^\sharp$, constant in $\lambda$ after $L_b+1$. To see this explicitly first choose a smooth approximation of the constant tail matrix on $\mathbb S^2$. Subtract the true constant matrix using a fixed cutoff on the nonconstant interval and mollify the resulting compactly supported field on an extended finite interval in finitely many bundle charts, with smooth cutoffs and projection to the symmetric trace-free subbundle. Restore the cut-off smooth tail. Ordinary finite-order density holds with the spare derivatives. The resulting norms on the entire half-line, through order 85, are $O(\varepsilon)$ for all sufficiently late terms. Use the normalized round pullback specified below for the tail. The index $j$ can stand for any sufficiently small repair radius $a$ with the mollifiers taken at scale $a$ in fixed charts, or with a prescribed approximation tolerance tending to zero with $a$. None of the interpolations depends on the choice of a converging subsequence.
+Pull the conformal class back to the true Lie labels,
+normalize its determinant and invert the clock. This
+yields exactly the stated $C^{87}$ smallness, allowing
+one more derivative on the angular map for pullback.
+The conformal part becomes independent of $\lambda$ on
+the tail. The constraint
+\[
+                  \phi''=-\tfrac12\tr(S^2)\phi
+\]
+with the actual regular initial data and its differentiated
+equations then give the stated bounds and positive slope
+on the compact interval by Gronwall. The slope is constant
+on each ray thereafter. Smallness is imposed after
+$a_0,L_b$ are fixed.
 
-Choose a smooth $0\le\chi\le1$ equal to one near and below $A_1$ and zero near and above $A_2$. Define the new logarithm on this interval by
+The estimates of RSR, arXiv:1912.08478v2, \S{}8,
+source lines 3772--3790 on the free extension concern
+angular derivatives. Even control of all angular
+derivatives allows high frequency radial oscillations
+with no small $C^{80}$ radial bound. Our application uses
+the controlled choice in GC-024d or separately verified
+bounds, with identical early data and rough cut.
+
+
+\subsection{2. Smooth approximation of the full preassigned profile}
+
+\begin{proof}[Proof of the continuation proposition]
+For (F) the proof of (O1) was given in MS-4F. We treat
+here the longer sheet, in particular the one fixed in
+GC-024c--d. Choose $c_*$ as in MS-4F, the constant $c$ of
+UE-005 \S{}4. Decrease it at the outset so that the regular
+collar of the true cones and the \emph{unchanged} portion
+of the chosen reference both contain
+\[
+                         [2-4c_*,2+5c_*] .
+\]
+These are fixed intervals before $\varepsilon\ll c_*$.
+As in MS-4F use
+\[
+         V_0=1+c_*,\qquad A_1=2+2c_*,\qquad A_2=2+3c_* .
+\]
+By UE-005 the normalized metrics $c_j^{\rm true}$ on the
+genuine cones converge there in $C^{86}$ to the reference
+germ. For the full prescription that germ is the given
+profile on this entire interval. Keep the actual data
+through $A_1$, including both sides of the corner at
+$v^+=V_0$.
+
+\step{Smoothing and matching the free data.}
+On $[A_1,L_b+2]\times\Sph$ approximate
+$H=\log(q^{-1}c)$ in $C^{85}$ by smooth $q$-symmetric
+trace-free endomorphisms $H_j^\sharp$, constant in
+$\lambda$ for $\lambda\ge L_b+1$. First approximate
+the constant tail on the sphere as specified below.
+Subtract the original tail with a fixed cutoff that is
+one by $L_b$. Extend the remainder past the left endpoint,
+mollify in fixed bundle charts with a smooth partition
+and project to the symmetric trace-free subbundle. Take
+the mollifiers small enough for the remainder to vanish
+past $L_b+1$, and restore the cutoff times the smooth
+tail. The spare derivatives give convergence and hence
+$O(\varepsilon)$ bounds through order 85 on the full
+half-line for sufficiently late terms. The index $j$
+may represent all sufficiently small filling radii.
+Choose mollification scales or prescribed error tolerances
+tending to zero with that radius, independently of
+subsequence extraction.
+
+
+On $[A_1,A_2]$ take $\chi$ of MS-4F and put
 \[
  H_j=\chi\log(q^{-1}c_j^{\rm true})+(1-\chi)H_j^\sharp,
-        \qquad c_j=q\,\exp H_j ,
+                  \qquad c_j=q\exp H_j .
 \]
-and use $q\exp H_j^\sharp$ afterwards. These are smooth positive normalized cut metrics. On the entire regular interval from the crossing onward they satisfy the smallness and convergence estimates in $C^{85}$ by the fixed-width interpolation. The derivatives of $\chi$ multiply differences tending to zero. Before $A_1$ there is no change from the true free data.
+Use $q\exp H_j^\sharp$ beyond $A_2$. The resulting
+metrics are smooth, positive and normalized. Every
+derivative of the fixed cutoff in a differentiated
+difference multiplies a term tending to zero. This
+gives the required smallness and convergence in $C^{85}$
+throughout the regular interval.
 
-Set $S_j=c_j^{-1}\partial_\lambda c_j/2$ in this marking. Starting at $A_1$ with the exact $\phi_j,\phi_j'$ of the true cone there, solve
+\step{Solving the constraint from the true cut.}
+Set $S_j=c_j^{-1}\partial_\lambda c_j/2$. Starting at
+$A_1$ with the genuine $\phi_j,\phi_j'$ solve
 \[
-                      \phi_j''=-\tfrac12\operatorname{tr}(S_j^2)\phi_j.
+               \phi_j''=-\tfrac12\tr(S_j^2)\phi_j .
 \]
-On the initial constant-$\chi$ portion uniqueness gives the original $\phi_j$, so this is a smooth continuation of the actual cut metric $\gamma_j=\phi_j^2 c_j$. On $[A_1,L_b+2]$ the ODE and its differentiated versions through order 84 give
+Uniqueness where $\chi=1$ gives an actual smooth
+continuation of $\gamma_j=\phi_j^2c_j$. On
+$[A_1,L_b+2]\times\Sph$ we obtain
 \[
- \|\phi_j-\lambda\|_{C^{84}}+\|\phi_j'-1\|_{C^{84}}\le C\varepsilon,
- \qquad \phi_j,\phi_j'\longrightarrow\phi,\phi'
-                   \quad\text{in }C^{83}.
+ \begin{aligned}
+        \|\phi_j-\lambda\|_{C^{84}}+\|\phi_j'-1\|_{C^{84}}
+                                    &\le C\varepsilon,\\
+                  (\phi_j,\phi_j')&\longrightarrow(\phi,\phi')
+                                            \quad\text{in } C^{83}.
+ \end{aligned}
 \]
-For the angular derivatives the highest unknown solves a linear equation with the same bounded coefficient and the lower products are controlled by induction. Time derivatives follow from the system for $\phi_j,\phi_j'$. The initial values and convergence through high order follow from the actual regular geodesic segment, with one derivative spent on $\phi_j'$. On the tail,
+Indeed each highest angular derivative solves the same
+bounded linear system, with products of lower derivatives
+controlled inductively. Remaining derivatives follow from
+the first-order system for $(\phi_j,\phi_j')$. The actual
+regular segment gives the initial values with one
+derivative spent on $\phi_j'$. Thus for $\lambda\ge L_b+1$,
 \[
-                  c_j=c_{\infty,j}(\xi),\qquad
-                  \phi_j=A_j(\xi)\lambda+B_j(\xi) ,
+          c_j=c_{\infty,j}(\xi),\qquad
+          \phi_j=A_j(\xi)\lambda+B_j(\xi)
 \]
-where $A_j-1,B_j$ are $C^{83}$ small and converge to the reference coefficients. In particular $A_j>0$. Earlier positivity including the vertex follows from UE-005 and this compact estimate. This proves global nonsingularity of the cuts at the level of the null constraint. Since both shears vanish past $L_b+1$, (M4) and the regular interpolation imply (O1) and the additional $L^p$ conclusions. The affine linear tail also gives uniform convergence of $\phi_j/\lambda$ on the unbounded interval by the two coefficient limits.
+with $A_j-1,B_j$ small in $C^{83}$ and converging to the
+corresponding deviations for the reference. The slope
+stays positive here, on the transition and back to the
+vertex by UE-005. Hence the continued cuts are
+nonsingular for the null constraint. The uniform
+convergence of $\phi_j/\lambda$ on the unbounded part
+follows from the two coefficient limits. The shears
+vanish there, so (M4) and convergence on the compact
+transition give (O1) and the additional $L^p$ limits.
 
-For exact round-cut asymptotic flatness one can use the following specific terminal approximation for GC-024d or the option of \S{}1. Its Lie labels are related by a fixed sphere diffeomorphism $\Theta_\infty$ to the raw final round labels. The normalized tail is
+
+\step{Round late cuts.}
+For GC-024d and the option of \S{}1 there is a fixed
+diffeomorphism $\Theta_\infty$ from the Lie labels to
+the final raw labels such that
 \[
- c_\infty=(\det_q(\Theta_\infty^* q))^{-1/2}\Theta_\infty^*q .
+ c_\infty=(\det_q(\Theta_\infty^*q))^{-1/2}\Theta_\infty^*q .
 \]
-The map is close to identity in the ample finite orders. Smooth its logarithm in the exponential coordinates of $q$ at the identity map and exponentiate to get diffeomorphisms $\Theta_{\infty,j}$ converging in $C^{86}$, using the strict inverse margin and degree one. Use the analogous normalized pullback in the preceding tail approximation. This supplies a smooth Lie-propagated round $q_{r,j}=\Theta_{\infty,j}^*q$ and a fixed positive factor $D_j(\xi)$ with $c_{\infty,j}=D_j^2 q_{r,j}$. For general smooth terminal metrics the same existence follows from sphere uniformization. The variable $\widetilde v=D_j(A_j\lambda+B_j)$ is increasing and gives exactly $\widetilde v^2 q_{r,j}$ on the late cuts because moving a cut adds only multiples of the generator to its angular tangents. This change is used only for the round-cut assertion. The parameter of (O1) is still the original marked affine one.
+Approximate its small displacement in the exponential
+coordinates of $q$ at the identity map by smooth fields.
+Exponentiating gives maps $\Theta_{\infty,j}\to\Theta_\infty$
+in $C^{86}$, diffeomorphisms by the strict inverse margin
+and degree one. Use the corresponding normalized pullback
+in the tail approximation above. This gives a smooth
+round $q_{r,j}=\Theta_{\infty,j}^*q$ constant along the
+generators, with $c_{\infty,j}=D_j^2q_{r,j}$ for a fixed
+positive function $D_j(\xi)$. For a general smooth
+approximating tail, existence of such a decomposition
+also follows from sphere uniformization. No uniformizing
+map estimate is needed in that case.
+
+For sufficiently late $\widetilde v$, the cut
+$\widetilde v=D_j(A_j\lambda+B_j)$ has metric
+$\widetilde v^2 q_{r,j}$. Changing the cut adds only
+multiples of the null generator to angular tangents.
+This exhibits the round foliation. The affine parameter
+used in (O1) remains $\lambda$.
+\end{proof}
 
 \subsection{3. The future clock, optical overlap and compactified regularity}
 
-On the true regular piece let $v_j^{\rm near}(\lambda,\xi)$ be the forward optical label $v^+$ restricted to $C_j$. Its difference from $\lambda-1$ is $O(\varepsilon)$ in $C^{86}$ in the indicated regular neighborhood, and $\partial_\lambda v_j^{\rm near}=1+O(\varepsilon)>0$. The optical and wave coordinate changes there are smooth with these bounds by UE-001--002 and the true geodesic estimates. On the whole \emph{reference} sheet from this neighborhood outwards take $V$ to be its old optical label $V_R$ in the dilated units, including the specified shifted clock on the appended portion. In the spatial collar $v^+=V_R$ in the limit. Their values on the spatial slice are both its Cartesian radius divided by two. Their future-increasing eikonal equations have the same root there and their gradient rays are the same normal exponential flow. The old collar is available also strictly beyond the crossing. This proves $v_j^{\rm near}\to V$ there by regular continuous dependence. By GC-024c--d, $V-\lambda+1$ is small through order 87 and constant in $\lambda$ past $L_b$ with value $1-d(\xi)$. On $[A_1,\infty)$ use the same finite-interval smoothing as for $H_j^\sharp$ to approximate this scalar in $C^{85}$ by $H_j^{\rm clk}$, constant $1-d_j(\xi)$ past $L_b+1$. Set
+\step{Clocks on the two sheets.}
+In the regular neighborhood of the crossing restrict
+$v^+$ to the actual cone and call the resulting function
+$v_j^{\rm near}(\lambda,\xi)$. The local optical and wave
+charts of UE-001--002 and the actual geodesic estimates give
 \[
- V_j=\chi v_j^{\rm near}+(1-\chi)(\lambda-1+H_j^{\rm clk})
-                         \quad(A_1\le\lambda\le A_2).
+ v_j^{\rm near}-(\lambda-1)=O_{C^{86}}(\varepsilon),
+       \qquad \partial_\lambda v_j^{\rm near}=1+O(\varepsilon)>0 .
 \]
-Use the exact near label before this splice on the regular overlap, and the second clock afterwards. All derivatives of the fixed cutoff multiply small differences tending to zero. This clock is strictly increasing, agrees exactly with $v_j^{\rm near}$ on a neighborhood of the desired joining cut, and converges through order 85 to the selected reference clock. Only the regular part of the cone is being reparametrized. No uniform optical speed near the rough cut is required. The choice $H_j^{\rm clk}=0$ throughout gives the clock for (F) or the simpler auxiliary normalization of a regular completion. Only the choice converging to the original $V_R$ will be used for the full double-null identification in MS-R5.
+On the full \emph{reference} from this neighborhood
+outwards take $V=V_R$ in dilated units, including the
+specified shifted clock on the appended portion.
 
-Now make the constant length rescaling by $V_0$, so the physical metric in these units is $g^\sharp=V_0^{-2}g$. Write
-\[
- v=V_j/V_0,\qquad \lambda^\sharp=\lambda/V_0,\qquad b_0=1/V_0,
- \qquad x=1-1/v,\qquad \Omega=1-x .
-\]
-Then $.9<b_0<1$ and on the regular part $\lambda^\sharp=v+b_0+O(\varepsilon)$ in $C^{85}$, exactly $\lambda^\sharp=v+d_j(\xi)/V_0$ past the beginning of the fixed tail. Use the true Lie labels $\xi$ throughout $C_j$. The nonaffinity of the vector $\partial_v$ is
-\[
-                 \kappa_{\rm ph}=\partial_v\log(\partial_v\lambda^\sharp).
-\]
-It is $C^{78}$ small in $x,\xi$ on $0\le x\le1$, zero on the affine part. Indeed the finite $v$ changes have bounded derivatives there, and the expression vanishes identically near infinity. The generator speed in the marked physical affine parameter has all indicated angular and mixed derivatives of its deviation from one of size $O(\varepsilon)$, and is exactly one in the common scaled units on the tail.
 
-To check the nonaffine constraint directly put $\phi^\sharp=\phi_j/V_0$. In the $v$ clock the expansion is $2\partial_v\phi^\sharp/\phi^\sharp$ and the mixed shear is $\partial_v\lambda\,S_j$. Differentiating shows
+In the limit $v^+=V_R$ on the spatial collar. On the
+spacelike face both functions equal the Cartesian radius
+divided by two. The future-increasing root of the eikonal
+equation is the same for both, giving identical normal
+rays. The old regular collar extends strictly beyond
+the spatial crossing. It follows by regular continuous
+dependence that $v_j^{\rm near}\to V$ there.
+
+By GC-024c--d the scalar $V-\lambda+1$ is small through
+order 87 and equals $1-d(\xi)$ for $\lambda\ge L_b$.
+On $[A_1,\infty)$ use the finite-interval smoothing above
+to approximate it in $C^{85}$ by $H_j^{\rm clk}$, constant
+$1-d_j(\xi)$ past $L_b+1$. Put
+\[
+ V_j=\chi v_j^{\rm near}+(1-\chi)(\lambda-1+H_j^{\rm clk}),
+                         \qquad A_1\le\lambda\le A_2 ,
+\]
+using the exact near clock on the earlier regular overlap
+and the second formula afterwards. The cutoff derivatives
+multiply small differences tending to zero. Thus the
+clock is strictly increasing, agrees exactly with the
+actual label near the joining cut and converges to the
+chosen reference clock through order 85. This uses no
+optical speed bound across the rough cut.
+
+For (F) take $H_j^{\rm clk}=0$, $d_j=1$ throughout
+this prescription. One could use the same simplified
+late normalization on a regular completion if one only
+required the conformal evolution. The full double-null
+identification in MS-R5 uses convergence to the
+\emph{original} $V_R$.
+
+\step{Affine identification and nonaffinity.}
+Divide lengths by $V_0$, so $g^\sharp=V_0^{-2}g$. Set
+\[
+  v=V_j/V_0,\qquad \lambda^\sharp=\lambda/V_0,
+      \qquad b_0=1/V_0,\qquad x=1-1/v,\qquad \Omega=1-x .
+\]
+Here $.9<b_0<1$. Inverting the clock gives
+$\lambda^\sharp=v+b_0+O_{C^{85}}(\varepsilon)$ and
+$\lambda^\sharp=v+d_j(\xi)/V_0$ on the common tail.
+All the angular and mixed estimates are in the true
+Lie labels $\xi$. In particular the speed in the scaled
+affine parameter is close to one, exactly one on the tail.
+
+
+The physical nonaffinity of $\partial_v$ is
+\[
+                    \kappa_{\rm ph}=\partial_v\log\partial_v\lambda^\sharp .
+\]
+It vanishes past the fixed tail and is $C^{78}$ small
+on $0\le x\le1$ since all other changes of $v$ are on
+a fixed compact interval. With $\phi^\sharp=\phi_j/V_0$
+the expansion is $\theta_v=2\partial_v\phi^\sharp/\phi^\sharp$
+and the mixed shear is $\partial_v\lambda\,S_j$, using
+the original $\lambda$ in the latter expression. Direct
+differentiation gives
 \[
  \partial_v\theta_v+\tfrac12\theta_v^2+
-       \operatorname{tr}\big((\partial_v\lambda\, S_j)^2\big)
-                        =\kappa_{\rm ph}\theta_v .
+                 \tr\big((\partial_v\lambda\,S_j)^2\big)
+                                          =\kappa_{\rm ph}\theta_v .
 \]
-Since $\theta_v>0$ the prescribed nonaffinity is also forced by the metric and this constraint. Any resulting solution matching the corner and these cut metrics has the stated affine identification by the geodesic equation. The construction has changed the outgoing \emph{free} data after a regular overlap. The remaining characteristic connection and curvature data are fixed by the corner and the characteristic hierarchy, and are not separately glued to the old reference.
+Since $\theta_v>0$, the cuts already force this
+nonaffinity. Any vacuum realization matching the corner
+and these cut metrics therefore has exactly the marked
+affine identification by the geodesic equation. Only
+outgoing free data have been changed beyond the overlap.
+The remaining characteristic connection and curvature
+data follow from the corner and the characteristic
+hierarchy.
 
-On the compact interval before the constant tail the rescaled and compactified angular metric is
+\step{Compactified regularity.}
+In the scaled units
 \[
- \bar\gamma_j(x,\xi)=\Omega^2\big(\phi_j(\lambda(v,\xi),\xi)/V_0\big)^2
-                                        c_j(\lambda(v,\xi),\xi).
+ \bar\gamma_j=\Omega^2\big(\phi_j(\lambda(v,\xi),\xi)/V_0\big)^2
+                                         c_j(\lambda(v,\xi),\xi).
 \]
-It is $C^{80}$ close to $(1+b_0\Omega)^2q$ by the regular bounds and the clock inverse. Indeed $\lambda$ is the physical marked parameter, and moving the cuts by angle-dependent affine amounts contributes no additional terms to the induced metric. Fix $v_b$ large enough that both the affine and the constant conformal tails have begun for every $\xi,j$. It is independent of the repair. For $v\ge v_b$ the formula is exactly
+On a fixed compact $v$ interval this is $C^{80}$ close to
+$(1+b_0\Omega)^2q$ by the regular bounds and the clock
+inverse. Again moving the cuts by an angle-dependent affine
+distance costs no additional terms. Choose $v_b=L_b+2$
+for the longer prescription, so $\lambda\ge L_b+1$ for
+$v\ge v_b$, and take $v_b=4$ for (F). Then for $v\ge v_b$
 \[
- \bar\gamma_j=\big(A_j+\Omega(A_j d_j+B_j)/V_0\big)^2 c_{\infty,j}.
-                                                               \tag{O2}
+   \bar\gamma_j=\big(A_j+\Omega(A_j d_j+B_j)/V_0\big)^2 c_{\infty,j}.
+                                                                    \tag{O2}
 \]
-This is smooth to $x=1$ for each fixed filling, with the claimed uniform $C^{80}$ small deviation. The constants used on the remaining compact portion may depend on $v_b$ and hence on the fixed reference parameters. They do not depend on $a_{\rm fill}$.
+This is smooth through $x=1$ for each filling with the
+claimed $C^{80}$ small deviation there. All these bounds
+may depend on the fixed $v_b$, independently of
+$a_{\rm fill}$.
 
-To verify the full optical overlap, take $0<\rho<c_*/20$ sufficiently small and $\varepsilon\ll c_*$. For $|x|\le\rho$ the actual forward label satisfies $v^+=V_0/(1-x)>1+3c_*/4$. Consequently the cut of the true $C_j$ is strictly on the future side of its spatial crossing, in the known regular collar and before $A_1$. The full incoming segment from there to $u^\sharp=.195$, with $u^\sharp=u^+/V_0$, is available in the untrimmed UE-003 development. Indeed the upper ratio $.195/v$ is strictly below $1/5$ throughout this overlap, and the lower end to the fixed negative outer cut is in the known collar. The old solution is present on \emph{both} sides of $v=1$. The restriction in UE-005 to a compact portion through that level does not discard the solutions used in this open comparison.
 
-On these cuts $C_j$ has the graph $u^\sharp=U^\sharp_j(v,\omega^+)$ with $U^\sharp_j+b_0=O(\varepsilon)$ in $C^{85}$. The change between $\xi$ and $\omega^+$ on $C_j$ is $C^{85}$ close to the identity. Extend it constantly along the incoming rays. This is a function only of $v,\omega^+$, with the same bounds at all $u^\sharp$, since the original angular labels and the new labels are both transported by $N$. In the normalized metric the incoming affine vector is $N^\sharp=-2\nabla_{g^\sharp}v=\partial_{u^\sharp}$ on this overlap. The unshifted affine origin used for the exterior characteristic problem is
+\step{The two-sided optical overlap.}
+Take $\rho=c_*/40$ and $\varepsilon\ll c_*$. On
+$|x|\le\rho$ one has
 \[
-       y_{\rm out}=u^\sharp-U^\sharp_j(v,\omega^+)-b_0 .
+  1+3c_*/4< v^+=\frac{1+c_*}{1-x}<1+5c_*/4,\qquad
+             \lambda=1+v^++O(\varepsilon)<A_1
+                      \quad\text{on } C_j .
 \]
-At $C_j$ it equals $-b_0$. Its front value $f_{\rm out}=-U^\sharp_j-b_0$ is small with its derivatives, and \textbf{$y_{\rm out}-f_{\rm out}=u^\sharp$ exactly}. Thus no extra transverse derivative is introduced by changing the affine origin in the conormal norms. The angular map depends only on the tangential variables and preserves conormal bounds with the available finite reserve. The screen prescription on $C_j$ and parallel propagation give the same front-aligned screen up to an $SO(2)$ change constant along each incoming ray. Its scaled derivatives needed at the corner follow algebraically from the two frames on $C_j$, their positive square-root normalizations on regular cuts, and the angular change. The old aligned frame need only be taken through its regular collar here. Thus the physical corner including the clock, all transverse jets there and a full open overlap are supplied by the exact same smooth vacuum solution. For a simple derivative reserve take $k=300$ in UE-001--004, so the estimates through 240 in the original old gauge extend directly from $s=-c_o$ to the regular corner cut of $C_j$. Indeed on this small collar the unshifted coefficients have high ordinary bounds and the change of frame and origin uses $z,f$. The rotated connection costs at most one derivative of $z$, so even its further angular derivative through 240 costs at most 242 derivatives of $z,f$, inside the available reserve. The additional divided powers there are regular since $|s|$ is bounded below. Only the lower orders, through 80 for the regular angular map and through 30 for the incoming conormal traces, are used after conversion to the Lie labels. One does not assert a uniform $C^{240}$ bound on the map obtained by passing the marked rays through the rough band. The weighted incoming traces at lower orders include $W_0$ in the mixed norm, obtained by the original $v$ and angular Sobolev estimate with the weight inside the radial integral.
+The actual cone is on the future side of its spatial
+crossing and in the regular collar. Put $u^\sharp=u^+/V_0$.
+From this cut the full incoming segment through
+$u^\sharp=.195$ lies in the untrimmed UE-003 solution.
+Its lower end and the part to the fixed negative cut
+are in the collar, and $.195(1-x)<1/5$ all the way
+across this interval for the upper ratio $u^+/v^+$.
+The compact truncation in UE-005 leaves available this
+open comparison on both sides of $v=1$.
 
-In particular the regular ball $t=1.1$ on the inside of $v=1$ in the scaled forward coordinates is available with the high ordinary bounds of UE-002. Its central portion has $V=5(1.1)/6<1$. In the annular portion $v\in[5(1.1)/6,1]$ and $u=1.1-v$ is between $.1$ and $.184$, separated from zero. Intersecting the compact domain of UE-005 with the portion before this regular spacelike cut changes the incoming joining segment to $U^\sharp_j(1,\omega^+)\le u\le .1$, with the corresponding spacelike ball as the other future face. It introduces no new past or lateral boundary. The temporal function from UE-003 agrees with this $t$ near the disk after the fixed dilation and near-identity label change. This verifies the compact-region hypotheses for the hyperboloidal continuation.
+On these cuts write $C_j$ as
+$u^\sharp=U_j^\sharp(v,\omega^+)$, with
+$U_j^\sharp+b_0=O_{C^{85}}(\varepsilon)$. The change
+between $\omega^+$ and $\xi$ is $C^{85}$ close to the
+identity. Extend it constantly along the incoming
+generators. Since both systems of labels are transported
+by $N$, the map depends only on $v,\omega^+$ with the
+same bounds throughout. In the normalized metric we have
+\[
+ \begin{aligned}
+ N^\sharp&=-2\nabla_{g^\sharp}v
+                =V_0(-2\nabla_g v^+)=\partial_{u^\sharp},\\
+ y_{\rm out}&=u^\sharp-U_j^\sharp-b_0,\qquad
+     f_{\rm out}=-U_j^\sharp-b_0,\qquad
+                    y_{\rm out}-f_{\rm out}=u^\sharp .
+ \end{aligned}
+\]
+The affine variable $y_{\rm out}$ equals $-b_0$ on the
+cone. Its front value $f_{\rm out}$ is small with its
+derivatives. The last exact identity allows tangential
+differentiation in the new front-aligned variables
+without introducing any unweighted transverse derivative.
+
+
+\step{Screen and derivative reserve.}
+Use the old front-aligned frame up to the regular
+corner. On $C_j$ project its screen to the new cut along
+$N^\sharp$. With the positive square-root
+normalizations, the projected screen differs by an
+$SO(2)$ rotation from the new cut screen in oriented
+local trivializations. Its lift to the front-aligned
+frame uses the corresponding multiples of $N^\sharp$.
+After parallel propagation the rotation and these
+coefficients are constant along each incoming generator.
+They are determined on $C_j$ by the two regular frames,
+the cut and the angular change, with the estimates made
+explicit in MS-5a0. Thus we have the very same smooth
+vacuum solution on the overlap, including all corner
+jets and the clock.
+
+For example take $k=300$ in UE-001--004. The estimates
+through order 240 in the old gauge extend across the
+regular collar from $s=-c_o$ to $C_j$. Indeed unshifted
+coefficients have high ordinary bounds there and the
+new frame and origin use $z,f$ of MS-2f. The rotated
+connection costs one derivative of $z$, and its further
+angular derivative through 240 uses at most 242 derivatives
+of $z,f$. All divided powers are regular since $|s|$
+is bounded below. After passing to the marked Lie labels
+use only 80 ordinary orders on the regular angular map
+and 30 conormal orders for the incoming traces. The
+weighted trace of $W_0$ is taken in the mixed norm of
+UE-002 by $v$ and angular Sobolev with the weight inside
+the radial integral. No estimate through 240 derivatives
+of the map of marked rays through the rough band is used.
+
+\step{Spacelike ball for the subsequent join.}
+Inside $v=1$ take $t=1.1$ in the scaled forward
+coordinates with the UE-002 ordinary bounds. In the
+centre $V=5(1.1)/6<1$. In the annulus
+\[
+        5(1.1)/6\le v\le1,\qquad .1\le u=1.1-v\le.184 ,
+\]
+separated from zero. The temporal function of UE-003
+agrees with this $t$ near the disk after the fixed
+dilation and angular change. Truncating the compact
+domain of UE-005 by this spacelike cut therefore gives
+the incoming joining segment
+$U_j^\sharp(1,\omega^+)\le u\le .1$ and the ball as
+the other future face. It creates no new past or lateral
+boundary. This verifies the compact-region hypotheses
+for the hyperboloidal continuation.
 
 
 \subsection{4. A different preassigned regular marking}
 
-Suppose the target marking at the same point is a different fixed future orthonormal tetrad. In the preceding direction sphere identify the new direction $\zeta$ with $\xi=\Psi(\zeta)$ by writing its unit null vector as $a(\zeta)$ times the preceding unit null vector, with smooth $a>0$. Then $a^2\Psi^*q=q$ by the null-cone tangent pairing in the tangent space. Use exactly the same Lorentz change in every approximating tetrad. The affine relation is $\lambda=a\widetilde\lambda$, and the new cone quantities are
+Let the target marking at the vertex be a different fixed
+future orthonormal tetrad. Write the unit null vector for
+the new direction $\zeta$ as $a(\zeta)$ times the old
+one in direction $\xi=\Psi(\zeta)$, with $a>0$ smooth.
+The null-cone tangent pairing in the tangent space gives
+$a^2\Psi^*q=q$. Apply exactly this Lorentz change in each
+approximating tetrad. Then $\lambda=a\widetilde\lambda$
+and
 \[
- \widetilde\phi=a^{-1}\phi(a\widetilde\lambda,\Psi),\quad
- \widetilde c=a^2\Psi^*c(a\widetilde\lambda,\cdot),\quad
- \widetilde S=a\Psi^* S(a\widetilde\lambda,\cdot).
+ \begin{aligned}
+ \widetilde\phi&=a^{-1}\phi(a\widetilde\lambda,\Psi),\\
+ \widetilde c&=a^2\Psi^*c(a\widetilde\lambda,\cdot),\qquad
+ \widetilde S=a\Psi^*S(a\widetilde\lambda,\cdot).
+ \end{aligned}
 \]
-The last pullback is for an endomorphism. As elsewhere, angular variations of the affine value do not affect tangent pairings on the cone. The weighted integral in (O1) is unchanged on the corresponding generator, since $a^2\widetilde\lambda\,d\widetilde\lambda=\lambda\,d\lambda$ and the direction map is conformal. The slope just composes with the direction map. Thus (O1) holds in that preassigned marking too. The near-Minkowski regularity hypotheses for the auxiliary solution can still be verified in the original near-Minkowski frame.
+The last pullback is that of an endomorphism. Angular
+derivatives of the affine distance add only radical
+directions to tangent variations. The weighted integral
+in (O1) is unchanged on corresponding generators, by
+conformality and $a^2\widetilde\lambda\,d\widetilde\lambda
+=\lambda\,d\lambda$. The slope just composes with the
+direction map. The $L^p$ norm on a ray gains the bounded
+factor $a^{1-1/p}$. This proves the same convergence in
+the prescribed marking while allowing us to verify the
+regularity assumptions for the construction in the
+original near-Minkowski frame.
