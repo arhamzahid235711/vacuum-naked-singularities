@@ -282,8 +282,25 @@ In what follows $F_*$ denotes a shear forcing, distinct from the incoming extrem
                    \|d\Phi_s\|_\infty\le C_{\epsilon,\gamma}
                                        e^{\beta_*\epsilon^2 s}.   \tag{12}
 \]
-The prefactor need not be uniform. Indeed let $\theta_s$ solve $\dot\theta_s=f(\theta_s)$. Then
-$\partial_\theta\theta_s=\exp(\int_0^s f'(\theta_t)\,dt)$. By (6), $f'$ is negative on sufficiently small fixed polar caps and at most $\beta_*\epsilon^2/2$ on a fixed equatorial neighborhood. On the compact regions between these neighborhoods $|f|\ge c_\gamma\epsilon^2$ and $|f'|\le C_\gamma\epsilon^2$. Every trajectory traverses each such interval at most once because of one-dimensional autonomous flow. Thus the time spent there is at most $C_\gamma\epsilon^{-2}$, and $\partial_\theta\theta_s\le C_\gamma e^{\beta_*\epsilon^2s/2}$. Also $\phi_s=\phi+\int_0^s h(\theta_t)\,dt$, so $|\partial_\theta\phi_s|\le C_{\epsilon,\gamma} e^{\beta_*\epsilon^2 s}$. The third coefficient of the differential in a round orthonormal frame is $\sin\theta_s/\sin\theta$. It is bounded since trajectories beginning near the poles stay in the respective cap moving towards that pole, and all other initial sines are bounded below by a fixed number. This proves (12) including the poles by continuity. The proof only uses a finite reserve in (6), and does not estimate the differential of the inverse flow by that of the forward flow.
+The profile in (6) gives a short proof that also controls errors in
+the velocity. Use $x=\cos\theta$, so
+$p(x)=-f(\theta)/\sin\theta$ in Lemma~\ref{lem:axial-distortion}.
+At the poles the limiting values are $-f'(0)$ and $f'(\pi)$,
+strictly positive and negative respectively. Let $\theta_*$ be the
+unique interior zero and $z=\cos\theta_*$. The signs in (6) give
+$(x-z)p(x)>0$ off $z$. At the middle zero,
+\[
+ (1-z^2)p'(z)=f'(\theta_*).
+\]
+The leading derivative divided by $\epsilon^2$ is $O(\gamma^2)$
+near the equator. Choose $\gamma$ small enough to make that bound
+less than $\beta_*/8$. With $\gamma$ fixed the error in the normalized
+derivative can be made less than $\beta_*/8$ by decreasing the
+amplitude and, in the preliminary construction of GC-027a, the radii
+of the input ball first. In the latter construction use the strict
+signs and derivative margins there. Take $d=\beta_*\epsilon^2/4$
+in the lemma. This proves (12), including the poles. Only the forward
+flow enters. Its prefactor may depend on the fixed nonzero twist.
 
 \textbf{Tensor transport.} For a symmetric covariant angular two-tensor the operator ${\cal A}$ can be written
 \[

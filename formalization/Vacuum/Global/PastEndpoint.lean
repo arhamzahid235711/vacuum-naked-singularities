@@ -115,4 +115,20 @@ theorem pastEndpoints {J : Type*} {N : Ambient Y J}
   exact hstraight σ hσ _ _ ha hab hb
 
 end CompactPasts
+namespace PhysicalAtlas
+variable {X P I : Type*} [TopologicalSpace X] [TopologicalSpace P]
+  (A : PhysicalAtlas X P I)
+
+/-- Forget the C¹ symbol bound and the tangent bundle. -/
+def ambient : Ambient X I where
+  base := A.base
+  data := A.data
+  cover := A.cover
+  regular := fun i x hx => (A.regular i x hx).1
+  change := A.change
+
+theorem self_image : A.IsometricImage A.ambient (OpenPartialHomeomorph.refl X) :=
+  fun j => ⟨rfl, fun i x hi hj => A.change i j x hi hj⟩
+
+end PhysicalAtlas
 end Vacuum.Global
