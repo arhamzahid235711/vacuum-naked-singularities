@@ -1,0 +1,23 @@
+PASS extreme 00
+PASS extreme 01
+PASS Ric_s2
+PASS extreme 10
+PASS extreme 11
+PASS Ric_s3
+PASS Ric_ss
+PASS Ric_ww
+PASS Ric_22
+PASS Ric_23
+PASS Ric_33
+PASS Ric_w2
+PASS Ric_w3
+PASS d2 Ric_w2
+PASS d3 Ric_w2
+PASS d2 Ric_w3
+PASS d3 Ric_w3
+PASS Ric_ws
+PASS dw Ric_22 [nonlinear A transport]
+PASS dw Ric_23 [nonlinear A transport]
+PASS dw Ric_33 [nonlinear A transport]
+All nonlinear jet identities verified over the rationals.
+Unique recovered coefficients of theta*A, D(B), z-hat-B, rho*W, sigma*star(W), <X,A>*g {(1/2, -1, -5, -3, 3, 1)}
