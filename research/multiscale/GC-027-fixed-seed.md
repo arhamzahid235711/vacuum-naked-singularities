@@ -320,7 +320,7 @@ The required positive-side inputs are proved in UE-014, UE-016 and MS-7 in the o
 
 ## GC-027f. The original auxiliary and physical sheets after inverse closure
 
-If the preceding fixed point is obtained, the exterior used to construct its cap is retained. It is not solved again with a different cut. In unscaled coordinates the old auxiliary problem starts on \(U=-1\) and has the exact terminal-zero, \(W=1\) and geometric torsion and shear prescription of GC-024c. In the actual axial **raw** labels just obtained every field is pulled back by the fixed \(\Theta\), which commutes with the homogeneous constraints, terminal position and prescribed tensor equations. The true emitted physical cone is exactly \(U=-a_0^2\). The pre-truncation through \(r=V_R=48a_0^2\) and the interpolation overlap \(a_0/2\le V_R\le a_0\) are both available for \(a_0<1/100\) as in GC-024c. No claim that a post-truncation abstract theorem supplies them is needed.
+If the preceding fixed point is obtained, the exterior used to construct its cap is retained. It is not solved again with a different cut. In unscaled coordinates the old auxiliary problem starts on \(u=-1\) and has the exact terminal-zero, \(W=1\) and geometric torsion and shear prescription of GC-024c. In the actual axial **raw** labels just obtained every field is pulled back by the fixed \(\Theta\), which commutes with the homogeneous constraints, terminal position and prescribed tensor equations. The true emitted physical cone is exactly \(u=-a_0^2\). The pre-truncation through \(r=v=48a_0^2\) and the interpolation overlap \(a_0/2\le v\le a_0\) are both available for \(a_0<1/100\) as in GC-024c. No claim that a post-truncation abstract theorem supplies them is needed.
 
 Use the raw chart at the seam as the new round reference when imposing the shifted outgoing gauge. All old fields and frames differ from the model by a small amount at the required finite orders. The fixed angular transformation is included in passing from generator \(\xi\) to shifted labels. The vertex clock agrees with GC-024c, with the interior contribution more generally given by the actual normalized affine length to the front; the \(z/r_*\) exterior increment is unchanged. Choose the *whole* specified regular completion before any smoothing. One option is the global choice of GC-024d on the exact retained overlap, and another is any separately fixed regular §8 continuation satisfying the longer variant of UE-006. For a given continuation the corresponding clock and affine area density are forced by the shift/lapse ODEs and Raychaudhuri. The old and prescribed data agree in the whole marked sense of GC-024e. This is never an argument for replacing an independently specified outgoing profile by (F).
 
@@ -549,3 +549,43 @@ Here is one specification with reserve, conditional only on the explicitly named
 
 The regular overlap in §g only uses \(|\mathbf X|/T\le11/15\) from the centre. The forward emitted-cone starting cut of MS-7 is at \((1-.14)/(1+.14)<.755\), also inside the actual \(.76\) regular margin from \(.87/1.13\). It does not require a \(.80\) regular homogeneous chart.
 
+
+## GC-027k. The individual SR estimates on the constructed interior
+
+At either fixed point the metric in the actual regular-axis labels satisfies **all the displayed individual hypotheses of GC-023** for its own projected inputs. This is a check on the completed construction. It is never used to construct its cap or to prove the fixed point.
+
+Choose the auxiliary orders through \(J_*\) in §j with option 1 of §h. Let \(K_*\) exceed the required characteristic and downstream orders. Take \(N_1,N_2,\check p,\check\delta\) as in GC-023, with \(N_2=\lfloor3N_1/4\rfloor\ge4(K_*+20)\) and \(0<\check\delta<1/4\). Increase only the stationary and inverse order to \(k\ge100(N_1+J_*+100)\). For instance, put \(Q=N_2+40\) and take \(j=4Q+40,\ i=j-3\) in MS-7e. For \(Q\) angular and \(Q\) logarithmic orders in the affine chart, the two angular orders spent per logarithmic step, the initial radial step and embeddings cost at most \(3Q+6\). This covers the composed derivatives below, where each of at most \(N_2\) angular substitutions can use a logarithmic derivative and only a fixed number of further derivatives are needed. The high angular estimates are on the actual cap. Neither the number of derivatives of a filling nor the orders through \(J_*\) have to be increased again. All these choices precede the shape and amplitude. Both input sizes \(E\) of GC-023 are comparable to \(\epsilon\) with fixed constants. Indeed the \(\ell=2\) coexact vector \(-\cos\theta\,\partial_\phi\) pairs strictly positively with \(B_*\), since their scalar coefficients have the same sign on each half. Curl detects this component by integration against the corresponding scalar harmonic. It lies in the low projection. In the second family the actual shift in the regular-axis labels is \(\epsilon B_*+O_\gamma(\epsilon^2)\), with metric \(q+O_\gamma(\epsilon)\) there, by §i and MS-7e. This gives the same lower bound. The upper bound follows at the chosen orders from (1) and (27).
+
+Use \(U=-1,\ x=-V,\ R=1-x,\ s=-\log x,\ T=x\partial_x=-\partial_s\). Write \(g,B,l\) for the cut metric, actual shift and log lapse as in GC-023, and \(D_{\rm r}=(-T-B)l\). In particular \(B\) here is a field in the interior, with trace \(B_0\). The \(O_\gamma(\epsilon)\) bound on the low geometry in MS-7e permits (19)–(21) with that size. Work in the vertex angles, using the fixed change from §g. For the round mean \(\Pi_0\) put
+\[
+        t(s)=\int_0^s\Pi_0 D_{\rm r}(z)\,dz,\qquad h=l-t .
+\]
+Then \(t_s=\Pi_0 D_{\rm r}\), \(h_s-Bh=(1-\Pi_0)D_{\rm r}\) and both vanish at \(s=0\), as required at SR 1128, 3092–95. Near \(R=0\) the Fermi expansions in §g give
+\[
+ \partial_V^j l=O_\gamma(\epsilon R^{2-j}),\quad
+ \partial_V^j B=O_\gamma(\epsilon R^{1-j}),\quad
+ \partial_V^j(g-R^2q)=O_\gamma(\epsilon R^{4-j})\qquad(j=0,1).
+\]
+In particular \(D_{\rm r}=O_\gamma(\epsilon R)\) and \(t,h=O_\gamma(\epsilon R^2)\). These estimates, with the available angular derivatives, imply the required axis estimates. The remaining compact subintervals use the regular geodesic estimates, including an open neighborhood of \(x=1/2\).
+
+On \(0<x\le1/2\), through \(N_2-3\) angular orders, §g gives
+\[
+ \begin{split}
+ D_{\rm r}-\kappa&=O_\gamma(\epsilon x^{1/3}),\qquad
+ g-R^2q,\ B=O_\gamma(\epsilon),\\
+ \partial_V(g-R^2q),\ \partial_V B
+     &=O_{\gamma,\nu}(\epsilon x^{-3\nu})
+ \end{split}
+\]
+for fixed \(0<3\nu<\min(\check p,1/10)\) on decreasing the amplitude. Choose the preliminary losses in (19)–(20) small enough for their sum in the composite products to fit this choice. For the lapse factor use \(x^{-2\kappa}-1\le2\kappa|\log x|x^{-2\kappa}\lesssim_\nu\epsilon^2 x^{-\nu}\). In (20) the remainder is \(l+\kappa\log x\), which need not equal \(h\). Thus both radial derivative bounds in GC-023 hold. Integration gives \(t-\kappa s=O_\gamma(\epsilon)\), also with one \(s\) derivative. Transport gives \(\|h\|_\infty\lesssim_\gamma\epsilon\). To obtain the particular **amplitude-dependent** angular weight of GC-023, commute up to \(j=N_2-4\) round derivatives in \(h_s-Bh=G=(1-\Pi_0)D_{\rm r}\). The commutator terms, including round curvature, are bounded by \(C_{j,\gamma}\epsilon\|h\|_{C^j}\), since the differentiated drift uses at most \(j\) angular derivatives of \(B\). In parallel frames along the characteristics the differentiated source is bounded by \(C_{j,\gamma}\epsilon e^{-s/3}\). Thus
+\[
+ \|h\|_{C^j}+\|Th\|_{C^{j-1}}
+    \le C_{j,\gamma}\epsilon\exp(C_{j,\gamma}\epsilon s).
+\]
+Here \(C_{j,\gamma}\epsilon<\epsilon_{\rm SR}^{9/10}\) for small enough amplitude. The combined derivative \((-T-B)h\) is \(O_\gamma(\epsilon x^{1/3})\), which gives the \(x^{1/4}\) bound. Even the separate pointwise estimates for \(Th,Bh\) follow. Commute \(\partial_s\) once to get
+\[
+      (\partial_s-B)h_s=G_s+(\partial_sB)h.
+\]
+The right hand side is integrable with integral \(O_\gamma(\epsilon)\) in supremum norm by the differentiated bound for \(D_{\rm r}-\kappa\) in §g, \(\partial_s B=O_{\gamma,\nu}(\epsilon x^{1-3\nu})\), and the preceding estimate for \(dh\). Hence \(h_s\), and then \(Bh\), are uniformly \(O_\gamma(\epsilon)\).
+
+The symmetry, projections, single constant \(\kappa\) and classical equations across the intermediate cut were established in §§e–i. Consequently the direct normalized metrics are in the stated individual class. This conclusion concerns the selected bounds and true direction marking. It requires neither all the other iteration norms of SR nor identification with an unspecified solution of that paper. \(\square\)

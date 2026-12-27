@@ -118,7 +118,7 @@ This follows from the definition of \(X\) and affine Raychaudhuri. It agrees wit
  p_{yy}+p_y^2=-|M_{(A}{}^C\hat\gamma_{B)C}|_{\hat\gamma}^2/2,
  \qquad p(0)=0,\quad p_y(0)=C/2 .
 \]
-In particular a direct contraction of the fixed-coordinate \(H_*\) against \(\hat\gamma^{-1}\) twice cannot simply replace this squared norm. The remaining ODE solution is unique by (4). On the other initial sheet \(y=0\) use \(r^2g_0,\ B/r,\ W=r^\kappa\), with corner torsion \(\eta_0\), so the torsion constraint is exactly (2).
+In particular a direct contraction of the fixed-coordinate \(H_*\) against \(\hat\gamma^{-1}\) twice cannot simply replace this squared norm. The remaining ODE solution is unique by (4). On the other initial sheet \(y=0\) use \(r^2g_0,\ B/r,\ \Omega_y=v^\kappa\Omega=r^\kappa\), so the normalized lapse \(W=(v/r)^\kappa\Omega=1\), with corner torsion \(\eta_0\), so the torsion constraint is exactly (2).
 
 The old vertex labels are a **fixed angle-only** reparametrization. In the first prescription pull all unprimed quantities back by the true \(\Theta\) before using the chart. In the second use the conformal chart and let \(\xi\mapsto\Theta(\xi)\) be the ray's starting label in it. All equations (1)–(4), including the endpoint of (3), commute with this reparametrization. The equality of the fields on the affine front is the output of the actual fixed-point and transverse matching arguments. No frame comparison involves choosing a new ray angle separately at each cut.
 

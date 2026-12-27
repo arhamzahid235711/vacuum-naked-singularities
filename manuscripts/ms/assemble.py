@@ -152,7 +152,7 @@ include('## UE-004. Strong transverse topology\n\n'+source('UE-004',after='## St
 include(source('UE-005',before='## 5.'))
 include(source('MS-4-fixed'))
 include(source('UE-006',before='## 1.'))
-include("## 1. Choice of regular completion"+source('UE-006',before='## 5.',after='## 1. Choice of regular completion'))
+include("## 1. Choice of regular completion "+source('UE-006',before='## 5.',after='## 1. Choice of regular completion'))
 
 include(source('MS-6-damping'))
 
@@ -183,12 +183,13 @@ include('# UE-016. Stationary angular estimates\n\n'+source('UE-016-stationary',
 include(source('MS-7'))
 include('## GC-026c'+source('GC-026',after='## GC-026c',before='The same statement holds across the finite compactified slab'))
 include('## GC-020b'+source('GC-020',after='## GC-020b',before='The exponent'))
-include('# GC-027b–j. Testing the true cut and closing the inverse\n\n## GC-027b'+source('GC-027',after='## GC-027b'))
+include('# GC-027b–k. Testing the true cut and closing the inverse\n\n## GC-027b'+source('GC-027',after='## GC-027b'))
 
 chapter('Appendix III. The entire outgoing cone and the exterior')
 include('# GC-024c–e. The long completion\n\n## GC-024c'+source('GC-024',after='## GC-024c',before='MS-R4 then yields'))
 include('# GC-028d–f. The exterior identification\n\n## GC-028d'+source('GC-028',after='## GC-028d',before='## GC-028g'))
 include(source('MS-R5'))
+include(source('MS-R6'))
 include(source('GC-029'))
 include(source('GC-030'))
 chapter('Appendix IV. Regular comparison')
