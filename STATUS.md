@@ -1,5 +1,11 @@
 # Verification status
 
+## Current manuscript MS
+
+The [theorem statement](research/multiscale/MS-theorem.md) and [proof dependencies](research/multiscale/DEPENDENCIES.md) apply to the [new construction](manuscripts/multiscale.pdf). This is a proposed result under internal review. Its hypotheses, formula (F) for completing the reference, all-interior null completeness claim and restricted comparison classes are distinct from the earlier theorem. Review of a component is not evidence that the complete argument has passed review.
+
+## Earlier paper
+
 Working paper on branch `research/vacuum-instability`. Its claim is a **weak characteristic approximation result**. No general resolution of weak cosmic censorship or fixed-asymptotic stability is claimed. The initial manuscript was internally reviewed by three AI agents. Further sections have separate checks. Independent human expert review is outstanding. All unqualified statements of proof in drafts are claims made within that mathematical text.
 
 ## Main dependencies

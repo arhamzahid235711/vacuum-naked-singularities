@@ -1,10 +1,16 @@
 SHELL := /bin/sh
-.PHONY: paper experiments lean verify
+.PHONY: paper multiscale experiments lean verify
 
 paper:
 	mkdir -p build
 	cd manuscripts && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build bridge.tex
 	cp build/bridge.pdf manuscripts/bridge.pdf
+
+multiscale:
+	mkdir -p build
+	python3 manuscripts/ms/assemble.py
+	cd manuscripts && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build multiscale.tex
+	cp build/multiscale.pdf manuscripts/multiscale.pdf
 
 experiments:
 	sh experiments/check.sh
@@ -12,4 +18,4 @@ experiments:
 lean:
 	sh formalization/check.sh
 
-verify: paper experiments lean
+verify: paper multiscale experiments lean

@@ -1,6 +1,6 @@
 # GC-011. Past annuli of the unperturbed singular solution
 
-Status. Two-sided shell estimates at arbitrary prescribed finite order for the *reference* solution. Dependencies are GC-010, SR arXiv:2204.09891 Lemma 16.1, its self-similar identities and the compatible boundary identification in §18. The conclusion deliberately separates these estimates from a comparison between different solutions. In particular it does not imply convergence of regularizations or uniqueness through a rough light cone.
+Status. Two-sided shell estimates at arbitrary prescribed finite order for the *reference* solution. Dependencies are GC-010, SR arXiv:2204.09891 Lemma 16.1, its self-similar identities and the compatible boundary identification. For the raw family use GC-017 §§a–d and GC-018 in place of SR §18. The conclusion deliberately separates these estimates from a comparison between different solutions. In particular it does not imply convergence of regularizations or uniqueness through a rough light cone.
 
 ## GC-011a. Claim
 
@@ -59,7 +59,7 @@ in the orthonormal frame. This follows also by substituting \(Dg=\lambda Vg\) in
  H,\bar\eta,p,R&=O_{\rm sm}(e x^{0-}),\qquad A=O_{\rm sm}(e x^{-1-}).
 \end{split}                                                      \tag{4}
 \]
-All these assertions include the stated original conormal derivatives. Flat quantities are evaluated at signed \(\lambda\). For example \(Q\) uses only \(Y,\eta,U,\mathfrak a\) and their angular derivatives, and the flat part in \(F\) cancels since \(T Y^\circ=-Y^\circ-(Y^\circ)^2\). The boundary values \(G_0\) for these fields differ from their flat values by \(O(e)\) and are the same as the corresponding exterior boundary values. Indeed the metric, shift, \(\eta,C,P\) have the geometric boundary identification of SR §18, \(Y_0\) is given by (3), and \(Q_0,F_0\) are then forced by the two equations just used. Formula (4) puts no uniform bound on \(H\) at zero, even though for the fine-tuned solution it has a finite trace for each fixed parameter.
+All these assertions include the stated original conormal derivatives. Flat quantities are evaluated at signed \(\lambda\). For example \(Q\) uses only \(Y,\eta,U,\mathfrak a\) and their angular derivatives, and the flat part in \(F\) cancels since \(T Y^\circ=-Y^\circ-(Y^\circ)^2\). The boundary values \(G_0\) for these fields differ from their flat values by \(O(e)\) and are the same as the corresponding exterior boundary values. Indeed the metric, shift, \(\eta,C,P\) have the geometric boundary identification verified independently in GC-017 §§a–d for the raw family, \(Y_0\) is given by (3), and \(Q_0,F_0\) are then forced by the two equations just used. Formula (4) puts no uniform bound on \(H\) at zero, even though for the fine-tuned solution it has a finite trace for each fixed parameter.
 
 
 ## GC-011c. Affine gauge and cancellation of the lapse
