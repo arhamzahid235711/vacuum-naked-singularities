@@ -15,7 +15,10 @@ interior have a past endpoint on the cone. Near the cone require
 a $C^6$ Lorentzian metric in a $C^7$ atlas locally extendible
 with this regularity across the boundary, with the usual future
 side at the vertex. The continuation across the boundary need
-not be vacuum. The interior Sobolev requirement allows the
+not be vacuum. An embedding over the marking is a time-oriented
+isometric embedding of interiors extending to the marked identity
+on the cone, $C^1$ up to the cone in the indicated collars.
+The interior Sobolev requirement allows the
 maximal spacelike theorem to be used. At index six it gives at
 least $C^4$ regularity locally by the spatial Sobolev embeddings
 for the metric and its time derivatives. The construction of VC
@@ -197,6 +200,14 @@ transformation equation for the $C^{1,1}$ isometry specifies
 all its second derivatives by continuous expressions in its
 first derivatives and the two connections. The weak equation
 thus gives $C^2$ regularity and iteration gives $C^7$.
+The comparison so constructed is forced for any marked embedding.
+At each nonvertex boundary point the differential is fixed on the
+tangent null hyperplane. This fixes its Lorentz extension since
+the paired transverse null normal to a cut is unique. Hence it
+fixes the collar geodesics by their initial velocities, also at
+the vertex by continuity. Here an interior geodesic with a
+$C^1$ extension to its initial point satisfies the integral
+geodesic equation from that point by taking a limit.
 
 \step{A common Cauchy surface.}
 The timelike collars can be shrunk to an embedded common collar
@@ -245,7 +256,10 @@ If $1+zf'\ge0$ this is at least $z(-f'/f-C)$, and otherwise
 it is at least $1/(2f)$, since $|1+zf'|\le1/4$ then and
 $C\tau\le5/16$. Thus $z=1$ defines a strictly spacelike $C^1$
 graph even at the axis, where $t=s+f(s)$ is constant near zero.
-Approximate its defining function $t-s-f(s)$ on
+On $3/4\le z\le5/4$ the defining function $t-s-f(s)$
+has timelike differential since
+$1-(1+f')\,\dd s/\dd t\ge -f'-C\tau>0$ there.
+Approximate this function on
 $3/4\le z\le5/4$ in the fine $C^1$ topology in the common
 $C^7$ atlas, keeping the opposite signs on the two boundaries
 and the differential timelike and positive on $E_0$. This is
@@ -278,7 +292,10 @@ curve of $M$ through an image point has a component in the image
 inextendible there, hence meeting the common Cauchy surface. All
 such components must coincide by unique crossing. Keep the original
 past of $\Sigma$ and all of its future in $M$, reattaching the
-initial boundary. This open interior has $\Sigma$ Cauchy and the
+initial boundary with its original neighborhoods. This is
+Hausdorff since any new interior point is in $I^+(\Sigma)$
+and each boundary point has an old neighborhood with interior
+in $I^-(\Sigma)$. This open interior has $\Sigma$ Cauchy and the
 required past endpoints.
 
 For any competing development choose a common graph $\Sigma'$

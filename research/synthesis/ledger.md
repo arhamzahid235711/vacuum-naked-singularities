@@ -22,3 +22,9 @@ The main proof graph is in [STATUS](../../STATUS.md). The following separate not
 * [GC-001](../global-causality/GC-001-uniqueness.md) proposes fixed-gauge uniqueness assuming high angular bounds on a rectangle. It is not used for maximality.
 * [GC-002](../global-causality/GC-002-schwarzschild.md) and [GC-003](../global-causality/GC-003-vertex.md) analyze escaping rays and the vertex variation for a prescribed Schwarzschild attachment. [GC-004](../global-causality/GC-004-cap.md) gives a local cap under a matched-jet hypothesis. [GC-005](../global-causality/GC-005.md) assembles these inputs conditional on characteristic matching.
 * [GC-006](../global-causality/GC-006.md) is the preliminary maximality sketch. The [expanded version](../global-causality/GC-006-rigorous.md) is a separate proposed argument using a common collar. The main text uses a spacelike Cauchy graph and the regularity specified there. [GC-007](../../audit/GC-007-horizon-audit.md) checks the horizon extension under VC and MG.
+
+## Continuation from 4453d31
+
+* [SP-026–028](../singular-pde/SP-026-white-horizon.md) give a mixed geometry identity, a white-horizon obstruction and a linear comparison. The first uses the displayed luminosity-gauge optical equations. The others have independent model hypotheses.
+* [GF-060–064](../gravitational-focusing/GF-060-preliminary.md) give the independent positive-slope obstruction and a high-frequency model. GF-062 and GF-064 use GF-061, GF-063 is only a proposal.
+* [MS-0](../multiscale/roadmap.md) is a program, not a theorem. The first step [MS-1](../multiscale/MS-1-repair.md) is a separate proposed Euclidean perturbative solution of the constraint problem on a punctured ball with scale-uniform small norms. The hypotheses for the original data and the evolution estimates require independent work.
