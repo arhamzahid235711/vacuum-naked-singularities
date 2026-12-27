@@ -56,9 +56,13 @@
       "Vacuum.Repair.Wave.local_existence": "Vacuum.Repair.LocalExistence",
       "Vacuum.Repair.Wave.local_unique": "Vacuum.Repair.InteriorPatch",
       "Vacuum.Repair.Wave.local_stability": "Vacuum.Repair.LocalStability",
-      "Vacuum.Repair.Hyper.Development.solution": "Vacuum.Repair.SecondOrder"
+      "Vacuum.Repair.Hyper.Development.solution": "Vacuum.Repair.SecondOrder",
+      "Vacuum.Repair.Hyper.wave_cauchy": "Vacuum.Repair.WaveCauchy",
+      "Vacuum.Repair.Einstein.Reduced.vacuum": "Vacuum.Repair.GaugePropagation",
+      "Vacuum.Repair.Einstein.uniform_launch": "Vacuum.Repair.Realized",
+      "Vacuum.Repair.Einstein.spacelike_cauchy": "Vacuum.Repair.UniformRepair"
     },
-    "remaining": "Smooth positive Cartesian constraint repair is proved from Raw. The symmetric continuum launch, local uniqueness and stability on strict subcones and the second-order wave reduction are checked. The physical slice, harmonic Einstein coefficients, gauge propagation and physical patching remain open.",
+    "remaining": "Spacelike repair and uniform two-sided harmonic vacuum charts, including gauge initialization and propagation, are proved from Raw (n+6). The intended reference must supply Raw, and the local developments must agree on physical overlaps.",
     "status": "partial"
   },
   "evo-improvement": {
@@ -79,15 +83,20 @@
       "Vacuum.Geometry.Spin.Spherical.Round.Front.dyadic_recovery": "Vacuum.Geometry.FrontRecovery",
       "Vacuum.Geometry.Spin.Spherical.Round.Front.actual_frames": "Vacuum.Geometry.FrontGauge",
       "Vacuum.Geometry.Spin.Spherical.Round.Front.physical_contraction": "Vacuum.Geometry.FrontPhysicalGain",
-      "Vacuum.Geometry.Spin.Spherical.Launch.first_measurements": "Vacuum.Geometry.LaunchHigh"
+      "Vacuum.Geometry.Spin.Spherical.Launch.first_measurements": "Vacuum.Geometry.LaunchHigh",
+      "Vacuum.Geometry.Spin.Spherical.Launch.FrontData.first": "Vacuum.Geometry.LaunchTrace",
+      "Vacuum.Geometry.Spin.Spherical.Launch.outer_flux": "Vacuum.Geometry.CollarFlux"
     },
-    "remaining": "The first optical chart gives the measurements. Front contraction uses the physical metric and frame germs and two improved fluxes. Construct the charts, close the flux and coefficient budgets on actual solutions and continue them.",
+    "remaining": "Initial trace energies use First. The outer flux uses both StepBudget and Outer, with the change-of-chart window. Construct the optical charts, supply their measurements, close the high-order flux and coefficient budgets and continue them.",
     "status": "partial"
   },
   "evo-domain": {
     "statement_sha256": "0661872e92f17553ec62f1379b2e9c5addbc4507d669ab67e2293bb2386827c7",
-    "components": {},
-    "remaining": "The scale-uniform domain, coordinate continuation and overlap are unproved in Lean. Finite-dimensional flow existence would only apply after the metric and its derivatives had been controlled.",
+    "components": {
+      "Vacuum.Repair.Einstein.Cluster.core_retained": "Vacuum.Repair.UniformRepair",
+      "Vacuum.Repair.Einstein.Cluster.shell_retained": "Vacuum.Repair.UniformRepair"
+    },
+    "remaining": "The initial harmonic charts cover explicit core and shell collars. Optical overlaps, the scale-uniform common domain and continuation through all shells remain open.",
     "status": "open"
   },
   "lem:regular-trace-list": {
@@ -125,9 +134,10 @@
       "Vacuum.Cap.Comparison.Sheet.incoming_gain": "Vacuum.Cap.IncomingRecovery",
       "Vacuum.Cap.Comparison.Sheet.angular_recovery": "Vacuum.Cap.LaterSheet",
       "Vacuum.Cap.Comparison.Sheet.signed_recovery": "Vacuum.Cap.SheetCost",
-      "Vacuum.Cap.Comparison.physical_recovery": "Vacuum.Cap.PhysicalRecovery"
+      "Vacuum.Cap.Comparison.physical_recovery": "Vacuum.Cap.PhysicalRecovery",
+      "Vacuum.Cap.Comparison.annular_slab": "Vacuum.Cap.FrontPass"
     },
-    "remaining": "The full scaled connection and angular costs can be absorbed and integrated on the positive band under the two-chart and trace hypotheses. These must be verified for the actual limits and joined to the central estimate.",
+    "remaining": "The positive dyadic inequality includes the seam, the geometric recovery and the factor 2^σ. Verify the two-chart slab and trace hypotheses for the actual limiting spacetimes and join the central estimate.",
     "status": "partial"
   },
   "prop:uniqueness-on-the-timelike-side": {
@@ -437,9 +447,13 @@
       "Vacuum.Exterior.Change.Atlas.inverse_smooth": "Vacuum.Exterior.GlobalInverse",
       "Vacuum.Exterior.Change.Atlas.inverse_pulls": "Vacuum.Exterior.GlobalInverse",
       "Vacuum.Exterior.Change.Atlas.terminal_rate": "Vacuum.Exterior.SelectedShear",
-      "Vacuum.Exterior.Change.Atlas.outgoing_pair": "Vacuum.Exterior.OutgoingAtlas"
+      "Vacuum.Exterior.Change.Atlas.outgoing_pair": "Vacuum.Exterior.OutgoingAtlas",
+      "Vacuum.Exterior.Latitude.Frame.supplied_cut": "Vacuum.Exterior.TracePositive",
+      "Vacuum.Exterior.Latitude.Slice.velocity": "Vacuum.Exterior.TraceInput",
+      "Vacuum.Exterior.Latitude.Velocity.round_div": "Vacuum.Exterior.IsothermalDrift",
+      "Vacuum.Exterior.Latitude.Defect.profile": "Vacuum.Exterior.SeedDrift"
     },
-    "remaining": "The two-chart stationary inverse and affine outgoing data are constructed from the lower constraints and chart estimates. Realize these inputs for both prescriptions. Verify all-frame covariance, angular and conormal weak-power estimates, and characteristic existence, matching and continuation on the physical wedge.",
+    "remaining": "The physical cut and its axial representative now follow from the supplied data at small amplitude. Derive the three lower constraints and the divergence defect for both prescriptions. Realize the two-chart shear inverse and outgoing data, all-frame covariance, angular and conormal bounds, characteristic existence and continuation on the physical wedge.",
     "status": "partial"
   },
   "rem:an-alternative-way-to-obtain-local-strips": {
@@ -457,9 +471,13 @@
   "hyp:the-first-supplied-prescription": {
     "statement_sha256": "fa91458c801cb1344b9080ad46f0911d3f735e417ff73b71023368b2b15847fc",
     "components": {
-      "Vacuum.Instability.Options.supplied": "Vacuum.Instability.Trials"
+      "Vacuum.Instability.Options.supplied": "Vacuum.Instability.Trials",
+      "Vacuum.Exterior.Latitude.Slice.trace": "Vacuum.Exterior.TraceInput",
+      "Vacuum.Exterior.Latitude.Slice.moving": "Vacuum.Exterior.TraceJets",
+      "Vacuum.Exterior.Latitude.twist_strain": "Vacuum.Exterior.TwistStrain",
+      "Vacuum.Exterior.Latitude.twist_curl": "Vacuum.Exterior.TwistCurl"
     },
-    "remaining": "Check the two-chart derivative budgets, loss exponents, normalization and meridian conventions against each prescribed bound.",
+    "remaining": "The trace loses one derivative, retaining the incoming constant on the two closed disks. The seed curl and shear square are checked in the physical coordinates. Verify the projected equations, coordinate changes and remaining loss and regularity budgets in the constructed solutions.",
     "status": "context"
   },
   "lem:transfer-to-the-actual-vertex-directions": {
