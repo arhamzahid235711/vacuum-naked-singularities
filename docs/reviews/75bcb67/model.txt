@@ -1,0 +1,4 @@
+'Vacuum.Fixed.Audit.exact_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.all_small_amplitudes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.Audit.coincident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.Audit.nonvacuity' depends on axioms: [propext, Classical.choice, Quot.sound]

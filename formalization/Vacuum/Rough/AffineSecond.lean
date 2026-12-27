@@ -6,8 +6,8 @@ public import Vacuum.Optical.AffineTrace
 /-!
 # Failure of square integrability for the second affine derivative
 
-On either regular side the physical shear is differentiable by the
-vacuum congruence equation. Differentiating c' = 2cS gives an affine
+On either regular side the argument uses only differentiability of
+the physical shear. Differentiating c' = 2cS gives an affine
 dependence of the marked curvature on c''. The regular terms are bounded
 on compact bands including the moving cut because the first jets are
 continuous throughout.
@@ -42,7 +42,7 @@ theorem Regular.shape_rate (h : r.Regular) (hs : 0 < s) :
     Matrix.mul_nonsing_inv_cancel_left _ _ hm]
   norm_num
 
-theorem Regular.shape_second (h : r.Regular) (hv : r.VacuumAt s) (hs : 0 < s) :
+theorem Regular.shape_second_of_shear (h : r.Regular) (hv : r.ShearAt s) (hs : 0 < s) :
     HasScreenDerivAt (sdiff r.shape) (sdiff (sdiff r.shape) s) s := by
   have hm : HasScreenDerivAt (cutShear r.G) (sdiff (cutShear r.G) s) s := hv.shear
   have he : sdiff r.shape =ᶠ[𝓝 s] fun t => (2:ℝ) • (r.shape t * cutShear r.G t) :=
@@ -51,13 +51,17 @@ theorem Regular.shape_second (h : r.Regular) (hv : r.VacuumAt s) (hs : 0 < s) :
   rw [hd.sdiff_eq]
   exact hd
 
-theorem Regular.shape_formula (h : r.Regular) (hv : r.VacuumAt s) (hs : 0 < s) :
+theorem Regular.shape_second (h : r.Regular) (hv : r.VacuumAt s) (hs : 0 < s) :
+    HasScreenDerivAt (sdiff r.shape) (sdiff (sdiff r.shape) s) s :=
+  h.shape_second_of_shear hv.toShearAt hs
+
+theorem Regular.shape_formula_of_shear (h : r.Regular) (hv : r.ShearAt s) (hs : 0 < s) :
     markedCurvature r.G s =
       (- (1/2:ℝ)) • ((r.shape s).adjugate * sdiff (sdiff r.shape) s)
        + (2:ℝ) • (cutShear r.G s * cutShear r.G s) - r.drift s := by
   have hn : (r.shape s).det = 1 := by
     rw [Ray.shape,Function.comp_apply,h.shape s hs,h.unimodular _ (compact_mem hs)]
-  have hd := ((h.shape_derivative hs).inv_mul (h.shape_second hv hs)
+  have hd := ((h.shape_derivative hs).inv_mul (h.shape_second_of_shear hv hs)
     (by rw [hn]; norm_num)).smul (hasDerivAt_const s (1/2:ℝ))
   have he : sdiff (cutShear r.G) s = _ := hd.sdiff_eq
   have hi : (r.shape s)⁻¹ = (r.shape s).adjugate := by
@@ -69,6 +73,12 @@ theorem Regular.shape_formula (h : r.Regular) (hv : r.VacuumAt s) (hs : 0 < s) :
     Matrix.smul_mul,Matrix.mul_smul,smul_smul,smul_sub,smul_smul,neg_sub,neg_smul]
   norm_num [drift]
   abel
+
+theorem Regular.shape_formula (h : r.Regular) (hv : r.VacuumAt s) (hs : 0 < s) :
+    markedCurvature r.G s =
+      (- (1/2:ℝ)) • ((r.shape s).adjugate * sdiff (sdiff r.shape) s)
+       + (2:ℝ) • (cutShear r.G s * cutShear r.G s) - r.drift s :=
+  h.shape_formula_of_shear hv.toShearAt hs
 
 end Ray
 
@@ -102,15 +112,19 @@ theorem regular_bound (hp : ∀ p ∈ K, 0 < p.1) :
   exact ⟨(continuous_const (y := -(1/2:ℝ))).smul (CutJet.adj_cont.comp hu),
     ((continuous_const (y := (2:ℝ))).smul (he.mul he)).continuousOn.sub (ha.smul he.continuousOn)⟩
 
-theorem affine_eq {p : ℝ × D} (hp : 0 < p.1) (hv : (q p.2).VacuumAt p.1) :
+theorem affine_eq_of_shear {p : ℝ × D} (hp : 0 < p.1) (hv : (q p.2).ShearAt p.1) :
     curvature q p = factor q p * secondAffine q p + smoothPart q p := by
   rcases p with ⟨s,ξ⟩
   change 0 < s at hp
-  simp only [curvature,(h.regular ξ).shape_formula hv hp,factor,secondAffine,smoothPart,
+  simp only [curvature,(h.regular ξ).shape_formula_of_shear hv hp,factor,secondAffine,smoothPart,
     h.extended_eq ξ hp,Ray.drift,Ray.shape,Function.comp_apply,
     (h.regular ξ).shape s hp,(h.regular ξ).factor s hp, ((h.regular ξ).area_deriv hp).deriv,
     extension,max_eq_right hp.le,Matrix.smul_mul,add_sub_assoc]
   rfl
+
+theorem affine_eq {p : ℝ × D} (hp : 0 < p.1) (hv : (q p.2).VacuumAt p.1) :
+    curvature q p = factor q p * secondAffine q p + smoothPart q p :=
+  h.affine_eq_of_shear hp hv.toShearAt
 
 variable [MeasurableSpace D] {μ : Measure D} [IsFiniteMeasure μ]
 
@@ -134,8 +148,8 @@ private theorem majorant (L Y Z : Screen) :
     ((norm_add_le (L*Y) Z).trans (add_le_add_left (norm_mul_le _ _) _)) 2
   nlinarith only [hb,sq_nonneg (‖L‖*‖Y‖-‖Z‖)]
 
-theorem second_not_square {c : D → ℝ} (hc : Measurable c)
-    (hv : ∀ ξ s, 0 < s → s ≠ c ξ → (q ξ).VacuumAt s)
+theorem second_not_square_of_shear {c : D → ℝ} (hc : Measurable c)
+    (hv : ∀ ξ s, 0 < s → s ≠ c ξ → (q ξ).ShearAt s)
     (hk : IsCompact K) (hp : ∀ p ∈ K, 0 < p.1)
     (hbad : ¬ IntegrableOn (fun p => ‖curvature q p‖^2) K (volume.prod μ)) :
     ¬ IntegrableOn (fun p => ‖secondAffine q p‖^2) K (volume.prod μ) := by
@@ -150,9 +164,16 @@ theorem second_not_square {c : D → ℝ} (hc : Measurable c)
   filter_upwards [ae_restrict_mem hk.measurableSet,ae_restrict_of_ae (off_graph hc)]
     with p hpk hn
   simp only [Pi.pow_apply,Real.norm_eq_abs,
-    h.affine_eq (hp p hpk) (hv _ _ (hp p hpk) hn),Pi.add_apply]
+    h.affine_eq_of_shear (hp p hpk) (hv _ _ (hp p hpk) hn),Pi.add_apply]
   rw [abs_of_nonneg (sq_nonneg _)]
   exact majorant _ _ _
+
+theorem second_not_square {c : D → ℝ} (hc : Measurable c)
+    (hv : ∀ ξ s, 0 < s → s ≠ c ξ → (q ξ).VacuumAt s)
+    (hk : IsCompact K) (hp : ∀ p ∈ K, 0 < p.1)
+    (hbad : ¬ IntegrableOn (fun p => ‖curvature q p‖^2) K (volume.prod μ)) :
+    ¬ IntegrableOn (fun p => ‖secondAffine q p‖^2) K (volume.prod μ) :=
+  h.second_not_square_of_shear hc (fun ξ _ hs hn => (hv ξ _ hs hn).toShearAt) hk hp hbad
 
 end Family
 end Vacuum.Optical

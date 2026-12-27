@@ -66,11 +66,11 @@ variable {ι W : Type*} [NormedAddCommGroup W] [InnerProductSpace ℝ W]
 neighborhood of the cut. Analytic inputs include the clock and exterior
 comparison with the physical curvature, and the estimates producing
 the compactified profiles and their moving envelopes. -/
-theorem marked_separation
+theorem marked_separation_of_shear
     (g : Damping.Boundary ε A v δ κ)
     (ex : Excitation B κ F d T.F) (J : Exterior T m (curvature q))
     (hc : Measurable c) (hm : ∀ p ∈ box, J.Λ p 0 = c (m.dir p))
-    (hv : ∀ ξ s, 0 < s → s ≠ c ξ → (q ξ).VacuumAt s)
+    (hv : ∀ ξ s, 0 < s → s ≠ c ξ → (q ξ).ShearAt s)
     (h : Convergence l Q q) (t : Tube l Q q (ε^2/64))
     (hs : ∀ᶠ i in l, ContinuousOn (seconds (Q i)) (Optical.cyl D))
     (hk : IsCompact K) (hp : ∀ p ∈ K, 0 < p.1)
@@ -88,7 +88,25 @@ theorem marked_separation
     exact hcut _
   have hn := J.singular ex isOpen_interior hc' g.sign.1 he
   have hb := J.non_square_on ex hc' g.sign.1 he
-  exact ⟨hb,h.limit.second_not_square hc hv hk hp hb,fun _ hr hs' => differ hk hp hr hs' hn,
+  exact ⟨hb,h.limit.second_not_square_of_shear hc hv hk hp hb,fun _ hr hs' => differ hk hp hr hs' hn,
     (h.approx.and hs).mono fun _ hi => hi.1.finite_square hi.2 hk hp,h.blowup t hs hk hp hb⟩
+
+theorem marked_separation
+    (g : Damping.Boundary ε A v δ κ)
+    (ex : Excitation B κ F d T.F) (J : Exterior T m (curvature q))
+    (hc : Measurable c) (hm : ∀ p ∈ box, J.Λ p 0 = c (m.dir p))
+    (hv : ∀ ξ s, 0 < s → s ≠ c ξ → (q ξ).VacuumAt s)
+    (h : Convergence l Q q) (t : Tube l Q q (ε^2/64))
+    (hs : ∀ᶠ i in l, ContinuousOn (seconds (Q i)) (Optical.cyl D))
+    (hk : IsCompact K) (hp : ∀ p ∈ K, 0 < p.1)
+    (hcut : ∀ ξ, (c ξ,ξ) ∈ interior K) :
+    ¬ IntegrableOn (fun p => ‖curvature q p‖^2) K (volume.prod μ) ∧
+    ¬ IntegrableOn (fun p => ‖secondAffine q p‖^2) K (volume.prod μ) ∧
+    (∀ r : D → Ray, Family r → ContinuousOn (seconds r) (Optical.cyl D) →
+      ∃ p ∈ interior K, (q p.2).G p.1 ≠ (r p.2).G p.1) ∧
+    (∀ᶠ i in l, IntegrableOn (fun p => ‖curvature (Q i) p‖^2) K (volume.prod μ)) ∧
+    Tendsto (fun i => ∫ p in K, ‖curvature (Q i) p‖^2 ∂volume.prod μ) l atTop :=
+  marked_separation_of_shear g ex J hc hm (fun ξ _ ht hn => (hv ξ _ ht hn).toShearAt)
+    h t hs hk hp hcut
 
 end Vacuum.Rough

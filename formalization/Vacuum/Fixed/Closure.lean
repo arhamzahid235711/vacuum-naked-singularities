@@ -5,7 +5,7 @@ public import Vacuum.Fixed.Cut
 import SpernerBrouwer.Convex
 
 /-!
-# Two distinct fixed points of the cap equations
+# Fixed points for two cap prescriptions
 
 The variables are the round curl at order k+2 (equivalently, a
 coexact twist at order k+3) and the expansion minus 2 at order k+1.

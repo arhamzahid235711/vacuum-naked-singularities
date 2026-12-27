@@ -8,7 +8,8 @@ public import Vacuum.Optical.Crossing
 We first prove global integrability of the weighted physical curvature,
 then absolute continuity on every compact positive interval, including
 intervals straddling the exceptional cut. The classical input on either
-side is supplied by the geometric congruence equation.
+side may be supplied either by a regular cut profile or by
+the geometric congruence equation.
 -/
 
 @[expose] public section
@@ -33,6 +34,19 @@ theorem VacuumAt.shear (h : q.VacuumAt s) (i j : Fin 2) :
   have H := (Lorentz.sachs_of_congruence hr hc).shear_deriv.congr eq
   rw [H.sdiff_eq]
   exact H i j
+
+structure ShearAt (q : Ray) (s : ℝ) : Prop where
+  shear : HasScreenDerivAt (cutShear q.G) (sdiff (cutShear q.G) s) s
+
+theorem VacuumAt.toShearAt (h : q.VacuumAt s) : q.ShearAt s := ⟨h.shear⟩
+
+theorem Regular.shear_at (h : q.Regular) (hs : 0 < s)
+    (d2 : HasScreenDerivAt (sdiff q.C) (sdiff (sdiff q.C) (compact s)) (compact s)) :
+    q.ShearAt s := by
+  have hd := h.shear_deriv hs d2
+  constructor
+  rw [hd.sdiff_eq]
+  exact hd
 
 theorem Regular.density_L1 (h : q.Regular) (cj : ContinuousOn q.jet (Icc 0 1))
     (hp : ∀ u ∈ Icc (0:ℝ) 1, 0 < q.F u)
@@ -109,10 +123,10 @@ theorem Regular.local_derivative (h : q.Regular) (cj : ContinuousOn q.jet (Icc 0
 
 /-- The full weak Sachs identity and the vanishing of a putative surface
 coefficient in each component, even for tests with nonzero value at c. -/
-theorem Regular.no_impulse (h : q.Regular) (cj : ContinuousOn q.jet (Icc 0 1))
+theorem Regular.no_impulse_of_shear (h : q.Regular) (cj : ContinuousOn q.jet (Icc 0 1))
     (hp : ∀ u ∈ Icc (0:ℝ) 1, 0 < q.F u)
     (hi : IntegrableOn (fun u => ‖q.second u‖) (Ioo 0 1))
-    (hv : ∀ s, 0 < s → s ≠ c → q.VacuumAt s)
+    (hv : ∀ s, 0 < s → s ≠ c → q.ShearAt s)
     (ha : 0 < a) (hc : c ∈ Ioo a b) (i j : Fin 2) :
     Junction.NoImpulse a b c (fun s => cutShear q.G s i j)
       (fun s => -(markedCurvature q.G s i j + q.drift s i j)) := by
@@ -128,10 +142,33 @@ theorem Regular.no_impulse (h : q.Regular) (cj : ContinuousOn q.jet (Icc 0 1))
     (fun s ht hn => (hv s (ha.trans ht.1) hn).shear i j)
     (h.local_derivative cj (h.weighted cj hp hi) ha b i j)
 
+theorem Regular.no_impulse (h : q.Regular) (cj : ContinuousOn q.jet (Icc 0 1))
+    (hp : ∀ u ∈ Icc (0:ℝ) 1, 0 < q.F u)
+    (hi : IntegrableOn (fun u => ‖q.second u‖) (Ioo 0 1))
+    (hv : ∀ s, 0 < s → s ≠ c → q.VacuumAt s)
+    (ha : 0 < a) (hc : c ∈ Ioo a b) (i j : Fin 2) :
+    Junction.NoImpulse a b c (fun s => cutShear q.G s i j)
+      (fun s => -(markedCurvature q.G s i j + q.drift s i j)) :=
+  h.no_impulse_of_shear cj hp hi (fun _ hs hn => (hv _ hs hn).toShearAt) ha hc i j
+
 end Vacuum.Optical.Ray
 
 namespace Vacuum.Optical
 open Geometry
+
+theorem Tube.affine_trace_of_shear {ι D : Type*} [TopologicalSpace D] [CompactSpace D]
+    {l : Filter ι} [NeBot l] {q : D → Ray} {Q : ι → D → Ray} {σ : ℝ}
+    (t : Tube l Q q σ) (h : Family q)
+    (hs : ∀ᶠ i in l, ContinuousOn (seconds (Q i)) (cyl D))
+    {d : D → ℝ} (hv : ∀ ξ s, 0 < s → s ≠ d ξ → (q ξ).ShearAt s) (ξ : D) :
+    IntegrableOn (fun s => s*‖markedCurvature (q ξ).G s‖) (Ioi 0) ∧
+    ∀ (a b : ℝ), 0 < a → d ξ ∈ Ioo a b → ∀ i j,
+      Junction.NoImpulse a b (d ξ) (fun s => cutShear (q ξ).G s i j)
+        (fun s => -(markedCurvature (q ξ).G s i j + (q ξ).drift s i j)) := by
+  obtain ⟨_,_,hh⟩ := t.integral hs
+  have hi := (hh ξ).1
+  exact ⟨(h.regular ξ).weighted (h.cont ξ) (h.positive ξ) hi,
+    fun _ _ ha hd => (h.regular ξ).no_impulse_of_shear (h.cont ξ) (h.positive ξ) hi (hv ξ) ha hd⟩
 
 theorem Tube.affine_trace {ι D : Type*} [TopologicalSpace D] [CompactSpace D]
     {l : Filter ι} [NeBot l] {q : D → Ray} {Q : ι → D → Ray} {σ : ℝ}
@@ -141,10 +178,7 @@ theorem Tube.affine_trace {ι D : Type*} [TopologicalSpace D] [CompactSpace D]
     IntegrableOn (fun s => s*‖markedCurvature (q ξ).G s‖) (Ioi 0) ∧
     ∀ (a b : ℝ), 0 < a → d ξ ∈ Ioo a b → ∀ i j,
       Junction.NoImpulse a b (d ξ) (fun s => cutShear (q ξ).G s i j)
-        (fun s => -(markedCurvature (q ξ).G s i j + (q ξ).drift s i j)) := by
-  obtain ⟨_,_,hh⟩ := t.integral hs
-  have hi := (hh ξ).1
-  exact ⟨(h.regular ξ).weighted (h.cont ξ) (h.positive ξ) hi,
-    fun _ _ ha hd => (h.regular ξ).no_impulse (h.cont ξ) (h.positive ξ) hi (hv ξ) ha hd⟩
+        (fun s => -(markedCurvature (q ξ).G s i j + (q ξ).drift s i j)) :=
+  t.affine_trace_of_shear h hs (fun ξ _ hs' hn => (hv ξ _ hs' hn).toShearAt) ξ
 
 end Vacuum.Optical
