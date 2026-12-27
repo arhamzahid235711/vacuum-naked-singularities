@@ -1,0 +1,46 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+   "con-ron": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+   "Lean default": {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Marked.Extreme.uniform_extreme_estimate",
+    "Marked.Geometry.Lorentz.vacuum_junction"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda": ["/workspace/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron": ["/workspace/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output":
+   {"str":
+    {"string":
+     "Challenge and solution theorem statement do not match: 'Marked.Geometry.Lorentz.vacuum_junction'"}},
+   "judgement": "failure"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [5970/5972] Built Solution (10s)\nBuild completed successfully (5972 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [5583/5585] Replayed Challenge\nwarning: Challenge.lean:557:8: declaration uses `sorry`\nwarning: Challenge.lean:586:8: declaration uses `sorry`\nBuild completed successfully (5585 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "failure"}

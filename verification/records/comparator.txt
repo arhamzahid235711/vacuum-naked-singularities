@@ -1,0 +1,12 @@
+Temporary project /workspace/publication-tools/log/clean-compare/run-ROX5njem
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+5cda3b8fc9ca5578f11e168f3d733a0de6b497cfc7858c9eaeccaaa1c5592fd5  Challenge.lean
+8ed33bc1925a36d220e075eb68176000593e39d30955a0052e5b189ea29cfe99  Solution.lean
+aed4816c0e4ac1f6b96300f0d8d0acc347128e3f93c937286dcc0ba4c1c39e36  comparator.json
+f9951e7f6b909928e7c67f6ef11594dd0582a5c3e2dc9976bb52723ff30a903d  lake-manifest.json
+8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205  lean-toolchain
+Lean default accepted
+con-ron accepted
+nanoda accepted
+Sandboxed statement comparison and axiom check passed

@@ -1,0 +1,49 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 48739 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["Marked.Extreme.uniform_extreme_estimate",
+    "Marked.Geometry.Lorentz.vacuum_junction"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda": ["/workspace/lean-4.37.1-linux/bin/nanoda_bin"],
+    "con-ron": ["/workspace/lean-4.37.1-linux/bin/con-ron"]},
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [4399/4419] Built Vacuum.Geometry.Directional (1.2s)\n✔ [4401/4419] Built Vacuum.Geometry.WeylTable (2.7s)\n✔ [4403/4421] Built Vacuum.Geometry.Lorentz (1.7s)\n✔ [4405/4427] Built Vacuum.Geometry.SpinPrincipal (1.8s)\n✔ [4409/4427] Built Vacuum.Geometry.Connection (4.1s)\n✔ [4413/4431] Built Vacuum.Geometry.Curvature (1.9s)\n✔ [4420/4433] Built Vacuum.Geometry.Riemann (2.9s)\n✔ [4424/4433] Built Vacuum.Geometry.Bianchi (2.2s)\n✔ [4429/4823] Built Vacuum.Geometry.ContractedBianchi (1.4s)\n✔ [4815/4955] Built Vacuum.Geometry.SpinAction (11s)\n✔ [5299/5337] Built Vacuum.Geometry.Screen (650ms)\n✔ [5303/5437] Built Vacuum.Analysis.Damping (995ms)\n✔ [5825/5869] Built Vacuum.Geometry.NullFrame (1.2s)\n✔ [5829/5869] Built Vacuum.Analysis.Angular (1.5s)\n✔ [5833/5869] Built Vacuum.Analysis.Axis (1.8s)\n✔ [5835/5873] Built Vacuum.Geometry.Congruence (893ms)\n✔ [5837/5873] Built Vacuum.Analysis.AxialMetric (1.5s)\n✔ [5839/5885] Built Vacuum.Analysis.SignedCoefficient (1.9s)\n✔ [5843/5885] Built Vacuum.Geometry.Conjugate (1.8s)\n✔ [5845/5885] Built Vacuum.Analysis.AxialProfile (978ms)\n✔ [5851/5885] Built Vacuum.Analysis.Extreme (1.4s)\n✔ [5853/5885] Built Vacuum.Geometry.NullGeometry (1.4s)\n✔ [5857/5889] Built Vacuum.Geometry.TwoForm (1.2s)\n✔ [5861/5913] Built Vacuum.Analysis.AxialDerivative (1.6s)\n✔ [5867/5913] Built Vacuum.Analysis.AxialGrowth (1.3s)\n✔ [5869/5921] Built Vacuum.Geometry.OperatorCalculus (1.5s)\n✔ [5875/5921] Built Vacuum.Geometry.MaxwellDivergence (1.3s)\n✔ [5879/5923] Built Vacuum.Analysis.Variation (1.5s)\n✔ [5883/5923] Built Vacuum.Analysis.MovingCut (1.5s)\n✔ [5884/5927] Built Vacuum.Analysis.SlotFlow (1.5s)\n✔ [5887/5929] Built Vacuum.Geometry.CovariantCurvature (3.3s)\n✔ [5891/5929] Built Vacuum.Geometry.SpinCurvature (1.2s)\n✔ [5893/5929] Built Vacuum.Analysis.AffineCommutator (1.4s)\n✔ [5899/5935] Built Vacuum.Analysis.Residual (1.0s)\n✔ [5901/5935] Built Vacuum.Geometry.SpinFrame (1.1s)\n✔ [5903/5943] Built Vacuum.Analysis.JetBound (934ms)\n✔ [5910/5945] Built Vacuum.Analysis.Commute (988ms)\n✔ [5917/5945] Built Vacuum.Analysis.TimeSlot (1.2s)\n✔ [5923/5947] Built Vacuum.Geometry.SpinDerivative (1.3s)\n✔ [5928/5972] Built Vacuum.Geometry.SpinBianchi (949ms)\n✔ [5948/5972] Built Vacuum.Analysis.UniformJet (1.2s)\n✔ [5950/5972] Built Vacuum.Analysis.LocalIntegral (1.3s)\n✔ [5951/5972] Built Vacuum.Analysis.VacuumRow (1.3s)\n✔ [5954/5972] Built Vacuum.Analysis.LaunchJet (2.1s)\n✔ [5955/5972] Built Vacuum.Analysis.SourceJets (1.3s)\n✔ [5958/5972] Built Vacuum.Geometry.MetricLimit (4.7s)\n✔ [5960/5972] Built Vacuum.Analysis.ScreenSource (2.0s)\n✔ [5962/5972] Built Vacuum.Analysis.VacuumStrip (1.1s)\n✔ [5964/5972] Built Vacuum.Geometry.WeakCurvature (1.7s)\n✔ [5966/5972] Built Vacuum.Analysis.ConormalDrift (1.6s)\n✔ [5968/5972] Built Vacuum.Analysis.SignedStrip (1.1s)\n✔ [5970/5972] Built Solution (9.4s)\nBuild completed successfully (5972 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [5583/5585] Built Challenge (5.7s)\nwarning: Challenge.lean:557:8: declaration uses `sorry`\nwarning: Challenge.lean:586:8: declaration uses `sorry`\nBuild completed successfully (5585 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}
