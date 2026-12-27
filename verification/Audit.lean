@@ -35,6 +35,7 @@ run_cmd do
       thms := thms + 1
     unless n.isInternal || isPrivateName n do
       let category := if proof then "theorem" else "declaration"
-      IO.println s!"{category}\t{n}\t{axs}"
+      let some i := env.getModuleIdxFor? n | throwError "Missing module for {n}"
+      IO.println s!"{category}\t{n}\t{axs}\t{modules[i.toNat]!}"
   if thms == 0 then throwError "No project theorems found"
   IO.println s!"Checked {names.size} declarations, including {thms} proof constants"

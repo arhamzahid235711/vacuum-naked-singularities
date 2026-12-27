@@ -4,9 +4,12 @@ SHELL := /bin/sh
 
 paper:
 	python3 verification/build-paper.py --write
+	python3 verification/correspondence.py --write
 
 check-paper:
 	python3 verification/build-paper.py --check
+	python3 verification/correspondence.py
+	python3 verification/test_correspondence.py
 
 experiments:
 	sh verification/experiments/check.sh

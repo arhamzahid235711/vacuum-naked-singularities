@@ -1,5 +1,7 @@
 # Manuscript and Lean correspondence
 
+Use the [statement index](manuscript-index.md) to find an individual numbered statement in the source and the PDF. The [reference key](reference-key.md) connects earlier review codes to the current sections.
+
 This is a working concordance. Entries refer to the actual Lean definitions. A declaration checked by a kernel can still leave a gap between its statement and the geometric claim. The [fixed target](baseline.md) has no verified principal declaration. The [build records](progress.md) give the scope of each run. The correspondence has not received an independent final review.
 
 ## Forward angular distortion
@@ -210,3 +212,9 @@ The hypothesis on the regular pieces in [global_profiles](../formalization/Vacuu
 * [Joined.collar](../formalization/Vacuum/Global/CommonGerm.lean) now uses endpoints for timelike chains and compact boxes, with the metric order recovered from an auxiliary compact diamond order. [Synchronous strips](../formalization/Vacuum/Global/Synchronous.lean) supply the past control in the boxes. The [comparison argument](derivations/regular-comparison.md) still starts from a local isometry germ at the marking. Equality of characteristic data must imply that germ by a separate theorem.
 
 See the [three earlier reviews](reviews/35af958/). None of them covers the new arguments on this page beyond the frozen revision.
+
+## What the current assembly requires
+
+* **Incoming transport.** [incoming_closed](../formalization/Vacuum/Geometry/IncomingClosed.lean) fixes order $n\ge 1$ and a compact angular patch, then chooses a positive smallness threshold. The constant can depend on the same-side reach $c>0$. The hypotheses include two [step budgets](../formalization/Vacuum/Geometry/TransportBudget.lean), the incoming atlas and two initial graph masses bounded by $e^2$. Under $B^2\le \eta$ the propagated size, the volume integral including one angular derivative of the incoming shear and the mixed norm of the weighted shear are bounded in squared units by $C(e^2+B^4)$. The fields of the vacuum tile enter the transport computation. A bound on the entire hierarchy at each scale would require additional estimates for the other components and data on the relevant graphs.
+* **Angular prescriptions.** For $k\ge15$ [physical_cutoff](../formalization/Vacuum/Fixed/HeightSolutions.lean) uses a [single measurement](derivations/heights.md) of the inverse height $F$, namely the invariant scalar $H^k$ norm of $F^2-t^2$. This supplies the earlier transport equivalence by estimates for divided differences and derivatives of compositions, including the equator and poles. The iterated smallness order and the trial hypotheses in `Heights` remain. The two exact prescriptions have separate witnesses. One still needs the actual rays and the high-order geometric estimates on these trials.
+* **Marked uniqueness.** [Joined.pointwise](../formalization/Vacuum/Global/PointwiseComparison.lean) allows pointwise marked competitors with the stated one-sided differentiability. The proof uses a regular nonvertex limit to recover a full first jet. [FirstImage.upgrade](../formalization/Vacuum/Global/FirstImage.lean) concerns the regularity of the interior comparison. See [the hypotheses](derivations/regular-comparison.md) for the boundary and order assumptions. In particular the initial comparison for existence still uses an isometric germ. The pointwise uniqueness proof alone does not construct it.

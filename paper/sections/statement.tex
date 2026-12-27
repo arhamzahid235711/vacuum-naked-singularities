@@ -1,121 +1,402 @@
 % SPDX-License-Identifier: CC-BY-4.0
-\section{MS. Approximation with nondegenerate limiting area}
+\section{Marked data and the approximation statement}\label{sec:approximation}
 
+\subsection{The data and their distance}\label{sec:initial-data-topology-and-comparison-classes}
 
-
-\subsection{Initial data, topology and comparison classes}
-
-A marked cone has a regular vertex with an orthonormal tetrad, and is parametrized by the future affine exponential map with initial velocities $T+\xi^iE_i$, $\xi\in\mathbb S^2$. Write $q$ for its unit direction metric. Identify the cuts by the generators. With $\lambda$ the affine distance, set
+Let $o$ be a regular event and $(T,E_1,E_2,E_3)$ a future orthonormal
+tetrad there.  The marking of the outgoing cone is the map
 \[
- \phi=(\det_q\gamma)^{1/4},\qquad c=\phi^{-2}\gamma,\qquad
- S=\tfrac12 c^{-1}\partial_\lambda c,\qquad
- \phi''=-\tfrac12\operatorname{tr}(S^2)\phi,\quad
- (\phi(0),\phi'(0))=(0,1).
- \tag{MS.1}
+  (\lambda,\xi)\longmapsto
+  \exp_o\!\big(\lambda(T+\xi^iE_i)\big),\qquad
+  0\leq\lambda<\infty,\quad \xi\in\Sph .
 \]
-The last equation is the null constraint in vacuum. We compare only realizable data. In particular the metrics are positive on all nonzero cuts, with $\phi/\lambda$ bounded above and below, and the affine coordinate extends to infinity. On a shear-free tail the metric is $(A(\xi)\lambda+B(\xi))^2c_\infty(\xi)$ with $A>0$. The late cuts admit the exact round foliation specified in MS-5g. We use this characteristic notion of asymptotic flatness. We use no spacelike asymptotic charge as part of the definition.
+The directions at $\lambda=0$ represent the same point.  We require an
+embedded cone away from this point, and use the same unit sphere
+$(\Sph,q)$ at all radii.  The data $D$ consist of the cut metric
+$\gamma(\lambda)$ pulled back by this map.  In particular a change
+of affine origin on individual generators changes the comparison.
 
-For two data sets let $\Delta$ denote the difference after marking. Use the following distance, with all supremum tensor norms taken in $q$ and with $L^p$ taken separately on each ray:
+We restrict attention to data realized by vacuum metrics.  Write
 \[
+  \phi=(\det\nolimits_q\gamma)^{1/4},\qquad
+  c=\phi^{-2}\gamma,\qquad S=\tfrac12 c^{-1}\partial_\lambda c .
+\]
+The optical endomorphism is $(\phi'/\phi)I+S$.  The trace of $S$
+vanishes because $\det_q c=1$.  The trace of the Jacobi equation in
+vacuum gives
+\begin{equation}\label{eq:null-constraint}
+  \phi''=-\tfrac12\operatorname{tr}(S^2)\phi,\qquad
+  \phi(0)=0,\quad \phi'(0)=1 .
+\end{equation}
+The equation holds along each ray, across the exceptional cut by
+integration. The quantities $\phi/\lambda$ and $\gamma/\lambda^2$
+extend to $1$ and $q$ at the vertex. We require positive cuts and
+a positive lower and finite upper bound for $\phi/\lambda$. On the
+shear-free tail the metric has the form
+\[
+ \gamma(\lambda,\xi)=(A(\xi)\lambda+B(\xi))^2c_\infty(\xi),\qquad A>0 .
+\]
+Our asymptotic condition includes the round foliation of the late
+cuts constructed in \S\ref{sec:causal-coverage-and-completeness-of-the-joined-development}.
+It is a condition on an outgoing characteristic hypersurface.
+
+
+For two marked data sets write $\Delta$ for difference in these
+coordinates. All tensor norms on the sky use $q$. Put
+\begin{equation}\label{eq:optical-distance}
 \begin{aligned}
- d_{\rm opt}={}&\|\Delta c\|_\infty+
- \|\Delta(\gamma/\lambda^2)\|_\infty+\|\Delta\phi'\|_\infty\\
- &+\sup_\xi\left(\int_0^\infty
-           \lambda|\Delta S(\lambda,\xi)|_q^2\,d\lambda\right)^{1/2}.
-\end{aligned}                                                    \tag{MS.2}
-\]
-This is a metric on marked cut data, with quotients extended at zero. Positivity of the normalized metric makes all algebraic operations continuous on the bounded nondegenerate sets used below. The quadratic term has no scale loss under a common constant dilation. The affine changes induced by a different fixed vertex tetrad preserve the topology, as verified in UE-006. In particular the ray supremum is outside the integral, which matters when the cut of low regularity moves. Additional unweighted convergence below is part of the result.
+ d_{\rm opt}(D,\widetilde D)
+  ={}&\|\Delta c\|_\infty+\|\Delta(\gamma/\lambda^2)\|_\infty
+          +\|\Delta\phi'\|_\infty\\
+   &+\sup_{\xi\in\Sph}
+      \left(\int_0^\infty \lambda|\Delta S(\lambda,\xi)|_q^2
+                                        \,d\lambda\right)^{1/2}.
+\end{aligned}
+\end{equation}
+The order of the supremum and the integral allows a singular cut
+whose position varies with direction.
 
-Use connected globally hyperbolic interiors with the marked cone attached as a closed past boundary of a Hausdorff second countable space. The whole future side near the vertex and ordinary one-sided neighborhoods at every finite cut are required. Every past-inextendible causal curve of the interior has a past endpoint on the cone. In the collared class the metric is at least $C^1$ in the interior, with the indicated one-sided regularity on the cone and vacuum in the distributional sense wherever classical regularity fails. Extensions are time-oriented isometric embeddings, $C^2$ on the interior, preserving the marking and identifying collars of every finite boundary point. Extension maximality means absence of a proper extension in this class. It entails no assertion of weak uniqueness. For the smooth approximants we also use the regular class MG, with $\mathcal H^6_{\rm space,loc}$ interiors, extendible $C^6$ metric in $C^7$ boundary charts and marked embeddings $C^1$ to the boundary. In that class maximality is universal over these data by MG.
-
-Use (NC) for completeness of \textbf{all} interior future null geodesics. For every interior point and every nonzero future null tangent, the affinely parametrized physical geodesic exists for the whole interval $[0,\infty)$. Use (End) for the test at the marked asymptotic end. The test of RSR Definition 1.1 uses the inward future null normal to an affine cut, paired to $-2$ with its affinely normalized generator. Failure of completeness at this end means a sequence of points on cuts going to infinity with their maximal inward null lengths bounded by a common finite constant. Equivalently (End) requires that for each $A<\infty$ the lengths exceed $A$ at every point of every sufficiently late cut. On the smooth side we obtain (NC) and infinite length for every such normal geodesic. Only (NC) justifies the arbitrary broken null paths used below.
-
-\subsection{The fixed reference family}
-
-Use the geometric prescription in GC-017a, GC-027 and GC-028. The two \textbf{different} ways of fixing the twist have the following quantifiers. Prescribe any sufficiently large finite regularity of the reference. Fix the shape of GC-017a and its normalized multiplier. Take every sufficiently small nonzero positive amplitude $\epsilon=d_\gamma\epsilon_{\rm SR}$. We construct the following two families.
-
-\par\noindent\hspace{.5em}\textbullet\enspace In the first, prescribe exactly (1) of GC-017 with multiplier $\epsilon_{\rm SR}$ in the original regular-axis directions. The projections are applied to the geometric curls in those directions. In particular one does not prescribe the same coordinate formula in angles chosen later to make the cut metric conformal.
-\par\noindent\hspace{.5em}\textbullet\enspace In the second, prescribe exactly $Z_*=\epsilon\beta\partial_\phi$ for the azimuthal part of the shift in the conformal incoming chart. Here one gets the normalized RSR four-tuple, including its high-power seed condition, and the induced SR inputs (27) of GC-027. Equality of these inputs with (1) of GC-017 is not claimed.
-
-Use the regular timelike axis, the homothety and the original interior double-null coordinates $u,v$, with centre $u=v<0$ and rough incoming boundary $v=0$. The marking is the actual regular Cartesian vertex tetrad. Retain the earlier spacetime across the affine junction to the punctured spatial face $u+v=0$. On the auxiliary problem starting on $u=-1$ take the homogeneous incoming data, $W_0=1$, and the symmetrized prescription of GC-010 with frozen shear terminally zero at $v=a_0$. The signs and factors are fixed by the vacuum identities in GC-028b--c. Several simultaneous literal arXiv formulas would be inconsistent. Our use of the names SR and RSR concerns the geometric solutions and the respective seed prescriptions, with the distinctions detailed in GC-029.
-
-Set $r_*=a_0^2$. The outgoing sheet is $u=-r_*$ from the true vertex through the \textbf{whole} interval $a_0/2\le v\le a_0$ of RSR \S{}8. Take the shifted gauge there, and the explicit extension of GC-024d, with raw triple $(q,1,0)$ for $v\ge2$. After the common dilation take $U=u/r_*,\ V_R=v/r_*$, affine parameter $\lambda=\Lambda$ of GC-024 and $L_b=3/r_*+4$. Fix the solution, all these choices and the marking \textbf{before} the repair radius tends to zero. The shorter rule (F) of MS-4F has a separate application. It is not used to identify the full data.
-
-For preassigned interiors, Theorem MS applies to \textbf{each} realization with the individual bounds, symmetries and equations in GC-023 for the first prescribed pair, or GC-037 for the second prescribed twist, and the same geometric continuation rule. This uses each solution's own marked data. The literal regular-tuple assertion above concerns the direct second construction. One can also replace the free outgoing continuation by an already fixed profile with the same genuine overlap and the bounds verified in the longer variant of UE-006 \S{}\S{}1--3. These include $C^{87}$ smallness of $c-q$, $C^{86}$ smallness of $\phi-\lambda$ on the fixed compact regular completing interval, positive derivative, the controlled strictly increasing clock and the specified regular shear-free tail. Angular smallness alone is insufficient. For a replacement with just these orders the regular optical product has the baseline $C^8$ assertion of GC-028e. To assert a higher order use the corresponding regular-face bounds of MS-R5b. No uniqueness of a seed-to-interior construction or identification with an unspecified existential witness is assumed.
-
-\subsection{Theorem MS}
-
-Both prescriptions have direct realizations as above. Each direct realization satisfies the individual estimates of GC-023 with its respective SR inputs. The following conclusions hold for each fixed $D_0$, whether constructed directly or supplied under the corresponding test above.
-
-\par\noindent\textbf{1.}\enspace The reference has an extension-maximal development in the collared class with incomplete future null infinity at the marked end. It has the full regular optical product of MS-R5. On each outgoing generator at $-1\le U<0$ the lapse-renormalized affine distance measured from the incoming front ranges over $[0,\infty)$. A second realization with the same entire earlier geometry, product, clock and prescribed data at the regularity of MS-R5a agrees by a marked isometry. Under just the hypotheses of MS-R4 on a second realization, including its later $C^8$ regularity, $C^7$ marking and past condition, it embeds over the common earlier part, with equality if itself maximal in the class. The following stronger identification holds for each fixed reference, including the supplied cases of GC-023 and GC-037. Every second full product in the class of MS-R7 with the \textbf{same whole marked affine cut metric} is isometric onto the reference over the marking. This class requires a homogeneous double-null interior with regular axis, a joined $C^{1,\alpha}_z C^{64}_{U,\xi}$ affine chart near the incoming cone with $C^{64}$ regular sides locally off it, and the full regular optical exterior. In this assertion neither agreement on the earlier region, nor the location of the rough cut, nor equality of the nonaffine clocks is assumed.
-\par\noindent\textbf{2.}\enspace There exist $a_*>0$ and, for each $0<a<a_*$, smooth constraint-preserving marked vacuum cone data $D_a$ from genuine regular vertices. As $a\downarrow0$ they converge to $D_0$ in $d_{\rm opt}$, with the additional bounds below. A subscript $j$ denotes any member at $a=a_j$ along any sequence $a_j\downarrow0$.
+To see finiteness, let $m=\inf\phi/\lambda>0$. On the cones at
+issue $c$ and its inverse are continuous and bounded on the
+compactified cylinder, since each is constant along the terminal
+part of each ray beyond a common cut. Let $K$ bound the ratio of
+the largest to the smallest eigenvalue of $q^{-1}c$. In a
+$q$-orthonormal eigenbasis with eigenvalues $c_i$, self-adjointness
+of $S$ for $c$ gives
 \[
- \sup_\xi\|\Delta S(\,\cdot\,,\xi)\|_{L^p(0,\infty)}
-             \longrightarrow0\quad(1\le p<6),\qquad
-        \|A_j-A\|_\infty\longrightarrow0.
- \tag{MS.3}
+ \operatorname{tr}(S^2)=\sum_{i,j}(c_i/c_j)|S^i{}_j|^2
+                     \ge K^{-1}|S|_q^2 .
 \]
-In the natural normalization $\inf_{\lambda,\xi,j}\phi'_j>0$. In particular all late radii are comparable to affine distance by constants independent of the approximation.
+Thus $\phi'$ decreases from $1$ to $A$, and integration of
+\eqref{eq:null-constraint} yields
+\begin{equation}\label{eq:optical-budget}
+ \int_0^\infty \lambda |S|_q^2\,d\lambda
+       \le \frac{2K}{m}(1-A).
+\end{equation}
+The triangle inequality follows from that in each norm. The
+normalized metric term separates marked cut metrics. The weighted
+term is invariant under common constant dilations. The transformation
+under a fixed change of tetrad is derived in
+\S\ref{sec:a-different-preassigned-regular-marking}.
 
-For each of the above fixed references the following stronger conclusion holds. Let $\sigma=\epsilon^2/64$ for the fixed amplitude of GC-017 and write $\tau=\lambda/(1+\lambda)$, $G=(\gamma/\lambda^2,c,\phi/\lambda)$ and $\mathcal R=-\partial_\lambda S-2(\phi'/\phi)S$. For every $0<\beta<\sigma$ and $1\le p<1/(1-\sigma)$ the same sequence satisfies
+
+\subsection{Developments and the two completeness tests}\label{sec:development-classes}
+
+A development has connected, time-oriented, globally hyperbolic
+interior. Its marked cone is attached as a closed past boundary in a
+Hausdorff second countable space. We require a full future neighborhood
+inside the cone at the vertex and one-sided neighborhoods at every
+other finite boundary point. Every past-inextendible causal curve in
+the interior has a past endpoint on the marked cone.
+
+\begin{definition}[Collared extension]\label{def:collared}
+In the collared class the metric is at least $C^1$ in the interior,
+has the one-sided regularity specified for the cone and satisfies the
+vacuum equations distributionally where classical regularity fails.
+An extension is a time-orientation preserving isometric embedding,
+$C^2$ in the interior, preserving the marking and identifying collars
+of every finite boundary point. A development is extension-maximal
+if it admits no proper extension in this class.
+\end{definition}
+
+For smooth data we also consider the regular class
+$\mathcal D_{\mathrm{reg}}$ of Definition~\ref{def:regular-development}.
+It requires $\mathcal H^6_{\rm space,loc}$ in the interior, an
+extendible $C^6$ metric in $C^7$ boundary charts and marked
+embeddings of class $C^1$ up to the boundary. Universality in this
+class means that every regular development of the same marked data
+embeds in the specified one.
+
+\begin{definition}[Null lengths]\label{def:null-lengths}
+For a point on a positive affine cut let $\mathcal L(\lambda,\xi)$
+be the maximal physical affine length of the inward future null
+geodesic with initial tangent normal to the cut and paired to $-2$
+with $\partial_\lambda$. We distinguish the following properties.
+\begin{description}
+ \item[(End)] For every finite $H>0$ there exists $\lambda_H$ such
+ that $\mathcal L(\lambda,\xi)>H$ whenever $\lambda\ge\lambda_H$,
+ for every $\xi\in\Sph$.
+ \item[(NC)] At every interior point, the geodesic from every nonzero
+ future null tangent is defined in physical affine parameter on
+ $[0,\infty)$.
+\end{description}
+\end{definition}
+
+Failure of (End) is precisely the existence of directions $\xi_j$ and
+cuts $\lambda_j\to\infty$ with $\sup_j\mathcal L(\lambda_j,\xi_j)<\infty$.
+This is the marked-end test of RSR \cite[Definition~1.1]{RSR}.
+A normal at any positive cut enters the interior immediately. Hence
+(NC) gives $\mathcal L=\infty$ on every such cut. The extension
+argument will use (NC) also for null segments starting elsewhere.
+
+
+\subsection{Fixing the reference}\label{sec:the-fixed-reference-family}
+
+We first prescribe a finite regularity order. All angular cutoffs,
+auxiliary orders and smallness parameters are then chosen as in
+\S\ref{sec:assembly-of-the-proof}. In particular the polar profile
+$a_{\rm sh}(\theta)$ and its multiplier $d_\gamma$ are fixed by
+\S\ref{sec:the-two-projected-seeds}. In the following formulas the
+symbol $\gamma$ in $d_\gamma$ denotes the polar transition width.
+Set
 \[
+ \epsilon=d_\gamma\epsilon_{\rm SR}>0,\qquad
+ B_*=\left(\int_{\pi/2}^{\theta}\frac{a_{\rm sh}(t)}{\sin t}\,dt\right)
+       \partial_\phi,\qquad Z_*=\epsilon B_* .
+\]
+Here $\phi$ in $\partial_\phi$ is the azimuthal angle. The vector
+field is smooth at both poles.
+
+The two constructions differ in what is prescribed at the cut of
+the incoming characteristic. Write $g_0,B$ for the metric and shift
+in the conformal labels, and $\Theta$ for the map from marked vertex
+directions to those labels. Put $S_g B=\mathcal L_B g-(\dv_g B)g$,
+and define
+\[
+ {\cal T}_2(g,B)=
+   \big(\Pi_{2\le\ell\le\ell_0}\operatorname{curl}_g B,\,
+       \Pi_{\ell>\ell_0}\operatorname{curl}_g\dv_g S_g B\big).
+\]
+We take the metric dual before applying the curl to a vector.
+Projections are round projections in the indicated labels.
+\begin{enumerate}
+ \item \emph{Prescription in the marking.} Require
+ \begin{equation}\label{eq:marked-target}
+   {\cal T}_2(\Theta^*g_0,\Theta^* B)={\cal T}_2(q,Z_*).
+ \end{equation}
+ The right side is the fixed pair \eqref{eq:g17-1} multiplied by
+ $\epsilon_{\rm SR}$. Both the shift and the expansion in conformal
+ labels must be solved for. The direction map is part of the solution.
+
+ \item \emph{Prescription in the conformal chart.} Require
+ \begin{equation}\label{eq:conformal-target}
+   g_0=e^{2\varphi}q,\qquad B=Z_*+\nabla_q f,\qquad
+                   \int_{\Sph} f\,dA_q=0 .
+ \end{equation}
+ Here the coexact part is prescribed exactly. The direct construction
+ also gives the normalized RSR four-tuple with the high-power error
+ condition of \S\ref{sec:fixing-the-twist-in-the-conformal-chart}.
+ The induced SR inputs are given in \eqref{eq:g27b-27} and may
+ depend on the solution. We claim no equality with the first pair.
+\end{enumerate}
+In both direct constructions the first harmonic vanishes by the
+rotations and proper half-turn. We impose no extra first-harmonic
+condition on a supplied interior. The precise relation with the
+source conventions is given in
+\S\ref{sec:comparison-with-the-prescribed-singular-data}.
+
+\step{The prescribed sheet.}
+In the original double-null coordinates the centre is $u=v<0$ and
+the rough incoming hypersurface is $v=0$. Use the homothety, a
+regular Cartesian tetrad at the vertex and the affine junction up
+to the punctured face $u+v=0$. In the auxiliary problem at $u=-1$
+use the homogeneous incoming data, $W_0=1$ and the symmetrized
+profile with zero terminal frozen shear at $v=a_0$. The signs and
+normalizations are derived from the vacuum equations in
+\S\S\ref{sec:the-constraint-equations-and-first-transverse-derivatives}--\ref{sec:the-free-auxiliary-profile}.
+
+Let $r_*=a_0^2$. Retain $u=-r_*$ from its true vertex through the
+entire interval $a_0/2\leq v\leq a_0$ of RSR \S{}8. Use the shifted
+gauge and the extension of
+\S\ref{sec:a-fixed-extension-with-round-physical-terminal-spheres},
+with raw triple $(q,1,0)$ for $v\ge2$. After a common dilation write
+\[
+   U=u/r_*,\qquad V_R=v/r_*,\qquad \lambda=\Lambda,\qquad L_b=3/r_*+4,
+\]
+where $\Lambda$ is the marked affine parameter of
+\S\ref{sec:continuation-of-the-entire-prescribed-sheet}. The shorter
+rule (F) in \S\ref{sec:a-separate-short-continuation} is a separate
+construction. Its failure to give these data is proved in
+\S\ref{sec:the-obstruction-to-the-short-completion}.
+
+
+\step{Supplied interiors and admissible changes after the overlap.}
+The comparison also applies separately to each preassigned
+realization satisfying the individual hypotheses in
+\S\ref{sec:interior-bounds-for-the-marked-prescription} or
+\S\ref{sec:interior-bounds-for-the-conformal-prescription}, as
+appropriate, with its own marked geometry and the same continuation
+rule. There is no assumption of a unique interior for a seed.
+The assertion about direct construction of the regular tuple refers
+to \eqref{eq:conformal-target}.
+
+One may instead fix a continuation satisfying the full overlap and
+regularity conditions in
+\S\S\ref{sec:the-regular-completion-of-a-constructed-rsr-reference}--\ref{sec:the-future-clock-optical-overlap-and-compactified-regularity}.
+These include $C^{87}$ smallness of $c-q$ and $C^{86}$ smallness
+of $\phi-\lambda$ on the fixed completing interval, the positive
+derivative, a controlled strictly increasing clock and the specified
+regular shear-free tail. With just these orders the assertion for the
+regular optical product is at order eight. Higher orders require the
+corresponding regular-face bounds of
+\S\ref{sec:finite-regularity-on-the-open-exterior}.
+
+\subsection{The proposed instability theorem}\label{sec:main-statement}
+
+The reference solution, nonzero amplitude, marking and continuation
+are fixed before the repair scale $a$ tends to zero. Put
+\[
+  \sigma=\epsilon^2/64,\qquad \tau=\lambda/(1+\lambda),\qquad
+  G=(\gamma/\lambda^2,c,\phi/\lambda),\qquad
+  {\cal R}=-\partial_\lambda S-2(\phi'/\phi)S .
+\]
+On the compactified cylinder we use the product connection. Tensor
+components are identified along the marked generators.
+The curvature $\mathcal R$ on the reference is taken with its
+almost everywhere representative. Exclusion of a singular measure
+is part of the argument.
+
+
+\begin{proposed}[Approximation at a fixed marked cone]\label{thm:instability}
+For every sufficiently large prescribed finite order, make the
+preceding choices. For every sufficiently small $\epsilon_{\rm SR}>0$,
+both prescriptions \eqref{eq:marked-target} and
+\eqref{eq:conformal-target} admit direct realizations satisfying the
+individual bounds of \S\ref{sec:interior-bounds-for-the-marked-prescription}
+with their respective induced inputs. For each such reference $D_0$,
+and also for each supplied reference specified above, the following
+assertions hold.
+
+\begin{enumerate}
+ \item \emph{The reference.}
+ There is an extension-maximal collared development of $D_0$ that
+ fails (End). It contains the full regular optical product of
+ \S\ref{sec:the-full-optical-product-of-the-reference}. On every
+ outgoing generator with $-1\le U<0$ the lapse-renormalized affine
+ distance from the incoming front ranges over $[0,\infty)$.
+
+ \item \emph{The approximants.}
+ There exist $a_*>0$ and, for each $0<a<a_*$, smooth marked vacuum
+ cone data $D_a$ satisfying the constraints, emitted from a regular
+ vertex, such that
+ \[
+    d_{\rm opt}(D_a,D_0)\longrightarrow0,\qquad
+    \inf_{\substack{0<a<a_*\\ \xi\in\Sph,\ \lambda\ge0}}
+                 \phi_a'(\lambda,\xi)>0 .
+ \]
+ In the same normalization, for every $1\le p<6$,
+ \begin{equation}\label{eq:slopes}
+    \sup_\xi\|\Delta S(\cdot,\xi)\|_{L^p(0,\infty)}
+        +\|A_a-A_0\|_\infty\longrightarrow0 .
+ \end{equation}
+ Here and below $\Delta$ means the difference from $D_0$.
+ The slope $A_a$ is taken at the infinite end of each generator.
+
+
+ \item \emph{Curvature.}
+ For every $0<\beta<\sigma$ and $1\le p<1/(1-\sigma)$ the same
+ family satisfies
+ \begin{equation}\label{eq:strong-optics}
  \begin{aligned}
- &\|\Delta G\|_{C^{1,\beta}_{\tau,\xi}}+
- \sup_\xi\|\nabla_{\tau,\xi}^2\Delta G\|_{L^p(0,1)}
- +\|\Delta S\|_{C^{0,\beta}_{\tau,\xi}}\longrightarrow0,\\
- &\sup_\xi\int_0^\infty \lambda\,|\Delta{\cal R}|_q\,d\lambda
- \longrightarrow 0 .                                           \end{aligned}\tag{MS.6}
-\]
-Use the product connection on the compactified cylinder. All norms above can be added to the distance in (MS.2) for fixed admissible exponents. Constants here may depend on the nonzero seed. The data differ from every smooth repair on every compact neighborhood of the entire rough cut $\lambda=\Lambda_H(\xi)$ in the positive affine cylinder. There the reference $\mathcal R$ is not in $L^2(d\lambda\,dA_q)$ and $\|\mathcal R_j\|_{L^2}$ tends to infinity. This is a joint angular and affine assertion.
-\par\noindent\textbf{3.}\enspace Each member of this sequence has a smooth development satisfying (NC), extension-maximal in the stated collared class. It is isometric over the marking to the maximal regular development in class MG. In particular every inward null normal to every positive affine cut has infinite physical length and (End) holds. No uniqueness in the rough collared class is claimed. Thus for each such fixed reference and \textbf{every} neighborhood of its marked data in (MS.2) there are smooth admissible data in that neighborhood with a complete end.
+  &\|\Delta G\|_{C^{1,\beta}_{\tau,\xi}}
+    +\sup_\xi \|\nabla_{\tau,\xi}^2\Delta G(\cdot,\xi)\|_{L^p(0,1)}
+    +\|\Delta S\|_{C^{0,\beta}_{\tau,\xi}}\longrightarrow0,\\
+  &\sup_\xi\int_0^\infty\lambda|\Delta{\cal R}(\lambda,\xi)|_q
+                               \,d\lambda\longrightarrow0 .
+ \end{aligned}
+ \end{equation}
+ On every compact neighborhood of the full cut
+ $\lambda=\Lambda_H(\xi)$ in the positive affine cylinder,
+ $\mathcal R_0\notin L^2(d\lambda\,dA_q)$ and
+ $\|\mathcal R_a\|_{L^2(d\lambda\,dA_q)}\to\infty$.
+ In particular the data of each repair differ from $D_0$ there.
 
-This is an approximation statement at each fixed datum. It does not require continuity of the choices in the positive repair parameter. The directional slope is an optical observable. There is a Hawking mass assertion on the incoming reference front in GC-029. No ADM mass is prescribed in this characteristic topology. It says nothing about an open dense set, perturbations small in a uniform second derivative norm, or generic censorship. The punctured spacelike ball used in the proof is an auxiliary local initial surface. It is not a complete asymptotically flat Cauchy data set. No trapped surface criterion is invoked.
+ \item \emph{The future of the repairs.}
+ Each $D_a$ has a smooth development satisfying (NC). It is
+ extension-maximal in the collared class and universal in the regular
+ class $\mathcal D_{\mathrm{reg}}$. In particular every inward normal
+ in Definition~\ref{def:null-lengths} has infinite length.
 
-\subsection{Assembly of the proof}
+ \item \emph{Identification of the reference.}
+ In the product class of \S\ref{sec:rigidity-from-the-marked-affine-cut-metric},
+ equality of the entire marked affine cut metric determines the
+ reference up to an onto marked isometry. This class requires a
+ homogeneous double-null interior with regular axis, an affine chart
+ of class $C^{1,\alpha}_z C^{64}_{U,\xi}$ across the incoming cone
+ for some $\alpha>0$, $C^{64}$ regular sides locally off the seam
+ and the full regular optical exterior. The location of the seam,
+ the two nonaffine clocks and the earlier geometries may initially
+ be different.
 
-\textbf{Order of choices.} The central estimates are stated for general integer order $k$ with $\ell=\lfloor k/2\rfloor+1$. For the final repairs take $k=300$, $m=106$ in GC-013 and $J\ge600$ usable background orders. Here and below 300 is a sufficient lower choice. For the preliminary construction follow GC-027j, option 1. First choose the desired exterior order $n\ge8$, the normalized tuple orders and the regular continuation orders. For separate mixed orders $C^{1,s}_{\hat V}C^N_U C^N_\xi$ take $n\ge2N+3$. For the \S{}8 angular order $\tilde N$ and $s_{\rm reg}=12(n+20)$ of MS-R5b set
+
+ If the earlier geometry, optical product, clock and prescribed data
+ already agree, the marked isometry holds with the regularity of
+ \S\ref{sec:identity-in-the-full-product}. Under just the hypotheses
+ of \S\ref{sec:comparison-on-a-regular-exterior}, including the
+ specified collar germs, later $C^8$ regularity, $C^7$ marking
+ and past endpoint condition, the second development embeds over
+ the common earlier part. The embedding is onto if the second
+ development is itself maximal in this class.
+\end{enumerate}
+\end{proposed}
+
+Thus the assertion places smooth cones with a complete end in every
+$d_{\rm opt}$ neighborhood of each fixed reference, even after adding
+the norms in \eqref{eq:slopes} and \eqref{eq:strong-optics} for any
+fixed admissible exponents. The constants may depend on the nonzero
+amplitude. We require no continuity of the choice of $D_a$ at a
+positive $a$. Below we sometimes write $D_j=D_{a_j}$ for an arbitrary
+sequence $a_j\downarrow0$.
+
+The statement does not assert uniqueness for arbitrary weak collared
+developments or density in an open set of data. It prescribes no ADM
+mass. The Hawking mass calculation in
+\S\ref{sec:comparison-with-the-prescribed-singular-data} concerns the
+incoming reference front. The punctured spacelike ball used in the
+proof is local. The asymptotic condition and convergence refer to a
+complete outgoing cone.
+
+\subsection{Assembly of the proof}\label{sec:assembly-of-the-proof}
+
+\textbf{Order of choices.} The central estimates are stated for general integer order $k$ with $\ell=\lfloor k/2\rfloor+1$. For the final repairs take $k=300$, $m=106$ in \S\ref{sec:the-characteristic-interface-and-the-distributional-equations} and $J\ge600$ usable background orders. Here and below 300 is a sufficient lower choice. For the preliminary construction follow \S\ref{sec:order-of-differentiation-and-small-parameters}, option 1. First choose the desired exterior order $n\ge8$, the normalized tuple orders and the regular continuation orders. For separate mixed orders $C^{1,s}_{\hat V}C^N_U C^N_\xi$ take $n\ge2N+3$. For the \S{}8 angular order $\tilde N$ and $s_{\rm reg}=12(n+20)$ of \S\ref{sec:finite-regularity-on-the-open-exterior} set
 \[
  \mathcal D=\max(2s_{\rm reg}+100,\tilde N+4,90),\qquad
  m_0\ge\max(N_0+10,300,2s_{\rm reg}+150,\mathcal D+40).
 \]
-Use $k=h\ge10(m_0+100)$ for the preliminary evolution, $J\ge2h$ for GC-018 and the larger data and angular orders of GC-027j. For GC-013 take $m\ge m_0+40,\ 2m+20\le h$. In the preliminary use of MS-6a--c replace $107,106,104,101,100,98,97,96,95$ as derivative counts by $m+1,m,m-2,m-5,m-6,m-8,m-9,m-10,m-11$. The only growth condition in that change is $(m-6)\beta_*<1/100$, already imposed by taking $J_*\beta_*<1/100$ for the larger frozen flow order $J_*$. The exponents in the energy estimates are unchanged. After fixing the auxiliary orders through $J_*$, take $K_*,N_1,N_2$ of GC-023 with the reserves of GC-027k. The separate stationary lift and inverse use the still higher angular order $k\ge100(N_1+J_*+100)$ in GC-027 and MS-7. This does not require that many derivatives of a smooth filling. Use the implicit function theorem of GC-024d at $H^{m_f+2}$, $m_f=\mathcal D+8$, with the old regular overlap through $m_f+10$ mixed orders. The angular reserve $4(m_f+10)+12$ in GC-010 (25) is covered by the preceding choices. The terminal Jacobian and conformal metric in $H^{m_f}\subset C^{m_f-2}$, the smooth parameter interpolation and the positive derivatives of the clocks leave $\mathcal D$ ordinary orders after the angular and clock changes and two derivatives to compute curvature. Use the reserves of GC-023 when testing a preassigned interior.
+Use $k=h\ge10(m_0+100)$ for the preliminary evolution, $J\ge2h$ for \S\ref{sec:existence-on-the-exterior-rectangles} and the larger data and angular orders of \S\ref{sec:order-of-differentiation-and-small-parameters}. For \S\ref{sec:the-characteristic-interface-and-the-distributional-equations} take $m\ge m_0+40,\ 2m+20\le h$. In the preliminary use of \S\S\ref{sec:front-rescale}--\ref{sec:signed-trace} replace $107,106,104,101,100,98,97,96,95$ as derivative counts by $m+1,m,m-2,m-5,m-6,m-8,m-9,m-10,m-11$. The only growth condition in that change is $(m-6)\beta_*<1/100$, already imposed by taking $J_*\beta_*<1/100$ for the larger frozen flow order $J_*$. The exponents in the energy estimates are unchanged. After fixing the auxiliary orders through $J_*$, take $K_*,N_1,N_2$ of \S\ref{sec:interior-bounds-for-the-marked-prescription} with the reserves of \S\ref{sec:bounds-for-the-interior-in-vertex-coordinates}. The separate stationary lift and inverse use the still higher angular order $k\ge100(N_1+J_*+100)$ in \S\ref{sec:the-boundary-equations-with-a-free-expansion} and \S\ref{sec:expansion-of-the-cone-from-the-regular-centre}. This does not require that many derivatives of a smooth filling. Use the implicit function theorem of \S\ref{sec:a-fixed-extension-with-round-physical-terminal-spheres} at $H^{m_f+2}$, $m_f=\mathcal D+8$, with the old regular overlap through $m_f+10$ mixed orders. The angular reserve $4(m_f+10)+12$ in \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-25} is covered by the preceding choices. The terminal Jacobian and conformal metric in $H^{m_f}\subset C^{m_f-2}$, the smooth parameter interpolation and the positive derivatives of the clocks leave $\mathcal D$ ordinary orders after the angular and clock changes and two derivatives to compute curvature. Use the reserves of \S\ref{sec:interior-bounds-for-the-marked-prescription} when testing a preassigned interior.
 
-Fix $V_b=3,L=24,4L=96$. Choose the symmetric angular shape narrow enough for the angular growth estimates, then $0<a_0<1/100$ sufficiently small for GC-010. Use the fixed ratio bound $a_0^{-1}$. In particular $48a_0^2<a_0/2$. The regular margins, launch factor $M$, $c_o$ in the spatial collar, $c_*$ in UE-005--006, and the end of the tail in near-flat units are fixed. Collars may first be chosen for flat data, then decreased by a fixed factor for the small perturbations. Take the shape multiplier and the small ball radii of GC-027e, and finally the amplitude small enough for all strict estimates. Coefficients denoted by $e,\varepsilon$ in the low-order estimates are small geometry bounds. They need not be smaller than the damping margin, which is of order $\epsilon^2$. Constants in MS-6, the high regularity at a fixed seed and the individual smooth continuation need not be uniform as $\epsilon\downarrow0$.
+Fix $V_b=3,L=24,4L=96$. Choose the symmetric angular shape narrow enough for the angular growth estimates, then $0<a_0<1/100$ sufficiently small for \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior}. Use the fixed ratio bound $a_0^{-1}$. In particular $48a_0^2<a_0/2$. The regular margins, launch factor $M$, $c_o$ in the spatial collar, $c_*$ in \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region} and \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock}, and the end of the tail in near-flat units are fixed. Collars may first be chosen for flat data, then decreased by a fixed factor for the small perturbations. Take the shape multiplier and the small ball radii of \S\ref{sec:the-return-map-in-the-marked-directions}, and finally the amplitude small enough for all strict estimates. Coefficients denoted by $e,\varepsilon$ in the low-order estimates are small geometry bounds. They need not be smaller than the damping margin, which is of order $\epsilon^2$. Constants in \S\ref{sec:signed}, the high regularity at a fixed seed and the individual smooth continuation need not be uniform as $\epsilon\downarrow0$.
 
-\textbf{MS-0. Producing the reference without a singular initial-value assumption.} The following order of use of the component arguments is essential.
+\subsubsection{Producing the reference without a singular initial-value assumption}\label{sec:reference-order}
+The following order of use of the component arguments is essential.
 
-\par\noindent\textbf{1.}\enspace For an input $(Z,C)$ in GC-027e use GC-027a, the incoming equations and the angular estimates of GC-017c to determine the two auxiliary characteristic faces. The scalar and meridional equations give (SD2) throughout the small ball. Here the coefficient error relative to $\epsilon^2$ can be made small by the ball radii and amplitude. Before the fixed point it need not be $O(\epsilon)$. GC-028b--c specifies the geometric normalization. GC-018, with GC-001, GC-010 and GC-016e, constructs \textbf{only the exterior} on bounded ratios including the larger punctured spatial ball. Use the one-sided computation in GC-011 and the positive-$v$ part of GC-017d. All traces required on this side follow from the characteristic data. Nothing from the unknown centre is used.
+\par\noindent\textbf{1.}\enspace For an input $(Z,C)$ in \S\ref{sec:the-return-map-in-the-marked-directions} use \S\ref{sec:the-constraint-problem-in-conformal-coordinates}, the incoming equations and the angular estimates of \S\ref{sec:the-shear-equation-and-its-frozen-evolution} to determine the two auxiliary characteristic faces. The scalar and meridional equations give \eqref{eq:frozen} throughout the small ball. Here the coefficient error relative to $\epsilon^2$ can be made small by the ball radii and amplitude. Before the fixed point it need not be $O(\epsilon)$. \S\S\ref{sec:the-constraint-equations-and-first-transverse-derivatives}--\ref{sec:the-free-auxiliary-profile} specifies the geometric normalization. \S\ref{sec:existence-on-the-exterior-rectangles}, with \S\ref{sec:uniqueness-in-a-fixed-double-null-gauge}, \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} and \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere}, constructs \textbf{only the exterior} on bounded ratios including the larger punctured spatial ball. Use the one-sided computation in \S\ref{sec:past-annuli-of-the-singular-reference} and the positive-$v$ part of \S\ref{sec:matching-in-a-common-affine-chart}. All traces required on this side follow from the characteristic data. Nothing from the unknown centre is used.
 
-\par\noindent\textbf{2.}\enspace Apply MS-I--II below to these actual punctured data in the reversed direction. Apply GC-013a and just the negative-side comparison GC-014a to the limits. MS-6a--c gives a common first jet with integrable transverse derivative and no impulse. The regular traces on the positive side, including the corrected curvature, are determined before comparison of any two interiors. GC-014b--c and UE-014 compare any two such limits and a limit with each of its dilates. This produces the homogeneous cap, centre and actual emitted cones. For the equivariant marking choose the homogeneous wave chart of UE-014 with equivariant boundary values. At the axis project its spatial coordinate basis orthogonally to the unit axis velocity and multiply by the positive inverse square root of its Gram matrix. This intertwines the axial rotations and half-turn, and fixes the equatorial direction in MS-7. Arbitrary anchors in a preliminary chart need not do so.
-\par\noindent\textbf{3.}\enspace UE-016 gives the stationary angular estimates on this very cap, with the trace budget verified in its last section. MS-7a--d proves (17) of GC-027 and the direction-map estimate uniformly over the input ball. For fixed amplitude the lower-order compactness in GC-027d--e uses the same comparison on two limits with identical (U1). The low bounds are uniform over the ball, and the common trace functions vary continuously. For the rays the integrable bound in (M2) suffices. Thus the self-map is continuous on the specified compact convex set. GC-027e or GC-027i gives the fixed point and \textbf{zero} cut displacement. MS-7e and GC-027g--h now give the quantitative bounds at that solution, including those needed for the original overlap. GC-027k verifies the individual estimates with the required lapse splitting in the actual marking. Keep this same exterior. The old generators are exactly the marked vertex generators. The centre-based optical coordinates and the regularity at the common affine seam follow by GC-027g, MS-6c and the fixed orders just specified.
+\par\noindent\textbf{2.}\enspace Apply \S\S\ref{sec:repair-size}--\ref{sec:two-evolutions} below to these actual punctured data in the reversed direction. Apply \S\ref{sec:spaces-and-estimates} and just the negative-side comparison \S\ref{sec:the-domain-of-dependence-of-the-punctured-exterior} to the limits. \S\S\ref{sec:front-rescale}--\ref{sec:signed-trace} gives a common first jet with integrable transverse derivative and no impulse. The regular traces on the positive side, including the corrected curvature, are determined before comparison of any two interiors. \S\S\ref{sec:comparison-on-the-positive-annulus}--\ref{sec:comparison-through-the-regular-centre} and \S\ref{sec:construction-of-the-homogeneous-interior} compare any two such limits and a limit with each of its dilates. This produces the homogeneous cap, centre and actual emitted cones. For the equivariant marking choose the homogeneous wave chart of \S\ref{sec:construction-of-the-homogeneous-interior} with equivariant boundary values. At the axis project its spatial coordinate basis orthogonally to the unit axis velocity and multiply by the positive inverse square root of its Gram matrix. This intertwines the axial rotations and half-turn, and fixes the equatorial direction in \S\ref{sec:expansion-of-the-cone-from-the-regular-centre}. Arbitrary anchors in a preliminary chart need not do so.
+\par\noindent\textbf{3.}\enspace \S\ref{sec:stationary-angular-estimates} gives the stationary angular estimates on this very cap, with the trace budget verified in its last section. \S\S\ref{sec:expansion-and-angular-inversion-on-the-emitted-cone}--\ref{sec:the-tilted-limit-and-the-full-expansion-norm} proves \eqref{eq:g27b-17} of \S\ref{sec:the-boundary-equations-with-a-free-expansion} and the direction-map estimate uniformly over the input ball. For fixed amplitude the lower-order compactness in \S\S\ref{sec:the-flat-limit-at-fixed-expansion-radius}--\ref{sec:the-return-map-in-the-marked-directions} uses the same comparison on two limits with identical \eqref{eq:ue4-u1}. The low bounds are uniform over the ball, and the common trace functions vary continuously. For the rays the integrable bound in \eqref{eq:ue5-m2} suffices. Thus the self-map is continuous on the specified compact convex set. \S\ref{sec:the-return-map-in-the-marked-directions} or \S\ref{sec:fixing-the-twist-in-the-conformal-chart} gives the fixed point and \textbf{zero} cut displacement. \S\ref{sec:quantitative-estimates-at-either-fixed-point} and \S\S\ref{sec:the-incoming-optical-parameter-and-the-two-radial-endpoints}--\ref{sec:quadratic-size-of-the-expansion-and-conformal-factor} now give the quantitative bounds at that solution, including those needed for the original overlap. \S\ref{sec:bounds-for-the-interior-in-vertex-coordinates} verifies the individual estimates with the required lapse splitting in the actual marking. Keep this same exterior. The old generators are exactly the marked vertex generators. The centre-based optical coordinates and the regularity at the common affine seam follow by \S\ref{sec:the-incoming-optical-parameter-and-the-two-radial-endpoints}, \S\ref{sec:signed-trace} and the fixed orders just specified.
 
-\par\noindent\textbf{4.}\enspace For an already given SR interior in the stated class one may instead begin with GC-023, with the replacement in GC-037 for the second twist, and use GC-015 and GC-017 directly. This is a verification for each such solution using its own bounds. We do not rely on the existence proof of SR in order to produce either family. Finally fix the long outgoing prescription GC-024c--e. On the reference the tail has exactly round physical spheres in the shifted gauge. The slopes in the marked directions are therefore fixed by the geometry and clock. This step precedes \textbf{all} the final repairs.
-\textbf{MS-I. Repair and its actual size.} Use the punctured spatial ball from the bounded-ratio construction. The old positive optical solution on this portion needs neither the interior nor the far continuation. Keep the preliminary spatial coordinates $\mathbf X=(V_R-U)\omega$ and the same anchored cap charts in both sets of repairs. For GC-027 the spatial $\omega$ denotes the unprimed conformal angle. The change $\omega=\Theta(\xi)$ is used in ray labels and optical charts, including the appropriate shift prescription. It is never extended radially as a Cartesian chart across a centre. The normal optical datum $v^+=|\mathbf X|/2$ still equals $V_R$ on the spatial face. This permits a comparison through $V^-=2$ strictly inside the available $V^-\le3$, including the marked vertex at $5/3+O(\varepsilon)$. UE-001 gives smooth constrained data in the ball and classical Cauchy collars in both time orientations. Let $D_a(r)$ denote the sum of the $C^{k+10}$ norms on $1/2<|z|<2$ of the Cartesian components of $(\Delta g(rz),r\Delta K(rz))$ of those initial data. For $0<r<L/2$,
-\[
+\par\noindent\textbf{4.}\enspace For an already given SR interior in the stated class one may instead begin with \S\ref{sec:interior-bounds-for-the-marked-prescription}, with the replacement in \S\ref{sec:interior-bounds-for-the-conformal-prescription} for the second twist, and use \S\ref{sec:the-regular-cartesian-core-of-a-supplied-interior} and \S\ref{sec:axial-data-and-transport-of-the-frozen-shear} directly. This is a verification for each such solution using its own bounds. We do not rely on the existence proof of SR in order to produce either family. Finally fix the long outgoing prescription \S\S\ref{sec:the-prescribed-sheet-its-collar-and-its-clocks}--\ref{sec:whole-marked-data-and-comparison-with-a-second-realization}. On the reference the tail has exactly round physical spheres in the shifted gauge. The slopes in the marked directions are therefore fixed by the geometry and clock. This step precedes \textbf{all} the final repairs.
+
+\subsubsection{Repair and its actual size}\label{sec:repair-size}
+Use the punctured spatial ball from the bounded-ratio construction. The old positive optical solution on this portion needs neither the interior nor the far continuation. Keep the preliminary spatial coordinates $\mathbf X=(V_R-U)\omega$ and the same anchored cap charts in both sets of repairs. For \S\ref{sec:the-boundary-equations-with-a-free-expansion} the spatial $\omega$ denotes the unprimed conformal angle. The change $\omega=\Theta(\xi)$ is used in ray labels and optical charts, including the appropriate shift prescription. It is never extended radially as a Cartesian chart across a centre. The normal optical datum $v^+=|\mathbf X|/2$ still equals $V_R$ on the spatial face. This permits a comparison through $V^-=2$ strictly inside the available $V^-\le3$, including the marked vertex at $5/3+O(\varepsilon)$. \S\ref{sec:solving-the-constraints-at-the-puncture} gives smooth constrained data in the ball and classical Cauchy collars in both time orientations. Let $D_a(r)$ denote the sum of the $C^{k+10}$ norms on $1/2<|z|<2$ of the Cartesian components of $(\Delta g(rz),r\Delta K(rz))$ of those initial data. For $0<r<L/2$,
+\begin{equation}\label{eq:repair-shell}
               D_a(r)\le C\epsilon_0\min(1,(a/r)^d),\qquad 0<d<1.
- \tag{MS.4}
-\]
+\end{equation}
 Here $d$ is chosen once in the repair. For $r< a/2$ use the regular ball estimate at scale $a$ on the new data, since scaling by $r/a$ costs no negative power, and the punctured estimate at scale $r$ on the old data. The comparable scales use the same finite cover and the outer scales the inverse estimate. Consequently for $\sigma>0$,
-\[
+\begin{equation}\label{eq:repair-size}
 \begin{aligned}
  \sup_{0<r<L/2} r^\sigma D_a(r)&\le C_{\sigma,L}\epsilon_0 a^{\min(\sigma,d)},\\
  \int_0^{L/2} r^{2\sigma}D_a(r)^2\,\frac{dr}{r}
  &\le C_{\sigma,L,d}\epsilon_0^2a^{2\min(\sigma,d)}
         (1+\mathbf1_{\sigma=d}|\log a|).
-\end{aligned}                                                     \tag{MS.5}
-\]
-Indeed the portion through $Ma$ is at most $C\epsilon_0^2(Ma)^{2\sigma}/(2\sigma)$, and the remainder is the integral of $C\epsilon_0^2 a^{2d}r^{2(\sigma-d)-1}$. No smallness of $\sup_r D_a(r)$ tending to zero follows. At a fixed positive scale, the comparison of the initial collars for $a>0$ uses \textbf{continuous dependence}. Exact geometric uniqueness never equates the repaired and unrepaired developments on the strength of (MS.4).
+\end{aligned}
+\end{equation}
+Indeed the portion through $Ma$ is at most $C\epsilon_0^2(Ma)^{2\sigma}/(2\sigma)$, and the remainder is the integral of $C\epsilon_0^2 a^{2d}r^{2(\sigma-d)-1}$. No smallness of $\sup_r D_a(r)$ tending to zero follows. At a fixed positive scale, the comparison of the initial collars for $a>0$ uses \textbf{continuous dependence}. Exact geometric uniqueness never equates the repaired and unrepaired developments on the strength of \eqref{eq:repair-shell}.
 
-\textbf{MS-II. Two uniform evolutions.} Use MS-2a--f with UE-002--003 from the central patch at $V_i=Ma$ and the scaled collars of MS-I. The annular current and the regular cap current are estimated simultaneously, with top consisting of an incoming null piece and a spacelike ball. The coefficient recovery includes an angular derivative of each of the two shears. The initial contribution to the squared bound at $R$ is at most $C_M\epsilon_0^2(Ma/R)^\delta$ for a fixed $\delta>0$. The other terms are bounded by the small source and the absorbable terms of UE-002. This is an estimate of one metric at a time. The ordinary regularity induction and the earlier characteristic strip in UE-003 allow extension of each individual smooth solution as long as the improved bounds hold. Apply this separately with the two signs of the second form. Identify the common spatial collar using the identical repaired data.
+\subsubsection{Two uniform evolutions}\label{sec:two-evolutions}
+Use \S\S\ref{sec:the-four-bianchi-pairs}--\ref{sec:the-tilted-comparison-at-the-spatial-face} with \S\S\ref{sec:uniform-estimates-on-mixed-tops}--\ref{sec:continuation-past-a-mixed-top} from the central patch at $V_i=Ma$ and the scaled collars of \S\ref{sec:repair-size}. The annular current and the regular cap current are estimated simultaneously, with top consisting of an incoming null piece and a spacelike ball. The coefficient recovery includes an angular derivative of each of the two shears. The initial contribution to the squared bound at $R$ is at most $C_M\epsilon_0^2(Ma/R)^\delta$ for a fixed $\delta>0$. The other terms are bounded by the small source and the absorbable terms of \S\ref{sec:uniform-estimates-on-mixed-tops}. This is an estimate of one metric at a time. The ordinary regularity induction and the earlier characteristic strip in \S\ref{sec:continuation-past-a-mixed-top} allow extension of each individual smooth solution as long as the improved bounds hold. Apply this separately with the two signs of the second form. Identify the common spatial collar using the identical repaired data.
 
-\textbf{MS-III. Comparison in the physical past.} On compact positive-scale domains take the limit in the coordinates of UE-004, first off $u=0$. On the reversed exterior use $0<v<v_0<3$, the initial face $y=-v$, and the common region $y<\min(f_1,f_2)$ above that face. The complete past-curve argument of GC-014a, including the tapered past collar at both ends of the punctured face, is required. In particular for \textbf{every} causal curve in the relevant direction the function $uv^{-C\varepsilon}$ is nondecreasing in the evolution direction, including the null portions with $dv=0$. The missing spatial point is excluded for the past of any fixed exterior point. The regular disk restart and spacelike comparison PC apply to the two identical limiting punctured data sets. The resulting equality up to the smaller graph and the null minimum estimate identify the graphs themselves.
+\subsubsection{Comparison in the physical past}\label{sec:limit-identification}
+On compact positive-scale domains take the limit in the coordinates of \S\ref{sec:identification-and-strong-transverse-convergence}, first off $u=0$. On the reversed exterior use $0<v<v_0<3$, the initial face $y=-v$, and the common region $y<\min(f_1,f_2)$ above that face. The complete past-curve argument of \S\ref{sec:the-domain-of-dependence-of-the-punctured-exterior}, including the tapered past collar at both ends of the punctured face, is required. In particular for \textbf{every} causal curve in the relevant direction the function $uv^{-C\varepsilon}$ is nondecreasing in the evolution direction, including the null portions with $dv=0$. The missing spatial point is excluded for the past of any fixed exterior point. The regular disk restart and spacelike comparison Lemma~\ref{lem:pc} apply to the two identical limiting punctured data sets. The resulting equality up to the smaller graph and the null minimum estimate identify the graphs themselves.
 
-In the parallel front frame use $\mathcal P=C_{\bar m}B_m$ and the list $\mathcal T$ of GC-013a. In particular $W_2-\mathcal P$ is bounded in $C^{0,2/3}_u C^{108}_{v,\omega}$ locally on positive scales and converges along the extracted subsequence in $C^{0,\beta}_u C^{107}_{v,\omega}$ for $\beta<2/3$. Its trace and those of $W_3,W_4$ agree with the reference. The singular shear does not have to be assigned a trace to take these limits. GC-013b--c specifies the strong connection convergence, the interpretation of the differentiated extreme component, the products and the vanishing contributions of strips for the comparison current. Thus no independent defect measure is prescribed at the hypersurface. GC-014b--c uses the three curvature traces and the regular frame, connection and incoming trace data of (U1) in a homogeneous contraction on the positive side. For a previously supplied interior GC-019 then identifies $B_m$ on both sides with the common reference primitive and GC-017 (21) gives the integrable derivative. In all cases MS-6c already gives the common transverse trace and integrable derivative, before timelike identification. The planar example in GC-019 demonstrates the gap in trying to infer this from the corrected trace alone. UE-004 records the order reserve for the resulting strong convergence. The physical future solution has no such interior identification imposed on it.
+In the parallel front frame use $\mathcal P=C_{\bar m}B_m$ and the list $\mathcal T$ of \S\ref{sec:spaces-and-estimates}. In particular $W_2-\mathcal P$ is bounded in $C^{0,2/3}_u C^{108}_{v,\omega}$ locally on positive scales and converges along the extracted subsequence in $C^{0,\beta}_u C^{107}_{v,\omega}$ for $\beta<2/3$. Its trace and those of $W_3,W_4$ agree with the reference. The singular shear does not have to be assigned a trace to take these limits. \S\S\ref{sec:improving-the-power-of-the-extreme-component}--\ref{sec:distributional-vacuum-and-nonlinear-limits} specifies the strong connection convergence, the interpretation of the differentiated extreme component, the products and the vanishing contributions of strips for the comparison current. Thus no independent defect measure is prescribed at the hypersurface. \S\S\ref{sec:comparison-on-the-positive-annulus}--\ref{sec:comparison-through-the-regular-centre} uses the three curvature traces and the regular frame, connection and incoming trace data of \eqref{eq:ue4-u1} in a homogeneous contraction on the positive side. For a previously supplied interior \S\ref{sec:transverse-traces-and-impulsive-weyl-curvature} then identifies $B_m$ on both sides with the common reference primitive and \S\ref{sec:axial-data-and-transport-of-the-frozen-shear} \eqref{eq:g17d-21} gives the integrable derivative. In all cases \S\ref{sec:signed-trace} already gives the common transverse trace and integrable derivative, before timelike identification. The planar example in \S\ref{sec:transverse-traces-and-impulsive-weyl-curvature} demonstrates the gap in trying to infer this from the corrected trace alone. \S\ref{sec:identification-and-strong-transverse-convergence} records the order reserve for the resulting strong convergence. The physical future solution has no such interior identification imposed on it.
 
-\textbf{MS-IV. The global cone.} Fix the spatial cutoffs, radial smoothing rule and normal gauges of UE-001--003 for all sufficiently small positive $a$. Every sequence tending to zero has a subsequence with the same reversed limit in the required charts by MS-III. In the Cartesian cap the identification is fixed by the common annular anchors, the specified initial vectors and uniqueness of their regular geodesics. Thus the coordinates of the limiting marked vertex and its tetrad in that chart are fixed. Use the same coordinate point on each repair and orthonormalize the same initial frame matrix with the actual metric, retaining the time orientation. The strict chart margins and convergence guarantee this choice for all sufficiently small $a$. Indeed a sequence of failures would have the identified convergent subsequence. Use the regular vertices and the exponential maps of UE-005. In particular a coordinate sheet on the perturbed annulus is insufficient to make this choice. At positive distance from the crossing use regular dependence. Across the moving cut take $u$ as independent variable and then invert the affine map separately along each generator. The squared integral in (MS.2) on a vertex interval of length $\eta$ is bounded by $C\varepsilon^2\eta^4$ for each shear separately. On the $\eta$ strip about its own crossing it is bounded by $C\varepsilon^2\eta^{2/3}$. The cut locations converge uniformly, so at fixed $\eta$ the union of both strips lies eventually in the strip of width $2\eta$ about each. The difference is bounded there by twice the sum of the individual squares. Taking $a\downarrow0$ first and then $\eta\downarrow0$ excludes any order-one contribution to this norm from the core. This also explains the distinction between (MS.5) and the physically measured norm on the marked data. On the regular interval and shear-free tail use the actual full data of GC-024c--e, the splice and affine ODE of UE-006 \S{}2, then the optical conversion and overlap of \S{}3. Choose the smooth extensions with errors bounded by a fixed function tending to zero with the repair radius. The convergence of both tail coefficients gives the uniform claim on the unbounded interval. (MS.1) and nonnegativity give $\phi_j'\ge1-C\varepsilon^2$ from the global integral and $\phi_j\le\lambda$, uniformly in each ray. This proves (MS.2)--(MS.3) for the new cone data. Since every sequence has a subsequence with these same limits, convergence holds for the family. This argument applies also to (MS.6) for each pair of admissible exponents.
+\subsubsection{The global cone}\label{sec:optical-recovery}
+Fix the spatial cutoffs, radial smoothing rule and normal gauges of \S\ref{sec:solving-the-constraints-at-the-puncture}, \S\S\ref{sec:uniform-estimates-on-mixed-tops}--\ref{sec:continuation-past-a-mixed-top} for all sufficiently small positive $a$. Every sequence tending to zero has a subsequence with the same reversed limit in the required charts by \S\ref{sec:limit-identification}. In the Cartesian cap the identification is fixed by the common annular anchors, the specified initial vectors and uniqueness of their regular geodesics. Thus the coordinates of the limiting marked vertex and its tetrad in that chart are fixed. Use the same coordinate point on each repair and orthonormalize the same initial frame matrix with the actual metric, retaining the time orientation. The strict chart margins and convergence guarantee this choice for all sufficiently small $a$. Indeed a sequence of failures would have the identified convergent subsequence. Use the regular vertices and the exponential maps of \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region}. In particular a coordinate sheet on the perturbed annulus is insufficient to make this choice. At positive distance from the crossing use regular dependence. Across the moving cut take $u$ as independent variable and then invert the affine map separately along each generator. The squared integral in \eqref{eq:optical-distance} on a vertex interval of length $\eta$ is bounded by $C\varepsilon^2\eta^4$ for each shear separately. On the $\eta$ strip about its own crossing it is bounded by $C\varepsilon^2\eta^{2/3}$. The cut locations converge uniformly, so at fixed $\eta$ the union of both strips lies eventually in the strip of width $2\eta$ about each. The difference is bounded there by twice the sum of the individual squares. Taking $a\downarrow0$ first and then $\eta\downarrow0$ excludes any order-one contribution to this norm from the core. This also explains the distinction between \eqref{eq:repair-size} and the physically measured norm on the marked data. On the regular interval and shear-free tail use the actual full data of \S\S\ref{sec:the-prescribed-sheet-its-collar-and-its-clocks}--\ref{sec:whole-marked-data-and-comparison-with-a-second-realization}, the splice and affine ODE of \S\ref{sec:smooth-approximation-of-the-full-preassigned-profile}, then the optical conversion and overlap of \S\ref{sec:the-future-clock-optical-overlap-and-compactified-regularity}. Choose the smooth extensions with errors bounded by a fixed function tending to zero with the repair radius. The convergence of both tail coefficients gives the uniform claim on the unbounded interval. \eqref{eq:null-constraint} and nonnegativity give $\phi_j'\ge1-C\varepsilon^2$ from the global integral and $\phi_j\le\lambda$, uniformly in each ray. This proves \eqref{eq:optical-distance}--\eqref{eq:slopes} for the new cone data. Since every sequence has a subsequence with these same limits, convergence holds for the family. This argument applies also to \eqref{eq:strong-optics} for each pair of admissible exponents.
 
-\textbf{MS-IV, stronger estimate.} Use (SD2), verified by GC-017b--c and GC-027a. MS-6a repeats the negative exterior identification on rescaled limits even at scales tending to zero with $v/a\to\infty$. MS-6b uses the real coefficient in the first Bianchi row at $h=0$. The separate launch estimate and stability of the backwards angular flow on fixed time blocks give an integrable pointwise majorant on both sides of the front. MS-6c obtains the shared shear trace and excludes a curvature measure already for the limit of the smooth repairs, independently of positive-side identification. MS-6d returns to the actual marked cones and proves (MS.6). MS-R6 compares the same curvature with the singular leading term in the actual exterior to prove distinctness. These later bounds do not enter the small uniform bootstrap in MS-II.
+\step{The curvature estimate.} Use \eqref{eq:frozen}, verified by \S\S\ref{sec:twist-curvature-and-mass-on-the-incoming-cone}--\ref{sec:the-shear-equation-and-its-frozen-evolution} and \S\ref{sec:the-constraint-problem-in-conformal-coordinates}. \S\ref{sec:front-rescale} repeats the negative exterior identification on rescaled limits even at scales tending to zero with $v/a\to\infty$. \S\ref{sec:sd-gain} uses the real coefficient in the first Bianchi row at $h=0$. The separate launch estimate and stability of the backwards angular flow on fixed time blocks give an integrable pointwise majorant on both sides of the front. \S\ref{sec:signed-trace} obtains the shared shear trace and excludes a curvature measure already for the limit of the smooth repairs, independently of positive-side identification. \S\ref{sec:signed-optical} returns to the actual marked cones and proves \eqref{eq:strong-optics}. \S\ref{sec:separation-of-the-marked-data-at-the-rough-cut} compares the same curvature with the singular leading term in the actual exterior to prove distinctness. These later bounds do not enter the small uniform bootstrap in \S\ref{sec:two-evolutions}.
 
-\textbf{MS-V. Future development and reference.} For every retained index the overlap of UE-006 supplies actual vacuum data at the join, with the same affine origin after front subtraction. Use the conversions (S0)--(S0a) on a full two-sided strip. Apply GC-012 and MS-5a--d. The implication from (S7) through (S11)--(S14) recovers the metric, nondegenerate charts, regular small band and a smooth continuation for every individual repair through the conformal endpoint. MS-5e constructs a spacelike ball $K$. MS-5f proves (NC) in its open physical future. MS-5g includes the entire portion from the marked cone, checks every possible future exit of a null geodesic and proves (NC) for the joined interior. Only then does MS-5h use four successive null segments. The conformally reduced extension uses arbitrary data outside the ball only for a finite auxiliary wave problem. The physical region is recovered from positive vertical histories by local Cauchy comparison. In particular completeness follows from the affine parameter transformation, not from convergence to any reference or from a local trapping argument. Only after excluding proper collared extensions do we use PC and the common Cauchy graph of MG to prove universality in the regular class.
+\subsubsection{Future development and reference}\label{sec:future-assembly}
+For every retained index the overlap of \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock} supplies actual vacuum data at the join, with the same affine origin after front subtraction. Use the conversions \eqref{eq:future-s0}--\eqref{eq:future-s0a} on a full two-sided strip. Apply \S\ref{sec:the-conformal-equations-in-the-parallel-frame} and \S\S\ref{sec:initial-geometry-and-the-outer-collar}--\ref{sec:individual-continuation-and-regularity-at-the-endpoint}. The implication from \eqref{eq:future-s7} through \eqref{eq:future-s11}--\eqref{eq:future-s14} recovers the metric, nondegenerate charts, regular small band and a smooth continuation for every individual repair through the conformal endpoint. \S\ref{sec:a-cut-behind-the-front} constructs a spacelike ball $K$. \S\ref{sec:future-of-the-ball} proves (NC) in its open physical future. \S\ref{sec:causal-coverage-and-completeness-of-the-joined-development} includes the entire portion from the marked cone, checks every possible future exit of a null geodesic and proves (NC) for the joined interior. Only then does \S\ref{sec:maximality-even-with-weaker-comparison-regularity} use four successive null segments. The conformally reduced extension uses arbitrary data outside the ball only for a finite auxiliary wave problem. The physical region is recovered from positive vertical histories by local Cauchy comparison. In particular completeness follows from the affine parameter transformation, not from convergence to any reference or from a local trapping argument. Only after excluding proper collared extensions do we use Lemma~\ref{lem:pc} and the common Cauchy graph of Theorem~\ref{th:mg} to prove universality in the regular class.
 
-Finally MS-R1 uses only the open regular side $u<0$ of a future subsequential limit, with its common past collar and marked free data. It gives bounded inward lengths on the reference. The nontrivial curvature cell given by (8) of GC-017b excludes a parallel coframe near a regular interior point. By Lemma~\ref{lem:centre} this excludes a regular endpoint at the centre. MS-R3 excludes all future exits in the collared class. GC-026c, GC-028e--f and MS-R5 supply the full regular product and comparison by finite rectangles. The comparison with a far development satisfying only the hypotheses in MS-R4 uses PC there. Its data coincide exactly. UE-024 detects a nonzero magnetic Weyl component at the marked centre and GC-040 propagates the axial symmetry of the given traces. Using those two facts MS-R7a identifies the homogeneous interior and the cut from the complete marked data alone within the stated product class. MS-R7b--c identify a common band, then apply PC only to regular exteriors and check both escaping faces. No assertion of uniqueness through a rough cone for arbitrary weak vacuum metrics enters this comparison. This completes the reduction to the component proofs. $\square$
+Finally \S\ref{sec:taking-only-the-regular-side-of-the-future-limit} uses only the open regular side $u<0$ of a future subsequential limit, with its common past collar and marked free data. It gives bounded inward lengths on the reference. The nontrivial curvature cell given by \eqref{eq:g17-8} of \S\ref{sec:twist-curvature-and-mass-on-the-incoming-cone} excludes a parallel coframe near a regular interior point. By Lemma~\ref{lem:centre} this excludes a regular endpoint at the centre. \S\ref{sec:excluding-other-future-exits} excludes all future exits in the collared class. \S\ref{sec:a-global-graph-in-the-parallel-affine-gauge}, \S\S\ref{sec:the-comparison-gauge-on-regular-rectangles}--\ref{sec:construction-of-the-full-regular-product} and \S\ref{sec:the-full-optical-product-of-the-reference} supply the full regular product and comparison by finite rectangles. The comparison with a far development satisfying only the hypotheses in \S\ref{sec:comparison-on-a-regular-exterior} uses Lemma~\ref{lem:pc} there. Its data coincide exactly. \S\ref{sec:detecting-the-axis-from-the-marked-germ} detects a nonzero magnetic Weyl component at the marked centre and \S\ref{sec:exact-axial-symmetry-from-the-original-traces} propagates the axial symmetry of the given traces. Using those two facts \S\ref{sec:the-remaining-freedom-in-the-homogeneous-interior} identifies the homogeneous interior and the cut from the complete marked data alone within the stated product class. \S\S\ref{sec:crossing-h-in-a-common-optical-gauge}--\ref{sec:surjectivity-of-the-comparison-isometry} identify a common band, then apply Lemma~\ref{lem:pc} only to regular exteriors and check both escaping faces. No assertion of uniqueness through a rough cone for arbitrary weak vacuum metrics enters this comparison. This completes the reduction to the component proofs. $\square$

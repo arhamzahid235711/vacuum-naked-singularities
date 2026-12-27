@@ -1,0 +1,737 @@
+# Numbered statements and formal coverage
+
+This index links the full statements in the [manuscript](../paper/main.pdf) to checked components or open obligations. See the [mathematical concordance](formalization-map.md) for definitions, hypotheses and derivations.
+
+Of 83 numbered items, 37 link to one or more Lean components. The other 46 have no mapped component. A link indicates a related deduction, definition or test. No item is certified here as fully equivalent. The proposed theorem has no end-to-end Lean proof.
+
+The index includes definitions, assumptions and remarks. Unnumbered arguments and external results need additional checks. The [records](claims.json) bind each entry to the TeX statement with whitespace normalized. A fingerprint does not cover ambient conventions, referenced hypotheses or a subsequent proof. Regenerate with the [correspondence script](../verification/correspondence.py).
+
+## Section 2
+
+### [Definition 2.1](../paper/sections/statement.tex#L92-L100) · Collared extension
+
+[Page 6](../paper/main.pdf#page=6)
+
+[`Vacuum.Global.Attachment`](../formalization/Vacuum/Global/Attachment.lean), [`Vacuum.Global.Attachment.MarkedImage`](../formalization/Vacuum/Global/Attachment.lean)
+
+Marked extensions are modelled by maps on attached interiors. Identification of the full collared category including the distributional metric class is open.
+
+### [Definition 2.2](../paper/sections/statement.tex#L110-L123) · Null lengths
+
+[Page 6](../paper/main.pdf#page=6)
+
+[`Vacuum.Global.CompleteEnd`](../formalization/Vacuum/Global/EndLength.lean), [`Vacuum.Global.IncompleteEnd`](../formalization/Vacuum/Global/EndLength.lean), [`Vacuum.Global.PhysicalAtlas.NC`](../formalization/Vacuum/Global/Geodesic.lean), [`Vacuum.Global.PhysicalAtlas.NC.complete_end`](../formalization/Vacuum/Global/NormalLength.lean)
+
+The end test quantifies over cut lengths. The atlas test quantifies over null states of a physical metric. A launch patch must realize the prescribed normalization to pass from one to the other.
+
+### [Proposed theorem 2.3](../paper/sections/statement.tex#L250-L331) · Approximation at a fixed marked cone
+
+[Page 7](../paper/main.pdf#page=7)
+
+[`Vacuum.Fixed.cutoff_solutions`](../formalization/Vacuum/Fixed/LabelSolutions.lean), [`Vacuum.Flow.Optical.cone_profiles`](../formalization/Vacuum/Vertex/Optics.lean), [`Vacuum.Band.finite_optics`](../formalization/Vacuum/Splice/Finite.lean), [`Vacuum.Global.PhysicalAtlas.Joined.nc`](../formalization/Vacuum/Global/JoinedFuture.lean), [`Vacuum.Global.Ambient.HomogeneousFront.maximal`](../formalization/Vacuum/Global/HomogeneousFront.lean)
+
+These independent implications take different inputs. No Lean declaration produces both prescribed references, the constraint-preserving family and the comparisons, or relates all these inputs for the same family.
+
+## Section 3
+
+### [Lemma 3.1](../paper/sections/evolution.tex#L22-L61) · Repair of a punctured ball
+
+[Page 12](../paper/main.pdf#page=12)
+
+No mapped declaration.
+
+A weighted elliptic right inverse, the nonlinear vacuum constraint solve, conormal and interior bounds and Cauchy development on the collars are missing.
+
+## Section 5
+
+### [Lemma 5.1](../paper/sections/evolution.tex#L909-L915) · Improvement on all available shells
+
+[Page 21](../paper/main.pdf#page=21)
+
+[`Vacuum.Geometry.Spin.Spherical.Calc.commuted_shell`](../formalization/Vacuum/Geometry/CommutedShell.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.word_integral`](../formalization/Vacuum/Geometry/WordIntegral.lean), [`Vacuum.Geometry.Spin.Spherical.Round.angular_signed`](../formalization/Vacuum/Geometry/AngularSigned.lean), [`Vacuum.Geometry.Spin.Spherical.Round.tilted_upgrade`](../formalization/Vacuum/Geometry/RoundTileUpgrade.lean), [`Vacuum.Geometry.Spin.Spherical.Round.incoming_closed`](../formalization/Vacuum/Geometry/IncomingClosed.lean)
+
+The incoming bounds require controlled atlas geometry, a reach condition, curvature, bootstrap hypotheses and initial graph masses. The full bootstrap including centre, frame and transition estimates and absorption has no verified closure.
+
+## Section 6
+
+### [Theorem 6.1](../paper/sections/evolution.tex#L1639-L1648) · Uniform domain of evolution
+
+[Page 29](../paper/main.pdf#page=29)
+
+No mapped declaration.
+
+The scale-uniform domain, coordinate continuation and overlap are unproved in Lean. Finite-dimensional flow existence would only apply after the metric and its derivatives had been controlled.
+
+## Section 8
+
+### [Lemma 8.1](../paper/sections/interface.tex#L255-L268) · Regular trace list
+
+[Page 36](../paper/main.pdf#page=36)
+
+No mapped declaration.
+
+The regular trace list and its indicated tangential orders and compactness for the evolving sequence have no verified derivation from the shell estimates.
+
+### [Lemma 8.2](../paper/sections/interface.tex#L358-L371) · A first improvement for the extreme curvature
+
+[Page 37](../paper/main.pdf#page=37)
+
+[`Vacuum.Extreme.signed_strip`](../formalization/Vacuum/Analysis/SignedStrip.lean)
+
+This estimates a model of the signed row with drift assumptions. The preliminary power estimate in the lemma is earlier and requires different hypotheses.
+
+## Section 9
+
+### [Proposition 9.1](../paper/sections/interface.tex#L639-L647) · Exterior identification
+
+[Page 40](../paper/main.pdf#page=40)
+
+[`Vacuum.Global.Restart.spacelike`](../formalization/Vacuum/Global/SpacelikeRestart.lean)
+
+Local isometric continuation through a level does not establish the tapered domain of dependence, limiting-data equality or identification of the exterior front.
+
+### [Lemma 9.2](../paper/sections/interface.tex#L850-L856) · Recovery without prescribing the transverse shear
+
+[Page 42](../paper/main.pdf#page=42)
+
+No mapped declaration.
+
+The homogeneous annulus estimate comparing two different metrics in the matched marking is absent. An estimate on the connection of a single metric is insufficient.
+
+### [Proposition 9.3](../paper/sections/interface.tex#L1109-L1115) · Uniqueness on the timelike side
+
+[Page 44](../paper/main.pdf#page=44)
+
+No mapped declaration.
+
+The comparison current on the positive annulus together with flux through a shrinking tube and regular centre comparison is open.
+
+## Section 10
+
+### [Remark 10.1](../paper/sections/interface.tex#L1548-L1584) · A planar vacuum example
+
+[Page 48](../paper/main.pdf#page=48)
+
+No mapped declaration.
+
+The computation for a particular Lipschitz plane metric with a jump of the transverse trace-free derivative has no corresponding distributional calculation in Lean.
+
+## Section 11
+
+### [Proposition 11.1](../paper/sections/continuation.tex#L219-L234) · Marked data through the spatial collar
+
+[Page 51](../paper/main.pdf#page=51)
+
+[`Vacuum.Flow.Optical.crossing_band`](../formalization/Vacuum/Flow/CrossingBand.lean), [`Vacuum.Flow.Optical.start_data`](../formalization/Vacuum/Vertex/Compact.lean), [`Vacuum.Band.finite_optics`](../formalization/Vacuum/Splice/Finite.lean)
+
+The optical estimates require the regular launch, the chartwise metric and derivative bounds and the reference congruence. Enclosure of the repaired solution and the estimates on that actual family remain.
+
+## Section 13
+
+### [Assumption 13.1](../paper/sections/continuation.tex#L611-L625) · Regular completion
+
+[Page 55](../paper/main.pdf#page=55)
+
+[`Vacuum.Flow.Optical.EndSection`](../formalization/Vacuum/Vertex/FiniteSamples.lean)
+
+The formal tail hypotheses concern compactified regularity and the scalar ray equation. The regular overlap, clock, derivative budgets and round slicing in this assumption have additional content.
+
+### [Proposition 13.2](../paper/sections/continuation.tex#L633-L649) · Continuation of the actual rays
+
+[Page 55](../paper/main.pdf#page=55)
+
+[`Vacuum.Optical.Ray.Straight.slope_two`](../formalization/Vacuum/Optical/Straight.lean), [`Vacuum.Flow.Optical.tail_data`](../formalization/Vacuum/Vertex/FiniteSamples.lean)
+
+Two finite cuts determine convergence of a shear-free end with the scalar constraint. Constructing the smooth continuation with exact overlap and the controlled optical and conformal gauges is open.
+
+## Section 14
+
+### [Lemma 14.1](../paper/sections/signed.tex#L40-L50) · Uniform recovery of the exterior trace
+
+[Page 60](../paper/main.pdf#page=60)
+
+No mapped declaration.
+
+Compactness of the rescaled solutions, exterior identification, and uniform recovery of the three trace jets for all large ratios to the core size are open.
+
+### [Lemma 14.2](../paper/sections/angular.tex#L27-L48) · Forward angular distortion
+
+[Page 61](../paper/main.pdf#page=61)
+
+[`Vacuum.Axial.choose_metric`](../formalization/Vacuum/Analysis/AxialProfile.lean), [`Vacuum.Axial.uniform_distortion`](../formalization/Vacuum/Analysis/AxialGrowth.lean), [`Vacuum.Axial.all_slots`](../formalization/Vacuum/Analysis/SlotFlow.lean)
+
+The verified estimate uses a compact family of heights and quantitative profile and derivative errors in ambient coordinates. The identification of the intrinsic norms and verification of all constants for the geometric angular velocity remain.
+
+### [Proposition 14.3](../paper/sections/signed.tex#L130-L139) · Signed extreme estimate
+
+[Page 62](../paper/main.pdf#page=62)
+
+[`Vacuum.Extreme.Shell.inputs`](../formalization/Vacuum/Analysis/VacuumStrip.lean), [`Vacuum.Axial.Inputs.stitch`](../formalization/Vacuum/Analysis/LaunchJet.lean), [`Vacuum.Extreme.signed_strip`](../formalization/Vacuum/Analysis/SignedStrip.lean), [`Marked.Extreme.uniform_extreme_estimate`](../formalization/Solution.lean)
+
+The derivative equation, launch and signed estimate use a prescribed family of trajectories, coefficient gaps and commutator bounds. These have to be supplied uniformly for the repaired metrics all the way through the core transition.
+
+### [Proposition 14.4](../paper/sections/signed.tex#L389-L411) · Strong junction
+
+[Page 65](../paper/main.pdf#page=65)
+
+[`Vacuum.Geometry.Lorentz.crossing_vacuum`](../formalization/Vacuum/Geometry/WeakCurvature.lean), [`Marked.Geometry.Lorentz.vacuum_junction`](../formalization/Solution.lean)
+
+The distributional curvature calculation uses matching first metric jets and integrable second derivatives. These hypotheses and the strong convergence statements still have to follow from evolution. Agreement of the corrected middle component alone is insufficient.
+
+### [Proposition 14.5](../paper/sections/signed.tex#L509-L530) · Moving affine cuts
+
+[Page 66](../paper/main.pdf#page=66)
+
+[`Vacuum.Flow.Optical.cone_profiles`](../formalization/Vacuum/Vertex/Optics.lean), [`Vacuum.Band.finite_optics`](../formalization/Vacuum/Splice/Finite.lean), [`Vacuum.Band.GraphLimit.weak`](../formalization/Vacuum/Band/Weak.lean)
+
+Uniform chart bounds, front control, realization and a reference scalar constraint give strong chart and affine conclusions. Identifying them with the intrinsic product derivatives on the actual emitted sky requires the atlas and the metric estimates of the proposed construction.
+
+### [Remark 14.6](../paper/sections/signed.tex#L663-L683) · The marking and the order of choices
+
+[Page 67](../paper/main.pdf#page=67)
+
+[`Vacuum.Optical.Data.dist_mark`](../formalization/Vacuum/Optical/Marked.lean)
+
+The formal distance is defined for compactified ray families. The smooth change of vertex frame, the transformation of the full mixed derivative norms and the parameter choices are separate arguments.
+
+## Section 16
+
+### [Proposition 16.1](../paper/sections/future.tex#L194-L240) · Conformal slab
+
+[Page 71](../paper/main.pdf#page=71)
+
+No mapped declaration.
+
+The conformal first order fields must be constructed and continued with scale-independent estimates. Existence of a physical slab in an atlas takes this input.
+
+### [Lemma 16.2](../paper/sections/future.tex#L437-L443) · Transverse data at the corner
+
+[Page 73](../paper/main.pdf#page=73)
+
+No mapped declaration.
+
+The differentiated characteristic constraints in the rescaled gauge, their normalization and the order-thirty bounds at the corner are unformalized.
+
+### [Lemma 16.3](../paper/sections/future.tex#L543-L551) · Control in the outer collar
+
+[Page 74](../paper/main.pdf#page=74)
+
+No mapped declaration.
+
+The fixed-width outer collar, continuation and order-twenty-six bounds require the actual conformal evolution.
+
+### [Lemma 16.4](../paper/sections/future.tex#L704-L708) · Weighted curvature estimate
+
+[Page 75](../paper/main.pdf#page=75)
+
+No mapped declaration.
+
+The shifted conformal characteristic flux with its two traces is distinct from the physical vacuum shell current in the earlier chapter.
+
+### [Lemma 16.5](../paper/sections/future.tex#L921-L925) · Improvement of the geometric bounds
+
+[Page 77](../paper/main.pdf#page=77)
+
+No mapped declaration.
+
+The Schouten, curvature, lapse, frame and gauge recovery with all commuted regularity and bootstrap constants is missing.
+
+## Section 17
+
+### [Lemma 17.1](../paper/sections/future.tex#L1734-L1742) · Spacelike ball
+
+[Page 85](../paper/main.pdf#page=85)
+
+No mapped declaration.
+
+Construction and uniform spacelikeness of the ball from the conformal solution have no formal counterpart.
+
+### [Proposition 17.2](../paper/sections/future.tex#L1801-L1808) · A complete future from the spacelike ball
+
+[Page 85](../paper/main.pdf#page=85)
+
+[`Vacuum.Global.Cylinder.Reduced.LocalComparison.nc`](../formalization/Vacuum/Global/CylinderAtlas.lean), [`Vacuum.Global.Cylinder.Reduced.LocalComparison.comparison`](../formalization/Vacuum/Global/PositiveCylinder.lean)
+
+The cylinder argument assumes the auxiliary solution, the comparison on a neighborhood and its quantitative geometric hypotheses. Existence for the conformal equations and the past endpoint statement for the evolved ball remain.
+
+### [Theorem 17.3](../paper/sections/future.tex#L2233-L2241) · The joined future of a smooth repair
+
+[Page 89](../paper/main.pdf#page=89)
+
+[`Vacuum.Global.PhysicalAtlas.Joined.nc`](../formalization/Vacuum/Global/JoinedFuture.lean), [`Vacuum.Global.PhysicalAtlas.Joined.end_complete`](../formalization/Vacuum/Global/JoinedFuture.lean)
+
+For specified joins, slab coverage and launch patches the atlas proof gives all-interior completeness and complete inward lengths. The actual complete development, global hyperbolicity and marked boundary conditions must still be constructed.
+
+### [Proposition 17.4](../paper/sections/future.tex#L2414-L2419) · Extension maximality of the smooth development
+
+[Page 91](../paper/main.pdf#page=91)
+
+[`Vacuum.Global.PhysicalAtlas.Joined.maximal`](../formalization/Vacuum/Global/JoinedFuture.lean)
+
+The exit proof needs all-null completeness. Transfer between the smooth joined solution and the allowed extensions, including all boundary and regularity requirements, remains to be verified.
+
+## Section 18
+
+### [Proposition 18.1](../paper/sections/incomplete.tex#L27-L33) · The development with bounded inward null lengths
+
+[Page 92](../paper/main.pdf#page=92)
+
+[`Vacuum.Global.Ambient.OpticalTail.incomplete`](../formalization/Vacuum/Global/ReferenceEnd.lean), [`Vacuum.Global.incompleteEnd_of_clock_maximum`](../formalization/Vacuum/Global/EndLength.lean)
+
+The length estimate uses an optical tail and affine clock control. Obtaining the reference development with those properties, compact past and global hyperbolicity is open.
+
+### [Lemma 18.2](../paper/sections/incomplete.tex#L209-L226) · Flatness at a homothetic end
+
+[Page 94](../paper/main.pdf#page=94)
+
+[`Vacuum.Global.Ambient.CentreScaling.small`](../formalization/Vacuum/Global/CentreScaling.lean), [`Vacuum.Global.Ambient.CentreScaling.flat`](../formalization/Vacuum/Global/CentreObstruction.lean)
+
+The limiting parallel frame argument is checked with explicit coordinate contractions. Extraction of those data from the reference and a hypothetical extension is not part of the abstract estimate.
+
+### [Corollary 18.3](../paper/sections/incomplete.tex#L308-L311) · No regular endpoint of the centre
+
+[Page 95](../paper/main.pdf#page=95)
+
+[`Vacuum.Global.Ambient.CentreScaling.no_endpoint`](../formalization/Vacuum/Global/CentreObstruction.lean)
+
+The nonflatness witness and scaling must be realized by the specified homogeneous solution.
+
+### [Lemma 18.4](../paper/sections/incomplete.tex#L366-L385) · Finite timelike approach to a conformal boundary
+
+[Page 95](../paper/main.pdf#page=95)
+
+[`Vacuum.Global.Ambient.IsometricImage.outer_barrier`](../formalization/Vacuum/Global/ConformalBarrier.lean)
+
+The compactified timelike barrier uses specified coordinates, conformal estimates and a regular arc. The actual exterior must satisfy these hypotheses.
+
+### [Proposition 18.5](../paper/sections/incomplete.tex#L414-L417) · Extension maximality of the reference
+
+[Page 96](../paper/main.pdf#page=96)
+
+[`Vacuum.Global.Ambient.HomogeneousFront.maximal`](../formalization/Vacuum/Global/HomogeneousFront.lean), [`Vacuum.Global.Ambient.ScaledRegions.maximal`](../formalization/Vacuum/Global/ReferenceMaximal.lean)
+
+The exit alternatives are verified for specified geometric regions. The reference geometry must supply all of them.
+
+### [Proposition 18.6](../paper/sections/incomplete.tex#L552-L574) · Comparison over the common earlier region
+
+[Page 97](../paper/main.pdf#page=97)
+
+[`Vacuum.Global.Restart.spacelike`](../formalization/Vacuum/Global/SpacelikeRestart.lean), [`Vacuum.Global.PhysicalAtlas.NC.disk`](../formalization/Vacuum/Global/DiskForms.lean)
+
+A spacelike restart is available locally. The reference is incomplete and cannot be used as a null-complete comparison target. Its regular later domain and coverage argument are separate.
+
+## Section A
+
+### [Lemma A.1](../paper/sections/corner.tex#L79-L100) · Transport on the incoming cone
+
+[Page 100](../paper/main.pdf#page=100)
+
+No mapped declaration.
+
+Transport of all incoming trace fields with these gauge constants has no verified counterpart. Individual Sachs and frame identities do not suffice.
+
+## Section B
+
+### [Lemma B.1](../paper/sections/corner.tex#L653-L678) · Damping at a fixed nonzero amplitude
+
+[Page 106](../paper/main.pdf#page=106)
+
+[`Vacuum.Axial.uniform_distortion`](../formalization/Vacuum/Analysis/AxialGrowth.lean)
+
+The adapted angular metric supplies control on the linearized flow. The full tensor damping estimate and its use to solve the stationary shear equation still need verification.
+
+## Section C
+
+### [Proposition C.1](../paper/sections/exterior.tex#L25-L44) · Spatial estimates through finite order
+
+[Page 108](../paper/main.pdf#page=108)
+
+No mapped declaration.
+
+Uniform characteristic estimates through the requested finite order, including the singular lower corner and the translated spatial face, are open.
+
+### [Lemma C.2](../paper/sections/exterior.tex#L266-L279) · Transport of the screen connections
+
+[Page 110](../paper/main.pdf#page=110)
+
+No mapped declaration.
+
+The angular screen connection, its bundle curvature and the commuted transport in the particular characteristic gauge remain to be identified.
+
+### [Lemma C.3](../paper/sections/exterior.tex#L532-L543) · Consistency of the subtractions
+
+[Page 113](../paper/main.pdf#page=113)
+
+No mapped declaration.
+
+The model subtractions and their consistency with the equations of the fixed bundle are not yet formalized.
+
+### [Lemma C.4](../paper/sections/exterior.tex#L1050-L1069) · Mixed derivatives
+
+[Page 118](../paper/main.pdf#page=118)
+
+No mapped declaration.
+
+The coupled hierarchy commuting both characteristic directions, including the derivative count, remains.
+
+## Section D
+
+### [Proposition D.1](../paper/sections/exterior.tex#L1303-L1321) · The constant forcing is determined by the match
+
+[Page 120](../paper/main.pdf#page=120)
+
+No mapped declaration.
+
+The constraint determination of the constant forcing for the matched data is open.
+
+### [Lemma D.2](../paper/sections/exterior.tex#L1534-L1539) · Regular wedge
+
+[Page 122](../paper/main.pdf#page=122)
+
+No mapped declaration.
+
+The localized regular wedge estimate and constants are missing.
+
+## Section E
+
+### [Proposition E.1](../paper/sections/exterior.tex#L1652-L1675) · Rectangle uniqueness
+
+[Page 124](../paper/main.pdf#page=124)
+
+No mapped declaration.
+
+The difference system and uniqueness for rectangles with the stated boundary regularity are missing. Regular spacelike comparison cannot replace this argument.
+
+## Section F
+
+### [Theorem F.1](../paper/sections/exterior.tex#L1961-L1971) · Bounded-shear exterior
+
+[Page 127](../paper/main.pdf#page=127)
+
+No mapped declaration.
+
+There is no verified quasilinear characteristic solver, passage to the bounded-shear solution or proof of uniqueness in this regularity class.
+
+### [Remark F.2](../paper/sections/exterior.tex#L2127-L2150) · An alternative way to obtain local strips
+
+[Page 128](../paper/main.pdf#page=128)
+
+No mapped declaration.
+
+This optional strip theorem of Luk and Rodnianski has not been formalized.
+
+### [Lemma F.3](../paper/sections/exterior.tex#L2429-L2435) · Continuation on a temporal sublevel
+
+[Page 131](../paper/main.pdf#page=131)
+
+No mapped declaration.
+
+Continuation on a temporal sublevel with ordinary derivative control and overlap of the smooth approximations is missing.
+
+## Section G
+
+### [Assumption G.1](../paper/sections/supplied.tex#L12-L21) · The first supplied prescription
+
+[Page 134](../paper/main.pdf#page=134)
+
+No mapped declaration.
+
+An input class for an already given solution. Its Sobolev, symmetry, regularity and normalization requirements have no complete joint definition in Lean.
+
+### [Lemma G.2](../paper/sections/supplied.tex#L232-L236) · Transfer to the actual vertex directions
+
+[Page 136](../paper/main.pdf#page=136)
+
+No mapped declaration.
+
+The change between the given boundary labels and the marked emission angles still needs the geometric trace estimates.
+
+## Section H
+
+### [Proposition H.1](../paper/sections/supplied.tex#L330-L362) · Shell bounds in the parallel frame
+
+[Page 137](../paper/main.pdf#page=137)
+
+[`Vacuum.Geometry.Spin.FrameAt.bianchi_pairs`](../formalization/Vacuum/Geometry/SpinBianchi.lean)
+
+The curvature identities hold at classical points. The construction and all conormal estimates of the indicated parallel frame on a supplied interior are separate.
+
+### [Lemma H.2](../paper/sections/supplied.tex#L739-L746) · The trace of the corrected curvature
+
+[Page 141](../paper/main.pdf#page=141)
+
+No mapped declaration.
+
+The corrected middle trace and the regular incoming components with the stated orders are not established for a supplied metric in Lean.
+
+## Section I
+
+### [Proposition I.1](../paper/sections/supplied.tex#L881-L896) · Regularity through the timelike axis
+
+[Page 142](../paper/main.pdf#page=142)
+
+No mapped declaration.
+
+The construction and elliptic regularity of the Cartesian wave chart through the regular axis are missing.
+
+## Section J
+
+### [Proposition J.1](../paper/sections/supplied.tex#L1097-L1111) · Regularity of the junction
+
+[Page 144](../paper/main.pdf#page=144)
+
+[`Vacuum.Geometry.Lorentz.crossing_vacuum`](../formalization/Vacuum/Geometry/WeakCurvature.lean)
+
+A verified junction test starts with matched jets and normal integrability. Derivation of these data from the two geometric sides and the change of optical variable is open.
+
+## Section K
+
+### [Lemma K.1](../paper/sections/prescriptions.tex#L80-L98) · Solution of the boundary equations
+
+[Page 148](../paper/main.pdf#page=148)
+
+No mapped declaration.
+
+The nonlinear elliptic system on the sphere, including its gauge constraints and full Sobolev reserve, is missing.
+
+## Section L
+
+### [Lemma L.1](../paper/sections/prescriptions.tex#L438-L455) · Interior and emission
+
+[Page 152](../paper/main.pdf#page=152)
+
+[`Vacuum.Flow.Optical.crossing_band`](../formalization/Vacuum/Flow/CrossingBand.lean)
+
+The local flow is constructed once the field and launch and chart hypotheses are available. Producing a homogeneous regular cap, its marking and global embedded rays is a separate problem.
+
+## Section M
+
+### [Lemma M.1](../paper/sections/prescriptions.tex#L1352-L1372) · Angular regularity of the homogeneous solution
+
+[Page 161](../paper/main.pdf#page=161)
+
+[`Vacuum.Geometry.Spin.Spherical.Round.angular_signed`](../formalization/Vacuum/Geometry/AngularSigned.lean)
+
+This two-chart result concerns part of the shell calculation. It does not carry out the stationary induction, rotation regularization or trace verification on the entire trial family.
+
+## Section N
+
+### [Lemma N.1](../paper/sections/prescriptions.tex#L2350-L2366) · Expansion and direction of the emitted rays
+
+[Page 171](../paper/main.pdf#page=171)
+
+[`Vacuum.Fixed.cutoff_solutions`](../formalization/Vacuum/Fixed/LabelSolutions.lean)
+
+The fixed-point implication requires estimates on the measured trial cuts. Construction of the direction map from the emitted expansion with every required angular order remains.
+
+### [Lemma N.2](../paper/sections/prescriptions.tex#L3276-L3289) · Propagation of an optical graph
+
+[Page 180](../paper/main.pdf#page=180)
+
+No mapped declaration.
+
+The global propagation and derivative estimates on the angular graph over an unbounded logarithmic interval are unformalized.
+
+## Section P
+
+### [Proposition P.1](../paper/sections/matching.tex#L170-L178) · Choice of the free extension
+
+[Page 196](../paper/main.pdf#page=196)
+
+No mapped declaration.
+
+The Banach-space implicit solve, positive clock, overlap and round tail of the controlled continuation have no Lean construction.
+
+### [Lemma P.2](../paper/sections/matching.tex#L406-L414) · Equality in marked affine coordinates
+
+[Page 198](../paper/main.pdf#page=198)
+
+No mapped declaration.
+
+The equality from identical shifted inputs must be proved in the original and marked gauges. The comparison of two global characteristic products is not formalized.
+
+### [Lemma P.3](../paper/sections/matching.tex#L433-L440) · Past endpoints in product coordinates
+
+[Page 198](../paper/main.pdf#page=198)
+
+No mapped declaration.
+
+Endpoint classification in the actual product coordinates requires a proof in addition to the abstract causal comparison lemmas.
+
+## Section Q
+
+### [Proposition Q.1](../paper/sections/matching.tex#L633-L645) · Agreement on the retained wedge
+
+[Page 200](../paper/main.pdf#page=200)
+
+No mapped declaration.
+
+Identification on the wedge requires characteristic equality and a gauge transformation with the stated regularity.
+
+### [Proposition Q.2](../paper/sections/matching.tex#L755-L761) · The optical product from the common wedge
+
+[Page 201](../paper/main.pdf#page=201)
+
+No mapped declaration.
+
+Existence of the full product, optical clock range and generator coverage for the actual reference are open.
+
+## Section R
+
+### [Proposition R.1](../paper/sections/product.tex#L6-L22) · The specified optical exterior
+
+[Page 203](../paper/main.pdf#page=203)
+
+No mapped declaration.
+
+The common product gauge, inverse and rectangle uniqueness needed for comparison are missing.
+
+### [Proposition R.2](../paper/sections/product.tex#L121-L129) · Finite order on the open exterior
+
+[Page 204](../paper/main.pdf#page=204)
+
+No mapped declaration.
+
+Higher finite regularity on arbitrary positive rectangles and propagation of the unweighted orders are missing.
+
+### [Proposition R.3](../paper/sections/product.tex#L363-L376) · The square integral at the cut
+
+[Page 207](../paper/main.pdf#page=207)
+
+[`Vacuum.Rough.marked_separation`](../formalization/Vacuum/Rough/Separation.lean), [`Vacuum.Rough.marked_separation_of_shear`](../formalization/Vacuum/Rough/Separation.lean), [`Vacuum.Optical.Convergence.blowup`](../formalization/Vacuum/Rough/Optical.lean)
+
+A local angular excitation and a quantified approximation of the actual outgoing field by the frozen field are required. The coefficient, measure transfer and divergence arguments alone do not provide them.
+
+### [Lemma R.4](../paper/sections/product.tex#L525-L537) · A magnetic curvature component at the regular vertex
+
+[Page 208](../paper/main.pdf#page=208)
+
+[`Vacuum.Geometry.Lorentz.magnetic`](../formalization/Vacuum/Geometry/MaxwellModel.lean), [`Vacuum.Global.Ambient.nonflat_of_interior_balance`](../formalization/Vacuum/Global/InteriorFront.lean)
+
+Nonflatness is checked under explicit interior balance and jet conditions. The nonzero axial magnetic component at the regular vertex, including its higher radial transmission, is a different assertion.
+
+### [Lemma R.5](../paper/sections/product.tex#L755-L767) · Interior rotation isometries
+
+[Page 210](../paper/main.pdf#page=210)
+
+No mapped declaration.
+
+Constructing the family of exact rotation isometries from the original traces requires the characteristic and cap uniqueness arguments.
+
+### [Assumption R.6](../paper/sections/product.tex#L933-L971) · Products for the marked comparison
+
+[Page 212](../paper/main.pdf#page=212)
+
+No mapped declaration.
+
+The complete homogeneous product class, attached characteristic and finite-regularity seam conditions are not yet expressed by a single verified definition.
+
+### [Theorem R.7](../paper/sections/product.tex#L973-L978) · Uniqueness among the indicated products
+
+[Page 212](../paper/main.pdf#page=212)
+
+No mapped declaration.
+
+The proof must recover the axis direction, seam and smooth gauges from the marked data, then show surjectivity. The regular comparison statements start with more identification.
+
+## Section S
+
+### [Proposition S.1](../paper/sections/product.tex#L1655-L1684) · Scope of the exact prescriptions
+
+[Page 218](../paper/main.pdf#page=218)
+
+[`Vacuum.Fixed.angular_solutions`](../formalization/Vacuum/Fixed/AngularSolutions.lean), [`Vacuum.Fixed.cutoff_solutions`](../formalization/Vacuum/Fixed/LabelSolutions.lean), [`Vacuum.Fixed.AngularAudit.distinct`](../formalization/Vacuum/Checks/AngleDistinct.lean), [`Vacuum.Fixed.physical_cutoff`](../formalization/Vacuum/Fixed/HeightSolutions.lean)
+
+For the two angular prescriptions the label estimate reduces to one measured inverse square at high order, with qualitative chart regularity, spectral, continuity and trial hypotheses. The separation test is a consistency model. Geometric realization and the full normalized tuple remain open in Lean.
+
+### [Lemma S.2](../paper/sections/product.tex#L1782-L1790) · Incoming Hawking mass and shear
+
+[Page 220](../paper/main.pdf#page=220)
+
+No mapped declaration.
+
+The Hawking mass with both expansions and the incoming shear calculation are absent. An affine slope estimate would not compute this mass.
+
+### [Remark S.3](../paper/sections/product.tex#L1901-L1921) · Reproducing the alternative offset
+
+[Page 221](../paper/main.pdf#page=221)
+
+No mapped declaration.
+
+This check compares a source convention with the geometric formula and requires the preceding mass calculation.
+
+## Section T
+
+### [Proposition T.1](../paper/sections/product.tex#L1962-L1976) · A shear component before the free extension
+
+[Page 221](../paper/main.pdf#page=221)
+
+No mapped declaration.
+
+The nonvanishing component before the free splice, the lower bound after relabelling and the obstruction for the short completion are open.
+
+## Section U
+
+### [Definition U.1](../paper/sections/regular.tex#L18-L35) · Regular developments
+
+[Page 224](../paper/main.pdf#page=224)
+
+[`Vacuum.Global.Attachment`](../formalization/Vacuum/Global/Attachment.lean), [`Vacuum.Global.Ambient.Collared`](../formalization/Vacuum/Global/GlobalExit.lean), [`Vacuum.Global.Ambient.SymbolsC3`](../formalization/Vacuum/Global/AlignedRay.lean)
+
+Atlas regularity and attachment are explicit. The spacetime Sobolev class and the implications of the prescribed atlas and boundary regularity have no complete translation.
+
+### [Lemma U.2](../paper/sections/regular.tex#L61-L68) · Affine reconstruction
+
+[Page 224](../paper/main.pdf#page=224)
+
+No mapped declaration.
+
+The regular characteristic hierarchy and its initial derivatives at the axis must give equality from identical affine cone metrics.
+
+### [Remark U.3](../paper/sections/regular.tex#L167-L187) · Incoming extreme
+
+[Page 225](../paper/main.pdf#page=225)
+
+No mapped declaration.
+
+The calculation explaining why a transverse extreme is unnecessary is part of the outstanding characteristic reconstruction.
+
+### [Lemma U.4](../paper/sections/regular.tex#L191-L201) · Local comparison
+
+[Page 225](../paper/main.pdf#page=225)
+
+No mapped declaration.
+
+The local characteristic uniqueness argument and its boundary flux and vertex control require formalization.
+
+### [Lemma U.5](../paper/sections/regular.tex#L417-L425) · A common collar
+
+[Page 227](../paper/main.pdf#page=227)
+
+[`Vacuum.Global.Attachment.germ`](../formalization/Vacuum/Global/CommonGerm.lean)
+
+Local isometries agreeing with a specified attachment on germs give a common map. Obtaining them from the marked characteristic data requires local uniqueness.
+
+### [Lemma U.6](../paper/sections/comparison.tex#L15-L22) · Spacelike restart
+
+[Page 229](../paper/main.pdf#page=229)
+
+[`Vacuum.Global.Restart.spacelike`](../formalization/Vacuum/Global/SpacelikeRestart.lean)
+
+The verified strict-side comparison starts with a representative on an ambient neighborhood, smoothness and a spacelike level. It gives local continuation, with this data still to be supplied in the asserted spacetime classes.
+
+### [Lemma U.7](../paper/sections/comparison.tex#L64-L73) · Comparison from an open past set
+
+[Page 229](../paper/main.pdf#page=229)
+
+[`Vacuum.Global.PhysicalAtlas.NC.disk`](../formalization/Vacuum/Global/DiskForms.lean), [`Vacuum.Global.Ambient.PastBridge.forms`](../formalization/Vacuum/Global/DiskForms.lean)
+
+These are local and bridge steps for the null-complete target. The full regular past-set comparison with matching fundamental forms and the indicated global hypotheses has no exact counterpart.
+
+### [Theorem U.8](../paper/sections/comparison.tex#L261-L265) · Universality in the regular class
+
+[Page 231](../paper/main.pdf#page=231)
+
+[`Vacuum.Global.PhysicalAtlas.Joined.collar`](../formalization/Vacuum/Global/CommonGerm.lean), [`Vacuum.Global.PhysicalAtlas.Joined.marked`](../formalization/Vacuum/Global/MarkedComparison.lean), [`Vacuum.Global.PhysicalAtlas.Joined.pointwise`](../formalization/Vacuum/Global/PointwiseComparison.lean), [`Vacuum.Global.Ambient.FirstImage.upgrade`](../formalization/Vacuum/Global/FirstImage.lean)
+
+For an attached isometric germ, realized compact order, endpoint and synchronous collar hypotheses, the atlas proof gives existence. Uniqueness also holds among competitors with pointwise marking and the specified one-sided first derivatives. Characteristic data must supply the germ and every regular competitor must meet the order and collar assumptions.

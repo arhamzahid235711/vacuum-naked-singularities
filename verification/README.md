@@ -12,7 +12,13 @@ Run from the root of a clean checkout. Compare a record only to the revision ide
 | `make compare` | Compare the two local statements in isolation with the official sandboxed Lake Comparator |
 | `make verify` | Run the PDF identity check, experiments, extended kernel replay and comparison |
 
-Use the [Lean setup instructions](../formalization/README.md), including the cache command. The comparison uses a fresh folder and needs network access for dependencies. A successful command does not certify the manuscript or give the construction of the full spacetime. Output under `build/` is disposable. Use `make paper` only to update the checked-in PDF after editing the source.
+Use the [Lean setup instructions](../formalization/README.md), including the cache command. The comparison uses a fresh folder and needs network access for dependencies. A successful command does not certify the manuscript or give the construction of the full spacetime. Output under `build/` is disposable.
+
+## Editing the manuscript
+
+Run `make paper` after editing the source. This updates the PDF and regenerates the [numbered index](../docs/manuscript-index.md). The compiler writes its label file to `build/paper/main.aux`. Each statement in [claims.json](../docs/claims.json) has a SHA-256 fingerprint of the complete environment after collapsing whitespace. If a statement changed, check the mathematical effect, its hypotheses, the named Lean components and downstream claims before accepting the new digest printed by the script. Enter a record even for an item with no mapped components. A change to a proof or an ambient convention requires manual review even if the fingerprint matches.
+
+`make check-paper` checks the compiled numbering, metadata and generated index. Its mutation tests exercise rejection of a stale fingerprint, missing claim, duplicate key, incomplete block and missing or mislocated Lean name. `make lean` checks the actual Lean names and defining modules against the public audit. These tests detect editorial drift. The mathematical correspondence still needs independent review.
 
 ## Historical checks
 

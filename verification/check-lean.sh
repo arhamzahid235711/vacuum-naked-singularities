@@ -25,6 +25,7 @@ actual = {line.split('\t')[1] for line in Path(sys.argv[1]).read_text().splitlin
 if expected != actual:
     raise SystemExit(f'Module mismatch. Missing {expected-actual}, unexpected {actual-expected}')
 PY
+python3 ../verification/correspondence.py --audit "$out/axioms"
 targets=(Vacuum)
 if [[ -f Solution.lean ]]; then targets+=(Solution); fi
 lake env leanchecker -v "${targets[@]}"

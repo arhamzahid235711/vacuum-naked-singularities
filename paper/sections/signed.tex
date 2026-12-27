@@ -18,16 +18,16 @@ the negative exterior, including its initial marking. Constants with
 subscript $\epsilon$ may depend on all these choices. The small bound
 $e$ in the shell estimates need not be small relative to $\epsilon^2$.
 We give the orders for $m=106$, $k=300$. The finite-order version uses
-the replacements specified in MS-0.
+the replacements specified in \S\ref{sec:reference-order}.
 
 \subsection{Comparison at a vanishing scale}\label{sec:front-rescale}
 
 The initial spatial coordinates have $|x|=2v$. Use the open punctured
-exterior and its spatial collar in GC-010, GC-011 and GC-014a for
-$0<v<3$. On the smooth side use the constraint estimate (MS.4),
-the regular launch of UE-001, the shell bounds through $V_b=3$
-and the conormal estimates of GC-013a. Take the screen orientation of
-(G7), starting with the positive isometry from the round screen to the
+exterior and its spatial collar in \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior}, \S\ref{sec:past-annuli-of-the-singular-reference} and \S\ref{sec:the-domain-of-dependence-of-the-punctured-exterior} for
+$0<v<3$. On the smooth side use the constraint estimate \eqref{eq:repair-shell},
+the regular launch of \S\ref{sec:solving-the-constraints-at-the-puncture}, the shell bounds through $V_b=3$
+and the conormal estimates of \S\ref{sec:spaces-and-estimates}. Take the screen orientation of
+\eqref{eq:ms2-g7}, starting with the positive isometry from the round screen to the
 spatial cut. We use the dimensionless frame entries
 $vE,vb,c,a$, connection coefficients multiplied by $v$, and curvatures
 multiplied by $v^2$. The strip of interest is
@@ -39,20 +39,20 @@ spatial face on the negative side.
 
 \begin{lemma}[Uniform recovery of the exterior trace]\label{lem:front-rescale}
 Let $D=\operatorname{div}_{g_0}B$ and $\kappa=2P_0$ be the boundary
-data in GC-017. The exponent $\kappa$ is constant. It is distinct from the
-frame quantity $-h_L$ in (G1), whose trace here is $2\kappa/v$. Given $\eta>0$
+data in \S\ref{sec:axial-data-and-transport-of-the-frozen-shear}. The exponent $\kappa$ is constant. It is distinct from the
+frame quantity $-h_L$ in \eqref{eq:ms2-g1}, whose trace here is $2\kappa/v$. Given $\eta>0$
 there exists $K\ge 2M$ such that on $u=0$, $K a_{\rm r}\le v\le 2.1$,
 \begin{equation}\label{eq:trace-scale}
  \big\|(v b+B,\ v h_L+2\kappa,\ v\operatorname{tr}l-2+D)\big\|_
-                        {C^{104}_{\log v,\omega}}<\eta . \tag{SD1}
+                        {C^{104}_{\log v,\omega}}<\eta .
 \end{equation}
 The norm takes suprema of the indicated jets.
 \end{lemma}
 
 \begin{proof}
 On the prescribed half the three traces are exactly $-B,-2\kappa,2-D$.
-Indeed $v=r$ and $u=-rI$ in GC-011 (1). The null tilt vanishes there,
-and (8)--(10) of that section give $-B,-4P_0,-\operatorname{tr}Y_0$.
+Indeed $v=r$ and $u=-rI$ in \S\ref{sec:past-annuli-of-the-singular-reference} \eqref{eq:g11-1}. The null tilt vanishes there,
+and \eqref{eq:g11-8}--\eqref{eq:g11-10} of that section give $-B,-4P_0,-\operatorname{tr}Y_0$.
 Use $\operatorname{tr}Y_0=-2+D$. All three quantities are insensitive to
 screen rotations.
 
@@ -64,10 +64,10 @@ On every compact interval of these rescaled optical values, off a
 fixed strip about the front, the classical estimates give compactness
 for both exteriors. This applies also to the varying rescalings of
 the prescribed exterior when $R_j\to0$. In the graph charts use
-the bounds on $f,z$ and (G7), and at the initial face use the unshifted
-charts. For the repairs the transverse estimates in GC-013a give
-compactness of the three traces. On the prescribed half integrate (G2)
-for $b,h_L,\operatorname{tr}l$ using GC-011 (2). None uses the
+the bounds on $f,z$ and \eqref{eq:ms2-g7}, and at the initial face use the unshifted
+charts. For the repairs the transverse estimates in \S\ref{sec:spaces-and-estimates} give
+compactness of the three traces. On the prescribed half integrate \eqref{eq:ms2-g2}
+for $b,h_L,\operatorname{tr}l$ using \S\ref{sec:past-annuli-of-the-singular-reference} \eqref{eq:g11-2}. None uses the
 unweighted extreme component. Their transverse majorants are integrable
 with a fixed margin, also after tangential differentiation. Taking
 first a limit at $u'<0$ and then $u'\uparrow0$ identifies these limits
@@ -76,11 +76,11 @@ orders are needed here. Use a common diagonal subsequence.
 
 On the rescaled open ball $0<|x'|<12/5$ the two limiting initial data
 sets coincide. In fact on a fixed annulus at radius $r'$ the discrepancy
-in (MS.4) is bounded by $Ce(a_{{\rm r},j}/(R_jr'))^d$, and
+in \eqref{eq:repair-shell} is bounded by $Ce(a_{{\rm r},j}/(R_jr'))^d$, and
 $R_jr'<L/2$. Classical continuous dependence on the regular collar
 preserves the marking and orientation in the limit. We apply
 Lemma~\ref{lem:pc} to these identical limiting data, with $v'_0=11/10$.
-The argument of GC-014a excludes escape through the missing point,
+The argument of \S\ref{sec:the-domain-of-dependence-of-the-punctured-exterior} excludes escape through the missing point,
 the front or the outer sphere for every past-inextendible causal curve
 from an interior event of the negative side. Narrow the two past
 collars to a common width function. The envelope argument there
@@ -95,12 +95,12 @@ positive repair radius.
 
 \subsection{A gain in the exponent of the extreme component}\label{sec:sd-gain}
 
-Use the angular data of GC-017c and GC-027a. For clarity, the two
+Use the angular data of \S\ref{sec:the-shear-equation-and-its-frozen-evolution} and \S\ref{sec:the-constraint-problem-in-conformal-coordinates}. For clarity, the two
 bounds required of the frozen data are
 \begin{equation}\label{eq:frozen}
  D/2-2\kappa\le-\epsilon^2/5,\qquad
  \|d\Phi_\tau^B\|_{q,\infty}\le C_\epsilon e^{\beta_*\epsilon^2\tau}
- \quad(\tau\ge0),\qquad 100\beta_*<1/100 . \tag{SD2}
+ \quad(\tau\ge0),\qquad 100\beta_*<1/100 .
 \end{equation}
 We use the proof of the second estimate for the axial profiles, so
 we can also perturb the velocity. With
@@ -123,7 +123,7 @@ Write
 On either open half use the conormal derivatives
 $\partial_t|_{\rho,\omega},\partial_\rho,\nabla_q$, with a fixed
 unitary connection on the spin bundles. These derivatives define
-equivalent norms to those of GC-013a, since
+equivalent norms to those of \S\ref{sec:spaces-and-estimates}, since
 $\partial_\rho=u\partial_u$ and $\partial_t|_{\rho,\omega}
 =v\partial_v|_{u,\omega}+u\partial_u$.
 
@@ -132,7 +132,7 @@ On the two punctured halves of the strip, uniformly in the repair
 radius,
 \begin{equation}\label{eq:sd-gain}
  \left|D_{\rm con}^{\le100}(v^2 W_0)\right|
-                    \le C_\epsilon w^{-1+\sigma}. \tag{SD3}
+                    \le C_\epsilon w^{-1+\sigma}.
 \end{equation}
 For the estimate without derivatives only the scalar sign in
 \eqref{eq:frozen} is needed.
@@ -143,7 +143,7 @@ For the estimate without derivatives only the scalar sign in
 Set $r=a/s$, $Y=w^{1-\sigma}v^2W_0$. On the negative half this differs
 by a constant sign from using the signed weight $s w^{-\sigma}$.
 In the increasing time $t$ the first Bianchi equation with index zero
-in MS-2a gives
+in \S\ref{sec:the-four-bianchi-pairs} gives
 \begin{equation}\label{eq:sd-bianchi}
 \begin{aligned}
  \mathcal{X}&=vL=\partial_t+(r-1)\partial_\rho+vb^A\partial_A,
@@ -151,21 +151,21 @@ in MS-2a gives
  c&=2+(1-\sigma)(r-1)+v(4A_L-C_m),\\
  G&=w^{1-\sigma}\big\{v^3m W_1+
        v(4B_L-2A_m)\,v^2 W_1-3v B_m\,v^2 W_2\big\}.
-\end{aligned}\tag{SD4}
+\end{aligned}
 \end{equation}
 Here $m=e_1+i e_2$ is the complex screen vector. Indeed
 $\mathcal{X}s=a-s$, $2\Re A_L=h_L$ and
 $2\Re C_m=\operatorname{tr}l$. No symmetry of $l$ is needed for
-this real part. The transported screen and (G7) have the transitions
+this real part. The transported screen and \eqref{eq:ms2-g7} have the transitions
 of the initial round screen. Changing unitary frame changes the
 scalar connection term by a purely imaginary quantity.
 
 For $n=100$ the coefficients of $\mathcal{X}$ and $c$ have bounded
-conormal jets through order $n$ by (G1) and GC-013a. The ratios
+conormal jets through order $n$ by \eqref{eq:ms2-g1} and \S\ref{sec:spaces-and-estimates}. The ratios
 $a/s,c_i/s$ here are $v$ times $a/u,c_i/u$ in shell units.
 In particular $vm$ differentiates $v^2W_1$ only in $\rho,\omega$,
 since $mv=0$. It consumes one more derivative of $v^2W_1$, for
-which GC-013a gives $m+4=110$ orders in the notation for the
+which \S\ref{sec:spaces-and-estimates} gives $m+4=110$ orders in the notation for the
 regularity budget. Thus $v^3mW_1$ costs at most $C e w^{-1/6}$
 through order $n$. Each product in braces costs at most
 $C e w^{-1/3}$, the two worst factors being $vB_m$ and $v^2 W_2$.
@@ -176,10 +176,10 @@ Leibniz' rule and $\partial_\rho^j w^{1-\sigma}
 \]
 
 \step{Transfer of the sign.}
-At the front $a=c_i=0$. By (G2),
+At the front $a=c_i=0$. By \eqref{eq:ms2-g2},
 $Na=-h_L-n_{Li}c_i$, with $n_{Li}=-2h_i$.
 The $2/3$ transverse modulus of $h_L$ and the regularity of $h_i,c_i$
-in GC-013a therefore give
+in \S\ref{sec:spaces-and-estimates} therefore give
 \[
  r=-vh_L|_{u=0}+O(w^{2/3}),\qquad
  \partial_\rho r=vNa-r=O(w^{2/3}).
@@ -204,7 +204,7 @@ $\epsilon^2/120$ in absolute value. Then
 \begin{gathered}
  -1.1\le r-1\le-.9,\qquad \Re c\le-\epsilon^2/8,\\
  \big\|(r-1,vb)-(2\kappa-1,-B)\big\|_{C^1_{t,\rho,\omega}}\le\eta_* .
-\end{gathered}\tag{SD5}
+\end{gathered}
 \end{equation}
 Indeed $\kappa\le27\epsilon^2/200$, the loss for $\sigma=0$
 is at most $(1+2+1/2)\epsilon^2/120$, and the weight costs at most
@@ -222,7 +222,7 @@ by $\log(Ma_{\rm r})$. Write $[t_0,t_1]$ for the resulting segment.
 The part below $\log(Ka_{\rm r})$ has length at most $\log(K/M)$.
 On the first possible starting face the regular launch gives all mixed
 jets of $v^2 W_0$ through order $n$ in scaled units. On the second
-use $C e w_0^{-7/6}$ from GC-013a. The same latter bound suffices on
+use $C e w_0^{-7/6}$ from \S\ref{sec:spaces-and-estimates}. The same latter bound suffices on
 $w\ge w_0$, at the expense of a constant depending on $w_0$.
 
 Use an orthonormal round frame parallel along the angular projection
@@ -307,12 +307,12 @@ entire trajectory precedes $\log(K a_{\rm r})$.
 \step{Variations on the late segment.}
 A time-independent bound on the derivatives of $X$ alone would grow
 too rapidly on a long segment. For the axial profile take
-$d=\beta_*\epsilon^2/4$ and the middle zero as in GC-017c.
+$d=\beta_*\epsilon^2/4$ and the middle zero as in \S\ref{sec:the-shear-equation-and-its-frozen-evolution}.
 In backwards time the spatial field is close to
 $(1-2\kappa)\partial_\rho+B$. On tangent variations
 Lemma~\ref{lem:axial-distortion} gives
 $C_0 e^{4d\ell}$ on every late interval, for $\eta_*$ small enough.
-For a supplied solution in GC-037 the axial directions need
+For a supplied solution in \S\ref{sec:interior-bounds-for-the-conformal-prescription} the axial directions need
 not be its conformal labels. Conjugate the spatial flow by the fixed
 map $(\rho,\omega)\mapsto(\rho,F(\omega))$ to work in the true
 directions. The radial coordinate and the limiting radial velocity
@@ -396,15 +396,15 @@ coordinate Christoffel symbols. Uniformly for the smooth repairs,
        +\|g\|_{C^{1,\sigma}_u C^{97}_{v,\omega}}\le C_\epsilon,\\
  &\|\partial_u(\mathcal U,\partial_u g)\|_{C^{96}_{v,\omega}}
                           \le C_\epsilon |u|^{-1+\sigma}\quad (u\ne 0).
- \end{aligned}\tag{SD6}
+ \end{aligned}
 \end{equation}
 For every subsequence converging classically off the front as in
-GC-013a, there is convergence in the first line for each smaller
+\S\ref{sec:spaces-and-estimates}, there is convergence in the first line for each smaller
 positive exponent and one fewer tangential order. The derivatives
 in the second line and all components of the curvature converge
 strongly in $L^p_u C^{95}_{v,\omega}$ for
 \begin{equation}\label{eq:sd-exponents}
-                    1\le p<1/(1-\sigma). \tag{SD7}
+                    1\le p<1/(1-\sigma).
 \end{equation}
 The limiting metric satisfies the vacuum equations distributionally.
 Its full curvature has no singular part supported on the front.
@@ -421,7 +421,7 @@ in \eqref{eq:sd-gain}.
 \begin{enumerate}
 \item In $Nn=-n^2-R_{\cdot N\cdot N}$ the quadratic term costs at most
 $Cw^{-1/3}$ by the preliminary bounds. The curvature term costs
-$C_\epsilon w^{-1+\sigma}$. In the other connection equations (G2)
+$C_\epsilon w^{-1+\sigma}$. In the other connection equations \eqref{eq:ms2-g2}
 there is no worse curvature component or product.
 \item In the second Bianchi equation for index zero the right side
 for $NW_1$ is
@@ -432,12 +432,12 @@ The conormal coefficients of $\bar m$ are bounded. The two spin
 coefficients involve only $h_i,P_{e_i12},\operatorname{tr}n$, all
 bounded. This gives the same majorant.
 \item For $NW_2$ start with the derivative of $W_2-\mathcal P$ in
-GC-013a (2), and add
-$(NC_{\bar m})B_m+C_{\bar m}NB_m$. By MS-2a (2)--(3) these terms
+\S\ref{sec:spaces-and-estimates} \eqref{eq:g13-2}, and add
+$(NC_{\bar m})B_m+C_{\bar m}NB_m$. By \S\ref{sec:the-four-bianchi-pairs} \eqref{eq:ms2-2}--\eqref{eq:ms2-3} these terms
 contain $-C_{\bar m}W_0$, with bounded coefficient, and products
 of at most two factors of order $w^{-1/6}$ with bounded coefficients.
 The derivatives $NW_3,NW_4$ already have the better majorant from
-GC-013a (2).
+\S\ref{sec:spaces-and-estimates} \eqref{eq:g13-2}.
 \end{enumerate}
 Since $w$ and $|u|$ are comparable here, the common majorant is
 $C_\epsilon |u|^{-1+\sigma}$. Its integral over any interval of
@@ -507,9 +507,9 @@ two. The trace-free endomorphism of the curvature term in the Jacobi
 equation is therefore $\mathcal R$ in the indicated convention.
 
 \begin{proposition}[Moving affine cuts]\label{prop:marked-curvature}
-Use the regular vertex comparison of UE-005, the transverse crossing
-in (M2), and the fixed continuation and approximation of UE-006 or
-MS-4F. In the band we need only the indicated bounds and
+Use the regular vertex comparison of \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region}, the transverse crossing
+in \eqref{eq:ue5-m2}, and the fixed continuation and approximation of \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock} or
+\S\ref{sec:a-separate-short-continuation}. In the band we need only the indicated bounds and
 transversality for the true limiting family. Its optical value $v$
 may vary along a generator. Extend the normalized functions to
 $\tau=0,1$ and take derivatives with respect to the product connection
@@ -522,7 +522,7 @@ and $p$ in \eqref{eq:sd-exponents},
    +\|\Delta S\|_{C^{0,\beta}_{\tau,\xi}}\longrightarrow0,\\
  &\sup_\xi\int_0^\infty\lambda\,|\Delta\mathcal R(\lambda,\xi)|_q\,d\lambda
                   \longrightarrow0 .
- \end{aligned}\tag{SD8}
+ \end{aligned}
 \end{equation}
 Second derivatives can be taken off the crossing graphs, with
 arbitrary values on those graphs. The first line includes joint
@@ -534,10 +534,10 @@ $W^{2,p}$ convergence of $G$.
 On $|u|\le .08$, $.95\le v\le1.05$ one has $|u|/v<1/10$.
 Use Proposition~\ref{prop:strong-junction} there and classical convergence
 on the remaining closed parts of the crossing band away from $u=0$.
-Use $u$ as independent variable in (M2), and write $X$ for the
+Use $u$ as independent variable in \eqref{eq:ue5-m2}, and write $X$ for the
 spacetime position and $P$ for $dX/du$. At fixed $u$ the angular
 variations through order five converge uniformly by the integral
-equations of UE-005. All differentiated coefficients are evaluated
+equations of \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region}. All differentiated coefficients are evaluated
 in the tangential variables. Now the right sides for $dP/du$ and
 $d^2\lambda/du^2$ through four angular orders are uniformly
 $C^{0,\sigma}$ in $u$. Indeed the paths and their angular variations
@@ -552,7 +552,7 @@ $1/\partial_u\lambda$ and $-\partial_\xi\lambda/\partial_u\lambda$.
 Their derivatives involve only second derivatives of the original
 function and bounded powers of the inverse slope. The uniform Hölder
 bounds and convergence therefore apply to the inverse as well, with
-the smaller exponent for convergence. By (M3), adding a multiple of
+the smaller exponent for convergence. By \eqref{eq:ue5-m3}, adding a multiple of
 the generator to change the cut leaves the tangent pairings unchanged.
 Consequently the physical cut metric is the composition of the
 fixed-$u$ induced metric and this inverse map. It is bounded in joint
@@ -587,7 +587,7 @@ singular summand.
 
 \step{The endpoints.}
 On the regular segment from the vertex use the affine and angular
-convergence of UE-005. The quotient
+convergence of \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region}. The quotient
 $J/\lambda=\int_0^1 J'(s\lambda)\,ds$ has convergent derivatives
 through the required orders. In the parallel screen $J(0)=0$ and
 $J''(0)=0$ by the Jacobi equation. Its uniform Taylor bounds give
@@ -595,7 +595,7 @@ $S=O(\lambda)$, $\partial_\lambda S=O(1)$ and
 $\phi'/\phi=O(1/\lambda)$. Thus deleting $[0,h]$ from the curvature
 integral costs at most $C h^2$, uniformly on the sky.
 On the regular exterior use the fixed-width splice and differentiated
-Raychaudhuri equation of UE-006, or MS-4F for (F). The normalized
+Raychaudhuri equation of \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock}, or \S\ref{sec:a-separate-short-continuation} for (F). The normalized
 round pullbacks on the tails converge through order 85. There
 $S=\mathcal R=0$, the conformal metric is independent of $\lambda$
 and
@@ -660,7 +660,7 @@ uniformly. This proves \eqref{eq:sd-optical} and, by integration
 over the compact sky, the joint assertion.
 \end{proof}
 
-\begin{remark}[The marking and the order of choices]
+\begin{remark}[The marking and the order of choices]\label{rem:the-marking-and-the-order-of-choices}
 A fixed change of vertex tetrad gives
 $(\lambda,\xi)=(f(\widetilde\xi)\widetilde\lambda,\Theta(\widetilde\xi))$
 with $f>0$ smooth and $\Theta$ a diffeomorphism of the sphere.

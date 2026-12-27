@@ -91,6 +91,7 @@ def compile_archive(directory, names):
         if f"INPUT ./{name}\n" not in index and f"INPUT {name}\n" not in index:
             raise SystemExit(f"Unreferenced source {name}")
     check_references(directory)
+    shutil.copyfile(directory / "main.aux", OUT / "main.aux")
     built = directory / "main.pdf"
     shutil.copyfile(built, OUT / "main.pdf")
     print(next(line for line in log.splitlines() if "Output written on" in line))

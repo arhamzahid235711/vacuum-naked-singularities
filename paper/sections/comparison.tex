@@ -8,11 +8,11 @@ to another. We follow the smooth comparison strategy of
 \cite[\S\S3.1--3.3]{Sbierski}, supplying the finite-order
 restart and the argument at the boundary of the common
 domain. Charts of the $C^4$ metrics have $C^5$ transitions.
-For a transition initially given as a $C^1$ isometry, MS-5h
+For a transition initially given as a $C^1$ isometry, \S\ref{sec:maximality-even-with-weaker-comparison-regularity}
 and the transformation equation for the connection imply the
 same regularity.
 
-\begin{lemma}[Spacelike restart]
+\begin{lemma}[Spacelike restart]\label{lem:spacelike-restart}
 Suppose two $C^3$ spacelike disks in $C^4$ vacuum spacetimes
 are identified in common parameters with equal first and
 second fundamental forms, using the future unit normals.
@@ -61,7 +61,7 @@ successive differentiation of the connection transformation
 law.
 \end{proof}
 
-\begin{lemma}[PC]\label{lem:pc}
+\begin{lemma}[Comparison from an open past set]\label{lem:pc}
 Let $M_1,M_2$ be connected time-oriented globally hyperbolic
 $C^4$ vacuum spacetimes. Identify by a time-oriented isometry
 an open globally hyperbolic neighborhood $O$ of a spacelike
@@ -103,7 +103,7 @@ timelike velocity to them and take maximal timelike geodesics
 in the domain with those initial velocities at parameter zero.
 Each geodesic is inextendible as a causal curve. In fact at
 a proposed endpoint the logarithmic derivative of its affine
-speed in a local time coordinate is bounded, as in MS-5g.
+speed in a local time coordinate is bounded, as in \S\ref{sec:causal-coverage-and-completeness-of-the-joined-development}.
 Over a finite range of the local time the speed thus stays
 bounded above and away from zero. The geodesic equation then
 gives a limiting tangent and continuation. The two geodesics
@@ -140,7 +140,6 @@ is compact. Cover it by finitely many chronological futures
 of earlier events. The claimed compactness follows from
 closedness and the finite union of the corresponding compact
 diamonds up to $q$.
-
 
 Consider now
 \[
@@ -257,17 +256,17 @@ upper side, so there is only one. This proves the Cauchy
 property and global hyperbolicity.
 \end{proof}
 
-\subsection{Application to the marked cone}
+\subsection{Application to the marked cone}\label{sec:application-to-the-marked-cone}
 
-\begin{theorem}[MG]\label{th:mg}
-Each smooth development of MS-5g is universal among regular
+\begin{theorem}[Universality in the regular class]\label{th:mg}
+Each smooth development of \S\ref{sec:causal-coverage-and-completeness-of-the-joined-development} is universal among regular
 developments of its own marked data. In particular it is the
 unique maximal regular development up to marked isometry.
 \end{theorem}
 
 \begin{proof}
 Take the smooth development and a competing regular development
-of the same data. Apply PC to the interiors using the common
+of the same data. Apply Lemma~\ref{lem:pc} to the interiors using the common
 open collar and the Cauchy graph $\Sigma$ constructed above.
 
 We verify that the \emph{entire} past of $\Sigma$ in each
@@ -295,11 +294,11 @@ the prescribed Sobolev regularity in the original charts,
 is inherited from the sheets.
 
 We have constructed a collared extension of the smooth
-solution. By MS-5h and (NC) this extension cannot be proper.
+solution. By \S\ref{sec:maximality-even-with-weaker-comparison-regularity} and (NC) this extension cannot be proper.
 Consequently the competing development embeds over the
 marking in the smooth solution. The timelike comparison
 gauge forces any two such embeddings to agree near the
 cone, and normal neighborhoods propagate agreement throughout
-the connected interior. This proves MG for the approximants
+the connected interior. This proves Theorem~\ref{th:mg} for the approximants
 of this paper.
 \end{proof}

@@ -11,9 +11,9 @@ estimates, namely the compactness on the open side before
 the outgoing front. The future of the spacelike ball will
 play no role in constructing its incomplete end.
 
-\section{GC-012. Conformal slab identities for MS-5}
+\section{The conformal equations in the parallel frame}\label{sec:the-conformal-equations-in-the-parallel-frame}
 
-\subsection{Regular equations}
+\subsection{Regular equations}\label{sec:regular-equations}
 
 Dilate by a constant so that the initial large incoming cone
 is $v=1$. Introduce
@@ -21,7 +21,7 @@ is $v=1$. Introduce
      x=1-1/v,\qquad \Omega=1-x,\qquad \bar g=\Omega^2 g .
 \]
 If $u$ is the incoming affine parameter and $(N,L_{\rm phys},
-e_i^{\rm phys})$ the physical parallel frame of MS-2, set
+e_i^{\rm phys})$ the physical parallel frame of \S\ref{sec:curvature-and-connection-in-the-parallel-frame}, set
 \[
   N=-2\bar\nabla x=-2\nabla_g v=\partial_u,\qquad
   L=\Omega^{-2}L_{\rm phys},\qquad e_i=\Omega^{-1}e_i^{\rm phys}.
@@ -42,32 +42,32 @@ all indices down,
 \]
 Use $R_{abcd}=g(e_a,R(e_c,e_d)e_b)$ for the index convention
 of a curvature tensor. On $\Omega>0$ the equations are
-\[
+\begin{equation}\label{eq:g12-1}
 \begin{aligned}
  \nabla_aN_b&=-2\Omega S_{ab},\qquad S_{aN}=0,\\
  \nabla_a S_{bc}-\nabla_b S_{ac}&=\tfrac12 d_{Ncab},
                \qquad \nabla^a d_{abcd}=0,\\
  \bar R_{abcd}&=\Omega d_{abcd}+(\bar g\owedge S)_{abcd}.
-\end{aligned}                                                       \tag{1}
-\]
+\end{aligned}
+\end{equation}
 To see the first line, the Schouten tensor of the physical
 metric vanishes and $\bar\nabla\Omega=N/2$ is null. Thus
 $0=S_{ab}+\Omega^{-1}\nabla_a\nabla_b\Omega$.
 Contraction with $N$ gives $S_{aN}=0$. Commute the
 derivatives of the Hessian and use the curvature decomposition
-in (1). The Schouten terms from differentiating $\Omega S$
+in \eqref{eq:g12-1}. The Schouten terms from differentiating $\Omega S$
 cancel those in the decomposition, giving the Cotton equation.
 The contracted Bianchi identity then gives the divergence
 equation for $d$. In particular
-\[
+\begin{equation}\label{eq:g12-2}
        \nabla_N S_{bc}=\tfrac12 d_{NcNb}
-                            +2\Omega S_b{}^j S_{jc}.               \tag{2}
-\]
+                            +2\Omega S_b{}^j S_{jc}.
+\end{equation}
 Indeed $(\nabla_bS)_{Nc}=-(\nabla_bN)^a S_{ac}$. Since
 $S_{Nc}=0$ only screen indices $j$ remain in the contraction.
 
 Put $T_{ij}=S_{ij}$, $s_i=S_{Li}$ and $\mu=S_{LL}$. The
-notation (G1) of MS-2e gives
+notation \eqref{eq:ms2-g1} of \S\ref{sec:parallel-transport-and-the-front-equations} gives
 \[
  n=-2\Omega T,\qquad h_i=\Omega s_i,\quad h_L=\Omega\mu,
  \qquad n_{Li}=-2h_i,\quad\kappa=-\Omega\mu .
@@ -82,42 +82,42 @@ lose control at the end. The model in these coordinates is
  n^\circ=-\Omega I/R_*,\quad l^\circ=uI/R_* .
 \end{gathered}
 \]
-The affine transport equations (G2) apply with the full
-curvature in (1), giving
-\[
+The affine transport equations \eqref{eq:ms2-g2} apply with the full
+curvature in \eqref{eq:g12-1}, giving
+\begin{equation}\label{eq:g12-3}
 \begin{aligned}
  Nl_{ij}&=2T_{ij}+\Omega d_{jLNi}-n_{ip}l_{pj},\\
  N\widehat l&=2\widehat T-\tf\operatorname{sym}(nl),\\
  Nl_{Li}&=\Omega d_{iLNL}+2s_i+2h_jl_{ji},\\
  NP_{Xij}&=\Omega d_{jiNX}-n_{Xk}P_{e_kij}.
-\end{aligned}                                                       \tag{3}
-\]
+\end{aligned}
+\end{equation}
 Here the Schouten terms in $\bar R_{jLNi},\bar R_{iLNL}$
 and $\bar R_{jiNX}$ are respectively $2T_{ij},2s_i$ and
 zero. The symmetric trace-free projection of $d_{jLNi}$
-vanishes by the same two-dimensional algebra as in (G3).
+vanishes by the same two-dimensional algebra as in \eqref{eq:ms2-g3}.
 
 For the projected screen connection $\mathcal D$ we have
-\[
+\begin{equation}\label{eq:g12-4}
   \mathcal D_iT_{jk}-\mathcal D_jT_{ik}
-       +\Omega(T_{ik}s_j-T_{jk}s_i)=\tfrac12 d_{Nkij}.            \tag{4}
-\]
+       +\Omega(T_{ik}s_j-T_{jk}s_i)=\tfrac12 d_{Nkij}.
+\end{equation}
 Indeed $(\nabla_iS)_{jk}=\mathcal D_i T_{jk}
 -n_{ij}s_k/2-n_{ik}s_j/2$. This Cotton equation supplies
 the incoming divergence equation even at $\Omega=0$.
-Together with $N\tr T=2\Omega|T|^2$ from (2), it gives
+Together with $N\tr T=2\Omega|T|^2$ from \eqref{eq:g12-2}, it gives
 one more angular derivative of $T$ by the round divergence
-estimate of UE-002, step 1. The transverse terms in (4)
+estimate of \S\ref{sec:uniform-estimates-on-mixed-tops}, step 1. The transverse terms in \eqref{eq:g12-4}
 have the form $c_iNT=(c_i/u)uNT$, so their extreme
 curvature is multiplied by $u$. The gain on $T$ will
-allow an extra derivative of the second equation in (3).
-For $l$, inserting (1) into (G4) gives
-\[
+allow an extra derivative of the second equation in \eqref{eq:g12-3}.
+For $l$, inserting \eqref{eq:g12-1} into \eqref{eq:ms2-g4} gives
+\begin{equation}\label{eq:g12-5}
  \mathcal D_i l_{jk}-\mathcal D_j l_{ik}-(h_jl_{ik}-h_il_{jk})
-    =\Omega d_{kLij}+\delta_{ki}s_j-\delta_{kj}s_i .              \tag{5}
-\]
+    =\Omega d_{kLij}+\delta_{ki}s_j-\delta_{kj}s_i .
+\end{equation}
 
-\subsection{Extra angular derivative on the outgoing front}
+\subsection{Extra angular derivative on the outgoing front}\label{sec:extra-angular-derivative-on-the-outgoing-front}
 
 At $u=0$, $L$ is tangent to the generators, $l$ is symmetric
 and $l_{Li}=0$. Write $\theta=\tr l$ and $d_\perp$ for
@@ -148,25 +148,25 @@ and $h_i\mu+\kappa s_i=0$. Set
 Use $\mathcal D_Ld_\perp\theta=d_\perp L\theta-l\,d_\perp\theta$,
 $L\Omega=-1$ and $e_i\Omega=0$. The two derivatives of $\mu$
 cancel. Substituting $d_\perp\theta=J-(2+\Omega\theta)s$ gives
-\[
+\begin{equation}\label{eq:g12-6}
 \begin{aligned}
  \mathcal D_L J={}&-(\Omega\mu+\theta)J-lJ-d_\perp|\widehat l|^2\\
     &-(2+\Omega\theta)\widehat l\,s-\Omega|\widehat l|^2s
        +\tfrac12(2+\Omega\theta)d_{NLL\cdot}.
-\end{aligned}                                                       \tag{6}
-\]
+\end{aligned}
+\end{equation}
 In the coefficient of $s$ the scalar part of
 $(2+\Omega\theta)l$ cancels $\theta+\Omega\theta^2/2$.
-This is the regular finite-interval counterpart of (G6).
-It will be used with (5) on the front and then (3)
+This is the regular finite-interval counterpart of \eqref{eq:ms2-g6}.
+It will be used with \eqref{eq:g12-5} on the front and then \eqref{eq:g12-3}
 along $N$.
 
-\subsection{Pair-one correction}
+\subsection{Pair-one correction}\label{sec:pair-one-correction}
 
-Use the Weyl components $W_h$ of MS-2a for $d$. Their
+Use the Weyl components $W_h$ of \S\ref{sec:the-four-bianchi-pairs} for $d$. Their
 Bianchi pairs are unchanged since the algebraic symmetries
 and divergence equation are the same. For $m=e_1+i e_2$
-write $Q=T(m,m)$. By (2) and $T^2(m,m)=(\tr T)Q$,
+write $Q=T(m,m)$. By \eqref{eq:g12-2} and $T^2(m,m)=(\tr T)Q$,
 \[
  NQ=W_0+2\Omega(\tr T)Q,\qquad B_m=-\Omega Q .
 \]
@@ -176,24 +176,24 @@ The relevant identity is
  -C_{\bar m}W_0=NP+(NC_{\bar m})Q+
                     2\Omega C_{\bar m}(\tr T)Q .
 \]
-In (3) the equation for $NC_{\bar m}$ gains the term
-$T(\bar m,\bar m)$ compared with MS-2a. In the product
+In \eqref{eq:g12-3} the equation for $NC_{\bar m}$ gains the term
+$T(\bar m,\bar m)$ compared with \S\ref{sec:the-four-bianchi-pairs}. In the product
 with $Q$ the worst two factors have size $O(e|u|^{-1/6})$,
 so their product lies in $L^2_u$. The correction requires
 one extra angular derivative of $T$ and control of $uNT$,
-exactly the derivatives provided by (2) and (4). It uses
+exactly the derivatives provided by \eqref{eq:g12-2} and \eqref{eq:g12-4}. It uses
 no inverse power of $\Omega$. For the lifted flat
 commutations a scalar choice of the higher-order correction
-was given in GC-011f. On this finite slab we will instead
+was given in \S\ref{sec:strong-traces-of-the-corrected-flux}. On this finite slab we will instead
 commute with $\partial_x,u\partial_u,\partial_\omega$.
 Their flat commutator coefficients are bounded, so no
 conformal Killing cancellation is required.
 
-\section{MS-5a--d. Uniform advance to a regular hyperboloidal cut}
+\section{Estimates up to a regular hyperboloidal cut}\label{sec:estimates-up-to-a-regular-hyperboloidal-cut}
 
-\begin{proposition}[Conformal slab]
-Consider the smooth central solution of UE-002--003 and
-UE-005--006 in the fixed units with incoming join $v=1$.
+\begin{proposition}[Conformal slab]\label{prop:conformal-slab}
+Consider the smooth central solution of \S\S\ref{sec:uniform-estimates-on-mixed-tops}--\ref{sec:continuation-past-a-mixed-top} and
+\S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region} and \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock} in the fixed units with incoming join $v=1$.
 Let $C$ be its marked outgoing cone, with nominal affine
 depth $.9<b_0<1$ in the model. Keep the old optical function
 $v$ on an open overlap about $v=1$ and prescribe it on $C$
@@ -212,9 +212,9 @@ the following assumptions with size $\varepsilon$.
  $x=1$.
  \item On a fixed overlap $-\rho\le x\le\rho$ the old
  vacuum solution supplies the entire incoming segment from
- $C$ through the outgoing front to $u=.195$. Use the MS-2
+ $C$ through the outgoing front to $u=.195$. Use the \S\ref{sec:curvature-and-connection-in-the-parallel-frame}
  estimates with a finite reserve, say $k\ge240$ in the old
- labels, and the affine origin and screen alignment of MS-2f
+ labels, and the affine origin and screen alignment of \S\ref{sec:the-tilted-comparison-at-the-spatial-face}
  at the front. Use ordinary estimates through order $80$
  near the regular corner and the same order of control for
  the change to the propagated angular labels.
@@ -235,26 +235,26 @@ For each individual filling its optical compactification
 $\bar g=\Omega^2g$ extends smoothly and nondegenerately
 to $x=1$, at least through $u=.14$. On $.04\le u\le.13$
 the metric $\bar g$ and $\Omega^{-1}C[\bar g]$ have the
-uniform $C^{12}$ and $C^{10}$ bounds of MS-5e respectively,
+uniform $C^{12}$ and $C^{10}$ bounds of \S\ref{sec:a-cut-behind-the-front} respectively,
 with the model subtracted for the metric.
 \end{proposition}
 
-The proof in MS-5a--d uses no independent transverse data
+The proof in \S\S\ref{sec:initial-geometry-and-the-outer-collar}--\ref{sec:individual-continuation-and-regularity-at-the-endpoint} uses no independent transverse data
 at infinity and no comparison with a limiting background.
 We first check the hypotheses for the actual repairs.
 
-\subsection{MS-5a0. Verification of the inputs on the repaired cone}
+\subsection{Data on the repaired cone}\label{sec:data-on-the-repaired-cone}
 
 \step{Physical clock and cut metric.}
-Use $C=C_j$ of UE-005 and UE-006 \S\S 2--3 with the
-whole fixed sheet of GC-024c--d. Keep the spatial collar
+Use $C=C_j$ of \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region} and \S\S\ref{sec:smooth-approximation-of-the-full-preassigned-profile}--\ref{sec:the-future-clock-optical-overlap-and-compactified-regularity} with the
+whole fixed sheet of \S\S\ref{sec:the-prescribed-sheet-its-collar-and-its-clocks}--\ref{sec:a-fixed-extension-with-round-physical-terminal-spheres}. Keep the spatial collar
 and the old open solution beyond the joining face until
 all coordinate changes have been made. Write
 \[
       g^\sharp=V_0^{-2}g,\qquad \lambda^\sharp=\lambda/V_0,
       \qquad v=V_j/V_0,\qquad b_0=1/V_0 .
 \]
-Here $V_j$ is the physical clock spliced in UE-006.
+Here $V_j$ is the physical clock spliced in \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock}.
 The clock is smooth and strictly increasing for each $j$.
 On the compact completing interval its inversion and
 the estimates through 83 derivatives on $\phi_j$ and
@@ -272,7 +272,7 @@ from $v$ to $x$ costs constants depending on $v_b$. Thus
 the $C^{80}$ estimate on the metric and the $C^{78}$
 estimate on
 $\kappa_{\rm ph}=\partial_v\log\partial_v\lambda^\sharp$
-are uniform. In fact (MS.1) in this clock is
+are uniform. In fact \eqref{eq:null-constraint} in this clock is
 \[
         \partial_v\theta+\tfrac12\theta^2+|\widehat\chi_v|^2
                       =\kappa_{\rm ph}\theta .
@@ -286,26 +286,26 @@ take $v_b=4$.
 
 \step{The incoming overlap.}
 For $|x|\le\rho$ we have $v^+=V_0/(1-x)>1+3c_*/4$ by
-the choice of $\rho$ in UE-006. The genuine cone has
+the choice of $\rho$ in \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock}. The genuine cone has
 $\lambda=1+v^++O(\varepsilon)<A_1$ in this interval
 and lies in the regular forward spatial collar. At the
 other end of the proposed incoming segment, $u^\sharp=.195$
 gives $u^+/v^+=.195(1-x)<1/5$. Thus the \emph{entire}
-segment is in the untrimmed UE-003 solution. This is an
+segment is in the untrimmed \S\ref{sec:continuation-past-a-mixed-top} solution. This is an
 open overlap on both sides of the characteristic front.
 
 Let $U_j^\sharp$ be the restriction of $u^\sharp=u^+/V_0$
 to $C_j$ and extend the change $\omega^+\leftrightarrow\xi$
 from $C_j$ constantly along the incoming generators. Then
-\[
+\begin{equation}\label{eq:future-s0}
 \begin{aligned}
  -2\bar\nabla x
      &=-2\nabla_{g^\sharp}v
        =V_0(-2\nabla_g v^+)=\partial_{u^\sharp},\\
  y&=u^\sharp-U_j^\sharp-b_0,\qquad f=-U_j^\sharp-b_0,\qquad
  u=y-f=u^\sharp .
-\end{aligned}                                                       \tag{S0}
-\]
+\end{aligned}
+\end{equation}
 Here $\dd x=\Omega^2\dd v$ and $g$ in the third expression
 is unscaled. Hence the new $x$ differentiation at fixed
 $u$ uses only old tangential derivatives with bounded
@@ -331,7 +331,7 @@ The second follows from the frame inner products.
 Parallel propagation gives $NO=Nz=0$. This is precisely
 the frame aligned with the front after rotation. The
 geometry on $C_j$ and at most one derivative of the cut
-and angular maps of UE-006 determine $O,z$, leaving at
+and angular maps of \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock} determine $O,z$, leaving at
 least 80 ordinary derivatives for the actual data.
 
 Use
@@ -341,21 +341,21 @@ Use
            -g^\sharp(X,Y)\nabla^{g^\sharp}\log\Omega .
 \]
 Before the orthogonal change $O$, substitution gives
-\[
+\begin{equation}\label{eq:future-s0a}
  \begin{aligned}
  n'&=n,\qquad h_i'=\Omega^{-1}h_i,\qquad h_L'=\Omega^{-2}h_L,
    & l'&=\Omega^{-2}(l-\Omega I),\quad l'_{Li}=\Omega^{-3}l_{Li},\\
  T'&=-n/(2\Omega),\qquad s_i'=\Omega^{-2}h_i,
    & \mu'&=\Omega^{-3}h_L,\quad W'_h=\Omega^{-1-h}W_h .
- \end{aligned}                                                      \tag{S0a}
-\]
+ \end{aligned}
+\end{equation}
 The right sides are in the scaled physical frame. In the
 last identity $d=\Omega C[g^\sharp]$ with all indices
 down, and the powers count the $L',e_i'$ slots.
 For example $l_{\rm ph}=I/(v-u)$ becomes
 $l'=uI/(1-u\Omega)$ in the model. In particular the
 vanishing power of $l_{Li}$ at the front is preserved.
-All divisions in (S0a) take place on the fixed overlap
+All divisions in \eqref{eq:future-s0a} take place on the fixed overlap
 where $\Omega$ is bounded below.
 
 Write $\xi=\Phi(v,\omega)$ in scaled units and denote
@@ -374,22 +374,22 @@ The screen connection differentiates $O$ only in tangential
 variables. In the corrected pair the phases cancel. The
 scalar subtracted in $l'$ drops out of $C_{\bar m}$ and
 $W_2$ has trivial phase, whence
-\[
+\begin{equation}\label{eq:future-s0b}
  \begin{gathered}
  \widetilde C_{\bar m}=\Omega^{-2}e^{-2i\theta}C^{\rm ph}_{\bar m},
  \qquad Q=\widetilde T(m,m)=-\Omega^{-1}e^{2i\theta}B_m^{\rm ph},\\
  \widetilde W_2+\widetilde C_{\bar m}Q
             =\Omega^{-3}(W_2-C_{\bar m}B_m)_{\rm ph}.
- \end{gathered}                                                      \tag{S0b}
-\]
-This obtains the correction (S4) below without differentiating
+ \end{gathered}
+\end{equation}
+This obtains the correction \eqref{eq:future-s4} below without differentiating
 the incoming shear.
 
-These formulas transfer (7)--(9), the extra angular
+These formulas transfer \eqref{eq:ms2-7}--\eqref{eq:ms2-9}, the extra angular
 derivatives and the weighted initial trace of $W_0$.
 For that trace at $x=0$ use the mixed
 $L^\infty_vL^2_uL^\infty_\omega$ estimate through order
-30 from UE-002. Equivalently use the incoming flux and
+30 from \S\ref{sec:uniform-estimates-on-mixed-tops}. Equivalently use the incoming flux and
 one-dimensional Sobolev in $v$ at fixed $u/v$, with two
 angular derivatives. The pointwise bound alone would give
 a borderline divergent integral. The available orders
@@ -401,10 +401,10 @@ $u<-.60$, so has the ordinary bounds. The same smooth
 vacuum solution supplies all corner jets. This completes
 the input check independently of the repair radius.
 
-\subsection{MS-5a. Initial geometry and the outer collar}
+\subsection{Initial geometry and the outer collar}\label{sec:initial-geometry-and-the-outer-collar}
 
 From now on suppress the sharp on the scaled physical metric.
-Use the frame and equations of GC-012 with
+Use the frame and equations of \S\ref{sec:the-conformal-equations-in-the-parallel-frame} with
 $N=-2\bar\nabla x=-2\nabla_g v$. Set $Ny=1$, $y|_C=-b_0$
 and propagate the labels of $C$ along $N$. For the moment
 take the actual frame before the null rotation. It has
@@ -420,21 +420,21 @@ The model fields are
  T=I/(2R),\qquad s=\mu=0,\qquad l=yI/R .
  \end{gathered}
 \]
-Equation (2) in components reads
-\[
+Equation \eqref{eq:g12-2} in components reads
+\begin{equation}\label{eq:future-s1}
  \begin{aligned}
  NT_{ij}&=\tfrac12 d_{NjNi}+2\Omega T_{ik}T_{kj},\\
  Ns_i&=\tfrac12 d_{NiNL}+2\Omega s_kT_{ki},\\
  N\mu&=\tfrac12 d_{NLNL}+2\Omega |s|^2 .
- \end{aligned}                                                      \tag{S1}
-\]
-Together with (G2) for the frame and connection, with
+ \end{aligned}
+\end{equation}
+Together with \eqref{eq:ms2-g2} for the frame and connection, with
 $\bar R=\Omega d+\bar g\owedge S$, this is a transport
 system along $\partial_y$ without differentiated sources.
 
-\subsubsection{The hierarchy on $C$}
+\subsubsection{The hierarchy on $C$}\label{sec:the-hierarchy-on-c}
 
-\begin{lemma}
+\begin{lemma}[Transverse data at the corner]\label{lem:transverse-data-at-the-corner}
 The prescribed cuts, clock and corner germ give uniform
 $O(\varepsilon)$ differences from the model for the frame,
 connection, Schouten tensor and $W$ on $C$, including
@@ -468,7 +468,7 @@ $\Omega\ge1/v_b$. On the tail $\widehat l=0$ forces
 $W_4=0$. This gives smooth data through the endpoint.
 
 \step{Tangential equations.}
-In the first rows of MS-2a we have $C_L=0$ on $C$.
+In the first rows of \S\ref{sec:the-four-bianchi-pairs} we have $C_L=0$ on $C$.
 Integrate these rows in the order $h=3,2,1,0$.
 \begin{enumerate}
  \item For $(W_3,s_i)$ use row three and
@@ -481,11 +481,11 @@ Integrate these rows in the order $h=3,2,1,0$.
  are known. The possible term with $T$ has coefficient
  $4-(h+1)=0$. This is a linear system along each generator.
  \item For $(W_2,T)$ use row two and
- \[
+ \begin{equation}\label{eq:future-s2}
        \mathcal D_L T_{ij}
         =\mathcal D_i s_j-h_j s_i-l_{ik}T_{kj}
-                   +\Omega\mu T_{ij}+\tfrac12 d_{NjLi}.            \tag{S2}
- \]
+                   +\Omega\mu T_{ij}+\tfrac12 d_{NjLi}.
+\end{equation}
  Indeed
  \[
  \begin{aligned}
@@ -494,7 +494,7 @@ Integrate these rows in the order $h=3,2,1,0$.
                                               +\Omega\mu T_{ij}.
  \end{aligned}
  \]
- Cotton gives (S2). Its mixed curvature has index two,
+ Cotton gives \eqref{eq:future-s2}. Its mixed curvature has index two,
  and the remaining incoming term in row two is $-B_mW_4$
  with $B_m=-\Omega T(m,m)$. This is again linear with
  supplied coefficients.
@@ -517,10 +517,10 @@ whole prescribed sheet.
 
 \step{Normal jets.}
 For $j\ge1$ suppose the lower normal orders known. First
-differentiate (S1) and (G2) $j-1$ times by $N$. This
+differentiate \eqref{eq:future-s1} and \eqref{eq:ms2-g2} $j-1$ times by $N$. This
 gives the order $j$ jets of the Schouten tensor, frame and
 connection. Next apply $N^{j-1}$ to the second rows of
-MS-2a for $N^jW_{h+1}$. At $C$ the $N$ coefficient of
+\S\ref{sec:the-four-bianchi-pairs} for $N^jW_{h+1}$. At $C$ the $N$ coefficient of
 $m$ vanishes, so these expressions use lower normal jets
 with at most one angular derivative.
 
@@ -538,9 +538,9 @@ claimed has the uniform bound. The same construction
 at higher order uses the smooth data of each filling.
 \end{proof}
 
-\subsubsection{Regular collar estimate}
+\subsubsection{Regular collar estimate}\label{sec:regular-collar-estimate}
 
-\begin{lemma}
+\begin{lemma}[Control in the outer collar]\label{lem:control-in-the-outer-collar}
 On an existing slab $0\le x\le X\le1$ there are ordinary
 bounds of size $O(\varepsilon)$ for the same differences
 through order 26 on
@@ -569,12 +569,12 @@ outgoing flux under these bootstrap assumptions.
 Write $D_j(x)$ for the squared $L^2_{y,\omega}$ norm
 on the section at $x$ summed over all derivatives of
 $W$ through $j$. The transport equations give
-\[
+\begin{equation}\label{eq:future-s3}
        \sum_{|I|\le j}\sup_y
               \|\partial^I\Delta F(x,y)\|_{L^2_\omega}
-               \le C(\varepsilon+D_j(x)^{1/2}).                   \tag{S3}
-\]
-In fact after differentiation of (S1) and (G2) each
+               \le C(\varepsilon+D_j(x)^{1/2}).
+\end{equation}
+In fact after differentiation of \eqref{eq:future-s1} and \eqref{eq:ms2-g2} each
 product has at most one factor above order 16. Place
 the others in supremum. The coefficients of the top
 geometry terms are bounded, and the preceding lemma
@@ -583,12 +583,12 @@ with Gronwall and Cauchy--Schwarz in $y$ over the
 bounded section length. The commutation with $\partial_x$
 costs nothing since $N=\partial_y$.
 
-Use the four currents (4) of MS-2b on the differentiated
+Use the four currents \eqref{eq:ms2-4} of \S\ref{sec:the-conformal-current-and-its-weights} on the differentiated
 pairs with unit row weights and no correction. In a
 principal commutator at least one derivative hits a
 coefficient of $L,m$, leaving at most $j$ derivatives
 on curvature. Assign the highest factor to $L^2$ and
-the others to supremum. Then (S3) bounds the integrated
+the others to supremum. Then \eqref{eq:future-s3} bounds the integrated
 absolute divergence errors on a section by
 $C(D_j(x)+\varepsilon^2)$. This includes the connection
 and model commutators. To handle the angle charts, multiply
@@ -606,7 +606,7 @@ supplies a negative multiple $-cM$ of the weighted full
 density. The errors must have constants independent of
 $M$ before absorption. For this purpose put the factor
 $e^{-M(y+b_0)/2}$ on each high derivative in the
-transport proof of (S3). The additional coefficient
+transport proof of \eqref{eq:future-s3}. The additional coefficient
 $-M/2$ has the favorable sign for forward integration.
 Thus the weighted section bound holds with the same
 constant for $M\ge1$. Multiply it also by $e^{-Mx}$
@@ -617,22 +617,22 @@ Choosing $M$ sufficiently large and integrating gives
                          \int_0^X D_j(x)\,\dd x
                            \le C_M\varepsilon^2 ,
 \]
-and (S3) yields the corresponding integrated estimates
+and \eqref{eq:future-s3} yields the corresponding integrated estimates
 on the geometry. Ordinary Sobolev, using the fixed
 earlier overlap and the uniformly sized sections with
 affine upper boundary, improves the lower suprema to
 $O(\varepsilon)$ and gives the stated bound through
 order 26. This closes the collar estimate while the
 solution exists. The continuation to $X=1$ will follow
-in MS-5d.
+in \S\ref{sec:individual-continuation-and-regularity-at-the-endpoint}.
 \end{proof}
 
-\subsection{MS-5b. Uniform curvature control in the shifted slab}
+\subsection{Uniform curvature control in the shifted slab}\label{sec:uniform-curvature-control-in-the-shifted-slab}
 
 \step{The domain and the norms.}
 Propagate the outgoing front from its old cut as a graph
-$y=f(x,\omega)$ and set $u=y-f$. Apply (G7) to the frame
-of MS-5a with $z_i=z_i(x,\omega)$ so that $e_i$ are
+$y=f(x,\omega)$ and set $u=y-f$. Apply \eqref{eq:ms2-g7} to the frame
+of \S\ref{sec:initial-geometry-and-the-outer-collar} with $z_i=z_i(x,\omega)$ so that $e_i$ are
 tangent to the front cuts and $L$ generates the front.
 These choices are available on an open initial interval.
 The sheet $C$ is now $u=-b_0-f$. For the main estimates use
@@ -660,7 +660,7 @@ For words $D$ in $\partial_x,u\partial_u,\partial_\omega$
 write $S_j,M_j$ for sums of norms through $j$ derivatives
 in $L^2_{x,u,\omega}$ and $L^2_xL^\infty_uL^2_\omega$,
 respectively, with weights outside the derivatives. Use
-the product estimates of MS-2 with $x$ in place of $v$.
+the product estimates of \S\ref{sec:curvature-and-connection-in-the-parallel-frame} with $x$ in place of $v$.
 An $M_{k_s}$ bound gives suprema through $\ell_s+2$ by
 two angular and one $x$ derivative. Take these suprema
 at fixed $u$ where possible. On the positive side one can
@@ -672,11 +672,11 @@ Set $B=\varepsilon^{3/4}$. Bootstrap the following bounds
 at size $B$, allowing fixed equivalence constants for finite
 sums. On the old overlap the bounds are $O(\varepsilon)$.
 \begin{enumerate}
- \item Use (7)--(8) of MS-2d with the new variables,
+ \item Use \eqref{eq:ms2-7}--\eqref{eq:ms2-8} of \S\ref{sec:annular-norms} with the new variables,
  in particular the mixed $L^\infty_xL^2_uL^\infty_\omega$
  bound on $w^{2/3}D^{\le\ell_s}W_0$. Include the supremum
  of $w^{7/6}D^{\le\ell_s}W_0$.
- \item Use (9) for the frame and connection, now relative
+ \item Use \eqref{eq:ms2-9} for the frame and connection, now relative
  to the unrotated, unshifted model $R_*=1-u\Omega$. More
  explicitly, take $M_{k_s}$ and the low suprema of the
  differences in
@@ -690,7 +690,7 @@ sums. On the old overlap the bounds are $O(\varepsilon)$.
  in $T,l$ and $M_{k_s}$ of one extra angular derivative of
  the differences in $\tr T,\widehat l$. On the front use
  $H^{k_s+1}_{x,\omega}$ for $f,z$ and $H^{k_s}_{x,\omega}$
- for $J$ of (6).
+ for $J$ of \eqref{eq:g12-6}.
  \item Include regularity and inverse margins for the
  optical chart and the propagated null graph. The frame
  determines comparability of the angular metric with the
@@ -701,35 +701,35 @@ sums. On the old overlap the bounds are $O(\varepsilon)$.
  margins by the overlap.
 \end{enumerate}
 
-\begin{lemma}[Weighted curvature estimate]
+\begin{lemma}[Weighted curvature estimate]\label{lem:weighted-curvature-estimate}
 Under these assumptions the bulk curvature integral, incoming
-flux and two front traces obey (S7) below, uniformly in $X$
+flux and two front traces obey \eqref{eq:future-s7} below, uniformly in $X$
 and the filling.
 \end{lemma}
 
 \begin{proof}
 \step{The corrected pair.}
 Write $Q=T(m,m)$ and $\mathcal P=-C_{\bar m}Q$.
-The identities of GC-012 are
-\[
+The identities of \S\ref{sec:the-conformal-equations-in-the-parallel-frame} are
+\begin{equation}\label{eq:future-s4}
 \begin{aligned}
  NQ&=W_0+2\Omega(\tr T)Q,\\
  -C_{\bar m}W_0&=N\mathcal P+(NC_{\bar m})Q
                          +2\Omega C_{\bar m}(\tr T)Q .
-\end{aligned}                                                       \tag{S4}
-\]
+\end{aligned}
+\end{equation}
 Thus the incoming shear factor in the correction is the
 component of the regular unknown $T$. The equation for
-$N\widehat l$ in (3) shows that $NC_{\bar m}$ vanishes
+$N\widehat l$ in \eqref{eq:g12-3} shows that $NC_{\bar m}$ vanishes
 in the model and has at most one singular factor. We have
-\[
+\begin{equation}\label{eq:future-s5}
 \begin{aligned}
  &M_{k_s}(w^{d_0}\mathcal P)+S_{k_s}(w^{-1/4}\mathcal P)\\
  &\hspace{1cm}
        +S_{k_s}(\partial_\omega\mathcal P)+S_{k_s}(uN\mathcal P)
        \le C B^2 .
-\end{aligned}                                                       \tag{S5}
-\]
+\end{aligned}
+\end{equation}
 Indeed both factors in $\mathcal P$ are small. For the
 angular derivative, if the highest derivative falls on
 $\widehat l$ use the extra derivative in $M_{k_s}$ against
@@ -737,7 +737,7 @@ the lower $w^{-d_0}$ bound. If it falls on $\widehat T$
 use the extra derivative in $S_{k_s}$ against a bounded
 lower factor. When the additional derivative is on the
 lower factor, use the undifferentiated array with its
-derivative reserve. For the last term of (S5) apply (S4)
+derivative reserve. For the last term of \eqref{eq:future-s5} apply \eqref{eq:future-s4}
 and the weighted bound for $uW_0$. When a high regular
 coefficient multiplies a low $uW_0$, use $M_{k_s}$ on
 the former and the mixed norm on the latter. The two
@@ -749,7 +749,7 @@ weighted correction.
 In pair $h=1$ alone change the entries to $W_1,W_2-\mathcal P$
 \emph{before} commuting with $D$. The new first equation
 has $m\mathcal P$ on the right. In the second equation
-use the remainder in (S4). In every pair,
+use the remainder in \eqref{eq:future-s4}. In every pair,
 $[N,u\partial_u]=N$ is then handled by substituting the
 second equation for the $N$ derivative of its entry. An
 induction on the number of $uN$ derivatives does this at
@@ -757,11 +757,11 @@ all orders, without introducing an unweighted $N\mathcal P$.
 
 Measure the residuals in spacetime $L^2$, with multiplier
 $w^{2/3}$ on both residuals of pair zero. Define
-\[
+\begin{equation}\label{eq:future-s6}
  \mathcal B=\sum_{|I|\le k_s}
        \left(w^{4/3}|D^I W_0|^2+|D^I W_1|^2
-                +w^{-1/2}\sum_{h=2}^4 |D^I W_h|^2\right).         \tag{S6}
-\]
+                +w^{-1/2}\sum_{h=2}^4 |D^I W_h|^2\right).
+\end{equation}
 The linear residuals, including the commutators with
 the model, are bounded in these norms by
 $C(\int\mathcal B)^{1/2}$. The same estimate holds with
@@ -783,7 +783,7 @@ estimates by the location of the derivative or weight.
  or $M_{k_s}$. For low $W_0$ use its mixed bound instead
  of a pointwise estimate. The angular coefficients here
  are the differences from the fixed model.
- \item In $T_{X,h}$ of MS-2a the incoming singular factors
+ \item In $T_{X,h}$ of \S\ref{sec:the-four-bianchi-pairs} the incoming singular factors
  in the first and second equations can occur only on
  $W_{h+2}$ and $W_{h+1}$, respectively. Pair zero has its
  positive weight. In higher pairs the curvature weight
@@ -792,8 +792,8 @@ estimates by the location of the derivative or weight.
  against lower curvature. Outside pair zero the only
  remaining $W_0$ term is $C_LW_0$. Here $C_L$ gains
  $w^{3/4}$, more than the required $w^{2/3}$.
- \item The last two terms in (S4) have at least two small
- factors and at most two singular factors. Estimate (S5)
+ \item The last two terms in \eqref{eq:future-s4} have at least two small
+ factors and at most two singular factors. Estimate \eqref{eq:future-s5}
  controls the extra $m$ derivative since
  $m=E^A\partial_A+(c/u)uN$, and controls all undifferentiated
  corrections. These same bounds apply at the preceding
@@ -801,7 +801,7 @@ estimates by the location of the derivative or weight.
 \end{enumerate}
 
 \step{Bulk sign.}
-Take the four currents of MS-2b on each differentiated pair,
+Take the four currents of \S\ref{sec:the-conformal-current-and-its-weights} on each differentiated pair,
 with coefficients $(w^{4/3},1,1,1)$ and common multiplier
 \[
              H_M=\exp[-M(x+2\operatorname{sgn}(u)\sqrt{|u|})] .
@@ -812,10 +812,10 @@ the sum of the $x$ flux and $w^{-1/2}$ times the $u$ flux.
 The first flux controls the entries of index zero through
 three with positive weight on zero. The second supplies
 the negative weights on indices two through four. In the
-original fields their sum dominates (S6) with a fixed
+original fields their sum dominates \eqref{eq:future-s6} with a fixed
 constant. Using $W_2-\mathcal P$ in the second entry
 of pair one changes the comparison by at most $C_MB^3$
-in integrated absolute value, by (S5). The terms in the
+in integrated absolute value, by \eqref{eq:future-s5}. The terms in the
 differentiation of $H_M$ due to the actual frame use
 $|a|+|c|\le CBw$, hence also cost $C_MB^3$.
 
@@ -852,7 +852,7 @@ $x=0$ flux uses the mixed bounds of the overlap.
 
 Integrate first on the whole region up to each $x\le X$
 and then on its part $u\le0$. We obtain
-\[
+\begin{equation}\label{eq:future-s7}
 \begin{aligned}
  &\int\mathcal B+
    \sup_{0\le x\le X}\int
@@ -862,8 +862,8 @@ and then on its part $u\le0$. We obtain
  &\hspace{2cm}
        +\|W_3|_0,W_4|_0\|^2_{H^{k_s}_{x,\omega}}
              \le C_M(\varepsilon^2+B^3) .
-\end{aligned}                                                       \tag{S7}
-\]
+\end{aligned}
+\end{equation}
 Here $|_0$ denotes $u=0$. The outgoing flux on that
 front in the second integration measures $W_3,W_4$
 directly, and measures $W_2-\mathcal P$ in the corrected
@@ -872,7 +872,7 @@ $Nx=mx=0$. This proves the improved curvature integral
 and trace bounds.
 \end{proof}
 
-\subsection{MS-5c. Geometric recovery}
+\subsection{Geometric recovery}\label{sec:geometric-recovery}
 
 If one subtracted the unshifted metric at the lower cut,
 the data for the transport equations would contain linear
@@ -881,22 +881,22 @@ the compactified model exactly the same translation and
 null rotation as in the solution. We impose no eikonal
 equation on these changes of the model. Put
 $R=1-(u+f)\Omega$. The resulting comparison fields are
-\[
+\begin{equation}\label{eq:future-s8}
  \begin{aligned}
  T^0&=I/(2R), &s_i^0&=z_i/R, &\mu^0&=2|z|^2/R,\\
  n^0&=-\Omega I/R, &h_i^0&=\Omega z_i/R, &h_L^0&=2\Omega|z|^2/R,\\
  E_i^0&=R^{-1}\mathring e_i,
  &c_i^0&=z_i-R^{-1}\mathring e_i f, &b^0&=2z_i E_i^0,\\
  a^0&=|z|^2-\partial_x f-2z_iE_i^0 f .
- \end{aligned}                                                       \tag{S8}
-\]
+ \end{aligned}
+\end{equation}
 Here the superscript zero denotes the tilted comparison
 fields. For example, $S_{aN}=0$ and
 $L=L^{\rm old}+2z_i e_i^{\rm old}+|z|^2 N$ give the
 formulas for $T^0,s^0,\mu^0$. The change $u=y-f$ gives
 $c^0,a^0$. Derivatives of $z$ in $\nabla e_i$ multiply
 $N$ and drop out of the screen rotations. Consequently at
-the fixed lower cut the differences from all fields in (S8)
+the fixed lower cut the differences from all fields in \eqref{eq:future-s8}
 and from the tilted screen rotations are $O(\varepsilon)$
 in $H^{k_s}_{x,\omega}$. The estimates also hold when the
 conormal derivatives are taken before restriction, through
@@ -905,7 +905,7 @@ collar fields using the bootstrap bounds on $f,z$, allowing
 one derivative of $f$ in $a,c$. The outgoing second form
 $l$ will instead be estimated starting at the front.
 
-Write $\Delta$ for subtraction of (S8). All norms in the
+Write $\Delta$ for subtraction of \eqref{eq:future-s8}. All norms in the
 next argument are through $k_s$ unless stated otherwise.
 Products of two fields bounded in $M_{k_s}$ with weight
 $w^{d_0}$ lie in $S_{k_s}$ since $4d_0<1$. An extra
@@ -918,15 +918,15 @@ differentiate $u\int_0^1 F(tu)\,\dd t$ directly.
 In the following seven steps all quadratic bootstrap errors
 cost $O(B^2)=o(\varepsilon)$.
 
-\begin{lemma}[Improvement of the geometric bounds]
-Under the bootstrap of MS-5b, the norms in its first
+\begin{lemma}[Improvement of the geometric bounds]\label{lem:improvement-of-the-geometric-bounds}
+Under the bootstrap of \S\ref{sec:uniform-curvature-control-in-the-shifted-slab}, the norms in its first
 two items are bounded by $C\varepsilon$, uniformly in
 the filling and $X$.
 \end{lemma}
 
 \begin{proof}
 \step{1. The incoming trace and the mixed terms.}
-The trace of (S1) has no curvature term. Subtracting the
+The trace of \eqref{eq:future-s1} has no curvature term. Subtracting the
 comparison equation gives
 \[
        N\Delta\tr T=(2\Omega/R)\Delta\tr T
@@ -954,7 +954,7 @@ The equation $Nc_i=-h_i-n_{ij}c_j$ with $c^0=O(B)$
 gives $M_{k_s}(\Delta c)\le C\varepsilon$ in the same way.
 
 \step{2. The full incoming tensor.}
-Contract the first and third screen indices in (4).
+Contract the first and third screen indices in \eqref{eq:g12-4}.
 The principal terms are the divergence of $\widehat T$
 and minus half the gradient of $\tr T$. Subtract the
 exact Cotton equation of the tilted model. We claim
@@ -975,8 +975,8 @@ claim, consider each term after contraction.
  $\Delta s$ and $s^0=O(B)$ against the weighted tensor
  bounds. The curvature on the right has index one.
  \item The vertical part of the trace-free equation
- is $(c_i/u)uN\widehat T$. Use (S1), the weighted
- $W_0$ estimate of (S7), or its lower mixed bootstrap
+ is $(c_i/u)uN\widehat T$. Use \eqref{eq:future-s1}, the weighted
+ $W_0$ estimate of \eqref{eq:future-s7}, or its lower mixed bootstrap
  bound for the high coefficient term. The quadratic
  factors of $T$ are admissible by $4d_0<1$.
  \item Errors in the angular principal coefficients
@@ -993,10 +993,10 @@ $V$ on the round sphere,
 \[
              2\|\dv_q V\|_2^2=\|\nabla_q V\|_2^2+2\|V\|_2^2 .
 \]
-Commute with rotations as in UE-002, step 1, and with
+Commute with rotations as in \S\ref{sec:uniform-estimates-on-mixed-tops}, step 1, and with
 $\partial_x,uN$. With the trace bound this gives
 $S_{k_s}(\Delta T,\partial_\omega\Delta T)\le C\varepsilon$.
-Equation (S1) now gives
+Equation \eqref{eq:future-s1} now gives
 $S_{k_s}(w^{2/3}N\Delta T)\le C\varepsilon$.
 
 To pass to the radial supremum, start separately on each
@@ -1013,9 +1013,9 @@ $M_{k_s}(w^{d_0}\Delta T)\le C\varepsilon$. There is no
 integration of $W_0$ across the front.
 
 \step{3. The remaining incoming geometry and the position of the front.}
-For $\Delta\mu$ use the last equation of (S1), with curvature
+For $\Delta\mu$ use the last equation of \eqref{eq:future-s1}, with curvature
 of index two and the difference of the quadratic terms in
-$s$. Use (G2) for $\Delta E,\Delta b,\Delta a$ and (3)
+$s$. Use \eqref{eq:ms2-g2} for $\Delta E,\Delta b,\Delta a$ and \eqref{eq:g12-3}
 for the screen rotations. The source terms use the
 preceding $T,s,\mu$ differences and curvature of indices
 one and two, with bounded model factors. For example
@@ -1028,13 +1028,13 @@ in $M_{k_s}$. In particular $M_{k_s}(\mu)\le C\varepsilon$
 since $\mu^0$ is quadratic.
 
 At $u=0$ the actual $a,c$ vanish. Evaluate their differences
-from (S8) there, using only tangential derivatives. The
+from \eqref{eq:future-s8} there, using only tangential derivatives. The
 quadratic terms in $a^0$ cost $O(B^2)$, so
-\[
+\begin{equation}\label{eq:future-s9}
  \|\partial_x f\|_{H^{k_s}}+
  \|z_i-(1-f\Omega)^{-1}\mathring e_i f\|_{H^{k_s}}
-                        \le C\varepsilon .                        \tag{S9}
-\]
+                        \le C\varepsilon .
+\end{equation}
 Integration on the fixed interval from the old cut gives
 $f=O(\varepsilon)$ through order $k_s$, then $z$ through
 order $k_s-1$. This does not yet improve the highest
@@ -1043,11 +1043,11 @@ pure angular derivative of $z$.
 \step{4. Outgoing form from the front.}
 At $u=0$ the unshifted model $l$ vanishes. Put the
 principal transport $\partial_x+b\partial_\omega$ on
-the left in the front equation for $l$ and in (6) for
+the left in the front equation for $l$ and in \eqref{eq:g12-6} for
 $J$. The right sides are $O(\varepsilon)$ in
 $H^{k_s}_{x,\omega}$. The linear sources $\mu$,
 $d_{\cdot L\cdot L}$ and $d_{NLLi}$ are controlled by
-step 3 and (S7). In (6) there is no derivative of $\mu$.
+step 3 and \eqref{eq:future-s7}. In \eqref{eq:g12-6} there is no derivative of $\mu$.
 Products, including $\partial_\omega|\widehat l|^2$,
 cost $O(B^2)$ by the extra derivative bootstrap.
 The screen rotation $P_L$ is zero in the unshifted
@@ -1069,7 +1069,7 @@ We have proved
 \]
 
 For $l$ in the interior subtract the unshifted comparison
-$l^*=uI/R_*$ in (3). It solves $Nl^*=2T^*-n^*l^*$ and
+$l^*=uI/R_*$ in \eqref{eq:g12-3}. It solves $Nl^*=2T^*-n^*l^*$ and
 vanishes at zero. Steps 1--3 and the $H^{k_s}$ bound for
 $f$ control the incoming coefficients in this comparison,
 and the curvature has index two. Integrating gives
@@ -1089,11 +1089,11 @@ in $M_{k_s}(w^{-3/4}l_{Li})$.
 \step{5. Recovery of the rotation.}
 Return to $C$ to determine the highest derivatives of
 $z$. In the original cut frame the transformation law is
-\[
+\begin{equation}\label{eq:future-s10}
  l_{ij}|_C=-\frac{b_0}{1+b_0\Omega}\delta_{ij}
         +\frac{2}{1+b_0\Omega}(\nabla_i^q z)_j
-              +O_{H^{k_s}}(\varepsilon+B^2).                      \tag{S10}
-\]
+              +O_{H^{k_s}}(\varepsilon+B^2).
+\end{equation}
 Indeed remove $z_iN$ from the differentiating vector by
 $\nabla_N L=0$. Differentiate
 \[
@@ -1108,7 +1108,7 @@ $\bar g(\nabla_{e_i^{\rm old}}L^{\rm old},N)$, zero in
 the model. The old cut frame has $O(\varepsilon)$ error
 through the extra order. Quadratic terms cost $O(B^2)$.
 
-To use (S10) we need the trace of the estimate in step 4
+To use \eqref{eq:future-s10} we need the trace of the estimate in step 4
 at the moving cut $u=-b_0-f$. Continue the transport for
 $l-l^*$ from $u=-b_0+.10$ through the regular collar,
 keeping the same $f,z$. The radial equation has no
@@ -1123,22 +1123,22 @@ under the rotation, and the transformed Weyl tensor carries
 the small curvature factor. The remaining errors are
 quadratic or have the small collar factor. This proves
 $\|(l-l^*)|_C\|_{H^{k_s}}\le C\varepsilon$ by radial
-integration and induction, as in UE-002, step 2.
+integration and induction, as in \S\ref{sec:uniform-estimates-on-mixed-tops}, step 2.
 The difference of $l^*|_C$ from the leading term in
-(S10) is $O(\varepsilon)$ by the $H^{k_s}$ estimate of $f$.
+\eqref{eq:future-s10} is $O(\varepsilon)$ by the $H^{k_s}$ estimate of $f$.
 
-Equation (S10) now improves every order $k_s$ derivative
+Equation \eqref{eq:future-s10} now improves every order $k_s$ derivative
 of $z$ containing an angular derivative. The pure $\partial_x^{k_s}$
-derivative follows from (S9), using its bound on $\partial_x f$
+derivative follows from \eqref{eq:future-s9}, using its bound on $\partial_x f$
 to estimate $\partial_x^{k_s}\mathring e_i f$. Thus
-$z$ is $O(\varepsilon)$ in $H^{k_s}$ and then (S9) gives
+$z$ is $O(\varepsilon)$ in $H^{k_s}$ and then \eqref{eq:future-s9} gives
 the same estimate for $f$ in $H^{k_s+1}$. The untilted
 $s_i,h_i$ estimates are now $O(\varepsilon)$. Return to
 step 4 to obtain the improved $M_{k_s}(w^{-3/4}l_{Li})$
 bound, including the trace at $C$ by the same collar
 transport.
 
-Use (S10) again for the extra angular derivative of
+Use \eqref{eq:future-s10} again for the extra angular derivative of
 $z$ through order $k_s$. To get the final pure $x$
 derivative, differentiate the rotation of $L$ along $L$
 on $C$. Its $N$ component in the $y$ chart drops out
@@ -1155,7 +1155,7 @@ The estimates for $l_{Lj}$ and $\partial_\omega z$
 therefore give $\partial_x^{k_s+1}z$ in $L^2$ with the
 same improved size. This completes the rotation estimate.
 
-All model changes in (S8) now cost $O(\varepsilon)$.
+All model changes in \eqref{eq:future-s8} now cost $O(\varepsilon)$.
 Finally integrate $Na,Nc$ from zero and divide by $u$
 by averaging the right sides. In $Nc_i=-h_i-n_{ij}c_j$
 the factor $c_j=u(c_j/u)$ in the bootstrap compensates
@@ -1166,15 +1166,15 @@ estimates for $a/u,c_i/u$.
 On the front,
 $J=d_\perp\tr l+(2+\Omega\tr l)s$ gives the gradient of the
 trace in $H^{k_s}$ by the improved bound for $s$. Since
-$l$ is symmetric there, (5) and the round trace-free
+$l$ is symmetric there, \eqref{eq:g12-5} and the round trace-free
 divergence estimate control the angular derivative of
 $\widehat l$ in this norm. The sources $\Omega d_{kLij}$
-and $s_i$ are bounded by (S7) and step 5. Perturbations
+and $s_i$ are bounded by \eqref{eq:future-s7} and step 5. Perturbations
 in the angular principal part cost $O(B^2)$ by the extra
 derivative bootstrap.
 
 Transport this derivative of $\widehat l$ off the front
-using the second equation in (3). In the linear part at
+using the second equation in \eqref{eq:g12-3}. In the linear part at
 the unshifted model the symmetric trace-free projection
 retains only $\widehat T,\widehat l$ and their angular
 derivatives. Neither the scalar nor the skew part of
@@ -1185,33 +1185,33 @@ integrable radial norm stated before step 1. This gives
 $M_{k_s}(\partial_\omega\widehat l)\le C\varepsilon$.
 
 To recover the scalar and skew parts contract the first
-and third slots in (5). Write
+and third slots in \eqref{eq:g12-5}. Write
 $l=\widehat l+\theta I/2+\tau\epsilon/2$ with $\epsilon$
 the oriented skew matrix. After removal of the known
 trace-free part, the principal round terms are
 $-\nabla^q\theta/2$ and the rotated gradient of $\tau/2$,
 up to the common scalar $R_*^{-1}$. These two ranges
 are orthogonal in $L^2$ on the round sphere by integration
-by parts. The transverse $c_iNl$ terms use (3) and
-(S7). Sources of index three and $s_i$ are controlled
+by parts. The transverse $c_iNl$ terms use \eqref{eq:g12-3} and
+\eqref{eq:future-s7}. Sources of index three and $s_i$ are controlled
 in $S_{k_s}$. The angular principal errors are $O(B^2)$
 by the extra derivative bootstrap. Commuting with round
-rotations as in UE-002, step 3, now bounds the full extra
+rotations as in \S\ref{sec:uniform-estimates-on-mixed-tops}, step 3, now bounds the full extra
 angular derivative of $l$ in $S_{k_s}$.
 
 \step{7. Lower curvature bounds.}
-The incoming flux in (S7) and two angular derivatives
+The incoming flux in \eqref{eq:future-s7} and two angular derivatives
 give the mixed estimate for $W_0$. Sobolev on dyadic
 $u$ intervals with one more $uN$ derivative gives
 \[
              |D^j W_0|\le C\varepsilon w^{-7/6},
                              \qquad j\le\ell_s+1 .
 \]
-Equation (4) determines $d_{Nkij}$ and hence $W_1$.
+Equation \eqref{eq:g12-4} determines $d_{Nkij}$ and hence $W_1$.
 Through the same lower orders the angular derivatives
 of $T$ cost at most $w^{-1/6}$ by the mixed geometry
 bounds with the derivative reserve, and $c_iNT$ has
-at most that power by (S1). The model terms cancel.
+at most that power by \eqref{eq:future-s1}. The model terms cancel.
 
 For $W_2-\mathcal P$ integrate the corrected second
 equation of pair one from the regular cut in $u$.
@@ -1220,7 +1220,7 @@ conormal derivatives of $W_1$, now controlled, and
 products bounded by $C\varepsilon(1+w^{-1/3})$.
 For terms containing $W_2$ itself one may instead
 use Cauchy--Schwarz with coefficients bounded by
-$C(1+B w^{-1/6})$ and the incoming flux in (S7).
+$C(1+B w^{-1/6})$ and the incoming flux in \eqref{eq:future-s7}.
 In the $N$ equations for $W_3,W_4$ the differentiated
 curvature is a first conormal derivative of the preceding
 component, and products have curvature indices at least
@@ -1237,22 +1237,22 @@ lower geometry bounds by Sobolev embedding this proves
 the lemma.
 \end{proof}
 
-\subsubsection{Metric and frame output of the flux estimate}
+\subsubsection{Metric and frame output of the flux estimate}\label{sec:metric-and-frame-output-of-the-flux-estimate}
 
 Let $\mathcal N(X)$ be the sum of the norms and low
-suprema in items 1--2 of MS-5b and $F_X$ the square
-root of the left side of (S7). The quantitative bounds are
-\[
+suprema in items 1--2 of \S\ref{sec:uniform-curvature-control-in-the-shifted-slab} and $F_X$ the square
+root of the left side of \eqref{eq:future-s7}. The quantitative bounds are
+\begin{equation}\label{eq:future-s11}
        \mathcal N(X)\le C(\varepsilon+F_X+B^2),\qquad
-       F_X\le C_M(\varepsilon+B^{3/2}).                            \tag{S11}
-\]
+       F_X\le C_M(\varepsilon+B^{3/2}).
+\end{equation}
 In the preceding order of recovery an unimproved $O(B)$
 term occurs only in a product, in the explicit tilted
 model, or in the provisional estimate of $l_{Li}$ before
 step 5. Bounded linear coefficients on an unknown are
 accounted for by the transport estimates. All embeddings
 at the current top can use the fixed interval $[-\rho,0]$
-of (S0), so no constant involves division by a shrinking
+of \eqref{eq:future-s0}, so no constant involves division by a shrinking
 length. Since $B=\varepsilon^{3/4}$, we can make the
 right sides at most $C'\varepsilon<B/2$ after fixing
 the collar constants and $M$ independently of the filling.
@@ -1260,14 +1260,14 @@ the collar constants and $M$ independently of the filling.
 In the coordinate basis $(\partial_u,\partial_x,\partial_\omega)$
 the determinant of the frame matrix is $\det E$ up to
 orientation. Thus
-\[
+\begin{equation}\label{eq:future-s12}
     \bar g^{-1}=-\tfrac12(N\otimes L+L\otimes N)
                      +\sum_i e_i\otimes e_i,\qquad
-    \det\bar g=-4/(\det E)^2 .                                    \tag{S12}
-\]
+    \det\bar g=-4/(\det E)^2 .
+\end{equation}
 The singular values of the round frame on fixed angular
 patches have positive lower and finite upper bounds. Since
-$1-.19\le R_*\le1+b_0$ on the main slab, (S11) gives
+$1-.19\le R_*\le1+b_0$ on the main slab, \eqref{eq:future-s11} gives
 strict inverse margins for $E$ and the full frame. It also
 gives
 \[
@@ -1294,19 +1294,19 @@ bounded inverse. Since
                       \qquad (j>0),
 \]
 the improved suprema through $\ell_s=13$ give ordinary
-derivatives there. Invert (S12) and recover $d$ from
+derivatives there. Invert \eqref{eq:future-s12} and recover $d$ from
 the five complex $W_h$ and four bounded coframe factors.
 Using $\partial A^{-1}=-A^{-1}(\partial A)A^{-1}$ gives
-\[
+\begin{equation}\label{eq:future-s13}
        \|\bar g-\bar g_0\|_{C^{12}}
            +\|\Omega^{-1}C[\bar g]\|_{C^{10}}
            \le C\varepsilon
-             \qquad (.04\le u\le.13,\ 0\le x\le X).               \tag{S13}
-\]
+             \qquad (.04\le u\le.13,\ 0\le x\le X).
+\end{equation}
 This bound on $d$ comes from its own equations throughout.
 
 For the inner part of the spacelike ball use the regular
-cap of UE-002 at $t=1.1$ and the annular estimates for
+cap of \S\ref{sec:uniform-estimates-on-mixed-tops} at $t=1.1$ and the annular estimates for
 $5t/6\le v\le1$, where $u\ge.1$. In the cap differentiate
 the Jacobi equations from the anchors through order 13
 and take inner products of the variations. They use
@@ -1314,14 +1314,14 @@ curvature jets through 13, available through 151, and
 annular frame jets at the earlier anchor. The segments
 have bounded length in these units, lie in $Q<.8$
 at comparable scales, and have the strict inverse margins
-for their variation maps proved in UE-002. Thus the inner
+for their variation maps proved in \S\ref{sec:uniform-estimates-on-mixed-tops}. Thus the inner
 metric has $C^{12}$ error $O(\varepsilon)$ on a neighborhood
 of this disk. The cuts and angle changes on the open
-overlap cost only the bounded derivatives in (S0).
+overlap cost only the bounded derivatives in \eqref{eq:future-s0}.
 Decreasing the initial size once makes these constants
-fit the fixed threshold in MS-5f.
+fit the fixed threshold in \S\ref{sec:future-of-the-ball}.
 
-\subsection{MS-5d. Individual continuation and regularity at the endpoint}
+\subsection{Individual continuation and regularity at the endpoint}\label{sec:individual-continuation-and-regularity-at-the-endpoint}
 
 \begin{proof}[Completion of the proof of the conformal slab proposition]
 Fix one filling. We must justify existence of the region
@@ -1336,7 +1336,7 @@ has the union as upper bound, with the strict estimates
 on every shorter interval. This uses no assertion that the
 optical chart embeds in a preassigned larger development.
 
-By (S8), (S11) and (S12), undoing the small translation
+By \eqref{eq:future-s8}, \eqref{eq:future-s11} and \eqref{eq:future-s12}, undoing the small translation
 and rotation preserves the frame margins. The cut metric
 is positive, the metric determinant is nonzero, $\dd x$
 is null and $\dd(u+x)$ uniformly temporal, also in the
@@ -1349,7 +1349,7 @@ the angular projection required to continue the graph.
 The spacelike graph $u=U(x)$ and the incoming top are
 future faces by their differential inequalities. The
 initial sheet $C$ allows only the initial direction of
-crossing by the defining-function estimate of MS-5g.
+crossing by the defining-function estimate of \S\ref{sec:causal-coverage-and-completeness-of-the-joined-development}.
 
 We will first obtain smooth limits at a possible last
 $X\le1$. These estimates may depend on the filling. Only
@@ -1376,7 +1376,7 @@ Gronwall gives
 \[
                 |D^{\le\ell_s-1}W_0|\le C_{\rm fill}w^{-1/3}.
 \]
-Now (S1) can be integrated across zero to bound
+Now \eqref{eq:future-s1} can be integrated across zero to bound
 $D^{\le\ell_s-1}T$ without a weight, since the quadratic
 terms were already integrable. The $NW_1$ equation,
 using a conormal derivative of $W_0$, gives a bound on
@@ -1390,7 +1390,7 @@ slice.
 At normal order $j\le4$ we claim unweighted bounds with
 $\ell_s-3-2j$ further conormal derivatives. The preceding
 argument is the case $j=0$. Given the lower orders,
-(S1) and (G2) bound $N^j$ of the geometry. In the equations
+\eqref{eq:future-s1} and \eqref{eq:ms2-g2} bound $N^j$ of the geometry. In the equations
 for $N^jW_{h+1}$ write
 \[
               N^{j-1}\bar m W_h=\bar m N^{j-1}W_h
@@ -1410,7 +1410,7 @@ this bounds every ordinary derivative of total order at
 most four. Undoing the tilt and translation uses at most
 five derivatives of $f,z$ and preserves these low bounds.
 Outside the front band they follow directly from the
-conormal estimates or from MS-5a.
+conormal estimates or from \S\ref{sec:initial-geometry-and-the-outer-collar}.
 
 \step{Higher ordinary jets.}
 Use ordinary, uncorrected currents in the unshifted frame
@@ -1421,7 +1421,7 @@ adapted to $C$, throughout
 The upper graph is spacelike by the check in $u$ coordinates.
 Its Lipschitz constant is uniformly bounded. The time
 $x+y$ is strictly temporal since $f$ is small with one
-derivative. Let $F$ be as in (S3), now without subtracting
+derivative. Let $F$ be as in \eqref{eq:future-s3}, now without subtracting
 a model. For $j\ge5$ assume the spacetime $L^2$ bounds
 through order $j-1$ and the low bounds just proved. Each
 nonlinear product in the differentiated equations has
@@ -1444,16 +1444,16 @@ and the earlier fixed overlap give constants independent
 of the current top. No high derivative of the graph is
 needed.
 
-To obtain the analogue of (S3) for angle-dependent section
+To obtain the analogue of \eqref{eq:future-s3} for angle-dependent section
 length put $r=y+b_0$, $D=U+f+b_0$, and denote by
 $F^{[j]},W^{[j]}$ the arrays of ordinary derivatives
 through $j$. For $M\ge1$ we have
-\[
+\begin{equation}\label{eq:future-s14}
  \int_{\Sph}\sup_{0\le r\le D(x,\xi)}
           e^{-Mr}|F^{[j]}|^2\,\dd\xi
  \le C_j\left(1+\int_{\Sph}\int_0^{D(x,\xi)}
-                     e^{-Mr}|W^{[j]}|^2\,\dd r\,\dd\xi\right).    \tag{S14}
-\]
+                     e^{-Mr}|W^{[j]}|^2\,\dd r\,\dd\xi\right).
+\end{equation}
 The supremum is now taken on the individual ray before
 the angular integral. In fact the radial transports give
 \[
@@ -1463,15 +1463,15 @@ by the lower-order bounds. For $e^{-Mr/2}F^{[j]}$ the
 additional term is $-M/2$ times the same unknown.
 Gronwall on each fixed $(x,\xi)$, the jet bounds at
 $C$ and Cauchy--Schwarz on the bounded length give
-(S14). The constant depends on the filling and previous
+\eqref{eq:future-s14}. The constant depends on the filling and previous
 norms, independently of $M$ and the last $X$.
 
-The weighted energy proof of (S3) now applies at order
+The weighted energy proof of \eqref{eq:future-s3} now applies at order
 $j$. A top geometry term in the transport has bounded
 coefficient and the curvature source has at most $j$
 derivatives. A top derivative of $F$ in a principal
 commutator multiplies at most a first derivative of
-curvature. Use the preceding product bounds and (S14)
+curvature. Use the preceding product bounds and \eqref{eq:future-s14}
 with weight $e^{-M(x+y+b_0)}$ before absorption, so
 that the error coefficient is independent of $M$.
 The $x=0$ and $C$ fluxes are finite at every order by
@@ -1586,13 +1586,13 @@ in the actual strip coordinates put
 $q_A=(1-s)\partial_A f(X,\omega)$ on the incoming
 section. At $x=X$ the canonical unit lapse and the
 eikonal equations give
-\[
+\begin{equation}\label{eq:future-s15}
  \begin{aligned}
  \dd r&=D\Omega_X^{-2}\,\dd x,\\
  D\,\dd s&=\dd u+q_A\,\dd\omega^A+
                      (-a-b^Aq_A+|c+Eq|^2)\,\dd x .
- \end{aligned}                                                       \tag{S15}
-\]
+ \end{aligned}
+\end{equation}
 Indeed $-2\nabla_g r=\partial_s=DN$. The restriction
 of $D\,\dd s$ to $\dd x=0$ follows by differentiating
 $s$ on that section, and nullness fixes its last
@@ -1616,13 +1616,13 @@ torsion and generator derivatives of the respective
 tangent shapes agree by the two data sets. The shear
 equations fix $W_0,W_4$, the two Codazzi identities
 fix $W_1,W_3$, and Gauss and normal curl fix the two
-real components of $W_2$ as in GC-011f. Use (S0a) at
+real components of $W_2$ as in \S\ref{sec:strong-traces-of-the-corrected-flux}. Use \eqref{eq:future-s0a} at
 $\Omega_X>0$. The incoming shape, torsion and specified
 nonaffinity fix the Schouten components. The screen and
 its rotations follow from the cut metric, the bracket
 with $L$ and the same orientation, and $l_{Li}=0$ on
 $C$. This gives common starting values for the hierarchy
-of MS-5a, which then fixes the jets tangent to $C$,
+of \S\ref{sec:initial-geometry-and-the-outer-collar}, which then fixes the jets tangent to $C$,
 including all $x$ derivatives there.
 
 Use the unshifted frame adapted to $C$ on the whole
@@ -1635,20 +1635,20 @@ angular vectors. This ODE has the same initial
 orientation and the same solution. Thus the components
 of $n$ agree. So do $T$ by $n=-2\Omega T$ and $W_0$
 by the $N$ derivative of the shape. To recover the
-remaining fields use the second rows of MS-2a and the
+remaining fields use the second rows of \S\ref{sec:the-four-bianchi-pairs} and the
 geometric transports in the following order.
 \begin{enumerate}
  \item Solve jointly for $W_1,s,c,P_{e_i jk}$. In
  $\bar m W_0$ the frame matrix and $NW_0$ are known.
  The coefficient $A_{\bar m}$ uses $s$ and the screen
- rotations, and $B_{\bar m}$ uses only $n$. Thus (S1),
- (G2) and (3) together with this row form an ODE in $y$.
+ rotations, and $B_{\bar m}$ uses only $n$. Thus \eqref{eq:future-s1},
+ \eqref{eq:ms2-g2} and \eqref{eq:g12-3} together with this row form an ODE in $y$.
  \item Solve jointly for $W_2,l_{ij}$ by the second
- equation of pair one and (3), with $NW_1$ and angular
+ equation of pair one and \eqref{eq:g12-3}, with $NW_1$ and angular
  derivatives of $W_1$ known. Determine $\mu,P_{Lij},a,b$
  by their transports.
  \item The last two rows give $W_3,W_4$ successively
- with the preceding indices known. Finally (3) fixes
+ with the preceding indices known. Finally \eqref{eq:g12-3} fixes
  $l_{Li}$.
 \end{enumerate}
 All initial values on $C$ agree. This argument uses the
@@ -1675,10 +1675,10 @@ interval by continuity, excluding a last $X<1$. At
 $X=1$ the individual regularity already proved suffices.
 No physical characteristic theorem is applied there.
 The uniform estimates on the band for the spacelike
-ball are (S13). This proves the conformal slab proposition.
+ball are \eqref{eq:future-s13}. This proves the conformal slab proposition.
 \end{proof}
 
-\section{MS-5e--h. Future null completeness from a regular compactified slab}
+\section{Null completeness from a compactified slab}\label{sec:null-completeness-from-a-compactified-slab}
 
 We distinguish two completeness assertions. In (NC) every
 nonzero future null tangent at every point of the open
@@ -1688,26 +1688,26 @@ future null normals from every sufficiently late affine
 cut of the marked cone have maximal length greater than
 $A$. They are normalized by pairing $-2$ with the marked
 affine generator, as in the interpretation of RSR
-Definition 1.1 in MS.
+Definition 1.1 in \S\ref{sec:approximation}.
 
-MS-5a--e supply a spacelike ball as a Cauchy data
+\S\S\ref{sec:initial-geometry-and-the-outer-collar}--\ref{sec:a-cut-behind-the-front} supply a spacelike ball as a Cauchy data
 surface for the remaining evolution. The region stopped
-at that ball has no asserted future completeness. MS-5f will
-establish (NC) on its open physical future. MS-5g will
+at that ball has no asserted future completeness. \S\ref{sec:future-of-the-ball} will
+establish (NC) on its open physical future. \S\ref{sec:causal-coverage-and-completeness-of-the-joined-development} will
 extend (NC) to the joined interior and give infinite
 length for the indicated normals from \emph{all} positive
-cuts. In MS-5h we need to start successive null geodesics
+cuts. In \S\ref{sec:maximality-even-with-weaker-comparison-regularity} we need to start successive null geodesics
 from arbitrary interior points. This is where the full
 strength of (NC) enters.
 
-\subsection{MS-5e. A cut behind the front}
+\subsection{A cut behind the front}\label{sec:a-cut-behind-the-front}
 
 Retain the normalization $v=1$ at the incoming join.
-Inside use $t=Y^0$, $\mathbf r=\mathbf Y$ of UE-002,
+Inside use $t=Y^0$, $\mathbf r=\mathbf Y$ of \S\ref{sec:uniform-estimates-on-mixed-tops},
 with $t=u+v$, $r=v-u$ on the common annulus. Outside
 use $x=1-1/v$, $\Omega=1-x$, $\bar g=\Omega^2g$,
 with the front at $u=0$. Keep $u,v,\omega$ common on
-an open regular overlap. In particular (S0) fixes $u$
+an open regular overlap. In particular \eqref{eq:future-s0} fixes $u$
 exactly by the same front and $N=-2\nabla_g v$.
 Use the inner angle labels on a fixed overlap, pulling
 back the outer ones. A small change of labels there can
@@ -1727,11 +1727,11 @@ $.04\le u\le.13$ through $x=1$,
 Use fixed Cartesian or regular angular charts and all
 indices down on the Weyl tensor. The fields are smooth
 to the boundary for the individual solution. These
-hypotheses follow from (S13), the inner differentiated
-Jacobi estimate there and MS-5d by taking $\varepsilon$
+hypotheses follow from \eqref{eq:future-s13}, the inner differentiated
+Jacobi estimate there and \S\ref{sec:individual-continuation-and-regularity-at-the-endpoint} by taking $\varepsilon$
 small. They require no ordinary derivative across $u=0$.
 
-\begin{lemma}[Spacelike ball]
+\begin{lemma}[Spacelike ball]\label{lem:spacelike-ball}
 There is a closed uniformly spacelike ball $K$, with
 interior in the physical spacetime and boundary on $x=1$.
 It is a piece of a smooth spacelike graph $\Sigma$ of the
@@ -1796,9 +1796,9 @@ $H$ over $\mathbb S^3$, constant near the opposite pole.
 Denote the full graph by $\Sigma$ and put $\tau=T-H$.
 \end{proof}
 
-\subsection{MS-5f. Future of the ball}
+\subsection{Future of the ball}\label{sec:future-of-the-ball}
 
-\begin{proposition}
+\begin{proposition}[A complete future from the spacelike ball]\label{prop:a-complete-future-from-the-spacelike-ball}
 For $\nu$ sufficiently small there is a smooth physical
 vacuum spacetime $\mathcal D$ to the future of
 $\mathring K$ matching the given vacuum germ there.
@@ -1814,7 +1814,7 @@ wave equations on vacuum germs is used from
 \cite[\S3.1, (3.11)--(3.15)]{Paetz}. We will not apply
 a characteristic sufficiency theorem to spacelike data.
 
-\subsubsection{A regular system of wave equations}
+\subsubsection{A regular system of wave equations}\label{sec:a-regular-system-of-wave-equations}
 
 Write $\widetilde g$ for a vacuum physical metric and
 $G=\Theta^2\widetilde g$. In dimension four set
@@ -1828,12 +1828,12 @@ cosmological constant zero, the wave map target $G_0$
 and zero wave map source. All derivatives here use $G$
 unless marked otherwise. The conformal Ricci formula and
 its divergence give
-\[
+\begin{equation}\label{eq:nc-e1}
    \nabla^2\Theta=-\Theta P+sG,\qquad
    |\dd\Theta|_G^2=2\Theta s,\qquad
-   \nabla s=-P(\nabla\Theta,\cdot).                                 \tag{E1}
-\]
-As in (1), the divergence of $d$ vanishes and
+   \nabla s=-P(\nabla\Theta,\cdot).
+\end{equation}
+As in \eqref{eq:g12-1}, the divergence of $d$ vanishes and
 \[
        \nabla_a P_{bc}-\nabla_bP_{ac}
                   =(\nabla^e\Theta)d_{ecab},\qquad
@@ -1854,7 +1854,7 @@ this curvature on covariant slots,
 \]
 On the physical germ this is $[\nabla_a,\nabla_b]F$.
 Taking a divergence of the Cotton and cyclic equations
-and using (E1) gives
+and using \eqref{eq:nc-e1} gives
 \[
 \begin{aligned}
  \Box_G P_{ij}
@@ -1872,7 +1872,7 @@ $(\nabla^a\nabla^e\Theta)d_{ejai}$, whose trace term
 vanishes. The two cyclic terms containing derivatives
 of the divergence of $d$ vanish as well. The scalar
 equations follow by taking the divergence and trace
-in (E1). This is the commutator form of the calculation
+in \eqref{eq:nc-e1}. This is the commutator form of the calculation
 in \cite[(3.2)--(3.4), (3.7), (3.9)]{Paetz}, before
 the additional simplification of its Weyl polynomial.
 It makes sense without any division by $\Theta$.
@@ -1920,7 +1920,7 @@ symmetric $P$, symmetrizing the $P$ source off the
 constrained set. This choice does not change the equations
 on a genuine vacuum solution in the indicated gauges.
 
-\subsubsection{The gauge and the reduced Cauchy problem}
+\subsubsection{The gauge and the reduced Cauchy problem}\label{sec:the-gauge-and-the-reduced-cauchy-problem}
 
 \begin{proof}[Proof of the proposition on the future of the ball]
 \step{The initial gauges.}
@@ -2050,7 +2050,7 @@ On $[0,\pi]\times K$ the model fields satisfy
 \]
 Indeed the last two formulas follow from the trace equation for
 $\Theta_0$ in the cylinder metric. On $K$ the two arctangents
-in MS-5e give $0<H<\pi$, including at the rim. Hence
+in \S\ref{sec:a-cut-behind-the-front} give $0<H<\pi$, including at the rim. Hence
 $0<T<2\pi$ throughout the compact product. Fix $d_0>0$ so that
 $\sin H$ and $\max(|\sin T|,-\cos T)$ are both at least $3d_0$.
 Take the errors in $F$ and $2s+\Theta$ to be less than $d_0$.
@@ -2068,7 +2068,7 @@ reduced fields agree with their geometric definitions in the
 specified gauges. Use relative neighborhoods at the initial slice.
 This is an open condition in the sense of germs. The interior
 base is physical by local uniqueness for the reduced system.
-The middle identity of (E1) holds on the closure of the
+The middle identity of \eqref{eq:nc-e1} holds on the closure of the
 physical set by continuity.
 
 On any vertical segment starting at the base, as long as
@@ -2115,7 +2115,6 @@ endpoint alone. Indeed a positive final value of $\Theta$ implies
 positivity throughout the segment, on which both $\Theta$ and
 $e^{-C\tau}$ decrease.
 
-
 Use coordinates $(\tau,y)$ about $q$. The vectors at $q$ with
 $\dd\tau=1$ that are future causal form a compact convex disk.
 By \eqref{eq:physical-clock} there is a bounded convex open
@@ -2155,7 +2154,6 @@ uniqueness fixing the physical initial slice, followed by uniqueness
 for the scalar and map equations, gives equality of all reduced
 conformal Cauchy data. This includes the first normal derivatives of
 $P,d,s$, since the fields agree on germs.
-
 
 To check the domains of dependence, choose two nested open
 ellipsoids between the compact disk at $q$ and $E$, with strict
@@ -2202,7 +2200,6 @@ towards the past, so the limit has positive factor. At positive time
 this gives an interior endpoint and continuation. The only possible
 past endpoint is therefore on $\mathring K$.
 
-
 \step{All future null geodesics in $\mathcal D$.}
 Fix any interior point and any nonzero future null tangent
 with finite positive normalization. Follow the physical
@@ -2231,9 +2228,9 @@ formula. It is infinite. This proves (NC) on $\mathcal D$
 without any assumption of a regular point $i^+$.
 \end{proof}
 
-\subsection{MS-5g. Joining to the initial cone and passing to a maximal development}
+\subsection{Causal coverage and completeness of the joined development}\label{sec:causal-coverage-and-completeness-of-the-joined-development}
 
-\begin{theorem}
+\begin{theorem}[The joined future of a smooth repair]\label{thm:the-joined-future-of-a-smooth-repair}
 For each repair there is a smooth vacuum development with
 the whole marked cone $C_j$ as its attached past boundary.
 The interior $D_j^\circ$ is globally hyperbolic and every
@@ -2251,7 +2248,7 @@ clock has metric
                  (\alpha(\omega)v+\beta(\omega))^2 q_r ,
                        \qquad \alpha>0 ,
 \]
-with $q_r$ a fixed Lie-propagated round metric by UE-006.
+with $q_r$ a fixed Lie-propagated round metric by \S\ref{sec:the-complete-outgoing-cone-and-its-future-clock}.
 Equivalently, if the affine radial factor multiplies a
 fixed smooth metric on the sphere, uniformize that metric
 and absorb its fixed conformal factor into $\alpha,\beta$.
@@ -2266,7 +2263,7 @@ flatness of RSR Lemma 10.1. We retain the marked affine
 cuts for the length test.
 
 \step{Coverage below the ball.}
-Use the solution of UE-005 \S4 up to (M6). Its past
+Use the solution of \S\ref{sec:enclosing-the-smooth-solution-up-to-the-mixed-top} up to \eqref{eq:ue5-m6}. Its past
 portion has only the true radial cone from $p_j$ and
 the enclosed spatial ball as faces. The future portion
 starts at this same spatial ball, has the same true
@@ -2282,7 +2279,7 @@ are interior.
 
 Thus the inner region is compact for each fixed filling,
 with the physical wave collar and the two temporal portions
-of UE-005. To make a single time up to the join, take the
+of \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region}. To make a single time up to the join, take the
 interpolation to wave time in width less than $c_*/10$
 times the spatial scale. The $C^1$ errors are then
 $O_{c_*}(\varepsilon)$. The joining face lies outside
@@ -2302,7 +2299,7 @@ through $x=1$. The function $x$ is future nondecreasing
 and $u+1+x$ strictly temporal for $\bar g$. It agrees
 in value and differential with $u+v$ at $v=1$. The
 pieces have an actual open overlap about the joining
-face by UE-006 \S3 and (S0).
+face by \S\ref{sec:the-future-clock-optical-overlap-and-compactified-regularity} and \eqref{eq:future-s0}.
 
 \step{Attachment and all past curves.}
 Keep these portions up to $K$ and join the physical
@@ -2316,7 +2313,7 @@ is absent on both sides. The closed identification and
 the local product neighborhoods on the two sides give
 a Hausdorff, second countable space with smooth interior.
 
-By MS-5f every past-inextendible causal curve starting
+By \S\ref{sec:future-of-the-ball} every past-inextendible causal curve starting
 above the ball crosses it, and cannot cross back by the
 chosen spacelike sides. Below it, $x$ is nonincreasing
 towards the past on the outer portion. It cannot reach
@@ -2328,7 +2325,7 @@ where it continues. Optical monotonicity excludes a
 crossing of the join in the other direction. A segment
 remaining on the join has the same temporal speed
 bound. On the compact inner pieces the regular times
-and spacelike seams of UE-005 give exactly the remaining
+and spacelike seams of \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region} give exactly the remaining
 past endpoints. There is no past exit through the
 future cut $K$. It follows that every past-inextendible
 causal curve has an endpoint on the marked boundary.
@@ -2354,7 +2351,7 @@ join allow only the forward order of crossing.
 In the compact inner part the strict time and speed
 bounds give a limit if the geodesic remains there.
 Its affine speed has a finite positive limit by the
-Hessian estimate of UE-005 \S4. At the spatial seam
+Hessian estimate of \S\ref{sec:enclosing-the-smooth-solution-up-to-the-mixed-top}. At the spatial seam
 and at the join a smooth neighborhood is available.
 A geodesic staying on $v=1$ must follow $N$, the unique
 null direction annihilated by this optical differential.
@@ -2381,9 +2378,9 @@ $0<1-x(s)\le C(b-s)$. Thus the physical affine
 integral of $(1-x)^{-2}$ diverges. An endpoint on
 $K$ with $x<1$ gives a crossing into $\mathcal D$,
 where the remaining physical length is infinite by
-MS-5f. This exhausts the possibilities below the ball.
+\S\ref{sec:future-of-the-ball}. This exhausts the possibilities below the ball.
 Geodesics starting on $\mathring K$ cross immediately
-and those starting above it are covered by MS-5f.
+and those starting above it are covered by \S\ref{sec:future-of-the-ball}.
 Hence (NC) holds on all of $D_j^\circ$. The derivative
 bounds used on the compactified charts in this argument
 may depend on the fixed repair.
@@ -2395,7 +2392,7 @@ unbounded labels since $x\to1$ on the affine tail.
 The smooth one-sided metrics extend locally as Lorentzian
 metrics across the nonvertex boundary in charts, and
 the vertex has its actual vacuum neighborhood. The
-single-solution Cauchy graph construction of MG uses
+single-solution Cauchy graph construction of Theorem~\ref{th:mg} uses
 only these collars and the past endpoint property.
 It produces a spacelike graph met exactly once by
 every inextendible causal curve and hence proves global
@@ -2412,13 +2409,13 @@ this image over its marking. No hypothesis concerning
 trapped surfaces enters the argument.
 \end{proof}
 
-\subsection{MS-5h. Maximality even with weaker comparison regularity}
+\subsection{Maximality even with weaker comparison regularity}\label{sec:maximality-even-with-weaker-comparison-regularity}
 
-\begin{proposition}
-Each smooth interior $D_j^\circ$ of MS-5g is
-extension-maximal in the collared class of MS-R3.
+\begin{proposition}[Extension maximality of the smooth development]\label{prop:extension-maximality-of-the-smooth-development}
+Each smooth interior $D_j^\circ$ of \S\ref{sec:causal-coverage-and-completeness-of-the-joined-development} is
+extension-maximal in the collared class of \S\ref{sec:excluding-other-future-exits}.
 The assertion applies in particular to a regular
-extension of class MG.
+extension of class $\mathcal D_{\mathrm{reg}}$.
 \end{proposition}
 
 \begin{proof}
@@ -2532,7 +2529,7 @@ collar.
 
 The preceding obstruction to a proper collared extension
 therefore applies to any common regular extension obtained
-by PC. In MG we combine this with regular comparison to
+by Lemma~\ref{lem:pc}. In Theorem~\ref{th:mg} we combine this with regular comparison to
 prove universality for the marked data. In this order
 (NC) precedes maximality. Both (NC) and (End) hold in the
 universal regular development. We make no such universality

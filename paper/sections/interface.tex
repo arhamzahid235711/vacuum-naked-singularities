@@ -1,7 +1,7 @@
 % SPDX-License-Identifier: CC-BY-4.0
 \chapterline{III. Limiting comparison and the marked cone}
 
-\section{UE-004. Identification and strong transverse convergence}
+\section{Identification and strong transverse convergence}\label{sec:identification-and-strong-transverse-convergence}
 
 The shell estimates give compactness separately on each open
 side of the front. The limits must still be identified. The
@@ -13,18 +13,18 @@ centre. We first specify the reference, then find precisely
 which quantities have two-sided traces, and finally prove
 both comparisons.
 
-For the final repairs use $k=300$ in UE-001--003 and take
+For the final repairs use $k=300$ in \S\ref{sec:solving-the-constraints-at-the-puncture}, \S\S\ref{sec:uniform-estimates-on-mixed-tops}--\ref{sec:continuation-past-a-mixed-top} and take
 $m_{\rm tan}=106$ for the tangential convergence of coordinate
 Christoffels. Use $J\ge600$ background orders remaining after
 the losses in constructing the reference. This reserve allows
 a $C^{80}$ conclusion on the regular outer cone segment.
-The preliminary application of MS-0 uses the higher orders
+The preliminary application of \S\ref{sec:reference-order} uses the higher orders
 specified there. In that application only the exterior is
 initially prescribed. The positive-side comparison then
 compares two limits, or a limit and its dilation. It does
 not assume existence of a reference centre.
 
-\subsection{Reference assumptions and choice of scales}
+\subsection{Reference assumptions and choice of scales}\label{sec:reference-assumptions-and-choice-of-scales}
 
 Use the physical past evolution from the punctured spacelike
 ball. For identification with a \emph{fixed} reference we use
@@ -32,8 +32,8 @@ the following hypotheses.
 \begin{enumerate}
 \item On the exterior from the ball through the front the
 reference is classical off the front. It has the coordinate
-and lower conormal estimates of UE-002 and the bounds of
-GC-013a for curvature through two conormal derivatives.
+and lower conormal estimates of \S\ref{sec:uniform-estimates-on-mixed-tops} and the bounds of
+\S\ref{sec:spaces-and-estimates} for curvature through two conormal derivatives.
 The regular spatial collar is available with the high
 finite order stated above.
 \item On the timelike side assume the same conormal estimates
@@ -45,10 +45,10 @@ regularity near all the cutoffs.
 same affine $v,\omega$ marking. With
 $\mathcal P=C_{\bar m}B_m$ denoting the spin product, require
 common traces of
-\[
+\begin{equation}\label{eq:ue4-u1}
       E,b,c,a,h_i,h_L,P_{Xij},l_{ij},l_{Li},
-                 \tr n,\qquad W_2-\mathcal P,\ W_3,\ W_4 .       \tag{U1}
-\]
+                 \tr n,\qquad W_2-\mathcal P,\ W_3,\ W_4 .
+\end{equation}
 One tangential derivative in these traces suffices for the
 comparison. The list contains no trace of
 $\widehat n,W_0$ or $W_1$.
@@ -58,40 +58,40 @@ $\varepsilon$, independent of the shell. They are separate
 from the conclusions of the smooth filling theorem.
 
 \step{The actual marking.}
-In the notation of GC-010 and GC-011, $(U,V_R,\omega)$ are
+In the notation of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} and \S\ref{sec:past-annuli-of-the-singular-reference}, $(U,V_R,\omega)$ are
 the original double-null labels with
 $g=-4\Omega^2dU\,dV_R+\gamma(d\omega-b\,dU)^2$
 on the pre-gluing portion. The time-zero ball has $U+V_R=0$
 and Cartesian radius $V_R-U$. The reversed evolution uses
-\[
+\begin{equation}\label{eq:ue4-r}
  \begin{aligned}
  v&=-U,\qquad N=-\Omega^{-2}\partial_{V_R},\\
  f&=-v+\int_0^v\Omega^2(-v,z,\omega)\,dz,\qquad
  u=-\int_0^{V_R}\Omega^2(-v,z,\omega)\,dz .
- \end{aligned}                                                       \tag{R}
-\]
+ \end{aligned}
+\end{equation}
 Thus $y=u+f$ equals $-v$ on the spatial face and $Ny=1$.
 The original face $U=-1$ in the dilated variables is the
 incoming label $v=1$ wherever the optical chart is regular.
-The tilt (G7) gives the angular screen and the generator
+The tilt \eqref{eq:ms2-g7} gives the angular screen and the generator
 with $Lv=1$ on $u=0$. Match the angular projection at the
-regular spatial cut to the positive isometry of UE-001.
-As explained in GC-011c, this fixes a single $SO(2)$
+regular spatial cut to the positive isometry of \S\ref{sec:solving-the-constraints-at-the-puncture}.
+As explained in \S\ref{sec:affine-gauge-and-cancellation-of-the-lapse}, this fixes a single $SO(2)$
 matrix on each ray, constant along $N$, with small scaled
 derivatives in $v,\omega$. Use this rotation on both halves
 with the corresponding frame transitions.
 
-The reference conormal estimates come from GC-010 and GC-011.
+The reference conormal estimates come from \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} and \S\ref{sec:past-annuli-of-the-singular-reference}.
 For instance $W_0=O(\varepsilon w^{-1-.04})$ gives the
 mixed square bound since $4/3-2-.08>-1$, and
 $\widehat n=O(\varepsilon w^{-.04})$ suffices for the
 power $-1/6$ used below. The regular curvature trace is
-intrinsic. One may use GC-011f directly, or rotate the
+intrinsic. One may use \S\ref{sec:strong-traces-of-the-corrected-flux} directly, or rotate the
 parallel screen to the cut by $e_i\mapsto e_i-c_iN$.
 Since $c=O(w)$, the change in $W_2$ is
 $O(w|W_1|+w^2|W_0|)=O(w^{5/6})$. The changes in $h_i,l_{ij}$
-tend to zero by the connection transformation (11) of
-GC-011 with rotation parameter $-c$ and its conormal
+tend to zero by the connection transformation \eqref{eq:g11-11} of
+\S\ref{sec:past-annuli-of-the-singular-reference} with rotation parameter $-c$ and its conormal
 derivatives of order $O(w)$. In the product with the
 incoming shear the error still has a positive power.
 Gauss and the normal curl identity give
@@ -104,10 +104,10 @@ this identity agree on the matched reference. On a half
 with only the exterior available the same formula determines
 its one-sided trace.
 
-\subsubsection{Regular core and marking}
+\subsubsection{Regular core and marking}\label{sec:regular-core-and-marking}
 
-Use UE-014 for the directly constructed interior, and GC-015
-with GC-023 for an already given one. Each provides a homogeneous
+Use \S\ref{sec:construction-of-the-homogeneous-interior} for the directly constructed interior, and \S\ref{sec:the-regular-cartesian-core-of-a-supplied-interior}
+with \S\ref{sec:interior-bounds-for-the-marked-prescription} for an already given one. Each provides a homogeneous
 timelike Cartesian chart with the regular polar overlap.
 The direction marking is the sphere of the smooth orthonormal
 tetrad at the vertex. The regular angular marking of the
@@ -115,7 +115,7 @@ punctured spatial chart may differ by a fixed near-identity
 diffeomorphism. The actual marked rays transport the initial
 directions to the polar chart.
 
-\subsubsection{A margin beyond the original spatial crossing}
+\subsubsection{A margin beyond the original spatial crossing}\label{sec:a-margin-beyond-the-original-spatial-crossing}
 
 Use the scales of Rodnianski--Shlapentokh-Rothman,
 arXiv:1912.08478v2, \S{}8 and the restriction near source
@@ -131,11 +131,11 @@ neighborhood then fit into
 \]
 At each point take a compact lower rectangle with that
 upper corner, using a slightly larger fixed ratio to obtain
-an open margin. GC-010, GC-016e and GC-018 give these
+an open margin. \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior}, \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere} and \S\ref{sec:existence-on-the-exterior-rectangles} give these
 rectangles with uniform scaled estimates. The characteristic
 traces on the prescribed side are fixed by the equations
-of GC-016a before truncation. For the final comparison the
-two sides agree by GC-017d, with the regular centre from
+of \S\ref{sec:recovering-the-data-of-a-matched-solution} before truncation. For the final comparison the
+two sides agree by \S\ref{sec:matching-in-a-common-affine-chart}, with the regular centre from
 the chosen interior.
 
 Thus the larger ball for repair and comparison uses only
@@ -143,7 +143,7 @@ the local construction. For (F) no previous global exterior
 or continuation to ratio $1/a_0$ is needed and the old
 cone is unchanged through an open neighborhood of the
 spatial crossing. The full prescription will also use
-the longer regular overlap of GC-024c. In both cases the
+the longer regular overlap of \S\ref{sec:the-prescribed-sheet-its-collar-and-its-clocks}. In both cases the
 comparison can be made through the level $V=2$, with open
 coverage through $2.1$ inside $V_b=3$. This includes the
 face $v=1$ and the true vertex $p$, for which
@@ -151,13 +151,13 @@ $V(p)=5/3+O(\varepsilon)$ by the Cartesian formula
 $V=5Y^0/6$ there. A comparison only through $V=1$ would
 miss the vertex.
 
-\subsection{Compactness and identification on the spacelike side of the front}
+\subsection{Compactness and identification on the spacelike side of the front}\label{sec:compactness-and-identification-on-the-spacelike-side-of-the-front}
 
 Take any sequence $a_{\rm fill}\downarrow0$. On compact
 intervals of positive scales in the annulus, away from
-$u=0$, UE-002 gives bounded ordinary derivatives through
+$u=0$, \S\ref{sec:uniform-estimates-on-mixed-tops} gives bounded ordinary derivatives through
 at least order 130. In the core differentiate the Jacobi
-equations on the fixed scaled intervals of UE-002 through
+equations on the fixed scaled intervals of \S\ref{sec:uniform-estimates-on-mixed-tops} through
 order 130. Use the regular curvature jets through
 $\ell=151$, the earlier annular anchors and the smooth
 transition law. The bounds are uniform on such compact
@@ -170,13 +170,13 @@ give $C^{120}$ convergence off the front, including the
 transition maps on slightly reduced domains. The uniform
 inverse bounds persist. The limits are classical vacuum
 metrics on the two open sides. The negative side has the
-reference data on the punctured spatial face by UE-001.
+reference data on the punctured spatial face by \S\ref{sec:solving-the-constraints-at-the-puncture}.
 The integral estimates used below pass first on
 $|s|\ge\eta$, then by monotone convergence. In the
 preliminary application use the same argument at the
-higher fixed orders of MS-0.
+higher fixed orders of \S\ref{sec:reference-order}.
 
-There is also a common limiting trace of (U1) in the
+There is also a common limiting trace of \eqref{eq:ue4-u1} in the
 marking of the converging sequence. Indeed the $N$
 derivatives of this list through 110 tangential derivatives
 have majorant $C(1+w^{-1/3})$, as shown next. For this
@@ -187,13 +187,12 @@ approximant makes the difference at most $C\eta^{2/3}$.
 Pass first to the limit at fixed $\eta$ and then let
 $\eta$ tend to zero. This argument uses no assumption on
 absence of a curvature measure in the limit. The negative
-side is identified in GC-014a, after the trace and
+side is identified in \S\ref{sec:the-domain-of-dependence-of-the-punctured-exterior}, after the trace and
 concentration estimates.
 
+\section{The characteristic interface and the distributional equations}\label{sec:the-characteristic-interface-and-the-distributional-equations}
 
-\section{GC-013. The characteristic interface and the distributional equations}
-
-\subsection{GC-013a. Spaces and estimates}
+\subsection{Spaces and estimates}\label{sec:spaces-and-estimates}
 
 Use units in which $1\le v\le2$ on a shell, with a slightly
 extended interval for differentiation. Write $w=|u|/v$.
@@ -217,49 +216,49 @@ Recall
  N=\partial_u,\qquad L=\partial_v+b\partial_\omega+a\partial_u,
                   \qquad e_i=E_i\partial_\omega+c_i\partial_u
 \]
-in the parallel frame oriented as in (G7). Write
+in the parallel frame oriented as in \eqref{eq:ms2-g7}. Write
 \[
  \mathcal T=(E,b,c,a,h_i,h_L,P_{Xij},l_{ij},l_{Li},
                    \tr n,W_2-\mathcal P,W_3,W_4).
 \]
 The screen connection uses $X=e_1,e_2,L$. Its $N$ component
-vanishes by parallelism. As in (U1), $\mathcal P$ is the spin
+vanishes by parallelism. As in \eqref{eq:ue4-u1}, $\mathcal P$ is the spin
 product, distinct from $P_{Xij}$.
 
 For the estimates on a smooth solution and the resulting
 punctured limits write $\epsilon$ locally for the small
 shell bound. It may be a small positive power of the
 original RSR amplitude. Constants and the smallness threshold
-may depend on $k$. The regular entries of (9) in MS-2d
+may depend on $k$. The regular entries of \eqref{eq:ms2-9} in \S\ref{sec:annular-norms}
 after model subtraction are $O(\epsilon)$ in
 $C^{m+5}_{\rm con}$, including $a/u,c_i/u,w^{-3/4}C_L$
 on either punctured side. The transverse shear costs
 $C\epsilon w^{-1/6}$. The difference of $\tr n$ from the
 model is uniformly $O(\epsilon)$ by its traced equation
-in UE-002. We shall use
-\[
+in \S\ref{sec:uniform-estimates-on-mixed-tops}. We shall use
+\begin{equation}\label{eq:g13-1}
  \begin{aligned}
  |D^{\le m+4}W_0|&\le C\epsilon w^{-7/6},&
  \|w^{2/3} D^{\le m+4}W_0\|_{L^\infty_vL^2_uL^\infty_\omega}
                                    &\le C\epsilon,\\
  |D^{\le m+4}(W_1,W_2,W_3,W_4)|&\le C\epsilon w^{-1/6}.
- \end{aligned}                                                       \tag{1}
-\]
-The mixed bound on $W_0$ uses (7)--(8) of MS-2d. Equivalently
+ \end{aligned}
+\end{equation}
+The mixed bound on $W_0$ uses \eqref{eq:ms2-7}--\eqref{eq:ms2-8} of \S\ref{sec:annular-norms}. Equivalently
 apply ordinary tangential Sobolev in three variables at fixed
 $u/v$ to the shell integral. A dyadic Sobolev estimate in
 $u\partial_u$ gives the first pointwise bound, losing
 $w^{-1/2}$ in addition to $w^{-2/3}$. That pointwise bound
 alone would give a logarithmically divergent squared integral.
-For the other components use (8) and the recovery in UE-002.
+For the other components use \eqref{eq:ms2-8} and the recovery in \S\ref{sec:uniform-estimates-on-mixed-tops}.
 
-\begin{lemma}[Regular trace list]
+\begin{lemma}[Regular trace list]\label{lem:regular-trace-list}
 On compact scale intervals the entries of $\mathcal T$ have
 one-sided traces in $C^{m+2}_{\rm tan}$. On the open halves
-\[
+\begin{equation}\label{eq:g13-2}
             |D^{\le m+2}N\mathcal T|
-                           \le C(1+\epsilon w^{-1/3}).             \tag{2}
-\]
+                           \le C(1+\epsilon w^{-1/3}).
+\end{equation}
 The traces agree for a limit of smooth solutions with these
 uniform estimates. Along a classically converging subsequence
 off the front, $\mathcal T$ converges on the whole closed
@@ -274,7 +273,7 @@ For the connection, $N\widehat n$ would contain $W_0$ and
 is excluded. The trace equation is $N\tr n=-|n|^2$ and
 the remaining connection entries involve only curvature of
 index at least one and a product of at most two connections
-by (G2).
+by \eqref{eq:ms2-g2}.
 
 In the second Bianchi row with $h=1$, replace the offending
 term by
@@ -282,7 +281,7 @@ term by
  -C_{\bar m} W_0
      =N\mathcal P-(N C_{\bar m})B_m+\tr n\,\mathcal P
 \]
-and use MS-2a (3) for $N C_{\bar m}$. Move $N\mathcal P$
+and use \S\ref{sec:the-four-bianchi-pairs} \eqref{eq:ms2-3} for $N C_{\bar m}$. Move $N\mathcal P$
 to the left. What remains consists of conormal derivatives
 of $W_1$, products of a connection and a regular curvature
 component, and terms with at most two weakly singular factors.
@@ -291,13 +290,13 @@ singular, and it multiplies $B_m$. For $h=2,3$ the second
 rows require derivatives of $W_2,W_3$ and the same product
 count, with no $W_0$. The angular screen operators use at
 most one extra conormal derivative since $c_i/u$ is bounded.
-This proves (2). The same estimate holds with $N$ on the
+This proves \eqref{eq:g13-2}. The same estimate holds with $N$ on the
 left of the conormal word by $[N,u\partial_u]=N$.
 
 Integration gives a uniform $C^{0,2/3}_u C^{m+2}_{\rm tan}$
 bound through the endpoint. Conormal derivatives containing
 $u\partial_u$ have zero trace because they contain a factor
-$u$ multiplying terms bounded by (2). At any fixed outer
+$u$ multiplying terms bounded by \eqref{eq:g13-2}. At any fixed outer
 ratio away from zero the entries are uniformly small after
 model subtraction. Since the three curvature equations have
 no constant source, integration from there gives
@@ -322,7 +321,7 @@ respectively, by integration and division by $u$.
 Here $c_j n_{ij}=O(|u|^{5/6})$ at worst. The conclusion
 persists under the stated tangential derivatives.
 For the fixed reference the common traces are obtained
-separately from GC-011 and its identity (12).
+separately from \S\ref{sec:past-annuli-of-the-singular-reference} and its identity \eqref{eq:g11-12}.
 
 \step{Compactness of charts.}
 The extraction only needs the charts and the indicated
@@ -349,28 +348,26 @@ only $C^3$ metric control with one further regular order
 for compactness. The stated larger orders will also be used
 for the marked data.
 
-
-\subsection{GC-013b. A power margin for the extreme curvature}
+\subsection{Improving the power of the extreme component}\label{sec:improving-the-power-of-the-extreme-component}
 
 We need strong convergence at lower orders with the
-weight of (1). A strict power gain over its pointwise
+weight of \eqref{eq:g13-1}. A strict power gain over its pointwise
 endpoint will rule out concentration there. This gain uses
 one additional lower-order conormal derivative of $W_1$.
 
-\begin{lemma}
+\begin{lemma}[A first improvement for the extreme curvature]\label{lem:a-first-improvement-for-the-extreme-curvature}
 Fix $0<\delta<1/6$, for instance $\delta=1/24$. For the
 smallness threshold depending on $\delta,m$, in shell units
-\[
+\begin{equation}\label{eq:g13-3}
              |D^{\le m+2}W_0|\le C_\delta\epsilon w^{-1-\delta}.
-                                                                    \tag{3}
-\]
+\end{equation}
 This holds for the repairs with the regular launch of Part II
 and for punctured limits available at all positive scales with
 their individual scale bounds. In particular, for $j\le m+2$,
-\[
+\begin{equation}\label{eq:g13-4}
  \|w^{2/3}D^j W_0\|_{L^\infty_vL^2_uL^\infty_\omega(w<\eta)}
-             \le C_\delta\epsilon\,\eta^{1/6-\delta}.             \tag{4}
-\]
+             \le C_\delta\epsilon\,\eta^{1/6-\delta}.
+\end{equation}
 \end{lemma}
 
 \begin{proof}
@@ -426,38 +423,37 @@ Choose $\rho$ and then $\epsilon$ so that
 Multiplication by $w^{1+\delta}$ gives damping at least
 $\delta/3$ and a source bounded by $C_m\epsilon$.
 Trace backwards to $w=\rho$ or to the first regular scale.
-At the former use (1) at the fixed ratio. At the latter the
+At the former use \eqref{eq:g13-1} at the fixed ratio. At the latter the
 normalized launch patch gives $Y=O(\epsilon)$, and a bound
 for $w^{1+\delta}Y$ would suffice. On a punctured limit down
 to every positive scale the characteristic from $w>0$ must
 reach $w=\rho$ since $X\log w\le-1/2$ and the angular
-manifold is compact. Integration gives (3) with the same
+manifold is compact. Integration gives \eqref{eq:g13-3} with the same
 constant on all scales. Integrating the weighted square
-with exponent $4/3-2-2\delta$ proves (4).
+with exponent $4/3-2-2\delta$ proves \eqref{eq:g13-4}.
 \end{proof}
 
-For the remaining weighted $L^2$ norms use (1). For example
+For the remaining weighted $L^2$ norms use \eqref{eq:g13-1}. For example
 the worst exponent in the square of $w^{-1/4}W_2$ is
 $-1/2-1/3=-5/6$. Thus for a subsequence converging
-classically off $u=0$ the weighted quantities of (U2)
+classically off $u=0$ the weighted quantities of \eqref{eq:g14-u2}
 converge strongly on fixed compact intervals of positive
 scales, also with $D^j$ through these lower orders.
 There is no such assertion here at the highest commuted
 order.
 
 Integrating $N\widehat n$ from a fixed nonzero ratio on
-each side using (3) and the bounded trace coefficient
+each side using \eqref{eq:g13-3} and the bounded trace coefficient
 would also give $C_\delta\epsilon w^{-\delta}$ at slightly
-lower orders. Neither this nor (3) controls the unweighted
+lower orders. Neither this nor \eqref{eq:g13-3} controls the unweighted
 integral of $W_0$ across the front. The stronger estimate
 of Section~\ref{sec:signed} will depend on the fixed twist.
 
-
-\subsection{GC-013c. Distributional vacuum and nonlinear limits}
+\subsection{Distributional vacuum and nonlinear limits}\label{sec:distributional-vacuum-and-nonlinear-limits}
 
 All limits in this subsection are local in positive scale
 intervals. Start in common strict interior coordinates and
-pass through the layer by (1)--(4). For clarity, a bound
+pass through the layer by \eqref{eq:g13-1}--\eqref{eq:g13-4}. For clarity, a bound
 $Cw^{-\alpha}$ through $m$ tangential derivatives gives
 strong convergence in $L^p_u C^m_{\rm tan}$ whenever
 $p\alpha<1$ and there is convergence on the punctured
@@ -467,11 +463,11 @@ remainder. For products use the sum of their powers. On
 nonrectangular patches apply the estimates on smaller common
 cylinders about the front and use regular convergence elsewhere.
 
-\subsubsection{Metric, connection and Ricci tensor}
+\subsubsection{Metric, connection and Ricci tensor}\label{sec:metric-connection-and-ricci-tensor}
 
 The frame and inverse frame converge uniformly and their
 $N$ derivatives converge strongly in $L^p_u C^m_{\rm tan}$
-for $1\le p<6$. This follows from (G2), the bound
+for $1\le p<6$. This follows from \eqref{eq:ms2-g2}, the bound
 $C\epsilon w^{-1/6}$ on the shear, and uniform
 invertibility. The metric and inverse metric have the same
 convergence, including $C_u^{0,\beta}C^m_{\rm tan}$ for
@@ -501,29 +497,29 @@ the integration by parts. There is no surface matter or
 quadratic concentration of first derivatives. The conclusion
 uses strong convergence and the common metric trace.
 
-\subsubsection{Curvature as a normal derivative and the spin equations}
+\subsubsection{Curvature as a normal derivative and the spin equations}\label{sec:curvature-as-a-normal-derivative-and-the-spin-equations}
 
 The components $W_h$, $h\ge1$, converge strongly in
 $L^p_u C^m_{\rm tan}$ for $1\le p<6$, and the regular
 entries of $\mathcal T$ converge continuously. The remaining
 component is the explicit distribution
-\[
-                 W_0=-N B_m-(\tr n)B_m.                           \tag{5}
-\]
+\begin{equation}\label{eq:g13-5}
+                 W_0=-N B_m-(\tr n)B_m.
+\end{equation}
 This follows by the trace-free Sachs equation. The right
 side is also the limit of the corresponding contractions
 of coordinate curvature. Indeed, in the mixed-index identity
 multiply by the frame and metric entries and integrate one
 derivative by parts. The differentiated multipliers have
-the same strong $L^p$ convergence for $p>2$. Formula (5)
+the same strong $L^p$ convergence for $p>2$. Formula \eqref{eq:g13-5}
 therefore determines the entire distribution, including
 any part undetected off the front.
 
 Suppose $A$ converges continuously and $NA$ strongly in
 $L^p_u C^{m-1}_{\rm tan}$ for some $p\ge2$. Define
-\[
-     A W_0=-N(A B_m)+(N A)B_m-A(\tr n)B_m .                       \tag{6}
-\]
+\begin{equation}\label{eq:g13-6}
+     A W_0=-N(A B_m)+(N A)B_m-A(\tr n)B_m .
+\end{equation}
 Every term is the distributional limit of the smooth
 expressions since $B_m$ converges strongly in $L^2$.
 This product rule specifies the needed multiplications
@@ -532,9 +528,9 @@ coefficient. The same argument applies at one lower order
 for tangentially differentiated tests.
 
 \step{Algebraic terms.}
-In MS-2a (1) the zeroth-order coefficients multiplying
+In \S\ref{sec:the-four-bianchi-pairs} \eqref{eq:ms2-1} the zeroth-order coefficients multiplying
 $W_0$ belong to $A_L,A_{\bar m},C_m,C_{\bar m},C_L$.
-By (2) their $N$ derivatives converge strongly for $p<3$,
+By \eqref{eq:g13-2} their $N$ derivatives converge strongly for $p<3$,
 including $p=2$. In fact $C_L W_0$ is directly integrable.
 There is no product $B_m W_0$. The other products involve
 at most two $w^{-1/6}$ factors and converge strongly in
@@ -546,10 +542,10 @@ For $X=L,\bar m$ use
               X W_0=\partial_\nu(X^\nu W_0)
                                 -(\partial_\nu X^\nu)W_0 .
 \]
-The coefficients $X^\nu$ satisfy the hypotheses of (6).
+The coefficients $X^\nu$ satisfy the hypotheses of \eqref{eq:g13-6}.
 Their coordinate divergence involves only angular
 derivatives of $b,E$ and $Na,Nc_i$. These quantities are
-continuous at the front by GC-013a. For the derivative of
+continuous at the front by \S\ref{sec:spaces-and-estimates}. For the derivative of
 the divergence use
 \[
  \begin{aligned}
@@ -559,10 +555,10 @@ the divergence use
 \]
 The potentially nonintegrable factor $N n_{ij}$ is
 multiplied by $c_j=O(\epsilon w)$. Before taking limits,
-(1) or (3) and the transport of $n$ thus bound these
+\eqref{eq:g13-1} or \eqref{eq:g13-3} and the transport of $n$ thus bound these
 products by $C(1+w^{-1/3})$. They converge strongly in
 $L^2$. Angular derivatives of $Nb,NE$ have the frame
-bound already proved. This verifies (6) for the divergence
+bound already proved. This verifies \eqref{eq:g13-6} for the divergence
 as well.
 
 All remaining first-order terms differentiate a converging
@@ -572,18 +568,18 @@ coefficients and the same weak powers. Thus the affine-frame
 Bianchi equations pass to the limit in distributions.
 In particular the equation for $N(W_2-\mathcal P)$ is
 a distributional identity with the integrable right side
-of (2). The frame structure equations pass by the same
-strong convergence and (5).
+of \eqref{eq:g13-2}. The frame structure equations pass by the same
+strong convergence and \eqref{eq:g13-5}.
 
 \step{What remains to exclude an impulse.}
 The vacuum argument so far permits a trace-free impulse
 encoded by $N B_m$ if a piecewise filling has a jump in
 shear. A shear jump can satisfy the Ricci equation. Formula
-(5) excludes an independent measure added in taking the
+\eqref{eq:g13-5} excludes an independent measure added in taking the
 sequence limit. After identifying both sides with the
 matched reference we have its continuous affine shear,
-and GC-017 (21) excludes a measure in (5), as detailed
-in GC-019. In the preliminary cap construction the
+and \S\ref{sec:axial-data-and-transport-of-the-frozen-shear} \eqref{eq:g17d-21} excludes a measure in \eqref{eq:g13-5}, as detailed
+in \S\ref{sec:transverse-traces-and-impulsive-weyl-curvature}. In the preliminary cap construction the
 independent argument in Section~\ref{sec:signed} supplies
 the same conclusion. More generally if one has only a
 $C^{1,s}$ junction of the type in SR \S{}18 in the
@@ -594,29 +590,28 @@ cancelling primitive boundary terms. Absolute integrability
 of the classical second derivative does not follow from
 Hölder regularity alone.
 
-\subsubsection{Quadratic current limits}
+\subsubsection{Quadratic current limits}\label{sec:quadratic-current-limits}
 
-For the lower-order quantities of (U2) the strong convergence
-in (4) and its companions exclude concentration of the
+For the lower-order quantities of \eqref{eq:g14-u2} the strong convergence
+in \eqref{eq:g13-4} and its companions exclude concentration of the
 weighted squares. The normal fluxes for the uncommuted and
 lower-order corrected currents are determined by
-$W_2-\mathcal P,W_3,W_4$ as in GC-011f. On
+$W_2-\mathcal P,W_3,W_4$ as in \S\ref{sec:strong-traces-of-the-corrected-flux}. On
 $u=\pm\eta v$ the coefficient of $|W_0|^2$ is
 $O(w^{1+4/3})$, giving
-$O(\epsilon^2w^{1/3-2\delta})$ by (3). All other terms
+$O(\epsilon^2w^{1/3-2\delta})$ by \eqref{eq:g13-3}. All other terms
 vanish or have the indicated common traces by the positive
 power margins. For instance, leakage from component zero
-into component two has two factors of $u$ by MS-2c.
+into component two has two factors of $u$ by \S\ref{sec:conormal-commutation}.
 The difference current for matching traces therefore has
-zero limiting normal flux. Even without (3) the uncommuted
+zero limiting normal flux. Even without \eqref{eq:g13-3} the uncommuted
 argument below works along a sequence of cutoff levels by
 the weighted integral bound. No continuity of uncorrected
 $W_2$ is required.
 
+\section{The two sides of the front}\label{sec:the-two-sides-of-the-front}
 
-\section{GC-014. The two sides of the front}
-
-\subsection{GC-014a. Causality of the punctured exterior}
+\subsection{The domain of dependence of the punctured exterior}\label{sec:the-domain-of-dependence-of-the-punctured-exterior}
 
 Use the time orientation of the evolution from the
 spatial data, physically backwards in the RSR application.
@@ -641,7 +636,7 @@ the spatial face since $-u/v$ there is bounded above
 and below by positive constants. The restriction of $v$
 to $S$ is part of the marking.
 
-\begin{proposition}[Exterior identification]
+\begin{proposition}[Exterior identification]\label{prop:exterior-identification}
 Every past-inextendible causal curve from the open side
 of $\mathscr D^+$ reaches $S$. For two such classical
 exteriors of class at least $C^4$, with the same oriented
@@ -700,7 +695,7 @@ the curve could be extended within the open domain. This
 proves the first assertion, including for tangential
 approach to a cut.
 
-\subsubsection{A past collar for the punctured ball}
+\subsubsection{A past collar for the punctured ball}\label{sec:a-past-collar-for-the-punctured-ball}
 
 To apply Lemma~\ref{lem:pc} the initial surface must be
 interior to the spacetimes. Write
@@ -765,7 +760,7 @@ In its upper half a past causal curve has decreasing $s$,
 moves away from the graph $s=b_*(x)$ and travels at most
 $2s$ before the face.
 
-\subsubsection{Comparison of the metrics and front graphs}
+\subsubsection{Comparison of the metrics and front graphs}\label{sec:comparison-of-the-metrics-and-front-graphs}
 
 Narrow $b_*$ for both solutions to a common width.
 The spacelike restart of Appendix IV with the identical
@@ -809,7 +804,7 @@ Parallel transport of the spatial screen agrees in the
 common exterior. At the front the matching tilt is
 $z_i=-e_i^0(y-f)$ by tangency and $N(y-f)=1$. The trace
 exists by the frame bounds and the $f,z$ compactness
-of GC-013. This gives equality of the full affine and
+of \S\ref{sec:the-characteristic-interface-and-the-distributional-equations}. This gives equality of the full affine and
 frame markings, for every $v_0<V_0$.
 \end{proof}
 
@@ -817,26 +812,25 @@ In the application, local convergence of the spatial data
 away from the puncture gives equal first and second
 fundamental forms for the \emph{limiting} exterior and the
 reference. The proposition identifies those two exteriors.
-GC-013a then gives (U1) on the positive side of the limit
+\S\ref{sec:spaces-and-estimates} then gives \eqref{eq:ue4-u1} on the positive side of the limit
 in the required marking. This use of exact equality is
 only after subsequence extraction. It invokes no uniqueness
 principle for rough characteristic data.
 
+\subsection{Comparison on the positive annulus}\label{sec:comparison-on-the-positive-annulus}
 
-\subsection{GC-014b. Comparison on the positive annulus}
-
-Take two solutions on the positive side with the same (U1)
+Take two solutions on the positive side with the same \eqref{eq:ue4-u1}
 in identical $u,v,\omega$ coordinates. On a full rescaled
 shell $1\le v\le2$, $0<w=u/v\le1/5$ use the individual
-lower bounds of GC-013 (1) through two derivatives and
+lower bounds of \S\ref{sec:the-characteristic-interface-and-the-distributional-equations} \eqref{eq:g13-1} through two derivatives and
 the regular coefficient and angular bounds there. Let
 $\delta$ denote the first component map minus the second
 in the marked frames. Define $D_A$ by integrating the
 following density on this shell and taking the square root,
-\[
+\begin{equation}\label{eq:g14-u2}
          w^{4/3}|\delta W_0|^2+|\delta W_1|^2
-                   +w^{-1/2}\sum_{h=2}^4|\delta W_h|^2 .         \tag{U2}
-\]
+                   +w^{-1/2}\sum_{h=2}^4|\delta W_h|^2 .
+\end{equation}
 Use $S=L^2_{v,u,\omega}$ and $M=L^2_v L^\infty_u L^2_\omega$.
 In particular the supremum in $u$ is taken after the
 spherical norm. Put $d=1/6$, $p=2/3$. Let $G$ be the sum
@@ -853,11 +847,11 @@ Here $\widehat l$ denotes only the symmetric trace-free part.
 \end{itemize}
 These quantities are finite by the separate estimates.
 
-\begin{lemma}[Recovery without prescribing the transverse shear]
+\begin{lemma}[Recovery without prescribing the transverse shear]\label{lem:recovery-without-prescribing-the-transverse-shear}
 With constants independent of the shell,
-\[
-                           G\le C D_A .                            \tag{U3}
-\]
+\begin{equation}\label{eq:g14-u3}
+                           G\le C D_A .
+\end{equation}
 The estimate requires no time derivatives of the differences.
 \end{lemma}
 
@@ -888,11 +882,11 @@ gradient agree initially. This gives
          M(\delta\tr n,\partial_\theta\delta\tr n)
                                       \le C\epsilon G .
 \]
-In the $Nh_i$ equation of (G2) the curvature has index
+In the $Nh_i$ equation of \eqref{eq:ms2-g2} the curvature has index
 one. The $nh$ product gives a bounded flat coefficient
 times $\delta h$ and errors of size $C\epsilon G$ since
 $h^\circ=0$. For $h_L$ use the curvature of index two
-and $h^2$ in (G3). We obtain
+and $h^2$ in \eqref{eq:ms2-g3}. We obtain
 $M(\delta h_i,\delta h_L)\le K$.
 Now
 \[
@@ -906,7 +900,7 @@ flat linear term in the $c$ equation. Division by $u$
 after integration just averages the remaining source.
 
 \step{2. The incoming shape.}
-Contract the incoming Codazzi equation (G4) and use the
+Contract the incoming Codazzi equation \eqref{eq:ms2-g4} and use the
 unit-round connection in the abstract screen. The flat
 angular coefficient is $(v-u)^{-1}$. We claim
 \[
@@ -930,8 +924,8 @@ extreme contributions satisfy
 \]
 Here and below a solution index after the comma denotes
 the solution in which the curvature is evaluated. These
-bounds use $|u|\lesssim w^p$ and the mixed estimate (1)
-of GC-013. The flat $n_*^2$ multiplies $\delta c$, already
+bounds use $|u|\lesssim w^p$ and the mixed estimate \eqref{eq:g13-1}
+of \S\ref{sec:the-characteristic-interface-and-the-distributional-equations}. The flat $n_*^2$ multiplies $\delta c$, already
 improved. The other terms have at most two factors $w^{-d}$
 in $S$, allowed by $4d<1$. This proves the claim.
 
@@ -953,13 +947,13 @@ Consequently $M(w^d\delta n)\le K$. In particular a
 trace of $\widehat n$ has not entered the argument.
 
 \step{3. Remaining transports.}
-The other equations (G2) for $E,b,P_{Xij},l_{ij}$ involve
+The other equations \eqref{eq:ms2-g2} for $E,b,P_{Xij},l_{ij}$ involve
 differences of frames and connections, $\delta n$ and
 curvature of indices one and two. Terms with nonzero flat
 coefficients multiplying $\delta n$ can now use its
 unweighted $S$ bound. The off-diagonal entry
 $n_{Li}=-2h_i$ is regular. Integrating the differences
-from (U1) gives $M$ bounds $K$ by finite-interval Gronwall.
+from \eqref{eq:ue4-u1} gives $M$ bounds $K$ by finite-interval Gronwall.
 For $l_{Li}$ the source uses curvature of index three
 and $-n_{Lj}l_{ji}$. The inequality
 \[
@@ -968,7 +962,7 @@ and $-n_{Lj}l_{ji}$. The inequality
 \]
 gives $M(w^{-3/4}\delta l_L)\le K$ using the improved
 regular bounds for $h,l$ in the products.
-The symmetric trace-free equation (G3) has no curvature
+The symmetric trace-free equation \eqref{eq:ms2-g3} has no curvature
 term. After subtraction and angular differentiation its
 right side is a bounded linear combination of
 $\partial_\theta\delta\widehat n,\partial_\theta\delta\widehat l$
@@ -981,7 +975,7 @@ $M(\partial_\theta\delta\widehat l)\le K$.
 \step{4. The two remaining scalar gradients.}
 Write $l=\widehat l+(\theta/2)\mathrm{Id}+
 \xi\epsilon_{\Sph}$ using the screen area form.
-In outgoing Codazzi (G4) the flat principal combination
+In outgoing Codazzi \eqref{eq:ms2-g4} the flat principal combination
 of the two gradients is
 $\nabla^q\delta(\theta/2)\pm{}^*\nabla^q\delta\xi$.
 Their $L^2$ cross integral on the sphere vanishes by
@@ -989,18 +983,17 @@ integration by parts. The derivative of the symmetric
 trace-free part is already controlled. Angular principal
 perturbations cost $C\epsilon G$, including the coefficient
 difference acting on the angular derivative of the other
-deviation. In $c_i N l$ use (G2), with its curvature of
+deviation. In $c_i N l$ use \eqref{eq:ms2-g2}, with its curvature of
 index two and the product $nl$. The differences
 $\delta c,\delta n,\delta l$ have all been estimated.
 Connection differences have the $M$ bound of Step 3 and
 the right side of Codazzi contains curvature of index three.
 This proves $S(\partial_\theta\delta l)\le K$.
 We have obtained $G\le C(D_A+\epsilon G)$, which gives
-(U3) by absorption.
+\eqref{eq:g14-u3} by absorption.
 \end{proof}
 
-
-\subsubsection{Algebraic errors and the limiting flux}
+\subsubsection{Algebraic errors and the limiting flux}\label{sec:algebraic-errors-and-the-limiting-flux}
 
 Use the principal operators of metric one in the difference
 equations. We claim that, after retaining the flat linear
@@ -1010,8 +1003,8 @@ at most $C\epsilon D_A$, with weight $w^p$ in pair zero.
 \step{Principal discrepancies and connection products.}
 A difference of derivatives acting on curvature in metric
 two gives a difference of $b,a/u,E,c/u$ times a conormal
-derivative. There is no discrepancy in $N$. By (U3) and
-GC-013 (1) these terms have the claimed norms, using the
+derivative. There is no discrepancy in $N$. By \eqref{eq:g14-u3} and
+\S\ref{sec:the-characteristic-interface-and-the-distributional-equations} \eqref{eq:g13-1} these terms have the claimed norms, using the
 mixed estimate for the extreme. In the first rows a
 coefficient of type $\Gamma_-$ multiplies $W_{h+2}$ and
 in the second rows it multiplies $W_{h+1}$. Above pair
@@ -1043,7 +1036,7 @@ only the symmetric trace-free outgoing shape. Use
 $M(\partial_\theta\delta\widehat l)$ against
 $\epsilon w^{-d}$ and use the $S$ bound on
 $\partial_\theta\delta n$. For the third estimate apply
-MS-2a (2)--(3). The term $u\delta W_0$ is controlled
+\S\ref{sec:the-four-bianchi-pairs} \eqref{eq:ms2-2}--\eqref{eq:ms2-3}. The term $u\delta W_0$ is controlled
 in $S$ and $uW_{0,2}$ has the required mixed bound.
 All other terms have at most two weakly singular shapes
 and a small factor after subtraction. The same count
@@ -1066,11 +1059,11 @@ By Cauchy--Schwarz and the preceding estimate for
 $\delta\mathcal P$, exchanging corrected and uncorrected
 second fields in these algebraic terms has the same
 error $C\epsilon D_A^2$. Thus the unperturbed sign
-calculation of UE-002 gives a negative fixed multiple
-of the integral of (U2), up to these errors.
+calculation of \S\ref{sec:uniform-estimates-on-mixed-tops} gives a negative fixed multiple
+of the integral of \eqref{eq:g14-u2}, up to these errors.
 
-At the front the difference flux vanishes by (U1) and
-the positive powers of GC-013. Even under only the
+At the front the difference flux vanishes by \eqref{eq:ue4-u1} and
+the positive powers of \S\ref{sec:the-characteristic-interface-and-the-distributional-equations}. Even under only the
 weaker pointwise and mixed bounds, on each fixed finite
 interval of scales one can take common levels
 $\eta\downarrow0$ for which
@@ -1082,8 +1075,7 @@ Such levels exist by integrability in $w$, and suffice
 for the integrated inequality. Neither argument requires
 a continuous trace of $W_2$.
 
-
-\subsection{GC-014c. Comparison through the regular centre}
+\subsection{Comparison through the regular centre}\label{sec:comparison-through-the-regular-centre}
 
 The annular marking identifies the two solutions up to a
 region of overlap with their Cartesian charts. To compare
@@ -1092,10 +1084,10 @@ by timelike geodesics. The two maps are initially different
 in the overlap. Their quantitative comparison will allow us
 to combine the currents.
 
-Use the lower bounds of GC-013 and a regular timelike chart
-$Y$ with the scaled $C^3$ bounds of UE-002 in each solution.
-For the reference these charts are provided by UE-014 or
-GC-015. Put
+Use the lower bounds of \S\ref{sec:the-characteristic-interface-and-the-distributional-equations} and a regular timelike chart
+$Y$ with the scaled $C^3$ bounds of \S\ref{sec:uniform-estimates-on-mixed-tops} in each solution.
+For the reference these charts are provided by \S\ref{sec:construction-of-the-homogeneous-interior} or
+\S\ref{sec:the-regular-cartesian-core-of-a-supplied-interior}. Put
 \[
  q=|\mathbf Y|/Y^0,\qquad
  V=\begin{cases}
@@ -1114,15 +1106,15 @@ this condition is automatic. For two limits the application
 has $T\le2.1<V_b=3$. Only points of the first metric at
 or before the endpoint enter as sources in the estimates.
 
-\begin{proposition}[Uniqueness on the timelike side]
-Under these conditions and the common data (U1), the positive
+\begin{proposition}[Uniqueness on the timelike side]\label{prop:uniqueness-on-the-timelike-side}
+Under these conditions and the common data \eqref{eq:ue4-u1}, the positive
 regions agree isometrically in the annular marking through
 $V=T$, continuing through the regular centre in the indicated
 charts. If different regular charts were used, the identification
 holds on compact smaller subregions with the stated margins.
 \end{proposition}
 
-\subsubsection{The geodesic tube}
+\subsubsection{The geodesic tube}\label{sec:the-geodesic-tube}
 
 Start at $q=.75$, $Y^0=\tau$, with the Cartesian tetrad
 \[
@@ -1215,11 +1207,11 @@ $\delta_c W$ the component difference in the parallel
 Cartesian tetrads at matched points. Define $\mathfrak E$
 to be the supremum over $R/2\le V\le R\le T$ of the sum
 of two normalized $L^2$ norms in metric one,
-\[
- \|\delta W\|_{(U2),\,q\ge2/3,\,u>0}
-        +\|\delta_c W\|_{L^2(q\le.70)} .                          \tag{U4}
-\]
-The first is the square root of the integral of (U2) over
+\begin{equation}\label{eq:g14-u4}
+ \|\delta W\|_{\eqref{eq:g14-u2},\,q\ge2/3,\,u>0}
+        +\|\delta_c W\|_{L^2(q\le.70)} .
+\end{equation}
+The first is the square root of the integral of \eqref{eq:g14-u2} over
 $0<s=u/v\le1/5$, where $V=v$. Use a regular volume density
 and scale units throughout. The four-dimensional curvature
 $L^2$ norms are invariant under these constant scalings.
@@ -1233,33 +1225,32 @@ connection coefficients in scale units. Let $\mathcal R$
 denote the induced tensor change from the annular to the
 parallel Cartesian frame of metric one. We will show on
 every such slab
-\[
+\begin{equation}\label{eq:g14-u5}
  \|\mathfrak U\|_{L^2(q\le.70)}
     +\epsilon^{-1}\|\delta_c W-\mathcal R\delta W
                         \|_{L^2(2/3\le q\le.70)}
-                                     \le C\mathfrak E .           \tag{U5}
-\]
+                                     \le C\mathfrak E .
+\end{equation}
 The two transport identities in the parallel tetrad are
-\[
+\begin{equation}\label{eq:g14-u6}
  \begin{aligned}
  \partial_b F_i^\mu&=-(\nabla_{F_i} T_0)^\mu,\\
  \partial_b\Gamma_{ijk}
         &=R_{kj T_0 i}-(\nabla_{F_i}T_0)^a\Gamma_{ajk} .
- \end{aligned}                                                       \tag{U6}
-\]
+ \end{aligned}
+\end{equation}
 Here $T_0=F_0-\nu F_1$ has constant components and the
-indices in (U6) are tetrad indices. The first identity is
+indices in \eqref{eq:g14-u6} are tetrad indices. The first identity is
 $[\partial_b,F_i]=-\nabla_{F_i}T_0$. Commuting the two
 covariant derivatives using $\nabla_{T_0}F_j=0$ gives the
 second.
 
-
-\subsubsection{Controlling the difference of the two maps}
+\subsubsection{Controlling the difference of the two maps}\label{sec:controlling-the-difference-of-the-two-maps}
 
 \step{The initial cylinder.}
 On this cylinder $s=1/7$ and $v=7\tau/8$. In particular
 the angular cut is at a fixed ratio. The $M$ bounds in
-(U3) apply at that ratio and give
+\eqref{eq:g14-u3} apply at that ratio and give
 $\|\mathfrak U\|_{L^2_{\tau,\omega}}\le C\mathfrak E$
 on the required starting scales. For the tetrad, invert
 the matrix of the three cylinder tangents and the transverse
@@ -1272,7 +1263,7 @@ the estimate calls for no derivative of a difference of
 annular frames.
 
 \step{Transport and the pre-entry segment.}
-By (U6),
+By \eqref{eq:g14-u6},
 \[
                  |\partial_b\mathfrak U|
                          \le C(|\mathfrak U|+|\delta_c W|).
@@ -1285,13 +1276,13 @@ angular patch changes. At the initial cylinder $Z=0$.
 Write $\delta F_A,\delta\Gamma_A$ for the differences of
 annular frames and connections at the same annular labels
 as in metric one. Then
-\[
+\begin{equation}\label{eq:g14-u7}
  \begin{aligned}
  |\partial_b Z|&\le
                     C(|Z|+|\delta F_A|+|\delta\Gamma_A|),\\
  |\delta_c W|&\le C(|\delta W|+\epsilon|Z|).
- \end{aligned}                                                       \tag{U7}
-\]
+ \end{aligned}
+\end{equation}
 Indeed the geodesic and change-of-frame equations use just
 the annular tetrad coefficients and connections.
 Insert the metric-two coefficients at the metric-one labels
@@ -1302,9 +1293,9 @@ first derivatives there are $O(\epsilon)$. The margin in
 the charts allows this comparison also for matched points
 slightly beyond the nominal band.
 
-Integrate (U7) and the inequality for $\mathfrak U$ in $b$.
-On the part before entry use (U3) and (U7), on the part
-after entry use the second term of (U4) directly as the
+Integrate \eqref{eq:g14-u7} and the inequality for $\mathfrak U$ in $b$.
+On the part before entry use \eqref{eq:g14-u3} and \eqref{eq:g14-u7}, on the part
+after entry use the second term of \eqref{eq:g14-u4} directly as the
 curvature source. In each case square the integral by
 Cauchy--Schwarz in $b$ and integrate in the three initial
 labels and the endpoint parameter. The lengths in normalized
@@ -1314,13 +1305,13 @@ slabs occurs. Fubini's theorem gives
 \[
               \|\mathfrak U\|_{L^2(q\le.70)}\le C\mathfrak E .
 \]
-In the same way (U7) controls the $L^2_{v,\xi}$ trace of
+In the same way \eqref{eq:g14-u7} controls the $L^2_{v,\xi}$ trace of
 $Z$ on the north patch by $C\mathfrak E$, using its
 transversality to change variables in the initial labels.
 
 \step{The entire overlap.}
 A segment ending in $2/3\le q\le.70$ may previously have
-passed through the core. Thus (U7) alone need not control
+passed through the core. Thus \eqref{eq:g14-u7} alone need not control
 $Z$ at that endpoint. In this band denote by $\mathcal B_i$
 the parallel tetrad matrix in tube coordinates, by
 $\mathcal F_i$ the annular Cartesian tetrad matrix in
@@ -1334,11 +1325,10 @@ $\mathcal F_i\mathcal R_i$. In connection one-form notation
 \]
 Subtract, again using the metric-two derivatives at the
 regular annular labels, to get
-\[
+\begin{equation}\label{eq:g14-u8}
        |dZ|\le C\big(|Z|+|\mathfrak U|
                            +|\delta F_A|+|\delta\Gamma_A|\big).
-                                                                    \tag{U8}
-\]
+\end{equation}
 This uses no derivative of a connection difference.
 
 On the connected cylinder $2/3\le q\le.70$ at fixed $v$
@@ -1362,9 +1352,9 @@ the full box, one direction at a time. A chain of overlapping
 boxes on the connected cylinder gives vanishing
 almost everywhere, contrary to the normalization.
 
-Apply this estimate to (U8) and then integrate in $v$.
+Apply this estimate to \eqref{eq:g14-u8} and then integrate in $v$.
 Here $V=v$ throughout the band. The trace estimate, the
-first part of (U5) and (U3) give
+first part of \eqref{eq:g14-u5} and \eqref{eq:g14-u3} give
 $\|Z\|_2\le C\mathfrak E$. Comparing curvature in the
 second metric at the two positions, with the two frame
 matrices, now yields
@@ -1374,10 +1364,9 @@ matrices, now yields
 \]
 The dot denotes the induced tensor representation, including
 the fixed passage to Cartesian combinations. This is the
-second bound in (U5).
+second bound in \eqref{eq:g14-u5}.
 
-
-\subsubsection{The signed inequality through the centre}
+\subsubsection{The signed inequality through the centre}\label{sec:the-signed-inequality-through-the-centre}
 
 View $\delta_c W$ as a Weyl tensor in the first parallel
 tetrad. In metric one its divergence is
@@ -1391,7 +1380,7 @@ bounded frame changes.
 
 \step{The two currents.}
 Use the uncommuted conformal Bel--Robinson multiplier of
-UE-002 in the tube in metric one. Use precisely the same
+\S\ref{sec:uniform-estimates-on-mixed-tops} in the tube in metric one. Use precisely the same
 factor $H_\lambda(s)/V$ in both currents on the overlap.
 On the part with $V=5Y^0/6$, the model term from
 $d(1/V)$ controls the full square since the conformal
@@ -1400,7 +1389,7 @@ The smooth continuation of $H_\lambda$ costs $O(\lambda)$,
 absorbed by taking the fixed multiplier constant $\lambda$
 small. On the part of the tube with $V=v$ and $q\le.70$
 we have $1/8<s\le1/5$. The derivative of $H_\lambda$
-supplies the missing null component as in UE-002.
+supplies the missing null component as in \S\ref{sec:uniform-estimates-on-mixed-tops}.
 The deformation and divergence errors in scale units are
 \[
       O(\epsilon|\delta_c W|^2)
@@ -1414,13 +1403,13 @@ Blend the annular and tube currents with a smooth partition
 varying only on $.68<q<.69$. There the change in the
 pair-zero weight of Part II is off since $s>1/8$.
 The uncorrected currents differ in $L^1$ by
-$C\epsilon\mathfrak E^2$ by (U5), equality of the
+$C\epsilon\mathfrak E^2$ by \eqref{eq:g14-u5}, equality of the
 $H_\lambda/V$ factors and the $O(\epsilon)$ differences
 of the remaining smooth model multipliers under the frame
 identification. The annular pair correction costs the
-same by (U3) and GC-014b. This bounds the error arising
-from the partition derivative. Conversely (U5) controls
-the square of either term in (U4) on the portion of the
+same by \eqref{eq:g14-u3} and \S\ref{sec:comparison-on-the-positive-annulus}. This bounds the error arising
+from the partition derivative. Conversely \eqref{eq:g14-u5} controls
+the square of either term in \eqref{eq:g14-u4} on the portion of the
 overlap covered by the other current, with error at most
 $C\epsilon^2\mathfrak E^2$. Thus the combined positive
 bulk controls the full square on the slab modulo this
@@ -1432,16 +1421,16 @@ boundary term.
 Multiply by $V^\sigma$ with a fixed sufficiently small
 $\sigma>0$. This exponent here is independent of the
 regularity exponent used at the junction. In normalized
-units the bound for $\mathcal J(V)/V$ in UE-002 shows
+units the bound for $\mathcal J(V)/V$ in \S\ref{sec:uniform-estimates-on-mixed-tops} shows
 that the derivative of the weight costs at most $C\sigma$
 times the principal bulk plus the stated errors.
 Absorb that term before summing.
 
 Integrate from a positive lower scale $t_0$ to $R\le T$,
-first removing the temporary cut at the front by GC-014b.
+first removing the temporary cut at the front by \S\ref{sec:comparison-on-the-positive-annulus}.
 The lower flux tends to zero as $t_0\downarrow0$ because
 of $t_0^\sigma$. Indeed the individual normalized fluxes
-are bounded by the mixed estimate in GC-013 (1) and the
+are bounded by the mixed estimate in \S\ref{sec:the-characteristic-interface-and-the-distributional-equations} \eqref{eq:g13-1} and the
 other pointwise estimates on the annular part, and by
 the regular bound on the cap. It also suffices to choose
 lower levels by averaging. The final face is the union
@@ -1456,17 +1445,16 @@ The total error below $R$ is bounded by
 \]
 Drop the final flux and use $V^\sigma\ge(R/2)^\sigma$
 on the top slab. Taking the supremum gives
-\[
+\begin{equation}\label{eq:g14-u9}
                   \mathfrak E^2\le C_\sigma\epsilon\mathfrak E^2 .
-                                                                    \tag{U9}
-\]
+\end{equation}
 First fix the model multipliers and $\sigma$, then take
 $\epsilon$ sufficiently small. It follows that
 $\mathfrak E=0$.
 
-The marked annular fields therefore agree by (U3), the
-tube metrics by (U5), and the two identifications agree
-on the overlap by (U8) with its anchor. This proves the
+The marked annular fields therefore agree by \eqref{eq:g14-u3}, the
+tube metrics by \eqref{eq:g14-u5}, and the two identifications agree
+on the overlap by \eqref{eq:g14-u8} with its anchor. This proves the
 proposition. Canonical normal charts $Z,Y$ agree wherever
 prescribed by common earlier anchors and initial frames,
 by geodesic uniqueness. In a different timelike gauge the
@@ -1475,10 +1463,9 @@ isometry there is near the identity on the scaled charts
 and the larger second domain and tube margins give the
 identification on compact smaller regions. Annular
 equality suffices for the distributional conclusions
-of GC-013.
+of \S\ref{sec:the-characteristic-interface-and-the-distributional-equations}.
 
-
-\section{GC-019. The corrected trace and exclusion of impulsive Weyl curvature}
+\section{Transverse traces and impulsive Weyl curvature}\label{sec:transverse-traces-and-impulsive-weyl-curvature}
 
 We record precisely how the preceding argument excludes a
 surface contribution to curvature. This conclusion concerns
@@ -1488,19 +1475,19 @@ the incomplete future of the reference we will use only its
 open regular negative side. The identification of a positive
 side in that future is unnecessary.
 
-\subsection{1. Information carried by the corrected trace}
+\subsection{Information carried by the corrected trace}\label{sec:information-carried-by-the-corrected-trace}
 
 With $N=\partial_u$, $\mathcal P=C_{\bar m}B_m$ and
 $w=|u|/v$, the second equation of pair $h=1$ is exactly
-\[
+\begin{equation}\label{eq:g19-1}
  \begin{aligned}
  N(W_2-\mathcal P)
      &=\bar m W_1-2A_{\bar m}W_1-3B_{\bar m}W_2\\
      &\quad -(N C_{\bar m})B_m+(\tr n)\mathcal P .
- \end{aligned}                                                       \tag{1}
-\]
+ \end{aligned}
+\end{equation}
 Indeed use $NB_m=-W_0-(\tr n)B_m$ to cancel
-$-C_{\bar m}W_0$. By GC-013a the right side has size
+$-C_{\bar m}W_0$. By \S\ref{sec:spaces-and-estimates} the right side has size
 $O(1+\epsilon w^{-1/3})$ with the reserved tangential
 derivatives. Thus $W_2-\mathcal P$ has a common trace in
 $C^{m+2}_{v,\omega}$, with bounded
@@ -1508,7 +1495,7 @@ $C^{0,2/3}_u C^{m+2}_{v,\omega}$ norm. The smooth sequence
 converges subsequentially in
 $C^{0,\beta}_u C^{m+1}_{v,\omega}$ for $\beta<2/3$.
 These orders are 108 and 107 for $m=106$.
-By GC-011 (12)--(13) the geometric value on the reference is
+By \S\ref{sec:past-annuli-of-the-singular-reference} \eqref{eq:g11-12}--\eqref{eq:g11-13} the geometric value on the reference is
 \[
             r^{-2}(-K_0-C_0\mu_0/4-i\operatorname{curl}_0\eta_0).
 \]
@@ -1526,39 +1513,39 @@ uncommuted comparison current combine to give
 \]
 All other terms vanish in the cutoff limit by the weighted
 bounds and the $O(w)$ normal velocities of $L,m$ as in
-GC-013b--c. Matching the three traces therefore cancels
+\S\S\ref{sec:improving-the-power-of-the-extreme-component}--\ref{sec:distributional-vacuum-and-nonlinear-limits}. Matching the three traces therefore cancels
 this flux. The regular frame and connection traces and
-$\tr n$ in (U1), with the stated tangential derivatives,
-give the zero initial differences used in (U3).
+$\tr n$ in \eqref{eq:ue4-u1}, with the stated tangential derivatives,
+give the zero initial differences used in \eqref{eq:g14-u3}.
 The sphere Hodge estimate followed by the weighted primitive
 from a regular positive starting interval recovers the
 difference of $\widehat n$ on that side. This step uses
 no value assigned to $\widehat n$ at the front. The
 comparison also uses bulk estimates for all five curvature
-components and the regular cap. Equation (1) alone neither
+components and the regular cap. Equation \eqref{eq:g19-1} alone neither
 bounds $B_m$ at the front nor separates the traces of
 $W_2$ and $\mathcal P$.
 
-\subsection{2. Why a trace-free impulse requires a separate argument}
+\subsection{Why a trace-free impulse requires a separate argument}\label{sec:why-a-trace-free-impulse-requires-a-separate-argument}
 
-The deleted-strip estimates of GC-013 give
+The deleted-strip estimates of \S\ref{sec:the-characteristic-interface-and-the-distributional-equations} give
 $B_{m,j}\to B_m$ locally strongly in $L^p$, $1\le p<6$,
 including lower tangential derivatives, and continuous
 convergence of $\tr n_j$. Thus for every test density
 $\varphi\,du\,dv\,d\omega$,
-\[
+\begin{equation}\label{eq:g19-2}
      \lim_j\langle W_{0,j},\varphi\rangle
            =\int B_m\,\partial_u\varphi
-                           -\int(\tr n) B_m\,\varphi .             \tag{2}
-\]
+                           -\int(\tr n) B_m\,\varphi .
+\end{equation}
 Use the coordinate measure on the right. With spacetime
 volume the derivative also acts on the volume factor.
 There is no independent measure to add at the front.
 However, for a primitive with integrable derivatives on
 the open halves and a jump $[B_m]$, the distribution in
-(2) itself would contain $-[B_m]\delta_{u=0}$.
+\eqref{eq:g19-2} itself would contain $-[B_m]\delta_{u=0}$.
 
-\begin{remark}[A planar vacuum example]
+\begin{remark}[A planar vacuum example]\label{rem:a-planar-vacuum-example}
 Take a planar screen and on $|au|<1/2$ put
 \[
  g=-2(du\otimes dv+dv\otimes du)
@@ -1596,23 +1583,23 @@ weighted bound alone. It has a planar screen and does
 not satisfy the spherical comparison hypotheses.
 \end{remark}
 
-\subsection{3. The conclusion after identifying the two sides}
+\subsection{The conclusion after identifying the two sides}\label{sec:the-conclusion-after-identifying-the-two-sides}
 
-GC-014a identifies the affine coordinates, graph $f$ and
+\S\ref{sec:the-domain-of-dependence-of-the-punctured-exterior} identifies the affine coordinates, graph $f$ and
 parallel screen on the open negative side. The contraction
-(U9) identifies the positive annulus in those same
+\eqref{eq:g14-u9} identifies the positive annulus in those same
 coordinates, including $B_m$. These two local identifications
 suffice. The regular timelike charts farther in play no
 role in the coordinates of the junction. The strong $L^p$
-limit in (2) therefore equals the coefficient of the
+limit in \eqref{eq:g19-2} therefore equals the coefficient of the
 single matched reference almost everywhere on the full
 cylinder. The common trace gives the same continuous
 representative of the metric. This asserts equality of
 limits and makes no assertion of equality at positive
 repair radius.
 
-For this reference use GC-017 (19)--(21), in particular
-the second estimate of (21). In the reversed chart the
+For this reference use \S\ref{sec:axial-data-and-transport-of-the-frozen-shear} \eqref{eq:g17d-19}--\eqref{eq:g17d-21}, in particular
+the second estimate of \eqref{eq:g17d-21}. In the reversed chart the
 normal parameter is the negative of that affine coordinate,
 the tangential optical label is $-U$ and the sphere change
 is fixed and regular. The metric has continuous first
@@ -1629,13 +1616,13 @@ classical normal derivative bounded by
 $C_\epsilon(1+|u|^{-1+\sigma})$ on either punctured side.
 This last estimate is stronger than trace continuity.
 
-Integrate the first term of (2) by parts on $u<-\eta$
+Integrate the first term of \eqref{eq:g19-2} by parts on $u<-\eta$
 and $u>\eta$. The boundary contributions tend to
 $(B_m(0^-)-B_m(0^+))\varphi(0)=0$. Dominated convergence
-now applies to the classical derivative. Thus (2) is
+now applies to the classical derivative. Thus \eqref{eq:g19-2} is
 precisely the locally integrable reference $W_0$, without
 a surface term. The components $W_1,\ldots,W_4$ already
-converge strongly locally for $1\le p<6$ by GC-013.
+converge strongly locally for $1\le p<6$ by \S\ref{sec:the-characteristic-interface-and-the-distributional-equations}.
 Equivalently, the mixed-index formula
 $\partial\Gamma+\Gamma\Gamma$ converges distributionally
 by strong $L^p$ convergence of the connection for some
@@ -1646,8 +1633,7 @@ full Weyl tensor. The distributional argument alone
 requires no unweighted $L^1$ convergence of the sequence
 of extreme curvatures.
 
-
-\subsection{UE-004. Strong transverse topology}
+\subsection{Strong transverse topology}\label{sec:strong-transverse-topology}
 
 Every subsequential limit is now identified with the
 reference in the common marking, including the normal
@@ -1657,7 +1643,7 @@ In a sufficiently short band $|u|\le c$ over any compact
 $v$ interval and the sphere, the frame and inverse frame
 and their tangential derivatives through order 108 converge
 uniformly through $u=0$. This follows from the trace bounds
-and (G2), with integrable $O(1+|u|^{-1/6})$ majorants for
+and \eqref{eq:ms2-g2}, with integrable $O(1+|u|^{-1/6})$ majorants for
 the $N$ derivatives. All frame connection coefficients
 converge in $L^2_u C^{108}_{v,\omega}$. Indeed the same
 majorant bounds their derivatives in $(v,\omega)$ through
@@ -1668,15 +1654,14 @@ of the frame and inverse frame have the same convergence.
 The metric and inverse metric are algebraic in the frame.
 Using their first derivatives gives, with two orders
 reserved for chart changes,
-\[
+\begin{equation}\label{eq:g19-d5}
          \Gamma_j^{\rm coord}\longrightarrow\Gamma^{\rm coord}
                            \quad\text{in }L^2_u C^{106}_{v,\omega}.
-                                                                    \tag{D5}
-\]
+\end{equation}
 The metrics converge uniformly with their tangential
 derivatives. In these coordinates the Ricci tensors
 converge in distributions by the same mixed-index formula
 and strong local $L^2$ convergence. There is no claim of
 unweighted $L^2$ convergence of the extreme curvature.
-The estimate (D5) will be used in UE-005 to pass through
+The estimate \eqref{eq:g19-d5} will be used in \S\ref{sec:the-null-exponential-map-and-the-enclosed-regular-region} to pass through
 a moving cut.

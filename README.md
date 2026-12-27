@@ -1,6 +1,6 @@
 # Marked null cones and twisted self-similar vacuum singularities
 
-[Working manuscript](paper/main.pdf) · [Source](paper/main.tex) · [Correspondence](docs/formalization-map.md) · [Archived manuscript](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/0c03fd2c651e419574a9b996eeac92c838524e3d/manuscripts/multiscale.pdf) · [Precise problem](docs/baseline.md) · [Lean library](formalization/) · [Verification record](docs/progress.md) · [Review history](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/0c03fd2c651e419574a9b996eeac92c838524e3d/audit/README.md)
+[Working manuscript](paper/main.pdf) · [Source](paper/main.tex) · [Proposed theorem](paper/sections/statement.tex) · [Statement index](docs/manuscript-index.md) · [Correspondence](docs/formalization-map.md) · [Archived manuscript](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/0c03fd2c651e419574a9b996eeac92c838524e3d/manuscripts/multiscale.pdf) · [Precise problem](docs/baseline.md) · [Lean library](formalization/) · [Verification record](docs/progress.md) · [Review history](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/0c03fd2c651e419574a9b996eeac92c838524e3d/audit/README.md)
 
 **Publication branch · work in progress.** The manuscript proposes a characteristic approximation theorem for a restricted family of four-dimensional vacuum solutions. The complete Einstein theorem has not been machine verified. Internal AI reviews concern the exact revisions they name.
 
@@ -12,7 +12,7 @@ The convergence problem is global along the marked generators. It includes the a
 
 ## Reproduction
 
-Run `python3 verification/build-paper.py --check` from the repository root to reproduce the working PDF from a TeX-only source archive. The build uses pdfLaTeX, Latin Modern, TikZ and the packages listed in the [preamble](paper/main.tex). See the [recorded output](verification/records/paper.txt) for the engine and checksums. Use `--write` when updating the draft. The editorial revision and the review of its proofs are ongoing.
+Run `make check-paper` from the repository root to reproduce the working PDF from a TeX-only source archive and check the numbered statements against their index. The build uses pdfLaTeX, Latin Modern, TikZ and the packages listed in the [preamble](paper/main.tex). See the [recorded output](verification/records/paper.txt) for the engine and checksums. See [verification instructions](verification/README.md) for the editing workflow. The editorial revision and the review of its proofs are ongoing.
 
 See [build and verification instructions](formalization/README.md) for the pinned Lean project. The [immutable archive](docs/baseline.md) retains the complete earlier tree, source ledgers, mathematical working notes, older manuscripts, checks and scope of each review. New results and unresolved hypotheses are tracked in the [verification record](docs/progress.md).
 

@@ -1,6 +1,6 @@
 # Local uniqueness across a spacelike level using transport along straight timelike lines
 
-Working plan, 2026-12-27 UTC. This is an independent reduction of the spacelike restart in regular comparison, intended for Lean. It does not supply the null collar. See [the comparison argument](regular-comparison.md) for the support and the continuation chart.
+Mathematical derivation, 2026-12-27 UTC. This is an independent reduction of the spacelike restart in regular comparison. The linked comparison note records the implementation. It does not supply the null collar. See [the comparison argument](regular-comparison.md) for the support and the continuation chart.
 
 ## Input and target
 

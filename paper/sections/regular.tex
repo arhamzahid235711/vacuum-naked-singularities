@@ -3,19 +3,19 @@
 
 \section{Maximal developments of the regular approximants}\label{sec:maximal}
 
-We prove the comparison assertion MG in three stages. The characteristic
+We prove the comparison assertion of Theorem~\ref{th:mg} in three stages. The characteristic
 data determine a neighborhood on the future side of the initial cone.
 A spacelike graph in this neighborhood is Cauchy in every development
 under comparison. We can then use spacelike uniqueness to form a common
-extension. The last step of MG uses the all-direction completeness (NC)
-of the particular development constructed in MS-5g.
+extension. The last step of Theorem~\ref{th:mg} uses the all-direction completeness (NC)
+of the particular development constructed in \S\ref{sec:causal-coverage-and-completeness-of-the-joined-development}.
 
 The smooth local characteristic uniqueness result
 \cite[Theorem 13.2]{CB} provides context for the first stage. We give
 the argument at the finite orders needed here, including the behavior
 of the comparison chart on the axis.
 
-\begin{definition}[Regular class MG]
+\begin{definition}[Regular developments]\label{def:regular-development}
 The interior is a connected, time-oriented, globally hyperbolic
 vacuum spacetime of class $\mathcal H^6_{\rm space,loc}$ in the sense
 of \cite[Definition 2.1]{Chrusciel}. The marked exponential cone is
@@ -35,11 +35,11 @@ up to that boundary.
 \end{definition}
 
 The interior has $C^4$ metric coefficients in its adapted charts
-by MS-5h. Our spacelike argument uses this consequence of the local
+by \S\ref{sec:maximality-even-with-weaker-comparison-regularity}. Our spacelike argument uses this consequence of the local
 Sobolev hypothesis. It does not require the top Sobolev bound to
 persist under a change of time coordinate.
 
-\subsection{Reconstruction on the characteristic boundary}
+\subsection{Reconstruction on the characteristic boundary}\label{sec:reconstruction-on-the-characteristic-boundary}
 
 In this appendix $G$ denotes the spacetime metric, $\gamma$ the
 metric on a cut, and $q$ the round metric of initial directions.
@@ -58,7 +58,7 @@ covariant two-tensor. Write $\theta=\tr_\gamma X$, $T=\tr_\gamma N$,
 $\widehat X=X^{\tf}$ and $W=N^{\tf}$. All unlabeled contractions
 and cut operators use $\gamma$.
 
-\begin{lemma}[Affine reconstruction]
+\begin{lemma}[Affine reconstruction]\label{lem:affine-reconstruction}
 Two regular realizations with identical marked conformal cut data
 $c$ have the same $\gamma,X,N,z$. They induce the same pullback
 of the spacetime connection in the frame consisting of the two
@@ -107,7 +107,7 @@ $R(U,V)=[\nabla_U,\nabla_V]-\nabla_{[U,V]}$, the result is
  +2\nabla_{(A}z_{B)}+2z_Az_B+N_{(A}{}^C X_{B)C}.
 \]
 By $\Ric_{AB}=0$ and Gauss, the first term is a multiple
-of $\gamma$ with trace $-2K-\theta T+X:N$, as in GC-028b.
+of $\gamma$ with trace $-2K-\theta T+X:N$, as in \S\ref{sec:the-constraint-equations-and-first-transverse-derivatives}.
 The last term has scalar coefficient
 $\theta T/4+(\widehat X,W)/2$ and trace-free part
 $(\theta W+T\widehat X)/2$. This is \eqref{eq:N}. Taking its
@@ -164,7 +164,7 @@ connection identities and $\nabla_LL=0$ give every remaining
 coefficient of differentiation along the cone.
 \end{proof}
 
-\begin{remark}[Incoming extreme]
+\begin{remark}[Incoming extreme]\label{rem:incoming-extreme}
 For comparison with the full hierarchy of
 \cite[Proposition 2.6]{Cz}, put $A=\underline\alpha$,
 $\cD z=\nabla z+(\nabla z)^t-(\dv z)\gamma$, and use $\hh$ for
@@ -186,9 +186,9 @@ The comparison below does not require the solution of
 undetermined by tangential differentiation and vacuum contraction.
 \end{remark}
 
-\subsection{Uniqueness in a neighborhood of the cone}
+\subsection{Uniqueness in a neighborhood of the cone}\label{sec:uniqueness-in-a-neighborhood-of-the-cone}
 
-\begin{lemma}[Local comparison]
+\begin{lemma}[Local comparison]\label{lem:local-comparison}
 Identical regular marked data determine a common solid future
 neighborhood of the vertex and a common one-sided neighborhood
 of every finite segment of the cone. The isometry between
@@ -412,9 +412,9 @@ point by a limit. The same uniqueness holds at the vertex
 by continuity. This proves uniqueness of the germs.
 \end{proof}
 
-\subsection{A common Cauchy surface}
+\subsection{A common Cauchy surface}\label{sec:a-common-cauchy-surface}
 
-\begin{lemma}[MG collar]
+\begin{lemma}[A common collar]\label{lem:a-common-collar}
 Two regular developments of the same marked data have a
 common open interior collar containing a spacelike hypersurface
 Cauchy in the collar and in each interior. For a single smooth
@@ -486,7 +486,6 @@ with $0\le\psi_\eta\le1$ smooth, one near zero and zero for
 $r\ge\eta$. This increases $-f'$ up to at most one, and the
 change in the function is at most $\eta$. The strict margins
 near zero allow a sufficiently small $\eta$.
-
 
 \step{Transversality and smoothing.}
 Put $z=\tau/f(s)$ for this step. For $0<z\le5/4$,

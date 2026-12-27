@@ -1,7 +1,7 @@
 % SPDX-License-Identifier: CC-BY-4.0
-\section{GC-010. Dyadic estimates for the auxiliary exterior}
+\section{Dyadic estimates for the auxiliary exterior}\label{sec:dyadic-estimates-for-the-auxiliary-exterior}
 
-\subsection{GC-010a. Region, hypotheses and conclusion}
+\subsection{Region, hypotheses and conclusion}\label{sec:region-hypotheses-and-conclusion}
 
 Use the original exterior coordinates and set
 \[
@@ -22,7 +22,7 @@ for a fixed finite $L>1$. We use the estimates also on lower
 rectangles, that is, on the characteristic past of any one
 of these spheres down to the two initial sheets.
 
-\begin{proposition}[Spatial estimates through finite order]
+\begin{proposition}[Spatial estimates through finite order]\label{prop:spatial-estimates-through-finite-order}
 Fix $n$. For the data and qualitative solution class specified below,
 choose sufficiently many usable angular derivatives, then $a_0$
 small and the size $d$ of the corner data small. Set
@@ -30,14 +30,14 @@ $t=u+v$, $s=v-u$ and $x=s\theta$, identifying the angles with
 the unit sphere of $q$. Let $h,k$ be the first and second fundamental
 forms on $t=0$. If $d\le C\epsilon^{c_0}$ for some $c_0>0$,
 then for some $c>0$ their Cartesian components satisfy
-\[
+\begin{equation}\label{eq:g10-1}
  \sum_{j=0}^n s^j|\partial_x^j(h_{ab}-\delta_{ab})|
     +\sum_{j=0}^n s^{1+j}|\partial_x^j k_{ab}|
-        \le C_n\epsilon^c,\qquad 0<s\le 2a_0 .                   \tag{1}
-\]
+        \le C_n\epsilon^c,\qquad 0<s\le 2a_0 .
+\end{equation}
 More generally the right side is $C_{n,a_0,L}d^{1/4}$. In the
-preliminary ball of GC-027a one may take
-$d=C(\delta_0+\epsilon)$ as in GC-016. The proof bounds spacetime
+preliminary ball of \S\ref{sec:the-constraint-problem-in-conformal-coordinates} one may take
+$d=C(\delta_0+\epsilon)$ as in \S\ref{sec:compatibility-and-localization-of-the-exterior-problem}. The proof bounds spacetime
 derivatives in a fixed relative neighborhood of $t=0$, including
 the radial derivatives. At an outer edge use one-sided derivatives
 unless the chart extends.
@@ -47,7 +47,7 @@ These estimates are unchanged by constant dilation. On the original
 overlap of RSR \S{}8 one needs the spatial estimate only through
 $s=2a_0^2$. The larger interval will also supply room for the
 auxiliary spatial ball before truncation. We take the finite orders
-as in GC-016b, GC-018d and GC-027j, increasing any source hierarchy
+as in \S\ref{sec:choice-of-finite-orders-and-constants}, \S\ref{sec:first-contact-and-continuation} and \S\ref{sec:order-of-differentiation-and-small-parameters}, increasing any source hierarchy
 before choosing the data. There is no passage from one fixed
 finite-regularity spacetime to arbitrary orders.
 
@@ -59,18 +59,18 @@ in the incoming extreme will be needed to overcome the linear
 growth in the incoming Sachs equation. We then commute the two
 conormal directions and continue across $a_0\le\lambda\le L$
 by regular estimates. The proof of the proposition occupies
-GC-010b--g, with the localization of the last step in GC-016e.
+\S\S\ref{sec:the-equations-on-a-fixed-angular-bundle}--\ref{sec:the-regular-region-and-cartesian-derivatives}, with the localization of the last step in \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere}.
 
-\subsubsection{Regularity and data}
+\subsubsection{Regularity and data}\label{sec:regularity-and-data}
 
 The a priori argument is for a classical vacuum solution on the
 positive-$v$ side, with bounded high angular regularity up to
 the initial axes on compact $u<0$ intervals. The qualitative
-bounds used at the lower edge are detailed in GC-010c.
-For our data GC-018a--c proves these bounds directly for exact
+bounds used at the lower edge are detailed in \S\ref{sec:subtraction-of-the-boundary-profiles}.
+For our data \S\S\ref{sec:the-initial-sheets-and-their-smooth-approximations}--\ref{sec:ordinary-derivatives-and-spacelike-continuation} proves these bounds directly for exact
 limits on lower sublevels. RSR Proposition 5.4 describes the
 intended local class. We do not use a whole-region estimate of
-RSR \S{}6. We retain the source conventions of GC-028, in
+RSR \S{}6. We retain the source conventions of \S\ref{sec:geometric-data-on-the-two-initial-characteristics}, in
 particular the arXiv versions of RSR \S\S{}2, 4--8 and the
 self-similar identities and junction calculation of SR.
 
@@ -106,14 +106,14 @@ forms satisfy
 \]
 Require incoming Raychaudhuri, and the regular vacuum corner
 equations
-\[
+\begin{equation}\label{eq:g10-2}
  \begin{aligned}
  (2-\dv_0 B_0)\eta_0-\mathcal L_{B_0}\eta_0
    &=-2d_\theta(B_0\log W_0)+\dv_0\widehat Y_0-\tfrac12 d_\theta\mu_0,\\
  B_0 C_0+(1+\mu_0-4P_0)C_0
    &=-2K_0+2\dv_0\eta_0+2|\eta_0|^2 .
- \end{aligned}                                                       \tag{2}
-\]
+ \end{aligned}
+\end{equation}
 Indeed in coordinate one-forms incoming Codazzi in the torsion
 equation gives, at fixed $v$,
 \[
@@ -121,11 +121,11 @@ equation gives, at fixed $v$,
                      =\mu\eta+\dv\widehat Y-\tfrac12d_\theta\mu .
 \]
 Substitute $\bar\eta_0=2d_\theta\log W_0-\eta_0$. The second
-line of (2) follows by substituting Gauss in incoming transport
+line of \eqref{eq:g10-2} follows by substituting Gauss in incoming transport
 of $C$. Transport uniqueness propagates these homogeneous
 values along $\lambda=0$. For $W_0=1$ these are precisely the
-two regular constraints of GC-028b. The small bounds include
-$\eta_0,C_0-2$. They also follow from (2) with spare derivatives,
+two regular constraints of \S\ref{sec:the-constraint-equations-and-first-transverse-derivatives}. The small bounds include
+$\eta_0,C_0-2$. They also follow from \eqref{eq:g10-2} with spare derivatives,
 since the two operators have a nonzero constant term and a small
 drift. After changing the sign of an equation if needed, integrate
 in the decaying direction along the flow. At angular order $m$
@@ -136,55 +136,54 @@ retains it, since each new commutator contains an azimuthal
 derivative of a coefficient.
 
 On $u=-1$ take $W=W_0$ independent of $v$, and the symmetrized
-coordinate shear of GC-028c, as in RSR Proposition 5.4(4).
+coordinate shear of \S\ref{sec:the-free-auxiliary-profile}, as in RSR Proposition 5.4(4).
 The $g_0$-trace-free profile satisfies
-\[
+\begin{equation}\label{eq:g10-3}
  \begin{aligned}
  \lambda\partial_\lambda H_*+\mathscr L_{B_0}H_*-4P_0H_*
    &=\nabla_0\hh\eta_0+\eta_0\hh\eta_0-\tfrac12 C_0\widehat Y_0,\\
  H_*(a_0)&=0 .
- \end{aligned}                                                       \tag{3}
-\]
+ \end{aligned}
+\end{equation}
 Here, with the unhalved $\hh$ and the averaged symmetrization,
 \[
  (\mathscr L_{B_0}M)_{AB}=(\mathcal L_{B_0}M)_{AB}
   -(\nabla_0\hh B_0)^C{}_{(A}M_{B)C}-\tfrac12(\dv_0 B_0)M_{AB},
  \qquad \widehat Y_0=\tfrac12\nabla_0\hh B_0 .
 \]
-Equations (2)--(3) use the coefficients derived in GC-028b.
+Equations \eqref{eq:g10-2}--\eqref{eq:g10-3} use the coefficients derived in \S\ref{sec:the-constraint-equations-and-first-transverse-derivatives}.
 In particular the terms involving $\dv_0\widehat Y_0$ and
 $C_0\widehat Y_0$ in RSR Lemmas 5.1 and 5.3 at lines 2324 and
 2368 are twice the geometric values. Compare RSR lines 917,
 1015 and SR lines 464, 2567, 2580, 6066 and 6407--14. Use
 the shift sign in the boundary statement of RSR Proposition 5.4.
-The outgoing choice (3) is an additional prescription when the
+The outgoing choice \eqref{eq:g10-3} is an additional prescription when the
 incoming data are specified only by homogeneity.
 
 We require a finite angular limit of $H_*$ for each fixed seed.
 We also need the separate uniform bound
-\[
+\begin{equation}\label{eq:g10-4}
   \|(\lambda\partial_\lambda)^j H_*(\lambda)\|_{H^m(q)}
-                    \le C_{m,j}d\,\lambda^{-1/1000}                \tag{4}
-\]
+                    \le C_{m,j}d\,\lambda^{-1/1000}
+\end{equation}
 for the finite conormal and angular orders used below.
-For (4) put $z=\log(a_0/\lambda)$. In this time the growth
-coefficient and forcing in the angular estimate for (3) are
+For \eqref{eq:g10-4} put $z=\log(a_0/\lambda)$. In this time the growth
+coefficient and forcing in the angular estimate for \eqref{eq:g10-3} are
 $O_m(d)$. With zero terminal value the result is bounded by
 $C_m dz e^{C_m dz}$ when $j=0$. For $C_m d$ sufficiently small
 this is bounded by $C'_m d\,\lambda^{-1/1000}$, uniformly for
-$a_0\le1$. Each further derivative follows from (3) at the
+$a_0\le1$. Each further derivative follows from \eqref{eq:g10-3} at the
 cost of one angular derivative.
 
-For the limit we use GC-017c (14)--(15) directly. In the
+For the limit we use \S\ref{sec:the-shear-equation-and-its-frozen-evolution} \eqref{eq:g17-14}--\eqref{eq:g17-15} directly. In the
 original scheme the relevant comparison is RSR \S{}4,
 Proposition 4.18, as used in Lemma 5.3 under its frozen
 transport hypotheses. The two numerical coefficient corrections
 preserve the transport smallness and the near-axisymmetry bounds
-on its input by the preceding commutation in (2). We do not
+on its input by the preceding commutation in \eqref{eq:g10-2}. We do not
 deduce uniform $O(d)$ smallness of the limiting shear.
 
-
-\subsection{GC-010b. The equations on a fixed angular bundle}
+\subsection{The equations on a fixed angular bundle}\label{sec:the-equations-on-a-fixed-angular-bundle}
 
 Set
 \[
@@ -224,7 +223,7 @@ Thus $Q$ is a one-form, while $q$ remains the round metric.
 \step{Null structure.}
 Multiplying the null structure equations in the conventions of
 RSR lines 475--502 and 528--60 by these weights gives
-\[
+\begin{equation}\label{eq:g10-5}
  \begin{array}{ll}
  VU=-\Omega^2 UX, & VB=-4\Omega^2 U\zeta^\sharp,\\
  D_B\log W=\kappa-2P, &
@@ -233,10 +232,10 @@ RSR lines 475--502 and 528--60 by these weights gives
  V\eta=\Omega^2(-X(\eta-\bar\eta)-p),\\
  \mathcal D Y=-Y-Y^2-4PY-F, &
  \mathcal D\bar\eta=-\bar\eta-Y(\bar\eta-\eta)+Q .
- \end{array}                                                        \tag{5}
-\]
+ \end{array}
+\end{equation}
 We also need the complementary equations
-\[
+\begin{equation}\label{eq:g10-6}
  \begin{aligned}
  \mathcal D H+(1+\mu/2-4P)H
       &=\nabla\hh\eta+\eta\hh\eta-C\widehat Y/2,\\
@@ -247,34 +246,34 @@ We also need the complementary equations
                        \bar\eta\hh\bar\eta-\mu H/2\big),\\
  V\mu&=\Omega^2\big(-C\mu/2+2R_1+2\dv\bar\eta
                                   +2|\bar\eta|^2-H\cdot\widehat Y\big).
- \end{aligned}                                                       \tag{6}
-\]
+ \end{aligned}
+\end{equation}
 Here the unit term in the first two coefficients on the left
 comes from $Dr=-r$. Freezing the first equation at the incoming
-boundary gives (3) in the parallel frame. In the same notation
+boundary gives \eqref{eq:g10-3} in the parallel frame. In the same notation
 $2\nabla\log W=\eta+\bar\eta$, and Codazzi, Gauss and the curl
 equation read
-\[
+\begin{equation}\label{eq:g10-7}
  \begin{aligned}
  p&=-\dv H+\tfrac12(d C+C\eta)-H\cdot\eta,\\
  Q&=\dv\widehat Y-\tfrac12 d\mu+\tfrac12\mu\eta-\widehat Y\cdot\eta,\\
  R&=(-K_g-C\mu/4+\widehat Y\cdot H/2,\
                               \operatorname{curl}\eta-\widehat Y\wedge H/2).
- \end{aligned}                                                       \tag{7}
-\]
+ \end{aligned}
+\end{equation}
 Here $d C,d\mu$ are normalized angular differentials.
 
-\begin{lemma}[Transport of the screen connections]
+\begin{lemma}[Transport of the screen connections]\label{lem:transport-of-the-screen-connections}
 Let $R^\Pi$ be the curvature of the screen connection, with
 convention
 $[\nabla_X^\Pi,\nabla_Y^\Pi]-\nabla_{[X,Y]}^\Pi$.
 For an angular field $Z$ independent of $\lambda$,
-\[
+\begin{equation}\label{eq:g10-8}
  \begin{aligned}
  V\mathfrak a(Z)&=E^{-1}R^\Pi(V,Z)E,\\
  V\mathfrak c&=E^{-1}R^\Pi(V,D_B)E+\mathfrak a(VB).
- \end{aligned}                                                       \tag{8}
-\]
+ \end{aligned}
+\end{equation}
 Both right sides are algebraic in the normalized unknowns. They
 involve no angular derivative of those unknowns.
 \end{lemma}
@@ -298,29 +297,28 @@ and one $e_4$ in terms of $\beta$. Those with $e_4,e_3$ in
 one antisymmetric pair and two screen slots in the other are
 linear in $\sigma$.
 
-It follows that the first right side of (8) is $\Omega^2$ times
+It follows that the first right side of \eqref{eq:g10-8} is $\Omega^2$ times
 a fixed contraction, linear separately in $U^{-1}Z$ and the
 pair $(p,X\bar\eta)$. The second is $\Omega^2$ times a smooth
 algebraic expression in $R_2,\eta,\bar\eta,\mathfrak a,U$,
-linear in $R_2$. Equation (8) itself specifies the signs in
+linear in $R_2$. Equation \eqref{eq:g10-8} itself specifies the signs in
 terms of $R^\Pi$.
 
 The boundary values $\mathfrak a_0,\mathfrak c_0$ are $O(d)$
 and are determined by $g_0,U_0,B_0,Y_0$. For the latter use
 the projected torsion-free identity
-\[
-     (D+\nabla^q_B)U=U\mathfrak c+\nabla^q_{U(\cdot)}B-U-UY .      \tag{9}
-\]
+\begin{equation}\label{eq:g10-9}
+     (D+\nabla^q_B)U=U\mathfrak c+\nabla^q_{U(\cdot)}B-U-UY .
+\end{equation}
 Indeed, apply
 $\Pi\nabla_{D_B}E(e)=\Pi[D_B,E(e)]+\Pi\nabla_{E(e)}D_B$
 to a fixed round vector field $e$ and use $E=r^{-1}U$.
 \end{proof}
 
 In particular one can commute a full set of fixed angular
-derivatives with (8) without first estimating one more angular
+derivatives with \eqref{eq:g10-8} without first estimating one more angular
 derivative of the moving frame. This is what permits the
 highest-order estimate below.
-
 
 \step{Bianchi pairs.}
 Write $(f_0,\ldots,f_4)=(A,p,R,Q,F)$ temporarily and let $J$
@@ -341,7 +339,7 @@ $1/2$. In the lower-order terms $\mathcal O$ denotes a sum of
 the indicated monomials, with only fixed numerical coefficients,
 contractions and Hodge operators suppressed. We record both
 columns,
-\[
+\begin{equation}\label{eq:g10-10}
  \begin{gathered}
  \begin{array}{c|l}
  i &\mathcal D f_i\ \text{lower terms}\\ \hline
@@ -358,8 +356,8 @@ columns,
  2&-CQ+\mathcal O(\widehat Y p,(\eta,\bar\eta)R)\\
  3&-CF/2+\mathcal O(\widehat Y R,(\eta,\bar\eta)Q).
  \end{array}
- \end{gathered}                                                       \tag{10}
-\]
+ \end{gathered}
+\end{equation}
 For example, in RSR lines 565--75, the factor $\Omega^{-1}$
 on $p$ adds $2P$ to its incoming coefficient on the right,
 and $\Omega^{-2}$ on $A$ adds $4P$. In the $Vp$ equation
@@ -372,8 +370,7 @@ multiplies $\underline\beta$, as in the subsequent RSR
 calculations. These scalings remove $\omega$ from the whole
 system. It can be recovered from $T\log\Omega$.
 
-
-\subsection{GC-010c. Subtraction of the boundary profiles}
+\subsection{Subtraction of the boundary profiles}\label{sec:subtraction-of-the-boundary-profiles}
 
 Work on $0<\lambda\le a_0$. Fix $M\ge8$ and allow extra angular
 derivatives for the initial estimates and the qualitative bounds on
@@ -388,7 +385,7 @@ Use the fixed screen at $\lambda=0$ and set
  \Omega_*^2=\lambda^{-2\kappa}W_0^2,\qquad
  X_*=C_0 I/2+H_*,\qquad A_*=-\Omega_*^{-2}VH_* .
 \]
-Define $p_*,Q_0,R_*$ by (7) with $X_*$ and the boundary values
+Define $p_*,Q_0,R_*$ by \eqref{eq:g10-7} with $X_*$ and the boundary values
 of the other geometric variables. Put
 \[
                F_0=-\mathcal D_0Y_0-Y_0-Y_0^2-4P_0Y_0 .
@@ -396,52 +393,52 @@ of the other geometric variables. Put
 Incoming Raychaudhuri makes this tensor trace free. The incoming
 shear equation gives this boundary value of $F$. One may pass to
 the boundary first in weak $\tau$ derivatives at fixed $v$, as
-for $P,Y,\eta,C$ in (2). Since $H_*$ has a finite angular limit,
-(3) gives a limit for its logarithmic derivative. The latter
+for $P,Y,\eta,C$ in \eqref{eq:g10-2}. Since $H_*$ has a finite angular limit,
+\eqref{eq:g10-3} gives a limit for its logarithmic derivative. The latter
 must be zero. Thus the limiting tensor solves the stationary
 equation. The trace of the actual $H$ has the same value by the
-first equation of (6) and uniqueness along the boundary from the
+first equation of \eqref{eq:g10-6} and uniqueness along the boundary from the
 corner. These identities are in the indicated fixed frames.
 
 Three exact cancellations follow,
-\[
+\begin{equation}\label{eq:g10-11}
  \begin{aligned}
  \mathcal D_0 A_*+(2+\mu_0/2-8P_0)A_*&=0,\\
  Vp_*&=\Omega_*^2\big(\dv_0 A_*+
               (2\nabla_0\log W_0+\eta_0)\cdot A_*\big),\\
  VR_*&=\Omega_*^2(-\widehat Y_0\cdot A_*,
                                   \widehat Y_0\wedge A_*)/2 .
- \end{aligned}                                                       \tag{11}
-\]
-Indeed, (3) in the parallel frame has left side
+ \end{aligned}
+\end{equation}
+Indeed, \eqref{eq:g10-3} in the parallel frame has left side
 $\mathcal D_0H_*+(1+\mu_0/2-4P_0)H_*$ and right side independent
 of $\lambda$. Apply $V$, using $[V,\mathcal D_0]=V$ and
 $D_{B_0}\log(\lambda^{2\kappa}W_0^{-2})=4P_0$.
-The other two equations follow by differentiating (7), including
+The other two equations follow by differentiating \eqref{eq:g10-7}, including
 the angular derivative of $\Omega_*^2$ in the first Codazzi
 equation.
 
 For $Z=B,P,\mathfrak c,Y,F$, define $Z_1$ by integrating from
 $0$ to $\lambda$ the right side of the corresponding $V$
-equation in (5), (8), (6) or (10). Use $\Omega_*,X_*,p_*,R_*$
+equation in \eqref{eq:g10-5}, \eqref{eq:g10-8}, \eqref{eq:g10-6} or \eqref{eq:g10-10}. Use $\Omega_*,X_*,p_*,R_*$
 in this expression and the boundary values for all remaining
 variables. In particular, use $Q_0,F_0$ in $VF$. Each $Z_1$ is
-independent of $\tau$. By (4),
-\[
+independent of $\tau$. By \eqref{eq:g10-4},
+\begin{equation}\label{eq:g10-12}
  \begin{aligned}
  |H_*|+|\lambda A_*|+|p_*|+|R_*|&\lesssim d\lambda^{-.001},
                   & |Q_0|+|F_0|&\lesssim d,\\
  |Y_1|&\lesssim\lambda^{.99},&
  |B_1|+|P_1|+|\mathfrak c_1|+|F_1|&\lesssim d\lambda^{.99}.
- \end{aligned}                                                       \tag{12}
-\]
+ \end{aligned}
+\end{equation}
 These bounds include the extra angular derivatives used on the
 fixed profiles and any preassigned number of $T$ derivatives.
 We will subtract $F_1$ as well as $F_0$ in order to estimate
 $Y-Y_0-Y_1$ with a gain strictly greater than one along the
 incoming characteristics.
 
-\subsubsection{The outgoing initial estimates}
+\subsubsection{The outgoing initial estimates}\label{sec:the-outgoing-initial-estimates}
 
 Write
 \[
@@ -449,15 +446,15 @@ Write
                  =(A-A_*,p-p_*,R-R_*,Q-Q_0,F-F_0-F_1).
 \]
 We claim that at $\tau=0$,
-\[
+\begin{equation}\label{eq:g10-13}
  \begin{aligned}
  |f'_0|&\lesssim d\lambda^{-.04},\\
  |f'_1|+|f'_2|+|f'_3|&\lesssim d\lambda^{.94},
                    & |f'_4|&\lesssim d\lambda^{1.9},\\
  |Z-Z_0-Z_1|&\lesssim\lambda^{1.9}
                          &&(Z=B,P,\mathfrak c,Y,F).
- \end{aligned}                                                       \tag{13}
-\]
+ \end{aligned}
+\end{equation}
 Also $X-X_*=O(\lambda^{.97})$, and
 $U,\mathfrak a,B,Y,P,\mathfrak c,\eta,\bar\eta$ differ from
 their boundary values by $O(\lambda^{.97})$. We give the proof
@@ -471,7 +468,7 @@ is a smooth linear function of $H_*$ with coefficients depending
 on $U,U_0$ and reduces to $H_*$ at $U=U_0$. Start with $VU$
 and $VC=-\Omega_*^2(C^2/2+|H|^2)$. On a bounded neighborhood
 of the corner coefficients their right sides have high norms
-at most $C\lambda^{-.004}$ by (4). Integration closes the
+at most $C\lambda^{-.004}$ by \eqref{eq:g10-4}. Integration closes the
 neighborhood for small $a_0$ and gives
 \[
  U-U_0,\ C-C_0=O(\lambda^{.99}),\qquad
@@ -479,26 +476,26 @@ neighborhood for small $a_0$ and gives
 \]
 Since $TU=O(\lambda^{.99})$, differentiating the linear expression
 gives the same estimate for $T(H-H_*)$. Substituting into
-$A=-\Omega_*^{-2}VH-CH$ proves the first line of (13).
+$A=-\Omega_*^{-2}VH-CH$ proves the first line of \eqref{eq:g10-13}.
 Higher $T$ derivatives follow successively from the $U,C$ equations
-and (4), with the same powers for $T^j(H-H_*)$.
+and \eqref{eq:g10-4}, with the same powers for $T^j(H-H_*)$.
 
 \step{Transport of the remaining initial fields.}
 The angular metric and $U$ give $\mathfrak a$ at a cost of
 one extra derivative. In $V\eta$ insert the formula for $p$
-in (7) and $\bar\eta=2\nabla\log W_0-\eta$. Only known fields
+in \eqref{eq:g10-7} and $\bar\eta=2\nabla\log W_0-\eta$. Only known fields
 are differentiated angularly, and the resulting linear equation
 has integrable coefficients. This gives
 $\eta-\eta_0=O(d\lambda^{.97})$ and the estimate on $f'_1$.
-Insert the Gauss equation in (6) to obtain $Y$ by an ODE, then
-use (7) for $Q$, (5) and (8) for $B,P,\mathfrak c$, and finally
-(10) for $F$. In $VF$ first integrate the linear equation for
+Insert the Gauss equation in \eqref{eq:g10-6} to obtain $Y$ by an ODE, then
+use \eqref{eq:g10-7} for $Q$, \eqref{eq:g10-5} and \eqref{eq:g10-8} for $B,P,\mathfrak c$, and finally
+\eqref{eq:g10-10} for $F$. In $VF$ first integrate the linear equation for
 $F-F_0$ with integrable coefficient, then subtract $F_1$.
 In the equations defining the five increments $Z_1$, the
 difference of each integrand from the frozen one is
 $O(\lambda^{.93})$ or better. Indeed each term contains one
 of the differences already estimated, and the other factors and
-$\Omega_*^2$ cost only the weak powers of (4), (12).
+$\Omega_*^2$ cost only the weak powers of \eqref{eq:g10-4}, \eqref{eq:g10-12}.
 These operations require only finitely many extra angular
 derivatives.
 
@@ -516,15 +513,14 @@ value theorem in $\kappa$, the coefficient maps above have
 bounded derivatives on their neighborhoods, and the nonconstant
 profiles are $O(d\lambda^{-.001})$. Subtraction in the same
 integrals, with Gronwall for the linear terms, gives the extra
-factor $d$. Each curvature remainder in (7) vanishes for flat
+factor $d$. Each curvature remainder in \eqref{eq:g10-7} vanishes for flat
 data. Expand the product differences about the full flat
 increments, using the fundamental theorem of calculus for the
-smooth coefficient maps. This proves (13) at the slightly weaker
+smooth coefficient maps. This proves \eqref{eq:g10-13} at the slightly weaker
 powers stated there. In $VF$ all terms vanish when curvature
 vanishes, giving the factor $d$ in $f'_4$ as well.
 
-
-\subsubsection{Consistency in the incoming equations}
+\subsubsection{Consistency in the incoming equations}\label{sec:consistency-in-the-incoming-equations}
 
 Move the $B,\mathfrak c$ terms to the right in the equations for
 $D R,D Q,D Y$ and call the resulting right sides
@@ -533,17 +529,17 @@ substitution $X_*,p_*,R_*$ and the other boundary values.
 For $\mathcal G_Y$ write $+$ for the substitution $Z_0+Z_1$
 for $Z=B,P,\mathfrak c,Y,F$.
 
-\begin{lemma}[Consistency of the subtractions]
+\begin{lemma}[Consistency of the subtractions]\label{lem:consistency-of-the-subtractions}
 The terms defined from the angular identities and the outgoing
 equations satisfy
-\[
+\begin{equation}\label{eq:g10-14}
  |D R_*-\mathcal G_R(*)|\lesssim d^{1/4}\lambda^{.60},\qquad
-                         D Q_0-\mathcal G_Q(*)=0,                 \tag{14}
-\]
+                         D Q_0-\mathcal G_Q(*)=0,
+\end{equation}
 and
-\[
-          |D(Y_0+Y_1)-\mathcal G_Y(+)|\lesssim\lambda^{1.85}.      \tag{15}
-\]
+\begin{equation}\label{eq:g10-15}
+          |D(Y_0+Y_1)-\mathcal G_Y(+)|\lesssim\lambda^{1.85}.
+\end{equation}
 \end{lemma}
 
 \begin{proof}
@@ -556,11 +552,11 @@ A lower rectangle ending at a given $(\tau_*,\lambda_*)$ may
 contain only $\lambda\le e^{-\tau_*}\lambda_*$ on the outgoing
 initial sheet. The test just described needs the initial
 identities through $a_0$ independently of that rectangle.
-We give the justification for the construction of GC-018.
+We give the justification for the construction of \S\ref{sec:existence-on-the-exterior-rectangles}.
 Always approximate the outgoing data on their full initial
 segment through $v=a_0$, before restricting to any smaller
 rectangle. For each smooth approximation the characteristic
-existence theorem in GC-018a supplies a collar along that
+existence theorem in \S\ref{sec:the-initial-sheets-and-their-smooth-approximations} supplies a collar along that
 segment. Its width may tend to zero. On the face the transport
 equations determine the fields with convergence in the required
 angular orders, and with ordinary derivatives on each compact
@@ -569,13 +565,13 @@ obtained by $VF$ from the corner value given by incoming Sachs.
 
 For each $v>0$, all identities used in the next two paragraphs
 therefore pass to these initial values. More explicitly,
-$D W,D U,D Y,D\bar\eta,D X$ are computed by (5), (6), (9),
+$D W,D U,D Y,D\bar\eta,D X$ are computed by \eqref{eq:g10-5}, \eqref{eq:g10-6}, \eqref{eq:g10-9},
 and the $D$ derivatives of the angular metric, connection,
 Gauss curvature and $\eta$ by the angular definitions.
-The $D$ derivatives of $R,Q$ are given both by (7) differentiated
-this way and by (10). The identity $V D Y=(D+1)VY$ is between
+The $D$ derivatives of $R,Q$ are given both by \eqref{eq:g10-7} differentiated
+this way and by \eqref{eq:g10-10}. The identity $V D Y=(D+1)VY$ is between
 expressions determined by the same face fields and their
-tangential derivatives, using (5) for $DY$ and (6) for $VY$.
+tangential derivatives, using \eqref{eq:g10-5} for $DY$ and \eqref{eq:g10-6} for $VY$.
 Use the original $u,v$ chart for this calculation on the
 positive side. The identities hold for every smooth approximation
 and thus for the exact face expressions at each such $v$.
@@ -585,18 +581,18 @@ initial sheet the same identities hold directly. In all cases
 the estimates below are on the exact data.
 
 \step{The $R,Q$ equations.}
-At $\tau=0$, (5), (6), (9) and (13) give
+At $\tau=0$, \eqref{eq:g10-5}, \eqref{eq:g10-6}, \eqref{eq:g10-9} and \eqref{eq:g10-13} give
 \[
     |D W|+|D U|+|D Y|+|D\bar\eta|+|D(X-X_*)|
                                   \lesssim\lambda^{.92}.
 \]
-The stationary equations and (3) cancel all order-zero terms.
+The stationary equations and \eqref{eq:g10-3} cancel all order-zero terms.
 For the trace $C$ use in particular
 $2R_{*,1}-H_*\cdot\widehat Y_0=-2K_0-C_0\mu_0/2$.
 The angular definitions and $\eta=2\nabla\log W-\bar\eta$
 give the same estimates with exponent $.90$ for
 $D\mathfrak a,Dg,DK_g,D\eta$, using the extra initial derivatives.
-Differentiating (7) gives
+Differentiating \eqref{eq:g10-7} gives
 \[
      |D(R-R_*)|+|D(Q-Q_0)|\lesssim\lambda^{.87}.
 \]
@@ -604,9 +600,9 @@ Replacing the true inputs of $\mathcal G_R,\mathcal G_Q$ by
 the indicated frozen ones costs $O(\lambda^{.87})$ by the
 same estimates. The $Q$ defect is independent of $\lambda$,
 so it vanishes. The $R$ defect also has the direct bound
-$Cd\lambda^{-.01}$ from (12). Interpolation with weights
+$Cd\lambda^{-.01}$ from \eqref{eq:g10-12}. Interpolation with weights
 $3/4,1/4$ on these two bounds gives
-$Cd^{1/4}\lambda^{.65}$, which suffices for (14).
+$Cd^{1/4}\lambda^{.65}$, which suffices for \eqref{eq:g10-14}.
 
 \step{The $Y$ equation.}
 By definition $VY_1$ is the frozen $VY$ right side. Differentiate
@@ -618,18 +614,18 @@ constant. Hence on the initial sheet
  |VD(Y-Y_0-Y_1)|=|(D+1)V(Y-Y_0-Y_1)|\lesssim\lambda^{.85}.
 \]
 The $D$ difference tends to zero there as $\lambda\downarrow0$
-by the previous estimates and (12). Integrate in $\lambda$,
-then substitute the true $DY$ equation and (13) to obtain
-(15). This argument constructs no formal series in the
+by the previous estimates and \eqref{eq:g10-12}. Integrate in $\lambda$,
+then substitute the true $DY$ equation and \eqref{eq:g10-13} to obtain
+\eqref{eq:g10-15}. This argument constructs no formal series in the
 transverse direction.
 \end{proof}
 
-\subsubsection{Qualitative bounds before removing a lower cutoff}
+\subsubsection{Qualitative bounds before removing a lower cutoff}\label{sec:qualitative-bounds-before-removing-a-lower-cutoff}
 
 For this step only, constants may depend on a compact bound
 $\tau\le L_0$, the seed and its local regularity bounds.
 On the part of a lower region near $v=0$ the qualitative input
-and (5)--(8) bound
+and \eqref{eq:g10-5}--\eqref{eq:g10-8} bound
 \[
   X,Y,\eta,\bar\eta,U,W,B,\mathfrak a,\mathfrak c,P,p,R,Q,F
 \]
@@ -637,25 +633,25 @@ in the needed angular norms. Indeed the metric is transported
 from the boundary using $X$. Codazzi, Gauss and curl bound
 $p,R,Q$, and $VF$ with the finite boundary value bounds $F$.
 If one starts with local flux information as in RSR Proposition
-5.4, the torsion estimate can be obtained by substituting (7)
+5.4, the torsion estimate can be obtained by substituting \eqref{eq:g10-7}
 into the coordinate $V\eta$ equation and eliminating $\bar\eta$
 with $W$. Integrate the resulting linear equation from its
 trace or a regular positive cut. Its coefficient is
 $O_{L_0}(\lambda^{-2\kappa})$. For the present construction
-the angular and trace bounds are supplied in GC-018c.
+the angular and trace bounds are supplied in \S\ref{sec:ordinary-derivatives-and-spacelike-continuation}.
 
 Integrating in $V$ gives increments $O_{L_0}(\lambda^{1-2\kappa})$
 for $Y,U,\mathfrak a,P,\eta,B,\mathfrak c,F,Q$. Integrate the
 equation for $\log(W/W_0)$ in $D_B$ at fixed $v$ over the bounded
 time interval, then recover $\bar\eta$ by angular differentiation.
-In the equation for $A-A_*$ use (11). Each coefficient
+In the equation for $A-A_*$ use \eqref{eq:g10-11}. Each coefficient
 multiplying $A_*$ or its angular derivative has the preceding
 increment. With spare angular derivatives the equation has
 bounded transport coefficients and forcing
 $O_{L_0}(\lambda^{-.03})$. Integrating along fixed $v$ from
-(13) gives $f'_0=O_{L_0}(\lambda^{-.04})$.
+\eqref{eq:g10-13} gives $f'_0=O_{L_0}(\lambda^{-.04})$.
 Subtract $VH_*$ in $VX$ and integrate from the common trace,
-obtaining $X-X_*=O_{L_0}(\lambda^{.94})$. Now (7), followed
+obtaining $X-X_*=O_{L_0}(\lambda^{.94})$. Now \eqref{eq:g10-7}, followed
 by $VF$ and $VY$, gives
 \[
  \begin{aligned}
@@ -668,12 +664,11 @@ continuity at $\lambda=0$. This qualitative step can spend extra
 angular orders. The uniform weighted argument at order $M$
 will preserve that order.
 
-
-\subsection{GC-010d. Four weighted energies on the singular strip}
+\subsection{Four weighted energies on the singular strip}\label{sec:four-weighted-energies-on-the-singular-strip}
 
 Set $e=d^{1/4}$. Impose the following bootstrap bounds in
 $H^M(q)$ sphere by sphere, with the stated constants one,
-\[
+\begin{equation}\label{eq:g10-16}
  \begin{array}{c|c}
  \text{quantity} & \text{upper bound}\\ \hline
  X-X_* & \lambda^{.60}\\
@@ -682,11 +677,11 @@ $H^M(q)$ sphere by sphere, with the stated constants one,
  \mathfrak a-\mathfrak a_0,\ \eta-\eta_0 & \lambda^{.84}\\
  \bar\eta-\bar\eta_0&\lambda^{.67}\\
  Y-Y_0-Y_1&\lambda^{1.06}.
- \end{array}                                                        \tag{16}
-\]
-They start strictly by (13) for small $a_0$, and imply
-$|Y-Y_0|\lesssim\lambda^{.99}$ by (12). We prove the curvature
-estimates under (16) and then improve all five lines.
+ \end{array}
+\end{equation}
+They start strictly by \eqref{eq:g10-13} for small $a_0$, and imply
+$|Y-Y_0|\lesssim\lambda^{.99}$ by \eqref{eq:g10-12}. We prove the curvature
+estimates under \eqref{eq:g10-16} and then improve all five lines.
 
 Let $z_i=|f'_i|$ denote the residual curvature norms and put
 \[
@@ -718,67 +713,67 @@ coefficient gives a product of the form
 $\partial^M U\,\partial f'$ or
 $\partial^M W\,\partial f'$, bounded in $L^2$ by the sphere
 $H^M$ estimates. The highest connection derivative is
-$\partial^M\mathfrak a$, supplied by (8). Commutators of the
+$\partial^M\mathfrak a$, supplied by \eqref{eq:g10-8}. Commutators of the
 fixed round derivatives insert bounded curvature coefficients
 and lower derivatives of the same fields.
 
 For the remaining terms containing residual curvatures the list
-(10) gives the following bounds on the equations before testing,
+\eqref{eq:g10-10} gives the following bounds on the equations before testing,
 up to the common factor $C\lambda^{-.02}$. In the first row the
 diagonal $D_B$ term was separated above.
-\[
+\begin{equation}\label{eq:g10-17}
  \begin{array}{c|c|c}
  i &\mathcal D f'_i& V f'_{i+1}\\ \hline
  0&z_1+z_2&z_0+z_1\\
  1&z_1+z_2+z_3&z_0+z_1+z_2\\
  2&z_2+z_3+z_4&z_1+z_2+z_3\\
  3&z_3+z_4&z_2+z_3+z_4 .
- \end{array}                                                        \tag{17}
-\]
+ \end{array}
+\end{equation}
 For the terms containing only prescribed profiles and geometric
 coefficients the bounds are $Ce$ times the following entries,
 without any further factor,
-\[
+\begin{equation}\label{eq:g10-18}
  \begin{array}{c|c|c}
  i&D\text{ forcing}&V\text{ forcing}\\ \hline
  0&\lambda^{-.09}&\lambda^{-.39}\\
  1&\lambda^{-.04}&\lambda^{-.06}\\
  2&\lambda^{.50}&\lambda^{-.04}\\
  3&\lambda^{.78}&\lambda^{.48}.
- \end{array}                                                        \tag{18}
-\]
+ \end{array}
+\end{equation}
 
-We check (18) by rows. A coefficient difference in a principal
+We check \eqref{eq:g10-18} by rows. A coefficient difference in a principal
 term acts on the derivative of a prescribed profile, available at
 order $M+1$. Derivatives of residual curvatures are in the common
 symbol already treated.
 \begin{enumerate}
 \item In $\mathcal D A$ the singular term $A_*$ or its derivative
-costs $d\lambda^{-1.001}$. After (11) it is multiplied by a change
+costs $d\lambda^{-1.001}$. After \eqref{eq:g10-11} it is multiplied by a change
 in $Y,P,\mathfrak c,B$, each of order at least $\lambda^{.96}$.
 The other terms involve only $\nabla p_*,p_*,H R_*$.
-In $Vp$ subtract the second equation of (11). The coefficient
+In $Vp$ subtract the second equation of \eqref{eq:g10-11}. The coefficient
 changes on $A_*$ and $\nabla A_*$ are those of
 $W,U,\mathfrak a,2\nabla\log W+\eta$. Since the last combination
 is $2\eta+\bar\eta$, the least gain is $\lambda^{.67}$.
 Even $-1.001+.67-2\kappa>-.39$.
 \item In $\mathcal D p$ all terms, including $Tp_*$, cost only
-the weak powers of (12). In $VR$ the last equation of (11)
+the weak powers of \eqref{eq:g10-12}. In $VR$ the last equation of \eqref{eq:g10-11}
 leaves changes of $W,Y$ on $A_*$ and these gain at least
 $\lambda^{.96}$.
-\item In $\mathcal D R$ use (14). The new errors are from the
+\item In $\mathcal D R$ use \eqref{eq:g10-14}. The new errors are from the
 angular operator on $Q_0$, the drift and connection on $R_*$,
 and changes in $\mu,H,\eta,\bar\eta,F_0+F_1$ multiplying
 profiles. The weakest gain is $\lambda^{.60}$. No $A_*$
 appears in $VQ$.
-\item In $\mathcal D Q$ the frozen defect vanishes by (14).
+\item In $\mathcal D Q$ the frozen defect vanishes by \eqref{eq:g10-14}.
 Only $F_1$ and the changes of $U,\mathfrak a,\eta,\mu,P,B,
 \mathfrak c$ occur. In particular the coefficient of $F$ is
 $\eta$, with gain $\lambda^{.84}$ on the difference.
 In $VF$ subtract $VF_1$. The remaining changes gain at least
 $\lambda^{.60}$ against regular profiles.
 \end{enumerate}
-This proves (18) in the full angular norm.
+This proves \eqref{eq:g10-18} in the full angular norm.
 
 \step{Bulk signs.}
 For an endpoint $(\tau_*,\lambda_*)$, $\lambda_*\le a_0$,
@@ -816,7 +811,7 @@ factors, to $\Phi\sum b_i z_i^2$, where
 \]
 
 \step{Absorption and boundary terms.}
-For a product $z_j z_k$ after testing (17) in row $i$,
+For a product $z_j z_k$ after testing \eqref{eq:g10-17} in row $i$,
 divide $w_i\lambda^{-.02-2\kappa}$ by
 $\sqrt{b_j b_k}$. Writing $b_j=\lambda^{-\nu_j}$, the
 result is a power with exponent
@@ -827,23 +822,23 @@ On the four outgoing rows the lower bounds are
 $.48-2\kappa,.23-2\kappa,.38-2\kappa,.255-2\kappa$.
 Thus the ratios are $O(\lambda^{.20})$, including the angular
 errors. Take $a_0$ small to absorb all these products.
-Cauchy's inequality bounds the terms from (18) by a small
+Cauchy's inequality bounds the terms from \eqref{eq:g10-18} by a small
 fraction of the bulk plus
 \[
   C e^2\Phi\sum_i\big(w_i\lambda^{-2\kappa}D_i^2+
                                            w_i\lambda V_i^2\big),
 \]
-where $D_i,V_i$ are the two entries of (18).
+where $D_i,V_i$ are the two entries of \eqref{eq:g10-18}.
 The worst exponent here is $-.88-2\kappa>-1$.
 The integral is $O(e^2)$ independently of $\tau_*$ by the
 exponential factor.
 
-The initial flux at $\tau=0$ is at most $Ce^2$ by (13).
+The initial flux at $\tau=0$ is at most $Ce^2$ by \eqref{eq:g10-13}.
 On a lower cutoff $\lambda=\delta$, the flux terms tend to
-zero as $\delta\downarrow0$ by GC-010c, first at fixed
+zero as $\delta\downarrow0$ by \S\ref{sec:subtraction-of-the-boundary-profiles}, first at fixed
 $\tau_*$. On $\lambda=\Lambda(\tau)$ the incoming field is
 tangent, leaving only the $V$ flux. This proves
-\[
+\begin{equation}\label{eq:g10-19}
  \begin{aligned}
  \sum_{i=0}^3\bigg(&
  \int_0^{\lambda_*} w_i\lambda^{-2\kappa}
@@ -852,26 +847,25 @@ tangent, leaving only the $V$ flux. This proves
                               z_{i+1}^2(\tau,\Lambda(\tau))\,d\tau\bigg)\\
  &\hspace{25mm}+\iint\Phi\sum_{i=0}^4 b_i z_i^2\,d\tau\,d\lambda
                                                 \le C e^2 .
- \end{aligned}                                                       \tag{19}
-\]
+ \end{aligned}
+\end{equation}
 No constant here depends on the number of dyadic shells.
 
+\subsection{Angular closure and comparison with Minkowski space}\label{sec:angular-closure-and-comparison-with-minkowski-space}
 
-\subsection{GC-010e. Angular closure and comparison with Minkowski space}
-
-On each fixed $\tau$, (19) and Cauchy's inequality give, for
+On each fixed $\tau$, \eqref{eq:g10-19} and Cauchy's inequality give, for
 $0\le i\le3$,
-\[
+\begin{equation}\label{eq:g10-20}
    \int_0^\lambda x^{-2\kappa}z_i(\tau,x)\,dx
-                   \le Ce\,\lambda^{(1+\alpha_i)/2-\kappa}.        \tag{20}
-\]
+                   \le Ce\,\lambda^{(1+\alpha_i)/2-\kappa}.
+\end{equation}
 Inserting an additional $x^{-b}$ reduces the exponent by $b$
 whenever it stays positive. On a $D$ characteristic ending at
 $(\tau_*,\lambda_*)$, for $\beta+.01<\alpha_i/2$,
-\[
+\begin{equation}\label{eq:g10-21}
  \int_0^{\tau_*}e^{\beta(\tau_*-t)}z_{i+1}(t,\Lambda(t))\,dt
-                   \le C_\beta e\,\lambda_*^{\alpha_i/2}.          \tag{21}
-\]
+                   \le C_\beta e\,\lambda_*^{\alpha_i/2}.
+\end{equation}
 Indeed after taking the square root of the second flux the
 remaining weight is
 $\lambda_*^{\alpha_i/2}
@@ -884,29 +878,29 @@ A matrix term can be included by adding its norm bound to the
 growth rate.
 
 \step{Improving the outgoing bounds.}
-Subtracting $VX_*$ in (5) and using the common trace, we
+Subtracting $VX_*$ in \eqref{eq:g10-5} and using the common trace, we
 integrate
 \[
              -mX^2-m f'_0-(m-\Omega_*^2)A_* .
 \]
 Apart from $m f'_0$ the integrand is bounded by
-$C\lambda^{-.06}$ using (16), (12). Thus (20) gives
+$C\lambda^{-.06}$ using \eqref{eq:g10-16}, \eqref{eq:g10-12}. Thus \eqref{eq:g10-20} gives
 \[
            |X-X_*|\le C\lambda^{.94}+Ce\lambda^{.65-\kappa}.
 \]
 The $U,B$ equations now give $O(\lambda^{.98})$ increments.
-For $\eta,\mathfrak a$ use $p=p_*+f'_1$ in (20). Their
+For $\eta,\mathfrak a$ use $p=p_*+f'_1$ in \eqref{eq:g10-20}. Their
 increments are bounded by $C\lambda^{.97}+Ce\lambda^{.90-\kappa}$.
 In the $P,\mathfrak c$ equations the curvature input is $R$,
 giving $O(\lambda^{.98})$ increments. More precisely,
-\[
+\begin{equation}\label{eq:g10-22}
  |P-P_0-P_1|+|\mathfrak c-\mathfrak c_0-\mathfrak c_1|
-                      +|B-B_0-B_1|\le C\lambda^{1.20}.              \tag{22}
-\]
+                      +|B-B_0-B_1|\le C\lambda^{1.20}.
+\end{equation}
 In fact subtract the frozen integrands in the three equations.
 Each algebraic coefficient change, including those in
-$\mathfrak a(VB)$, gains at least $\lambda^{.67}$ by (16).
-The $f'_2$ integral gains $\lambda^{1.25-\kappa}$ by (20).
+$\mathfrak a(VB)$, gains at least $\lambda^{.67}$ by \eqref{eq:g10-16}.
+The $f'_2$ integral gains $\lambda^{1.25-\kappa}$ by \eqref{eq:g10-20}.
 
 \step{Improving the incoming bounds.}
 The initial difference of logarithms is zero, and
@@ -917,19 +911,19 @@ with the vector difference acting on the logarithm. The
 outgoing bounds and transport growth rate at most $.02$ give
 $O(\lambda^{.98})$. In the $\bar\eta-\bar\eta_0$ equation
 the coefficient on this difference is $-I-Y$, apart from small
-drift and rotation terms. By (16) and stationarity the remaining
-source is bounded by $z_3+C\lambda^{.83}$. Use (13) and (21)
+drift and rotation terms. By \eqref{eq:g10-16} and stationarity the remaining
+source is bounded by $z_3+C\lambda^{.83}$. Use \eqref{eq:g10-13} and \eqref{eq:g10-21}
 with $i=2$, $\beta=.02$ to obtain
 $C\lambda^{.83}+Ce\lambda^{.75}$.
 
-For $Y-Y_0-Y_1$ subtract the equation with defect (15).
+For $Y-Y_0-Y_1$ subtract the equation with defect \eqref{eq:g10-15}.
 The linearization of $-Y-Y^2-4PY$ in $Y$ at $(-I,0)$ is
-\emph{positive} identity. For $a_0,d$ small, (16) and the
+\emph{positive} identity. For $a_0,d$ small, \eqref{eq:g10-16} and the
 angular transport estimate bound the growth rate by $1.02$.
 The remaining sources are bounded by $z_4+C\lambda^{1.20}$
-by (15), (22). In particular the drift difference
+by \eqref{eq:g10-15}, \eqref{eq:g10-22}. In particular the drift difference
 $B-B_0-B_1$ acts on the known $Y_0+Y_1$.
-Now (13) and (21) with $i=3$ and $\beta=1.02$ give
+Now \eqref{eq:g10-13} and \eqref{eq:g10-21} with $i=3$ and $\beta=1.02$ give
 \[
            |Y-Y_0-Y_1|\le C\lambda^{1.20}+Ce\lambda^{1.125}.
 \]
@@ -937,17 +931,17 @@ Here $\alpha_3/2=1.125$ is strictly above $1.02+.01$.
 A source of just first order would fail this estimate. This is
 why both $F_1$ and $Y_1$ were subtracted.
 
-All five bounds in (16) have improved by a strict power for
+All five bounds in \eqref{eq:g10-16} have improved by a strict power for
 small enough strip width. On each finite $\tau$ interval the
-qualitative estimates of GC-010c give continuity of the weighted
-ratios at the lower edge and (13) gives strict starting values.
-The usual first-contact argument, localized as in GC-016e, now
-proves (16) and (19) throughout the singular strip on which the
+qualitative estimates of \S\ref{sec:subtraction-of-the-boundary-profiles} give continuity of the weighted
+ratios at the lower edge and \eqref{eq:g10-13} gives strict starting values.
+The usual first-contact argument, localized as in \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere}, now
+proves \eqref{eq:g10-16} and \eqref{eq:g10-19} throughout the singular strip on which the
 solution is available.
 
-\subsubsection{Smallness relative to the full flat solution}
+\subsubsection{Smallness relative to the full flat solution}\label{sec:smallness-relative-to-the-full-flat-solution}
 
-The increments in (16) include nonzero flat contributions even
+The increments in \eqref{eq:g10-16} include nonzero flat contributions even
 as $d$ tends to zero. Denote the flat solution by a superscript
 $\circ$, so in particular
 \[
@@ -958,11 +952,11 @@ $\circ$, so in particular
 
 \step{Curvature.}
 Integrate the $V$ equations for the residuals in order $M-1$.
-Use (20) for the differentiated terms up to the derivative of
-$f'_3$ in $V f'_4$, and (17)--(18) for all other terms.
+Use \eqref{eq:g10-20} for the differentiated terms up to the derivative of
+$f'_3$ in $V f'_4$, and \eqref{eq:g10-17}--\eqref{eq:g10-18} for all other terms.
 In $Vp$ the integral of the forcing has power $1-.39=.61$.
 The differentiated $f'_0$ term gains $.65-\kappa$ and the
-nonderivative terms allow the extra $.02$ loss in (17).
+nonderivative terms allow the extra $.02$ loss in \eqref{eq:g10-17}.
 In $VR$ the $f'_0$ term allows the same loss. In $VQ$ the
 $f'_1$ and $\nabla f'_2$ terms start with powers $.90-\kappa$
 and $1.25-\kappa$. In $VF$ the diagonal coefficient is
@@ -976,19 +970,19 @@ integrable, so Gronwall applies. We obtain
 In $\mathcal D A$ the diagonal damping is at least $.95$
 including the small drift and coefficient commutators at
 order $M-2$. Use the first of these estimates for the
-angular derivative of $f'_1$, together with (13) and (18),
+angular derivative of $f'_1$, together with \eqref{eq:g10-13} and \eqref{eq:g10-18},
 along the incoming characteristic. This gives
-\[
-                    |A-A_*|_{M-2}\lesssim e\lambda^{-.10}.        \tag{23}
-\]
+\begin{equation}\label{eq:g10-23}
+                    |A-A_*|_{M-2}\lesssim e\lambda^{-.10}.
+\end{equation}
 In particular $p,R,Q,F$ are $O(e\lambda^{-.002})$.
 Only $A_*$ has a crude upper bound nonintegrable in the $V$
-direction. At each fixed nonzero seed, (14)--(15) of GC-017
+direction. At each fixed nonzero seed, \eqref{eq:g17-14}--\eqref{eq:g17-15} of \S\ref{sec:axial-data-and-transport-of-the-frozen-shear}
 do give integrability at the available orders, as also used
-in MS-R6.
+in \S\ref{sec:separation-of-the-marked-data-at-the-rough-cut}.
 
 \step{Torsions, lapse and lower-order fields.}
-We can now use the $VY$ equation of (6) with spare angular
+We can now use the $VY$ equation of \eqref{eq:g10-6} with spare angular
 regularity and thus avoid the growing incoming equation for
 this comparison. First control $m-1$ and both torsions.
 At angular order $M-2$ take the group
@@ -1008,7 +1002,7 @@ source is bounded by
           +d(\lambda^{.99}+|\mathfrak c-\mathfrak c_0|_{M-2}
                                   +|B-B_0|_{M-2})\big)
 \]
-using (16). Let $\mathcal N$ be the supremum of the group
+using \eqref{eq:g10-16}. Let $\mathcal N$ be the supremum of the group
 norms divided by $\lambda^{.60}$ on a finite strip.
 The outgoing integrals are at most
 $C(e+a_0^{.60}\mathcal N)\lambda^{.98}$.
@@ -1025,28 +1019,27 @@ and its $V$ derivative is
                          -m f'_0-(m-\Omega_*^2)A_* .
 \]
 The last term is $O(d\lambda^{-.05})$ since its coefficient
-contains $W-W_0$. Integrate using (23), (4) and Gronwall with
+contains $W-W_0$. Integrate using \eqref{eq:g10-23}, \eqref{eq:g10-4} and Gronwall with
 integrable coefficients. Then integrate $VU,V\mathfrak a$,
 and finally $VY$ at order $M-3$, using one derivative of
 $\bar\eta$. This gives
-\[
+\begin{equation}\label{eq:g10-24}
  \begin{aligned}
  |X-X^\circ|_{M-3}&\lesssim e\lambda^{-.01},\\
  |G-G^\circ|_{M-3}&\lesssim e,\qquad
          G\in\{U,Y,\eta,\bar\eta,\mathfrak a,\mathfrak c,P,B,W\}.
- \end{aligned}                                                       \tag{24}
-\]
+ \end{aligned}
+\end{equation}
 The same integrations give $O(e\lambda^{.55})$ for the
 differences of the increments in the second line from their flat
 increments. For $X-X^\circ-H_*$ the increment after subtracting
 its value at the boundary is $O(e\lambda^{.80})$.
 These statements use the reduced angular orders.
 
-
-\subsection{GC-010f. Commuting both null directions}
+\subsection{Commuting both null directions}\label{sec:commuting-both-null-directions}
 
 Angular control alone does not give the Cartesian radial
-derivatives in (1). We next recover conormal estimates using
+derivatives in \eqref{eq:g10-1}. We next recover conormal estimates using
 the null equations. Define
 \[
  \mathcal G=\{U,\mathfrak a,\mathfrak c,B,W,\eta,\bar\eta,Y,P,Q,F\},
@@ -1054,19 +1047,19 @@ the null equations. Define
 \]
 The boundary values are in the fixed frame, so $DG_0=TG_0=0$.
 
-\begin{lemma}[Mixed derivatives]
+\begin{lemma}[Mixed derivatives]\label{lem:mixed-derivatives}
 For an integer $k$ take $M\ge4k+12$ with the additional initial
 and qualitative reserves above. For $j+b\le k$ let $L_{jb}=D^jT^b$.
 At angular order at least $M-4-4(j+b)$ one has
-\[
+\begin{equation}\label{eq:g10-25}
  \begin{aligned}
  |L_{jb}\Delta G|&\lesssim_k e\lambda^{.50}
                                            &&(G\in\mathcal G),\\
  |L_{jb}(X-X^\circ)|+|L_{jb}p|+|L_{jb}R|
                               &\lesssim_k e\lambda^{-.02},\\
  |L_{jb}(A-A_*)|&\lesssim_k e\lambda^{-.56}.
- \end{aligned}                                                       \tag{25}
-\]
+ \end{aligned}
+\end{equation}
 In products $m$ and its derivatives cost at most
 $C_k\lambda^{-.001}$. More precisely
 \[
@@ -1078,8 +1071,8 @@ $C_k\lambda^{-.001}$. More precisely
 \begin{proof}
 The assertions for $m=\lambda^{-2\kappa}W^2$ follow at each
 order from the corresponding $W$ estimates. Order zero follows
-from (23), (24), their increment bounds and the residual estimates
-preceding (23). Use $[D,T]=0$ and
+from \eqref{eq:g10-23}, \eqref{eq:g10-24}, their increment bounds and the residual estimates
+preceding \eqref{eq:g10-23}. Use $[D,T]=0$ and
 $[D,\nabla^q]=[T,\nabla^q]=0$. Suppose the assertions hold at
 orders below $k>0$. We specify the order of recovery to avoid
 requiring estimates of any unknown derivative at the new order
@@ -1099,8 +1092,8 @@ themselves are $O(\lambda)$.
 
 In the equations for $X,p,R$ at most one factor is from
 $X,p,R$ or their derivatives. The other factors come from
-$\mathcal G$, apart from the geometric terms in (6).
-For $A-A_*$ use (11). Each term with $A_*$ or one angular
+$\mathcal G$, apart from the geometric terms in \eqref{eq:g10-6}.
+For $A-A_*$ use \eqref{eq:g10-11}. Each term with $A_*$ or one angular
 derivative of it has a difference in $\mu,P,B,\mathfrak c$
 from its boundary value. Thus it costs at most
 $Ce\lambda^{-1-.001+.50}$. The product $HR$ costs at most
@@ -1112,7 +1105,7 @@ For $VG=\mathcal V_G$ apply $k-1$ derivatives to
 $TG=\lambda\mathcal V_G$. This gives the remaining mixed
 derivatives and the pure $T^k$ estimates of
 $X,p,R,Q,F,U,\mathfrak a,\mathfrak c,B,\eta,Y,P$,
-using (6) for $Y$ and (8) for the connections. Mixed derivatives
+using \eqref{eq:g10-6} for $Y$ and \eqref{eq:g10-8} for the connections. Mixed derivatives
 of $\bar\eta,W,A$ were obtained in Step 1.
 
 For the fields of $\mathcal G$ on this list no $A$ occurs.
@@ -1120,7 +1113,7 @@ After subtracting flat terms their expressions have the factor
 $\lambda$ times at worst $Ce\lambda^{-.05}$, including the
 cost of $m$, products and angular derivatives. In $TX,Tp,TR$
 the terms with $A$ and $\nabla A$ carry $\lambda m$.
-By (4) and the previous induction level for $A-A_*$ these
+By \eqref{eq:g10-4} and the previous induction level for $A-A_*$ these
 cost at most $Ce\lambda^{-.005}$. All other terms, including
 products of two fields among $X,p,R$, carry the same
 $\lambda m$, so the exponent loss does not accumulate with $k$.
@@ -1139,7 +1132,7 @@ Obtain $T^k\bar\eta$ from $2\nabla\log W-\eta$ at the cost of
 one angular derivative.
 
 Finally commute $T^k$ into the incoming equation for $A-A_*$
-after subtracting (11). The terms with $A_*$ gain
+after subtracting \eqref{eq:g10-11}. The terms with $A_*$ gain
 $\lambda^{.50}$ from the differences in $\mu,P,B,\mathfrak c$
 and their now controlled $T$ derivatives. The terms
 $T^iB\cdot\nabla^q T^{k-i}(A-A_*)$, $i\ge1$, use the
@@ -1149,24 +1142,24 @@ The product $HR$ also contributes $H T^kR$, bounded by
 $Ce\lambda^{-.04}$. Step 2 gives both estimates.
 Consequently the source is bounded by $Ce\lambda^{-.56}$.
 The incoming damping at least $.95$ exceeds $.56$.
-Integration at fixed $v$ gives (25) from the initial estimate
-of $T^k(A-A_*)$ in (13). The same damping would be insufficient
+Integration at fixed $v$ gives \eqref{eq:g10-25} from the initial estimate
+of $T^k(A-A_*)$ in \eqref{eq:g10-13}. The same damping would be insufficient
 for an unsubtracted term of size $\lambda^{-1+2\kappa}$.
 
 \step{4. Pure $D$ derivatives in the remaining outgoing equations.}
 We still need $U,\eta,\mathfrak a,B,P,\mathfrak c,F$.
 For the integral of $VG=\mathcal V_G$ the differentiation rule is
-\[
+\begin{equation}\label{eq:g10-26}
  D^k(G-G_0)(\tau,\lambda)
-           =\int_0^\lambda(D+1)^k\mathcal V_G(\tau,x)\,dx .        \tag{26}
-\]
+           =\int_0^\lambda(D+1)^k\mathcal V_G(\tau,x)\,dx .
+\end{equation}
 Indeed write the integral as
 $\lambda\int_0^1\mathcal V_G(\tau,\lambda y)\,dy$ and act by $D$
-in the two arguments together. Use (26) first for $U$ with
+in the two arguments together. Use \eqref{eq:g10-26} first for $U$ with
 $D^kX,D^kW$ already controlled. Then use angular differentiation
-of $\log W$ and $D^k\bar\eta$ for $D^k\eta$. Apply (26) to
+of $\log W$ and $D^k\bar\eta$ for $D^k\eta$. Apply \eqref{eq:g10-26} to
 $\mathfrak a,B,P$, next to $\mathfrak c$ using $VB$ from
-(5), and finally to $F$ using the angular derivative of
+\eqref{eq:g10-5}, and finally to $F$ using the angular derivative of
 $D^kQ$ from Step 1.
 
 In this order the differentiated integrands involve only
@@ -1178,7 +1171,7 @@ and the linear coefficients are $O(x^{-.05})$.
 No $D^k A$ is needed. Gronwall gives increments
 $O(e\lambda^{.95})$ after the flat subtraction.
 
-To justify (26) also for a field entering its own integrand,
+To justify \eqref{eq:g10-26} also for a field entering its own integrand,
 compare the Volterra equations along
 $(\tau,\lambda)\mapsto(\tau+h,e^h\lambda)$.
 After rescaling to $0<y<1$ the kernel and the differentiated
@@ -1197,17 +1190,16 @@ For example $T^k A$ takes one derivative of $T^k p$, which
 uses one derivative of $T^{k-1}A$, and $D^k F$ takes one
 derivative of $D^k Q$, given by a first-order equation.
 Recovering either torsion takes one derivative of the lapse.
-Equation (8) introduces no further derivative of the frame
+Equation \eqref{eq:g10-8} introduces no further derivative of the frame
 or its angular connection. This proves the stated order count.
 \end{proof}
 
-
-\subsection{GC-010g. The regular region and Cartesian derivatives}
+\subsection{The regular region and Cartesian derivatives}\label{sec:the-regular-region-and-cartesian-derivatives}
 
 \begin{proof}[Completion of the proof of the spatial estimates]
-On $\lambda=a_0$, (25) bounds all required angular and
+On $\lambda=a_0$, \eqref{eq:g10-25} bounds all required angular and
 $\partial_\tau|_\lambda=D-T$ derivatives of the differences from
-Minkowski space by $C_{a_0,k}e$. For $A$ also use (4), (11).
+Minkowski space by $C_{a_0,k}e$. For $A$ also use \eqref{eq:g10-4}, \eqref{eq:g10-11}.
 To propagate these bounds from $a_0$ to any fixed
 $\lambda_{\rm end}\le L$ in the chart, set
 \[
@@ -1218,21 +1210,21 @@ Here $\xi\ge0$, $\partial_\xi=\partial_\tau|_\lambda$ on the
 initial cut, and $\xi=0$ is an outflow boundary.
 
 \step{Symmetric system.}
-Use (5), (8) for the geometric fields, evolving $Y$ in the
+Use \eqref{eq:g10-5}, \eqref{eq:g10-8} for the geometric fields, evolving $Y$ in the
 $D_B$ direction. For curvature add the four paired systems
-(10) after weighting their $D_B$ equations by $m$ and their
+\eqref{eq:g10-10} after weighting their $D_B$ equations by $m$ and their
 $V$ equations by one, retaining the $1/2$ factors for the
 extremes. For a component appearing twice, add its two
 equations before taking the estimate. Replace every angular
 derivative of $\log W$ by the torsion sum divided by two.
 The resulting system is symmetric hyperbolic in $\lambda$.
 Indeed the angular symbol is symmetric by the pairings in
-(10). The $\lambda$ matrix is positive definite with factors
+\eqref{eq:g10-10}. The $\lambda$ matrix is positive definite with factors
 $m\lambda$ or one, or positive sums, up to fixed multipliers.
 The $\xi$ speeds lie in $[-1/\lambda,0]$. The geometric
 equations have diagonal principal parts with the same speed
 bounds. The absence of hidden derivatives in the coefficients
-uses (8).
+uses \eqref{eq:g10-8}.
 
 \step{Uniformity towards $\xi=\infty$.}
 First suppose the indicated cylinder lies in the regular
@@ -1262,14 +1254,14 @@ below a small fixed constant this yields
                                       (E_J(\lambda)+\kappa^2).
 \]
 The last term accounts for $\lambda^{-2\kappa}$ in $m$ and
-$D_B\log W=\kappa-2P$. By (25), with the indicated reserve,
+$D_B\log W=\kappa-2P$. By \eqref{eq:g10-25}, with the indicated reserve,
 $E_J(a_0)\le Ce^2$. Gronwall and small $d$ close the estimate
 independently of $l$. The equations recover the mixed
 $\lambda$ derivatives. When a cylinder is not known up to
-the endpoint, the shrinking wedge argument of GC-016e proves
+the endpoint, the shrinking wedge argument of \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere} proves
 the same estimates there, using only its characteristic past.
 Continuation of the actual vacuum solution is proved separately
-in GC-018.
+in \S\ref{sec:existence-on-the-exterior-rectangles}.
 
 \step{Cartesian conversion.}
 In $(t,s,\theta)$ coordinates the metric is
@@ -1287,46 +1279,45 @@ of $D,V$. On each fixed-factor shell put
 $(t,x)=(R\tilde t,R\tilde x)$ and divide the pulled-back
 metric by $R^2$. At $|\tilde x|\simeq1$ the Cartesian
 coefficients differ from those of Minkowski space by $Ce$
-through order $n+1$, by (25) and the regular estimate.
+through order $n+1$, by \eqref{eq:g10-25} and the regular estimate.
 The unit normal and second fundamental form are smooth functions
 of these coefficients and their first derivatives, with the
 usual inverse length factor for $k$ on returning to the
-original scale. This proves (1). The angular coordinates of
+original scale. This proves \eqref{eq:g10-1}. The angular coordinates of
 RSR Lemma 8.2 agree with the original ones along the slice by
 the initial choice there. The conversion takes no derivatives
 of the new shift across the singular axis.
 \end{proof}
 
+\section{Compatibility and localization of the exterior problem}\label{sec:compatibility-and-localization-of-the-exterior-problem}
 
-\section{GC-016. Compatibility and localization of the exterior problem}
-
-\subsection{GC-016a. Recovery of the data from a matched solution}
+\subsection{Recovering the data of a matched solution}\label{sec:recovering-the-data-of-a-matched-solution}
 
 Here is a converse useful for comparing prescriptions. It concerns
 a reference with specified characteristic structure, beyond the
 asymptotic conclusions of SR Theorem 1.3. The arXiv versions and
-line locators are those of GC-028. The RSR exterior theorem was
+line locators are those of \S\ref{sec:geometric-data-on-the-two-initial-characteristics}. The RSR exterior theorem was
 published with DOI 10.4007/annals.2023.198.1.3. We have not compared
 the numerical displays with the journal version.
 
-\begin{proposition}[The constant forcing is determined by the match]
+\begin{proposition}[The constant forcing is determined by the match]\label{prop:the-constant-forcing-is-determined-by-the-match}
 At the original scale, before retaining only $u\ge-a_0^2$, take
 the homogeneous incoming $(g_0,B_0,W_0)$ and the outgoing data
 type of RSR Proposition 5.4, with $W=W_0$ on $u=-1$ and the
 moving-metric shear prescription. Assume that the profile vanishes
 at $\lambda=a_0$ as in RSR Lemma 5.3 and that
-\[
+\begin{equation}\label{eq:g16-1}
  \partial_\lambda\!\left[
         \lambda\partial_\lambda H_*+(\mathscr L_{B_0}-4P_0)H_*
-                   \right]=0,\qquad 2P_0=\kappa-B_0\log W_0 .      \tag{1}
-\]
+                   \right]=0,\qquad 2P_0=\kappa-B_0\log W_0 .
+\end{equation}
 Suppose that the solution has the angular and trace regularity
 of the characteristic construction on compact portions of the
 entire original axis. On $-a_0^2\le u<0$, $v=0$, suppose that
 it has an actual homogeneous $C^1$ match with the interior in
 the lapse-renormalized coordinates of SR \S{}18 and Theorem 18.1.
 Then the regular corner equations and the profile equation are
-precisely GC-010 (2)--(3).
+precisely \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-2}--\eqref{eq:g10-3}.
 \end{proposition}
 
 \begin{proof}
@@ -1339,10 +1330,10 @@ orthonormal frame determine $X_0$, since
 $\partial_{\widehat v}=\Omega^{-2}\partial_v$ and the induced
 metric retains the same angular components.
 The normalized torsion is determined by $h_i=-\eta_i/r$
-in GC-011 (10) at the boundary. This uses only the tangent
+in \S\ref{sec:past-annuli-of-the-singular-reference} \eqref{eq:g11-10} at the boundary. This uses only the tangent
 screen, affine null normal and conjugate generator paired to
 $-2$. Equivalently compare the first transverse derivative of
-the mixed metric component in GC-028b. Hence $X_0,\eta_0$ here
+the mixed metric component in \S\ref{sec:the-constraint-equations-and-first-transverse-derivatives}. Hence $X_0,\eta_0$ here
 agree with the interior limits.
 
 By exact self-similarity their normalized components using
@@ -1374,20 +1365,20 @@ $\tau$ intervals. No transverse derivative of the singular lapse
 is involved. Each equation is a linear transport once the preceding
 fields are known. The stationary values on the final segment solve
 these equations. Uniqueness backwards over a finite interval
-extends them to $\tau=0$. This proves GC-010 (2) and the
+extends them to $\tau=0$. This proves \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-2} and the
 stationary shear relation without a separate prescription of
 the corner torsion.
 
-\step{The constant in (1).}
+\step{The constant in \eqref{eq:g16-1}.}
 On $u=-1$ the coordinate shear is
 $(H_*)_{C(A}(g_0^{-1})^{CD}g_{B)D}$.
 The coefficient map tends to the identity as $\lambda\to0$,
 so it is invertible near zero and $H_*\to H_0$ in the available
-angular spaces. If the bracket in (1) is $F(\theta)$,
+angular spaces. If the bracket in \eqref{eq:g16-1} is $F(\theta)$,
 $\lambda\partial_\lambda H_*$ tends to
 $F-(\mathscr L_{B_0}-4P_0)H_0$ in one lower angular order.
 A nonzero limit contradicts convergence by integration in
-$\log\lambda$. Thus $F$ is exactly the right side of GC-010 (3).
+$\log\lambda$. Thus $F$ is exactly the right side of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-3}.
 \end{proof}
 
 This converse uses no uniform smallness of $H_0$. For example,
@@ -1399,43 +1390,43 @@ matched boundary. For the direct construction we impose the
 geometric prescription from the start. The proposition neither
 assumes nor proves the existence of an externally supplied match.
 
-\subsection{GC-016b. Choice of finite orders and constants}
+\subsection{Choice of finite orders and constants}\label{sec:choice-of-finite-orders-and-constants}
 
 We detail the order of choices to separate uniform estimates
 from arguments at one fixed seed.
 \begin{enumerate}
 \item Fix a final comparison and trace order $m$, then
-$k\ge\max(80,2m+20)$ or larger for MS-2. Choose $J$ larger than
+$k\ge\max(80,2m+20)$ or larger for \S\ref{sec:curvature-and-connection-in-the-parallel-frame}. Choose $J$ larger than
 all required spatial, conormal and regular collar orders,
 including those for the tube comparisons and Sobolev embeddings.
-\item For GC-010 choose $M>4(J+8)+12$, leaving a reserve after
+\item For \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} choose $M>4(J+8)+12$, leaving a reserve after
 using $D,T$ derivatives on the initial cut of the regular
 system. Allow, for example, twenty further usable angular
 orders for the initial constraints and qualitative bounds there.
 The larger data reserves for proving those qualitative bounds
-are in GC-018d and GC-027j. For a supplied solution require
-the orders in GC-023, accounting for the reductions from
+are in \S\ref{sec:first-contact-and-continuation} and \S\ref{sec:order-of-differentiation-and-small-parameters}. For a supplied solution require
+the orders in \S\ref{sec:interior-bounds-for-the-marked-prescription}, accounting for the reductions from
 $N_0,N_1,N_2$ and for three-dimensional Sobolev embedding.
 These are requirements on the choice of family.
 \item Fix shape and width parameters compatible with these
-orders. Take $\gamma$ sufficiently small for GC-017c and d.
+orders. Take $\gamma$ sufficiently small for \S\ref{sec:the-shear-equation-and-its-frozen-evolution} and d.
 For the supplied interior take $\check p$ sufficiently small
 after fixing the orders. A finite composition of the angular
-maps, frames and operators of GC-011 (6) has a finite total
+maps, frames and operators of \S\ref{sec:past-annuli-of-the-singular-reference} \eqref{eq:g11-6} has a finite total
 number of loss factors. For a desired total loss $\eta_*>0$
 assign the elementary estimates losses below $\eta_*/C_J$.
 Indeed multiplication adds losses, integration of $x^{-\alpha}$
 for $\alpha<1/2$ gives $x^{1-\alpha}/(1-\alpha)$, and one
 derivative of a reciprocal introduces two reciprocal factors
 and a differentiated original factor. Induction thus gives a
-finite $C_J$. The negative exponents in GC-023 are bounded at
+finite $C_J$. The negative exponents in \S\ref{sec:interior-bounds-for-the-marked-prescription} are bounded at
 fixed order by a constant times
 $\check p+|\kappa|+\sqrt{\epsilon_{\rm SR}}$. For the direct
-construction after the fixed point use GC-027g. Choose these
+construction after the fixed point use \S\ref{sec:the-incoming-optical-parameter-and-the-two-radial-endpoints}. Choose these
 losses once to fit, for instance, within $1/100$.
 \item Choose $a_0$ small enough for the singular strip. The
 bounds on $g_0-q,B_0,W_0-1,\eta_0,C_0-2,P_0$ follow from
-GC-027a on the input balls, and from GC-023 and GC-017b in the
+\S\ref{sec:the-constraint-problem-in-conformal-coordinates} on the input balls, and from \S\ref{sec:interior-bounds-for-the-marked-prescription} and \S\ref{sec:twist-curvature-and-mass-on-the-incoming-cone} in the
 given-interior case. In the normalized SR gauge $W_0=1$ and
 $P_0=\kappa/2$. For the latter family take
 $d=C\epsilon^{c_0}$ with fixed $c_0>0$. For the preliminary
@@ -1443,23 +1434,23 @@ ball take $d=C(\delta_0+\epsilon)$. Make the radii small and
 then the amplitude small, so $C_Jd\ll1/1000$ and
 $\kappa<10^{-5}$ for all the relevant finite constants.
 The ordinary upper transport bound with $O_J(d)$ coefficients
-in GC-010 (4) then holds on the entire punctured strip.
-\item The powers in GC-010 (19) are numerical. The exponential
+in \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-4} then holds on the entire punctured strip.
+\item The powers in \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-19} are numerical. The exponential
 $e^{-.02(\tau_*-\tau)}$ bounds every time integral of the
 fixed forcings independently of $\tau_*$. The same uniformity
-holds in (20)--(21). Qualitative constants, even ones diverging
+holds in \eqref{eq:g10-20}--\eqref{eq:g10-21}. Qualitative constants, even ones diverging
 as $\epsilon\downarrow0$, are used only for finiteness and
 the cutoff limit at fixed seed and fixed $\tau_*$. They are
-absent from the right side of (19). Regular-region constants
+absent from the right side of \eqref{eq:g10-19}. Regular-region constants
 may depend on the already fixed $a_0$. Thus the $d^{1/4}$ in
-(14), (18) and (24) still tends to zero as a positive power
+\eqref{eq:g10-14}, \eqref{eq:g10-18} and \eqref{eq:g10-24} still tends to zero as a positive power
 when $d\le C\epsilon^{c_0}$.
 \item For the exterior coordinate change, $m_0=\lambda^{-2\kappa}W^2$
 has $I=\int_0^\lambda m_0\asymp\lambda m_0$.
 The factors $W^{\pm1}$ have uniformly bounded conormal
 derivatives and small angular logarithmic derivatives. On
-the interior use the cancellation GC-011 (9) before dividing
-by $u$. The core estimates in GC-015 use fixed subballs
+the interior use the cancellation \S\ref{sec:past-annuli-of-the-singular-reference} \eqref{eq:g11-9} before dividing
+by $u$. The core estimates in \S\ref{sec:the-regular-cartesian-core-of-a-supplied-interior} use fixed subballs
 strictly in the timelike region, and homogeneity gives constants
 independent of the truncation scale. The possibly nonuniform
 Hölder exponent of the transverse shear is needed for the
@@ -1472,8 +1463,7 @@ background sufficiently small before the comparison. The
 reference is then fixed. Only the independent core scale tends
 to zero in the approximation of that reference.
 
-
-\subsection{GC-016c. The outgoing constraint in the power chart}
+\subsection{The outgoing constraint in the power chart}\label{sec:the-outgoing-constraint-in-the-power-chart}
 
 Use the power parameter on the exterior,
 \[
@@ -1481,7 +1471,7 @@ Use the power parameter on the exterior,
  \widehat\Omega=v^\kappa\Omega=r^\kappa W,\qquad
  \widehat e_4=v^\kappa e_4,\qquad \widehat e_3=v^{-\kappa}e_3 .
 \]
-It is affine along the initial outgoing generators. In GC-017d
+It is affine along the initial outgoing generators. In \S\ref{sec:matching-in-a-common-affine-chart}
 we will use an affine coordinate on all the outgoing sheets
 instead. On $v=0$ take $\widehat\Omega=r^\kappa W_0$,
 $\gamma=r^2g_0$ and $b=B_0/r$. Prescribe
@@ -1496,29 +1486,29 @@ For the other constraint put
 \]
 Its trace in $g$ vanishes identically for every positive
 definite metric $g$. Along $u=-1$ solve
-\[
+\begin{equation}\label{eq:g16-2}
  \begin{aligned}
  \partial_v g&=2m(Cg/2+\mathcal H(g)),\\
  \partial_v C&=-m(C^2/2+|\mathcal H(g)|_g^2),\qquad
                          (g,C)|_{v=0}=(g_0,C_0).
- \end{aligned}                                                       \tag{2}
-\]
+ \end{aligned}
+\end{equation}
 These are the metric equation and affine Raychaudhuri of
-GC-010. For $N>2$, on a fixed small $H^N$ ball of positive
+\S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior}. For $N>2$, on a fixed small $H^N$ ball of positive
 metrics about $g_0$ and a bounded neighborhood of $C=2$, the
 right sides and their Lipschitz constants in this norm are
 bounded by
 \[
              C_N v^{-2\kappa}(1+\|H_*\|_{H^N}^2).
 \]
-The integral is uniformly small on $[0,a_0]$ by GC-010 (4).
+The integral is uniformly small on $[0,a_0]$ by \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-4}.
 Picard iteration on the integral equations gives unique data
 with positive definite metric. The angular limits and bounded
 first $\widehat v$ derivatives follow from the finite limit of
 $H_*$ at fixed seed. This step needs no bounded second
 transverse derivative.
 
-\subsection{GC-016e. Estimates on the characteristic past of one sphere}
+\subsection{Estimates on the characteristic past of one sphere}\label{sec:estimates-on-the-characteristic-past-of-one-sphere}
 
 Call a region lower closed if it contains the entire rectangle
 from $(-1,0)$ to each of its points, with all angular spheres
@@ -1526,14 +1516,14 @@ understood. In the continuation argument such a region need
 not yet contain a full cylinder of the regular evolution.
 We show that the same estimates hold at every endpoint in it.
 
-On $\lambda\le a_0$ the triangle in GC-010d is precisely
+On $\lambda\le a_0$ the triangle in \S\ref{sec:four-weighted-energies-on-the-singular-strip} is precisely
 the lower characteristic rectangle of its endpoint. The fixed
-profile identities (14)--(15) of GC-010 are available
+profile identities \eqref{eq:g10-14}--\eqref{eq:g10-15} of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} are available
 independently on the whole range by the initial-sheet argument
-in GC-010c. Thereafter every integral in (19)--(25) lies
-within this rectangle or a subrectangle. To close (16) take
+in \S\ref{sec:subtraction-of-the-boundary-profiles}. Thereafter every integral in \eqref{eq:g10-19}--\eqref{eq:g10-25} lies
+within this rectangle or a subrectangle. To close \eqref{eq:g10-16} take
 a compact lower rectangle on which the qualitative estimates
-of GC-018c are available. The weighted ratios extend
+of \S\ref{sec:ordinary-derivatives-and-spacelike-continuation} are available. The weighted ratios extend
 continuously with value zero at the incoming edge by the
 finite-cutoff estimates, and start strictly on the outgoing
 edge. Use sublevels of $\tau+\lambda$, for which both
@@ -1541,27 +1531,27 @@ $D(\tau+\lambda)$ and $V(\tau+\lambda)$ are positive.
 The strict improvements at each endpoint prove the bounds by
 continuity, with constants independent of the chosen rectangle.
 
-\begin{lemma}[Regular wedge]
+\begin{lemma}[Regular wedge]\label{lem:regular-wedge}
 Let $J'\ge10$ be at least three above the desired pointwise order.
 On $a_0\le\lambda\le L$, $v\le a_0$, the regular estimate of
-GC-010g through that order holds in a lower closed region,
+\S\ref{sec:the-regular-region-and-cartesian-derivatives} through that order holds in a lower closed region,
 using only the lower rectangle of each endpoint.
 \end{lemma}
 
 \begin{proof}
 For $(\lambda_*,\xi_*)$ use
-\[
+\begin{equation}\label{eq:g16-3}
  a_0\le\lambda\le\lambda_*,\qquad
-            \xi_*\le\xi\le\xi_*+\log(\lambda_*/\lambda).           \tag{3}
-\]
+            \xi_*\le\xi\le\xi_*+\log(\lambda_*/\lambda).
+\end{equation}
 The left edge is $v=v_*$ and the right edge is $u=u_*$.
 The wedge and its initial base lie in the given rectangle.
 All required one-sided derivatives on its base are bounded
-by GC-010 (25), with the chosen reserve. At artificial upper
+by \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-25}, with the chosen reserve. At artificial upper
 boundaries one can take limits from strict inequalities.
 
 Write $Z$ for the differences from the flat unknowns in the
-symmetric system of GC-010g. The matrices of $\partial_\lambda$
+symmetric system of \S\ref{sec:the-regular-region-and-cartesian-derivatives}. The matrices of $\partial_\lambda$
 and $\partial_\xi$ are
 \[
            M_0=M_V+\lambda M_D,\qquad -M_V/\lambda .
@@ -1579,7 +1569,7 @@ angular lapse gradient has been eliminated by the torsion sum.
 Commute all words $\partial^I$ in
 $\partial_\lambda,\partial_\xi,\nabla^q$ through order $J'$.
 Bootstrap pointwise smallness of $Z$ through order
-$j_0=\lfloor J'/2\rfloor+1$. Use the energy on a slice of (3),
+$j_0=\lfloor J'/2\rfloor+1$. Use the energy on a slice of \eqref{eq:g16-3},
 \[
  E(\lambda)=\sum_{|I|\le J'}\int
            \langle M_0\partial^I Z,\partial^I Z\rangle\,d\xi\,dA_q .
@@ -1601,11 +1591,11 @@ $M_V/\lambda$ on the left and
 $M_0/\lambda-M_V/\lambda=M_D$ on the right. Summing the
 nonnegative fluxes over all derivatives, integration and
 Gronwall give
-\[
+\begin{equation}\label{eq:g16-4}
  E(\lambda')+\mathcal F_V+\mathcal F_D
     \le Ce^2+C\int_{a_0}^{\lambda'}(E(\lambda)+\kappa^2)\,d\lambda
-    \le C'e^2,\qquad \lambda'\le\lambda_* .                      \tag{4}
-\]
+    \le C'e^2,\qquad \lambda'\le\lambda_* .
+\end{equation}
 Here $\kappa\lesssim e$ and the evolution interval is bounded.
 Each unknown has an edge controlling it. On that edge
 differentiate tangentially by $\partial_\lambda$ on the left
@@ -1613,7 +1603,7 @@ or $\partial_\lambda-\lambda^{-1}\partial_\xi$ on the right.
 For $|I|\le J'-3$, integrate that derivative of $\partial^I Z$
 from the initial base to the tip in angular $H^2(q)$.
 The two extra angular derivatives and the tangential derivative
-fit the flux in (4). Hence Cauchy--Schwarz bounds the integral
+fit the flux in \eqref{eq:g16-4}. Hence Cauchy--Schwarz bounds the integral
 by $Ce$, and the base value is already $O(e)$. Angular
 embedding now gives pointwise $O(e)$ at the tip.
 This strictly improves the bootstrap since $j_0\le J'-3$.
@@ -1623,8 +1613,7 @@ each point stays in its sublevel, so continuity closes the
 estimate.
 \end{proof}
 
-
-\section{GC-001. Uniqueness in a fixed double-null gauge}
+\section{Uniqueness in a fixed double-null gauge}\label{sec:uniqueness-in-a-fixed-double-null-gauge}
 
 We shall use uniqueness on rectangles both for gluing the local
 solutions and for comparing developments admitted in the same
@@ -1641,7 +1630,7 @@ We derive all curvature evolution identities needed for the
 proof directly below. For a different class see also Zhou,
 \emph{Trapping the vacuum naked singularity}, \S{}19.
 
-\subsection{The fixed-gauge class}
+\subsection{The fixed-gauge class}\label{sec:the-fixed-gauge-class}
 
 On a finite rectangle $[a,A]\times[c,C]\times\Sph$ write
 \[
@@ -1660,7 +1649,7 @@ curvature and $d$ angular exterior differentiation. Set
  \end{aligned}
 \]
 
-\begin{proposition}[Rectangle uniqueness]
+\begin{proposition}[Rectangle uniqueness]\label{prop:rectangle-uniqueness}
 Suppose $\gamma,b,\Omega$ are continuous, $\gamma$ is uniformly
 positive definite and $\Omega$ has a positive lower bound.
 Assume for $s\ge7$ that
@@ -1766,7 +1755,6 @@ taking the one-sided limits established above and integrating
 in the other variable. They also determine $K,T,\mu,\bar\mu$
 there. Weak angular differentiation gives all needed angular
 traces in a finite atlas.
-
 
 \step{A closed first-order system.}
 Use the lists
@@ -1936,17 +1924,16 @@ Whether another extension admits such optical coordinates is
 a separate geometric question. In particular the end of a
 coordinate system need not be a spacetime singularity.
 
-
-\section{GC-018. Construction of the exterior on compact lower rectangles}
+\section{Existence on the exterior rectangles}\label{sec:existence-on-the-exterior-rectangles}
 
 We construct the near exterior from the two initial sheets of
-GC-017 and GC-016c. The proof uses smooth characteristic and
+\S\ref{sec:axial-data-and-transport-of-the-frozen-shear} and \S\ref{sec:the-outgoing-constraint-in-the-power-chart}. The proof uses smooth characteristic and
 spacelike local existence, the preceding fixed-gauge uniqueness,
-and the estimates of GC-010 and GC-016e. In particular the
+and the estimates of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} and \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere}. In particular the
 proof of the angular and trace bounds does not invoke a rough
 exterior existence or regularity theorem of RSR.
 
-Fix $a_0,L$ as in GC-016e. Use the power parameter $y$ and the
+Fix $a_0,L$ as in \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere}. Use the power parameter $y$ and the
 translated incoming parameter $x$,
 \[
  \begin{aligned}
@@ -1956,7 +1943,7 @@ translated incoming parameter $x$,
  \end{aligned}
 \]
 where $y_*$ corresponds to $v_*$ and $x_*=u_*+1$.
-Throughout GC-018 the lapse $\Omega=v^\kappa\Omega_{\rm old}$
+Throughout \S\ref{sec:existence-on-the-exterior-rectangles} the lapse $\Omega=v^\kappa\Omega_{\rm old}$
 and the Ricci coefficients are in the power chart.
 The incoming data are
 \[
@@ -1964,22 +1951,22 @@ The incoming data are
        \Omega=r^\kappa,\qquad r=-u,\qquad
                        \zeta|_{x=y=0}=\eta_0 .
 \]
-The outgoing data have $\Omega=1$ and are given by GC-016 (2)
-with the exact profile of GC-017 (15). The prescribed incoming
+The outgoing data have $\Omega=1$ and are given by \S\ref{sec:compatibility-and-localization-of-the-exterior-problem} \eqref{eq:g16-2}
+with the exact profile of \S\ref{sec:axial-data-and-transport-of-the-frozen-shear} \eqref{eq:g17-15}. The prescribed incoming
 metric and shift determine the incoming shear. The corner
-outgoing expansion has precisely the value used in (2).
+outgoing expansion has precisely the value used in \eqref{eq:g18-2}.
 The corner constraint and the outgoing ODE imply the two
 Raychaudhuri equations.
 
-\begin{theorem}[Bounded-shear exterior]
+\begin{theorem}[Bounded-shear exterior]\label{thm:bounded-shear-exterior}
 Given the indicated data at sufficiently high finite order,
 there is a unique solution on $\mathcal K$ in the class of
-GC-001. The metric and Ricci coefficients have the prescribed
+\S\ref{sec:uniqueness-in-a-fixed-double-null-gauge}. The metric and Ricci coefficients have the prescribed
 continuous angular derivatives. The metric is $C^{1,\sigma}$
 for some $\sigma>0$ which may depend on the seed. Its second
 coordinate derivatives are locally integrable through $y=0$,
 and on $y>0$ it has the prescribed high finite ordinary
-regularity. The estimates of GC-010 and GC-016e hold on this
+regularity. The estimates of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} and \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere} hold on this
 rectangle.
 \end{theorem}
 
@@ -1987,17 +1974,17 @@ The solutions on different rectangles agree on intersections.
 They supply the exterior through the fixed relative neighborhood
 of the punctured spatial slice. The Hölder statement here is
 one-sided in the power chart. The common affine coordinate for
-the junction is handled in GC-017d. Neither a far exterior
+the junction is handled in \S\ref{sec:matching-in-a-common-affine-chart}. Neither a far exterior
 nor a solution from incoming homogeneity alone is asserted.
 
-The proof is in GC-018a--d. On smooth approximations we first
+The proof is in \S\S\ref{sec:the-initial-sheets-and-their-smooth-approximations}--\ref{sec:first-contact-and-continuation}. On smooth approximations we first
 derive high-order estimates under a provisional low-order bound.
 A limiting solution on the region where this bound holds has
 the exact prescribed data. It is only for this exact solution
 that we use the subtractions and uniform dyadic estimates.
 A first-contact argument then yields the entire rectangle.
 
-\subsection{GC-018a. The initial sheets and their smooth approximations}
+\subsection{The initial sheets and their smooth approximations}\label{sec:the-initial-sheets-and-their-smooth-approximations}
 
 \step{Unit lapse on the initial sheets.}
 Use
@@ -2024,23 +2011,23 @@ form. For the corresponding affine parameter $z$ on either
 sheet, $\tr\chi_{\rm face}=2\varphi'/\varphi$ and the squared
 shear is $|c'|_c^2/4$. There is no shift term on either sheet
 in this computation. Thus the direct constraints are
-\[
+\begin{equation}\label{eq:g18-1}
  \begin{aligned}
  \varphi''&=-\tfrac18|c'|_c^2\varphi,\\
  \varphi(0)&=(\det_q\gamma_0)^{1/4},\qquad
  \varphi'(0)=\tfrac12(\tr\chi_{\rm face})(0)\varphi(0).
- \end{aligned}                                                       \tag{1}
-\]
+ \end{aligned}
+\end{equation}
 The incoming $c$ has the required preassigned finite regularity.
 On the outgoing face $c,c_y$ are continuous into the required
 high angular spaces through $y=0$ and, in those spaces,
-\[
+\begin{equation}\label{eq:g18-2}
        \|c_{yy}\|\le C_\epsilon y^{-1+\sigma},\qquad
-          0<\sigma<\min\{1/2,\epsilon^2/[8(1-2\kappa)]\}.          \tag{2}
-\]
+          0<\sigma<\min\{1/2,\epsilon^2/[8(1-2\kappa)]\}.
+\end{equation}
 In fact $y\partial_y=(1-2\kappa)^{-1}v\partial_v$ and the
 profile error and its first conormal derivative gain the
-power in GC-017 (14)--(15). In GC-016 (2) the measure
+power in \S\ref{sec:axial-data-and-transport-of-the-frozen-shear} \eqref{eq:g17-14}--\eqref{eq:g17-15}. In \S\ref{sec:compatibility-and-localization-of-the-exterior-problem} \eqref{eq:g16-2} the measure
 $v^{-2\kappa}dv$ is precisely $dy$. All coefficient derivatives
 apart from the derivative of the profile are bounded.
 The outgoing extreme curvature on this initial face is
@@ -2059,7 +2046,7 @@ where the smooth cutoff is zero up to one and one from two
 onwards. On the transition interval $y\asymp\delta$ the
 bracket and its derivative are $O_\epsilon(y^{1+\sigma})$
 and $O_\epsilon(y^\sigma)$. Thus the terms produced by one
-or two cutoff derivatives obey (2) uniformly in $\delta$.
+or two cutoff derivatives obey \eqref{eq:g18-2} uniformly in $\delta$.
 
 At fixed $\delta$, mollify this log metric and the incoming
 one in charts with a partition of unity, projecting algebraically
@@ -2070,7 +2057,7 @@ all the higher available finite orders of the cut-off data.
 Adjust by small endomorphisms constant in the respective
 parameters to make the corner values equal to a common
 approximation of $L_c(0)$. Exponentiate, approximate the
-corner $\varphi$, expansions and torsion, and solve (1).
+corner $\varphi$, expansions and torsion, and solve \eqref{eq:g18-1}.
 Both exact radii have positive infima on the compact segments.
 ODE convergence gives positivity for the approximants.
 Their metrics and first tangential parameter derivatives
@@ -2087,7 +2074,7 @@ accuracy.
 \step{The other initial fields.}
 The direct second form and nonaffinity are derivatives of the
 given metric and lapse. At $x=0$ the equation
-$V\eta=Z+p(2d\log\Omega-\eta)$ of GC-001 determines both
+$V\eta=Z+p(2d\log\Omega-\eta)$ of \S\ref{sec:uniqueness-in-a-fixed-double-null-gauge} determines both
 torsions, hence the shift from $Vb$. Next $V\bar p$ determines
 the conjugate expansion, $V(\Omega Y)$ the conjugate shear
 and $V\bar\omega$ the remaining nonaffinity after Gauss.
@@ -2106,7 +2093,7 @@ The normalized data of each approximation satisfy the regular
 hypotheses of Luk \cite[\S\S{}2.1, 2.3, 2.5]{Luk},
 Definitions 1--2 and Theorems 1--2, including the reversed
 orientation after Theorem 2. Indeed smoothness, positivity
-and (1) give the direct constraints (8)--(11) there. In the
+and \eqref{eq:g18-1} give the direct constraints (8)--(11) there. In the
 explanatory scalar equation after Definition 2 the source term
 must carry the factor $\varphi$ as follows directly from
 Raychaudhuri in (10)--(11). The constraint equations themselves
@@ -2117,7 +2104,7 @@ segments, with positive widths allowed to depend on the
 approximation. This is the only characteristic existence
 input used below.
 
-We spell out a consequence for the consistency test in GC-010c.
+We spell out a consequence for the consistency test in \S\ref{sec:subtraction-of-the-boundary-profiles}.
 On the full outgoing sheet of each such solution, the corner
 value of the incoming extreme is determined by incoming Sachs,
 with convergence by the smooth-side incoming derivative bounds.
@@ -2132,12 +2119,12 @@ the whole face. On each compact interval of $v>0$ we also
 have all needed ordinary tangential derivatives by the smooth
 face convergence and the same equations. Returning to the
 original chart on that interval is regular. The incoming
-identities used in GC-010 (14)--(15) thus hold on the entire
+identities used in \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-14}--\eqref{eq:g10-15} thus hold on the entire
 open initial segment by taking their face limits, even when
 the subsequent spacetime limit will initially be taken only
 on a smaller sublevel. We use no uniform strip width here.
 
-\begin{remark}
+\begin{remark}[An alternative way to obtain local strips]\label{rem:an-alternative-way-to-obtain-local-strips}
 For these approximations one can also use the smooth sequence
 in the larger data class of Luk and Rodnianski
 \cite[\S\S{}2.1--2.2, Theorem~3]{LR2} to obtain strips of
@@ -2162,10 +2149,9 @@ the discussion in \cite[\S\S{}3.1--3.2]{LR} as a continuation
 theorem.
 \end{remark}
 
+\subsection{High angular estimates under a low-order bound}\label{sec:high-angular-estimates-under-a-low-order-bound}
 
-\subsection{GC-018b. High angular estimates under a low-order bound}
-
-Return to $(x,y)$ on $\mathcal K$. Use the notation of GC-001,
+Return to $(x,y)$ on $\mathcal K$. Use the notation of \S\ref{sec:uniqueness-in-a-fixed-double-null-gauge},
 in particular $U=\partial_x+\mathcal L_b$, $V=\partial_y$,
 $D$ the fixed round connection and $X,Y$ the unweighted
 trace-free second forms. The bars refer to the incoming normal.
@@ -2184,27 +2170,27 @@ For clarity the fields for the estimate are
  \end{aligned}
 \]
 Thus $K$ is Gauss curvature, and $P,T$ have different meanings
-from the scaled field and conormal derivative of GC-010.
+from the scaled field and conormal derivative of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior}.
 
 Consider a smooth solution in any lower closed portion
 $\mathcal K'$ of $\mathcal K$ and assume there
-\[
+\begin{equation}\label{eq:g18-3}
      1+\|\mathcal F\|_{H^8(q)}
           +\|\gamma^{-1}\|_{L^\infty(q)}+\|\Omega^{-1}\|_\infty
-                                                       \le B_* .   \tag{3}
-\]
+                                                       \le B_* .
+\end{equation}
 The provisional bound $B_*$ may be large, but is independent
 of the approximation number. Put $N_s=1+\|\mathcal F\|_{H^s(q)}$,
-$s\ge8$. The system from GC-001 is
-\[
+$s\ge8$. The system from \S\ref{sec:uniqueness-in-a-fixed-double-null-gauge} is
+\begin{equation}\label{eq:g18-4}
  \begin{array}{ll}
  UA_0=\mathcal R,&VB_0=\mathcal R,\\
  UZ=\Omega^2(dK+JdT)+\mathcal R,&V\bar Z=\Omega^2(dK-JdT)+\mathcal R,\\
  VK=\dv Z+\mathcal R,&UK=\dv\bar Z+\mathcal R,\\
  VT=\operatorname{curl}Z+\mathcal R,&
  UT=-\operatorname{curl}\bar Z+\mathcal R .
- \end{array}                                                        \tag{4}
-\]
+ \end{array}
+\end{equation}
 Here $Jdh=(-\partial_2h,\partial_1h)$ in an oriented orthonormal
 frame. Each remainder is smooth algebraic in $\mathcal F$,
 the inverses, fixed background coefficients and
@@ -2214,11 +2200,11 @@ the divergences defining $Z,\bar Z$, so that $D\omega$ and
 $D\bar\omega$ do not occur.
 
 \step{Angular elliptic estimate.}
-The Hodge estimates of GC-001 give the tame bound
-\[
+The Hodge estimates of \S\ref{sec:uniqueness-in-a-fixed-double-null-gauge} give the tame bound
+\begin{equation}\label{eq:g18-5}
  \|(D(\Omega X),D(\Omega Y),D\eta,D\bar\eta)\|_{H^s(q)}
-                         +\|\mathcal R\|_{H^s(q)}\le C_{s,B_*}N_s . \tag{5}
-\]
+                         +\|\mathcal R\|_{H^s(q)}\le C_{s,B_*}N_s .
+\end{equation}
 We explain the commutation at the highest order. Localize on a
 fixed finite atlas and treat each commuted derivative slot in
 fixed local components. Apply the divergence estimate for
@@ -2238,14 +2224,14 @@ For a trace-free tensor, $\tr_\gamma D^s h$ is a commutator.
 Differentiating it once has extreme terms
 $D^{s+1}\gamma^{\pm1}$ times $h$ and $D\gamma^{\pm1}$ times
 $D^s h$. Intermediate products obey the same fixed-sphere
-Sobolev--Moser bound. By (3) and the inclusion of $D\gamma$
+Sobolev--Moser bound. By \eqref{eq:g18-3} and the inclusion of $D\gamma$
 in the energy, the discarded trace therefore has $H^1$ norm at
 most $C_{s,B_*}N_s$. The right sides of the Hodge equations
 through order $s$ use only $Z,\bar Z,\mu,\bar\mu,T,K$ and
 the identities
 $dp=\Omega^2dP+2p\,d\log\Omega$,
 $2d\log\Omega=\eta+\bar\eta$ and their barred counterparts.
-This proves the first part of (5). Product estimates with the
+This proves the first part of \eqref{eq:g18-5}. Product estimates with the
 same low bound give the bound on $\mathcal R$.
 
 \step{Two fluxes.}
@@ -2254,47 +2240,47 @@ the derivative slots paired by $q$ and the remaining slots and
 area measured by $\gamma$. Let $E_x$ be the sum for $A_0,Z$
 and the corresponding terms for $K,T$ weighted by $\Omega^2$.
 Use $B_0,\bar Z,K,T$ for $E_y$ with the same weights.
-Commuting (4) with fixed $D$ derivatives gives
-\[
+Commuting \eqref{eq:g18-4} with fixed $D$ derivatives gives
+\begin{equation}\label{eq:g18-6}
               \partial_x E_x+\partial_y E_y
-                           \le C_{s,B_*}(1+E_x+E_y).              \tag{6}
-\]
+                           \le C_{s,B_*}(1+E_x+E_y).
+\end{equation}
 Indeed pair $UZ$ with $VK,VT$ and $V\bar Z$ with $UK,UT$.
-The principal terms cancel as in GC-001. Only the defining
+The principal terms cancel as in \S\ref{sec:uniqueness-in-a-fixed-double-null-gauge}. Only the defining
 first derivatives of $\gamma,\Omega,dA_\gamma$ occur in
 differentiating the weights and area. Integrate the shift
 transport by parts on the sphere. Derivative slots can be
 treated by the background connection, placing fixed
 coefficient derivatives or the Lie derivative of $q$ in
 the errors. The commutators with $b\cdot D$ and the Hodge
-symbols use the same bounds as in (5). The zeroth-order Lie
+symbols use the same bounds as in \eqref{eq:g18-5}. The zeroth-order Lie
 actions involve $Db$, included in $\mathcal F$. The factor
 $\Omega^2$ costs at most its first derivative in the principal
 integration by parts. Thus no input bound on a null derivative
-of either shear is needed in (6).
+of either shear is needed in \eqref{eq:g18-6}.
 
 Integrate with $e^{-C'(x+y)}$ on the lower rectangle of
 each endpoint, $C'$ larger than the coefficient on the right.
 The initial angular estimates through $s$ give
-\[
-           \int_0^y E_x(x,y')\,dy'+\int_0^x E_y(x',y)\,dx'\le C   \tag{7}
-\]
+\begin{equation}\label{eq:g18-7}
+           \int_0^y E_x(x,y')\,dy'+\int_0^x E_y(x',y)\,dx'\le C
+\end{equation}
 with a constant depending on $\mathcal K,s,B_*$ and the
 initial bounds.
 
 \step{A sphere bound one order below the fluxes.}
 For $s\ge10$ we obtain
-\[
-                         \sup_{\mathcal K'}N_{s-1}\le C'.         \tag{8}
-\]
+\begin{equation}\label{eq:g18-8}
+                         \sup_{\mathcal K'}N_{s-1}\le C'.
+\end{equation}
 Integrate the $U$ equations for $A_0,Z$, the $V$ equations
 for $B_0,\bar Z$, and either pair for $K,T$, at order $s-1$.
 In the $U$ integrations the principal derivative of $K,T$
 or $\bar Z$ has its full order-$s$ norm controlled in $L^2(dx')$
-by the second integral in (7). In the $V$ integrations the
+by the second integral in \eqref{eq:g18-7}. In the $V$ integrations the
 derivative of $K,T$ or $Z$ is controlled in $L^2(dy')$ by
 the first integral. The other terms and coefficient commutators
-cost at most $C N_{s-1}$ by (5) at that order. In particular
+cost at most $C N_{s-1}$ by \eqref{eq:g18-5} at that order. In particular
 the norm inequality along $U$ uses integration by parts in
 $b\cdot D$ and requires no spare derivative on the transported
 variable. For
@@ -2303,15 +2289,14 @@ on the principal fluxes now gives
 \[
                    S(t)\le C+C\int_0^t S(t')\,dt' .
 \]
-Gronwall proves (8). These constants do not depend on the shape
+Gronwall proves \eqref{eq:g18-8}. These constants do not depend on the shape
 or length of a terminal slice.
 
+\subsection{Ordinary derivatives and spacelike continuation}\label{sec:ordinary-derivatives-and-spacelike-continuation}
 
-\subsection{GC-018c. Ordinary derivatives and spacelike continuation}
+\subsubsection{Directional equations and compactness}\label{sec:directional-equations-and-compactness}
 
-\subsubsection{Directional equations and compactness}
-
-Keep (3) and (8). We give derivative estimates directly in
+Keep \eqref{eq:g18-3} and \eqref{eq:g18-8}. We give derivative estimates directly in
 the two null parameters, without using a rough curvature
 trace in a Bianchi equation. Put
 \[
@@ -2322,7 +2307,7 @@ trace in a Bianchi equation. Put
 These lists and $b$ determine $\mathcal F$ by at most two
 angular derivatives. If $j_D^i$ denotes all fixed angular
 derivatives through order $i$, the equations have the form
-\[
+\begin{equation}\label{eq:g18-9}
  \begin{aligned}
  (\partial_x+b\cdot D)\mathcal A
              &=f(\mathcal A,\mathcal B,j_D^2\mathcal C,j_D^1b),\\
@@ -2331,8 +2316,8 @@ derivatives through order $i$, the equations have the form
  (\partial_x\mathcal C,\partial_y\mathcal C)
              &=h(j_D^1\mathcal A,j_D^1\mathcal B,j_D^2\mathcal C,j_D^1b),\\
  \partial_y b&=k(\mathcal C).
- \end{aligned}                                                       \tag{9}
-\]
+ \end{aligned}
+\end{equation}
 The maps are smooth on the positive metric and lapse region,
 with fixed background coefficients. The first two equations
 use the mixed shear and nonaffinity equations with Gauss
@@ -2347,21 +2332,21 @@ equation uses $\zeta=(\eta-\bar\eta)/2$. In particular the
 first right side contains no angular derivative of $\mathcal A$
 and the second none of $\mathcal B$.
 
-For an individual smooth approximation (8) is available at every
+For an individual smooth approximation \eqref{eq:g18-8} is available at every
 finite angular order, with approximation-dependent constants
 above the uniform hierarchy. All ordinary derivatives of that
 approximation stay bounded up to a last sublevel of $x+y$ on
-which (3) holds. The following are the uniform versions at
+which \eqref{eq:g18-3} holds. The following are the uniform versions at
 the chosen finite orders.
 
 \begin{enumerate}
 \item Pure $\partial_x^m$ derivatives of all four lists are
 bounded through $y=0$. Inductively obtain
-$\partial_x^m\mathcal A,\partial_x^m\mathcal C$ from (9) at
+$\partial_x^m\mathcal A,\partial_x^m\mathcal C$ from \eqref{eq:g18-9} at
 orders through $m-1$. Next integrate
 $\partial_y\partial_x^m b=\partial_x^m k(\mathcal C)$ from
 the prescribed incoming shift. Finally commute $m$ derivatives
-in $x$ into the second equation of (9). It is linear in
+in $x$ into the second equation of \eqref{eq:g18-9}. It is linear in
 $\partial_x^m\mathcal B$, with all other terms already
 controlled. Integrate in $y$ from the incoming direct data.
 The same induction holds with angular derivatives, reducing
@@ -2372,25 +2357,25 @@ at lower orders. The first equation differentiated $m$
 times in $y$ is an incoming transport linear in
 $\partial_y^m\mathcal A$. Its drift commutator takes an
 angular derivative of a lower $y$ order of $\mathcal A$.
-At $m=1$ the initial value on $x=0$ uses (2) for the direct
+At $m=1$ the initial value on $x=0$ uses \eqref{eq:g18-2} for the direct
 shear and $\omega=0$ there. All other first $y$ derivatives
 were just bounded. Linear transport at each $y>0$ on a
 bounded $x$ interval, with no singular homogeneous coefficient,
 gives
-\[
+\begin{equation}\label{eq:g18-10}
          \|\partial_y\mathcal A(x,y)\|_{H^{s-10}}
-                                        \le C y^{-1+\sigma}.       \tag{10}
-\]
+                                        \le C y^{-1+\sigma}.
+\end{equation}
 For $m>1$ work on $y\ge y_0>0$ using the higher initial bounds
 there. For one smooth approximation the same proof goes to
 $y=0$ with its own constants. The second $y$ derivatives of
-the metric follow directly from (9)--(10).
+the metric follow directly from \eqref{eq:g18-9}--\eqref{eq:g18-10}.
 \item For mixed derivatives use an $x$ derivative of
 $\mathcal A,\mathcal C$ or a $y$ derivative of $\mathcal B,b$
-in (9) to reduce the total null order by one.
+in \eqref{eq:g18-9} to reduce the total null order by one.
 On $y\ge y_0>0$ this completes the induction. A reserve of
 eight angular orders per null derivative, in addition to ten
-in (10), suffices. For instance $\partial_x^m\mathcal C$
+in \eqref{eq:g18-10}, suffices. For instance $\partial_x^m\mathcal C$
 takes at most two orders, $k$ takes none and then
 $\partial_x^m g$ at most two more. In the
 $\partial_y^m\mathcal A$ transport there are at most two
@@ -2400,7 +2385,7 @@ linear transport requires at most one additional angular
 derivative on the smooth coefficients.
 \end{enumerate}
 
-The first $x$ derivatives, (9)--(10) and the angular bounds give
+The first $x$ derivatives, \eqref{eq:g18-9}--\eqref{eq:g18-10} and the angular bounds give
 a common modulus of continuity of all four lists and hence of
 $\mathcal F$, including into $H^8(q)$. Along $y$ segments
 integrate $y^{-1+\sigma}$. For arbitrary points, join each
@@ -2421,38 +2406,37 @@ spare derivative, and to pure $x$ derivatives through the
 incoming edge. For the latter, commute $x$ first in the
 $y$ equations. For $\mathcal A$ differentiate its $x$
 equation once in $y$ and use induction on the $x$ order and
-(10) for the necessary integrable bound.
+\eqref{eq:g18-10} for the necessary integrable bound.
 
 The limit has the exact initial data on the part of the faces
 in its domain. It solves the classical vacuum equations at
-$y>0$ to the required order. Equations (9) and the needed
+$y>0$ to the required order. Equations \eqref{eq:g18-9} and the needed
 angular identities extend in integral form to the axes.
 The metric first derivatives are continuous through $y=0$
 by the metric equations and the separate estimate for
 $\partial_x b$. The second derivatives are
 $O_\epsilon(y^{-1+\sigma})$. Thus the limit includes strong
 convergence of the shears and their squares. The incoming
-extreme $F$ of GC-010 is a bounded continuous function into
+extreme $F$ of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} is a bounded continuous function into
 high angular spaces on each compact sublevel, by the direct
 incoming shear equation and the pure $x$ bounds. Its trace
 is fixed by $Y_0$ and its incoming derivative. This supplies
-the qualitative trace regularity in GC-010c without presupposing
+the qualitative trace regularity in \S\ref{sec:subtraction-of-the-boundary-profiles} without presupposing
 a limiting Bianchi equation.
 
+\subsubsection{Continuation of an individual smooth solution}\label{sec:continuation-of-an-individual-smooth-solution}
 
-\subsubsection{Continuation of an individual smooth solution}
-
-\begin{lemma}[Continuation on a temporal sublevel]
+\begin{lemma}[Continuation on a temporal sublevel]\label{lem:continuation-on-a-temporal-sublevel}
 Suppose a smooth approximation has been solved on
-$\mathcal K\cap\{x+y<t_0\}$ with (3), and
+$\mathcal K\cap\{x+y<t_0\}$ with \eqref{eq:g18-3}, and
 $0<t_0<x_*+y_*$. It agrees with its two smooth initial collars
 on their overlaps. Then it extends smoothly through $t_0$
 in this rectangle.
 \end{lemma}
 
 \begin{proof}
-Agreement on the overlaps uses GC-001 on lower rectangles.
-For this fixed approximation (7)--(9) at every finite order
+Agreement on the overlaps uses \S\ref{sec:uniqueness-in-a-fixed-double-null-gauge} on lower rectangles.
+For this fixed approximation \eqref{eq:g18-7}--\eqref{eq:g18-9} at every finite order
 give bounds for all coordinate derivatives and uniform
 nondegeneracy up to the last level. The bounds in the present
 proof may depend on the approximation.
@@ -2559,28 +2543,28 @@ approximation give the needed one-sided limits at the terminal
 corner. There is no extension across an unknown portion of
 an initial characteristic in this continuation argument.
 
-\subsection{GC-018d. First contact and closure}
+\subsection{First contact and continuation}\label{sec:first-contact-and-continuation}
 
 \begin{proof}[Completion of the proof of the bounded-shear exterior theorem]
 Consider an exact limiting solution on any lower temporal
-sublevel with the qualitative regularity of GC-018c and
-the prescribed traces. In the original gauge of GC-010 the
+sublevel with the qualitative regularity of \S\ref{sec:ordinary-derivatives-and-spacelike-continuation} and
+the prescribed traces. In the original gauge of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} the
 incoming data are homogeneous by the triangular boundary
-transports of GC-016a with the stationary corner values from
-GC-017, or directly by (9). All positive-$v$ Bianchi identities
+transports of \S\ref{sec:recovering-the-data-of-a-matched-solution} with the stationary corner values from
+\S\ref{sec:axial-data-and-transport-of-the-frozen-shear}, or directly by \eqref{eq:g18-9}. All positive-$v$ Bianchi identities
 hold classically. On each compact rectangle the lower bound
 on $r$ is positive. The angular and trace regularity from
-GC-018c gives bounded high angular norms of the screen
+\S\ref{sec:ordinary-derivatives-and-spacelike-continuation} gives bounded high angular norms of the screen
 isometry and its connections, obtained by parallel transport
 and angular and incoming differentiation. The outgoing
 derivative of $H$ may be singular. The cutoff proof in
-GC-010c estimates the subtracted curvature, using the actual
+\S\ref{sec:subtraction-of-the-boundary-profiles} estimates the subtracted curvature, using the actual
 profile $H_*$ and the incoming traces. It does not require
 a uniform bound on the unsubtracted outgoing extreme.
 
 Every lower rectangle of the limiting sublevel stays in it.
 The full initial identities used for consistency are available
-by GC-018a. Apply GC-010 and GC-016e to these rectangles,
+by \S\ref{sec:the-initial-sheets-and-their-smooth-approximations}. Apply \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} and \S\ref{sec:estimates-on-the-characteristic-past-of-one-sphere} to these rectangles,
 taking one-sided limits from below at the terminal boundary.
 All geometric estimates there are independent of the stopping
 time and the qualitative compactness constants.
@@ -2596,7 +2580,7 @@ satisfy
  \bar\omega&=r^{-1-\kappa}W^{-1}P_{\rm old}.
  \end{aligned}
 \]
-Here the old subscripts denote the scaled variables of GC-010.
+Here the old subscripts denote the scaled variables of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior}.
 All these fields, the metric, torsions and shift are bounded
 in high angular norms by the dyadic estimates and the positive
 lower bound on $r$. For the unweighted $X_{\rm old}$ near
@@ -2612,7 +2596,7 @@ Gauss, and its initial value is zero. Transport bounds the
 remaining nonaffinity. The definitions of $\mathcal F$ take
 at most two more angular derivatives.
 
-Consequently the left side of (3) for this exact solution has
+Consequently the left side of \eqref{eq:g18-3} for this exact solution has
 an upper bound $B_{\rm ex}$ depending on the fixed seed,
 rectangle and orders, independent of the assumed threshold
 $B_*$. Enlarge it to cover both full initial segments as well.
@@ -2621,10 +2605,10 @@ before applying the weighted estimates.
 
 \step{Contradiction at first contact.}
 Choose $B_*>2B_{\rm ex}+2$. For all sufficiently accurate
-approximations the initial values in (3) are below $B_*/2$.
+approximations the initial values in \eqref{eq:g18-3} are below $B_*/2$.
 Start with the smooth collars and increase $x+y$ up to
-$x_*+y_*$, stopping if the left side of (3) reaches $B_*$
-on any sphere. By GC-018c a smooth continuation cannot fail
+$x_*+y_*$, stopping if the left side of \eqref{eq:g18-3} reaches $B_*$
+on any sphere. By \S\ref{sec:ordinary-derivatives-and-spacelike-continuation} a smooth continuation cannot fail
 earlier while the low bound holds. In particular a last
 sublevel strictly below the terminal corner, with no strict
 improvement of the low bound, would give a first contact
@@ -2632,7 +2616,7 @@ by continuity on its closure.
 
 Suppose a sequence of approximations has first contacts.
 Take a subsequence of the times and spheres. The estimates
-through GC-018c are uniform on the respective sublevels at
+through \S\ref{sec:ordinary-derivatives-and-spacelike-continuation} are uniform on the respective sublevels at
 the chosen finite orders. Their subsequential limit solves
 the exact problem on the limiting sublevel. If the contact
 points converge to an initial face, including the corner,
@@ -2645,25 +2629,25 @@ also excludes contact at the terminal corner.
 Thus all sufficiently accurate approximations attain the
 whole compact lower rectangle, with the uniform estimates
 at the stated orders. Compactness gives the desired exact
-solution, and GC-001 gives agreement on overlaps. The limits
-in (9) give the angular and mixed identities in that proof.
+solution, and \S\ref{sec:uniqueness-in-a-fixed-double-null-gauge} gives agreement on overlaps. The limits
+in \eqref{eq:g18-9} give the angular and mixed identities in that proof.
 At no point were the subtracted homogeneous estimates of
-GC-010 applied to the smoothed, nonhomogeneous data.
+\S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} applied to the smoothed, nonhomogeneous data.
 \end{proof}
 
 \step{Derivative budget.}
 For the final $k=300$ one may take $J\ge600$, increasing $J$
-for larger applications. Use $M=8(J+100)$ in GC-010 and
-$s=100(M+J+100)$ in GC-018b. Request smooth-side and pure
+for larger applications. Use $M=8(J+100)$ in \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} and
+$s=100(M+J+100)$ in \S\ref{sec:high-angular-estimates-under-a-low-order-bound}. Request smooth-side and pure
 incoming bounds through $M+J+50$ null derivatives with
-angular order $M+J+50$ in GC-018c. The reserve of eight
-angular orders per null derivative plus ten in (10) and
+angular order $M+J+50$ in \S\ref{sec:ordinary-derivatives-and-spacelike-continuation}. The reserve of eight
+angular orders per null derivative plus ten in \eqref{eq:g18-10} and
 the compactness losses fit strictly inside $s$. Take at
 least $2s+100$ usable data orders after preliminary reductions,
-increasing the inputs in GC-027j or GC-023 before fixing the
+increasing the inputs in \S\ref{sec:order-of-differentiation-and-small-parameters} or \S\ref{sec:interior-bounds-for-the-marked-prescription} before fixing the
 shape and smallness. This covers the face ODEs, torsion and
 mixed constraints, projections and changes of gauge.
-Choose the flow orders in GC-017 (12)--(18) for that larger
+Choose the flow orders in \S\ref{sec:axial-data-and-transport-of-the-frozen-shear} \eqref{eq:g17-12}--\eqref{eq:g17d-18} for that larger
 preassigned number with reserve, then make the shape width
 sufficiently small. These high-order bounds may be qualitative
 at a fixed seed. They require no infinitely differentiable SR
@@ -2671,10 +2655,10 @@ metric.
 
 The existence proof has used no timelike interior after the
 two faces were specified. Its external evolution inputs are
-the smooth characteristic theorem in GC-018a and classical
+the smooth characteristic theorem in \S\ref{sec:the-initial-sheets-and-their-smooth-approximations} and classical
 local spacelike wave theory with finite propagation and
 constraint propagation. One could instead start with an actual
-rough collar satisfying the qualitative estimates of GC-018c
+rough collar satisfying the qualitative estimates of \S\ref{sec:ordinary-derivatives-and-spacelike-continuation}
 and continue away from both axes. Angular regularity of a
 weak solution alone would leave those trace and directional
 derivative requirements unverified.

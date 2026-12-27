@@ -1,9 +1,9 @@
 % SPDX-License-Identifier: CC-BY-4.0
 \chapterline{Appendix I. The characteristic problem and the prescribed data}
 
-\section{GC-028. Geometric data on the two initial characteristics}
+\section{Geometric data on the two initial characteristics}\label{sec:geometric-data-on-the-two-initial-characteristics}
 
-\subsection{GC-028a. The two prescriptions}
+\subsection{Two prescriptions of the twist}\label{sec:two-prescriptions-of-the-twist}
 
 The original exterior is built in two stages. First one poses an
 auxiliary characteristic problem on the homogeneous incoming cone
@@ -16,18 +16,18 @@ We distinguish two angular systems. The directions of the rays at
 the regular vertex give the \emph{vertex angles}. In the
 \emph{conformal angles} the metric on the unit incoming cut is
 conformal to the fixed round metric. The following alternatives are
-realized in Appendix II, using MS-6c, UE-014, UE-016 and MS-7.
+realized in Appendix II, using \S\ref{sec:signed-trace}, \S\ref{sec:construction-of-the-homogeneous-interior}, \S\ref{sec:stationary-angular-estimates} and \S\ref{sec:expansion-of-the-cone-from-the-regular-centre}.
 \begin{enumerate}
-\item In GC-027a--h the two projections (1) of GC-027 are prescribed
+\item In \S\ref{sec:the-constraint-problem-in-conformal-coordinates} and \S\S\ref{sec:measuring-the-cut-by-the-emitted-expansion}--\ref{sec:quadratic-size-of-the-expansion-and-conformal-factor} the two projections \eqref{eq:g27-1} of \S\ref{sec:the-boundary-equations-with-a-free-expansion} are prescribed
 exactly in the vertex angles. The inverse problem determines the
 azimuthal field in the conformal angles. We claim no bound with
 the higher power of RSR line 1530 for the coexact error in the latter
 angles. We use the geometric auxiliary shear, terminal value, full
 auxiliary wedge and shifted overlap of RSR \S{}8.
-\item In GC-027i the azimuthal field in the conformal angles is
-exactly $\epsilon\beta J$. The estimates (26) there give the
+\item In \S\ref{sec:fixing-the-twist-in-the-conformal-chart} the azimuthal field in the conformal angles is
+exactly $\epsilon\beta J$. The estimates \eqref{eq:g27b-26} there give the
 normalized four-tuple of RSR lines 1513 and 1518--56. The induced
-data (27) in the vertex angles are admissible finite Sobolev inputs
+data \eqref{eq:g27b-27} in the vertex angles are admissible finite Sobolev inputs
 in SR lines 2972--78 and 3309.
 \end{enumerate}
 There is no assertion that these constructions give the same solution,
@@ -45,7 +45,7 @@ line numbers are those of the TeX files for RSR,
 \arxiv{1912.08478v2}, and SR, \arxiv{2204.09891v1}. Our comments
 on particular printed formulas concern only these versions.
 
-\subsection{GC-028b. Constraints and first transverse derivatives}
+\subsection{The constraint equations and first transverse derivatives}\label{sec:the-constraint-equations-and-first-transverse-derivatives}
 
 Work before dilation, on the original incoming cone $H$. Write
 \[
@@ -76,7 +76,7 @@ $r\Omega\underline\omega=\kappa/2$ at the boundary. Lowering $b$
 gives $r B_A$, as in RSR line 2458. The sign $u^{-1}B$ for the
 contravariant shift in line 2475 would give the opposite value.
 
-\begin{lemma}[Transport on the incoming cone]
+\begin{lemma}[Transport on the incoming cone]\label{lem:transport-on-the-incoming-cone}
 Let $K$ be the Gauss curvature of a cut, and define the metric
 derivative of a symmetric screen two-tensor by
 \[
@@ -86,15 +86,15 @@ derivative of a symmetric screen two-tensor by
 Parentheses denote the average over the two indices. With the
 unhalved trace-free product $\hh$ of RSR lines 554--55, the vacuum
 equations imply
-\[
+\begin{equation}\label{eq:g28-1}
  \begin{aligned}
  D\mu&=\chi_D\mu-|Y|^2,\\
  \mathcal L_D\eta+\mu\eta&=d\chi_D-\dv Y+d\mu,\\
  D\theta+(\mu+\chi_D)\theta&=-2K+2\dv\eta+2|\eta|^2,\\
  \mathfrak D\widehat X+(\mu/2+\chi_D)\widehat X
       &=\nabla\hh\eta+\eta\hh\eta-\theta\widehat Y/2 .
- \end{aligned}                                                       \tag{1}
-\]
+ \end{aligned}
+\end{equation}
 In these equations $d$ acting on a scalar denotes its angular
 differential.
 \end{lemma}
@@ -113,7 +113,7 @@ The connection and metric satisfy
  \mathcal L_D\gamma=2Y .
  \end{aligned}
 \]
-The first equation of (1) follows by differentiating $Y$, tracing
+The first equation of \eqref{eq:g28-1} follows by differentiating $Y$, tracing
 and using $\Ric_{DD}=0$. For the torsion we obtain
 \[
  (\mathcal L_D\eta)_A=-\tfrac12g(\mathcal R(D,E_A)D,L)
@@ -146,19 +146,18 @@ to $K\gamma_{AB}$ in the latter contraction is
 For trace-free symmetric endomorphisms $A,B$ in two dimensions,
 $AB+BA=(A:B)\mathrm{Id}$. This gives the asserted isotropy.
 Subtracting the two metric terms in $\mathfrak D$ and taking the
-trace and trace-free parts now gives the last two equations of (1).
+trace and trace-free parts now gives the last two equations of \eqref{eq:g28-1}.
 
 At the one-sided regularity used here, apply the calculation first
 on the regular incoming sheets $y>0$ with their own null normals.
 After the curvature cancellations the equations contain only
 first-order fields, their tangential derivatives, intrinsic
 curvature and algebraic operations. They therefore pass to traces
-on compact portions of $H$ by GC-010, GC-018 and the one-sided
+on compact portions of $H$ by \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior}, \S\ref{sec:existence-on-the-exterior-rectangles} and the one-sided
 estimates, equivalently by integrating the transport equations
 before passing to the limit. This takes no second transverse
 derivative on $H$.
 \end{proof}
-
 
 \step{Homogeneous traces.}
 Set $d_0=\dv_{g_0}B$ and $S B=\mathcal L_Bg_0-d_0g_0$.
@@ -172,8 +171,8 @@ On the homogeneous joined front we have
  \end{aligned}
 \]
 We shall construct exterior data with precisely these traces.
-Substituting in (1) gives
-\[
+Substituting in \eqref{eq:g28-1} gives
+\begin{equation}\label{eq:g28-2}
  \begin{aligned}
  d_0-Bd_0&=\tfrac12 d_0^2+\tfrac14|S B|^2-4\kappa+2\kappa d_0,\\
  (2-d_0-\mathcal L_B)\eta_0&=\tfrac12(\dv S B-d d_0),\\
@@ -182,8 +181,8 @@ Substituting in (1) gives
                                              -C S B/4=:\mathcal F,\\
  (\mathscr L T)_{AB}&=(\mathcal L_B T)_{AB}
                       -(S B)^C{}_{(A}T_{B)C}-d_0T_{AB}/2 .
- \end{aligned}                                                       \tag{2}
-\]
+ \end{aligned}
+\end{equation}
 All operations here use $g_0$. In particular
 $r\dv_\gamma Y=(\dv S B+d d_0)/2$. In the shear equation the
 radial derivative contributes $-H_0$ and the metric correction
@@ -223,23 +222,23 @@ The factors $b^A$ in these contractions are held fixed. Thus
 This gives the coefficient $-1$ of the metric derivative in the
 middle expression at SR line 6482. The affine comparison uses
 this entire first jet. It requires a separate identification of
-$H_0$, since (U1) alone does not prescribe it.
+$H_0$, since \eqref{eq:ue4-u1} alone does not prescribe it.
 
-\subsection{GC-028c. The free auxiliary profile}
+\subsection{The free auxiliary profile}\label{sec:the-free-auxiliary-profile}
 
 The auxiliary outgoing sheet is $u=-1$. Use the original angular
 frame, $\lambda=v/r$ and $a_0=\underline v$. We retain the
 bracket constant in $\lambda$ and the terminal value zero of RSR
 lines 2365--71, and the moving-metric symmetrization and constant
 normalized lapse of lines 2464--68. Explicitly we impose
-\[
+\begin{equation}\label{eq:g28-3}
  \begin{aligned}
  W&=v^\kappa\Omega=1,\qquad
  (\lambda\partial_\lambda+\mathscr L-2\kappa)H_*=\mathcal F,
                   \qquad H_*(a_0)=0,\\
  X^\circ_{AB}&=(H_*)_{C(A}(g_0^{-1})^{CD}\gamma_{B)D}.
- \end{aligned}                                                       \tag{3}
-\]
+ \end{aligned}
+\end{equation}
 Here $X^\circ=\Omega^{-1}\widehat\chi$ is the physical shear
 for the affine $L$. The last line is trace free for $\gamma$
 and reduces to $H_*$ when $\gamma=g_0$.
@@ -252,12 +251,12 @@ angular derivative to $H_0$, the constant bracket gives a limit
 for $\lambda\partial_\lambda H_*$. A nonzero limit in a test
 component contradicts convergence after integration in
 $\log\lambda$. Thus the constant equals
-$(\mathscr L-2\kappa)H_0=\mathcal F$ by (2). GC-016a proves
+$(\mathscr L-2\kappa)H_0=\mathcal F$ by \eqref{eq:g28-2}. \S\ref{sec:recovering-the-data-of-a-matched-solution} proves
 the same conclusion if the homogeneous traces are initially
 known to agree only on $r\le r_*$, by transporting them back
 to the old corner. For the actual imposed profile, existence,
-angular regularity and the trace follow from GC-017c (12)--(15)
-and GC-027a. We need no uniform smallness assertion at every
+angular regularity and the trace follow from \S\ref{sec:the-shear-equation-and-its-frozen-evolution} \eqref{eq:g17-12}--\eqref{eq:g17-15}
+and \S\ref{sec:the-constraint-problem-in-conformal-coordinates}. We need no uniform smallness assertion at every
 $\lambda$ of the kind in RSR line 2378.
 
 Since $W=1$ here, $y=v^{1-2\kappa}/(1-2\kappa)$ is affine distance
@@ -265,11 +264,11 @@ from the front on this outgoing sheet. Put
 $M_A{}^C=(H_*)_{AB}g_0^{BC}$ and
 $\Xi_{AB}=M_{(A}{}^C\gamma_{B)C}$. The definition of $X$ and
 affine Raychaudhuri give the full system
-\[
+\begin{equation}\label{eq:g28-4}
  \gamma_y=\theta\gamma+2\Xi,\qquad
  \theta_y=-\theta^2/2-|\Xi|_\gamma^2,\qquad
- (\gamma,\theta)|_0=(g_0,C).                                      \tag{4}
-\]
+ (\gamma,\theta)|_0=(g_0,C).
+\end{equation}
 This agrees with RSR lines 2480--86. It uses the affine derivative
 $\partial_y$ in the first term at line 2489. In particular, for
 $\gamma=e^{2p}\hat\gamma$ with $\det\hat\gamma=\det g_0$,
@@ -284,32 +283,31 @@ one has $p_y=\theta/2$ and
 This avoids the repeated-index ambiguity at line 2505. Contracting
 the original coordinate tensor $H_*$ twice against
 $\hat\gamma^{-1}$ would in general give a different squared norm.
-The ODE (4) uniquely determines the remaining data. On $y=0$ take
+The ODE \eqref{eq:g28-4} uniquely determines the remaining data. On $y=0$ take
 $r^2g_0$, $B/r$ and $\Omega_y=v^\kappa\Omega=r^\kappa$ in the
 sense of the boundary trace, so $W=(v/r)^\kappa\Omega=1$ there.
-With corner torsion $\eta_0$ the torsion constraint is precisely (2).
+With corner torsion $\eta_0$ the torsion constraint is precisely \eqref{eq:g28-2}.
 
 The change to the original vertex labels is a fixed angle-only
 map. In the first prescription all unprimed fields are pulled
 back by the actual $\Theta$ before using the chart. In the second
 we use conformal labels, with $\Theta(\xi)$ the label of the ray
-of vertex direction $\xi$. Equations (1)--(4), including the
-terminal value in (3), commute with this reparametrization.
+of vertex direction $\xi$. Equations \eqref{eq:g28-1}--\eqref{eq:g28-4}, including the
+terminal value in \eqref{eq:g28-3}, commute with this reparametrization.
 Equality of the affine front fields follows from the fixed point
 and transverse matching. No angular alignment is chosen anew on
 successive cuts.
 
-
-\section{GC-017. Axial data and transport of the frozen shear}
+\section{Axial data and transport of the frozen shear}\label{sec:axial-data-and-transport-of-the-frozen-shear}
 
 There are two uses of the calculation that follows. For a supplied
-interior we start with the individual hypotheses of GC-023. We
+interior we start with the individual hypotheses of \S\ref{sec:interior-bounds-for-the-marked-prescription}. We
 deduce the traces, solve the auxiliary problem and compare the two
 sides. For the direct constructions we first apply the exterior
-part of the calculation to the corner data of GC-027a, where the
+part of the calculation to the corner data of \S\ref{sec:the-constraint-problem-in-conformal-coordinates}, where the
 constraints have already been solved. This use stops at the incoming
 boundary. The cap and the actual emission of rays are constructed
-later in UE-014, UE-016 and MS-7. In particular, none of those
+later in \S\ref{sec:construction-of-the-homogeneous-interior}, \S\ref{sec:stationary-angular-estimates} and \S\ref{sec:expansion-of-the-cone-from-the-regular-centre}. In particular, none of those
 interior conclusions is an assumption of the near exterior problem.
 
 The orders here are sufficiently large, preassigned and finite.
@@ -317,7 +315,7 @@ We allow a reserve in the seed order and then decrease the smallness
 threshold. In statements about a supplied interior we only use
 orders for which the indicated individual bounds are available.
 
-\subsection{GC-017a. The two projected seeds}
+\subsection{The two projected seeds}\label{sec:the-two-projected-seeds}
 
 Use the original normalization $u=-1$, $-1<v<0$, unless otherwise
 specified. In this section $g=\gamma$ denotes the cut metric,
@@ -348,14 +346,14 @@ $0<\hat\epsilon<\epsilon_{\rm SR}$. Applying the conclusion to
 the same solution with the stated uniform constants and letting
 $\hat\epsilon\downarrow0$ gives invariance. In the boundary
 calculation we use only the resulting axial symmetry of $g_0,B$.
-GC-023 and the interior argument in GC-011b through its formula
-(4) give the smallness and regularity of
+\S\ref{sec:interior-bounds-for-the-marked-prescription} and the interior argument in \S\ref{sec:interior-estimates-in-the-original-gauge} through its formula
+\eqref{eq:g17-4} give the smallness and regularity of
 $g_0-q,B,\eta_0,C_0-2,P_0$, and the constancy of $P_0$. This
 step is independent of the exterior and of the shear limit.
-GC-037 treats the second prescription for a supplied interior.
+\S\ref{sec:interior-bounds-for-the-conformal-prescription} treats the second prescription for a supplied interior.
 
 The auxiliary characteristic existence argument for these data
-is by smooth approximation in GC-018. Its characteristic input is
+is by smooth approximation in \S\ref{sec:existence-on-the-exterior-rectangles}. Its characteristic input is
 the smooth theorem of Luk used there. No existence result for a
 characteristic problem through the central vertex is used to
 obtain the near exterior.
@@ -392,41 +390,41 @@ $\sin\theta\,\beta'=a$. In particular $|S_qB_*|_q^2=2a^2$.
 
 Use the following fixed inputs for the first prescription,
 taking the metric dual before applying the curl to a vector,
-\[
+\begin{equation}\label{eq:g17-1}
  \begin{aligned}
  T_{\rm low}&=d_\gamma\Pi_{2\le\ell\le\ell_0}
                                   \operatorname{curl}_q B_*,\\
  T_{\rm high}&=d_\gamma\Pi_{\ell>\ell_0}
                                   \operatorname{curl}_q\dv_q S_q B_* .
- \end{aligned}                                                       \tag{1}
-\]
+ \end{aligned}
+\end{equation}
 Choose $0<d_\gamma\le1$ so the joint $H^{N_1-3}(q)$ norm is at
 most one, as allowed by SR (264), lines 2972--74. We use
 $\epsilon=d_\gamma\epsilon_{\rm SR}$. Thus the right sides in
-GC-027 (1) include the multiplication of these two seeds by
+\S\ref{sec:the-boundary-equations-with-a-free-expansion} \eqref{eq:g27-1} include the multiplication of these two seeds by
 $\epsilon_{\rm SR}$. Both are invariant under
 $\partial_\phi$. We retain the round sphere of vertex directions.
 Constants may depend on $\gamma$, the fixed seeds and the chosen
 orders. The amplitude $\epsilon_{\rm SR}$ is made small last.
 
-\subsection{GC-017b. Twist, curvature and mass on the incoming cone}
+\subsection{Twist, curvature and mass on the incoming cone}\label{sec:twist-curvature-and-mass-on-the-incoming-cone}
 
 \step{Raychaudhuri and the projections.}
 At $u=-1$ self-similarity gives
-\[
+\begin{equation}\label{eq:g17-2}
  \begin{aligned}
  Y=\Omega\underline\chi&=-g+\tfrac12\mathcal L_b g+v\Omega\chi,\\
  \mu=\tr Y&=-2+\dv_g b+v\Omega\tr\chi .
- \end{aligned}                                                       \tag{2}
-\]
+ \end{aligned}
+\end{equation}
 The last terms vanish at the boundary, also after conormal
 differentiation, by the weak power estimates. Hence
 $\widehat Y_0=S_{g_0}B/2$ and $\mu_0=-2+D$. The limiting incoming
-Raychaudhuri equation, equivalently GC-010 (5) with homogeneity,
+Raychaudhuri equation, equivalently \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-5} with homogeneity,
 is
-\[
- D-BD=D^2/2+|S_{g_0}B|^2/4-8P_0+4P_0D .                          \tag{3}
-\]
+\begin{equation}\label{eq:g17-3}
+ D-BD=D^2/2+|S_{g_0}B|^2/4-8P_0+4P_0D .
+\end{equation}
 Write $dA_0$ for the area form of $g_0$. Since $\int D\,dA_0=0$
 and $\int BD\,dA_0=-\int D^2\,dA_0$, we obtain
 \[
@@ -434,7 +432,7 @@ and $\int BD\,dA_0=-\int D^2\,dA_0$, we obtain
        =\int\big(|S_{g_0}B|^2/4-D^2/2\big)\,dA_0 .
 \]
 The initial linear bounds give $P_0=O(\epsilon^2)$. Returning
-to (3) gives $D=O(\epsilon^2)$, with the indicated angular
+to \eqref{eq:g17-3} gives $D=O(\epsilon^2)$, with the indicated angular
 derivatives by starting one order higher. The identity
 $D-\dv_q B=B\log(dA_0/dA_q)$ then gives
 $\dv_q B=O(\epsilon^2)$.
@@ -454,34 +452,33 @@ second identity one may commute the curl or test on exact and
 coexact vector harmonics. The scalar $\Delta_q+2$ is invertible
 on $\ell\ge2$. Applying the round Hodge inverse with the
 divergence estimate gives
-\[
+\begin{equation}\label{eq:g17-4}
  B=\epsilon\big(B_*+c_\epsilon\partial_\phi\big)
                        +O_\gamma(\epsilon^2),\qquad
- |c_\epsilon|\le C_\gamma .                                      \tag{4}
-\]
+ |c_\epsilon|\le C_\gamma .
+\end{equation}
 Only the axial rotation can occur in the undetermined rotational
 space. The additional degree-one condition of the iteration
 would remove it to leading order. The estimates below are
 independent of this choice. For either direct solution they hold
-at the required lower orders by GC-027h--i. The conformal
+at the required lower orders by \S\S\ref{sec:quadratic-size-of-the-expansion-and-conformal-factor}--\ref{sec:fixing-the-twist-in-the-conformal-chart}. The conformal
 prescription gives the same leading expansion by the coordinate
 change, without asserting the exact projected equations in the
 vertex angles.
 
 Let $A=\int_0^\pi a^2\sin\theta\,d\theta=2-O(\gamma^2)$.
 The spherical average of $a^2$ is $A/2$, and $BD=O_\gamma(\epsilon^3)$.
-The integral identity and (3) now yield
-\[
+The integral identity and \eqref{eq:g17-3} now yield
+\begin{equation}\label{eq:g17-5}
  \kappa=2P_0=\epsilon^2 A/16+O_\gamma(\epsilon^3)>0,\qquad
- D=\tfrac12\epsilon^2(a^2-A/2)+O_\gamma(\epsilon^3).              \tag{5}
-\]
-With $W_0=1$, (3) is the RSR constraint for $\kappa$. The
+ D=\tfrac12\epsilon^2(a^2-A/2)+O_\gamma(\epsilon^3).
+\end{equation}
+With $W_0=1$, \eqref{eq:g17-3} is the RSR constraint for $\kappa$. The
 normalization is also fixed by
 $(v\partial_v+b)\log\Omega=-2P$. The constant forcing has
 particular solution $-2P_0\log|v|$. In agreement with SR line
 6274 this gives $\kappa=2P_0$, excluding the isolated coefficient
 $P_0/2$ at line 6276.
-
 
 \step{Meridional drift.}
 By axial symmetry write
@@ -496,19 +493,19 @@ derivative, by integrating its derivative along the diameter. The
 same proof applies at the south pole with the change of orientation.
 We leave this derivative reserve throughout.
 
-From (4), $f=O_\gamma(\epsilon^2)$. Since $dA_0/dA_q=1+O_\gamma(\epsilon)$
+From \eqref{eq:g17-4}, $f=O_\gamma(\epsilon^2)$. Since $dA_0/dA_q=1+O_\gamma(\epsilon)$
 is axisymmetric, only $f$ contributes to
 $B\log(dA_0/dA_q)$. Thus $\dv_q B=D+O_\gamma(\epsilon^3)$.
 Integrate $(\sin\theta f)'=\sin\theta\,\dv_q B$ from the nearer
-pole. Using (5) and zero total divergence, we find
-\[
+pole. Using \eqref{eq:g17-5} and zero total divergence, we find
+\begin{equation}\label{eq:g17-6}
  \begin{aligned}
  f(\theta)&=\epsilon^2 H_a(\theta)+O_\gamma(\epsilon^3),\\
  H_a(\theta)&=\frac{1}{2\sin\theta}
     \left[\int_0^\theta a(t)^2\sin t\,dt
                     -\frac A2(1-\cos\theta)\right].
- \end{aligned}                                                       \tag{6}
-\]
+ \end{aligned}
+\end{equation}
 The error bound is uniform with derivatives. The weighted average
 of $a^2$ on $[0,\theta]$ is strictly less than on $[0,\pi/2]$
 for $0<\theta<\pi/2$ by monotonicity and the two plateaux.
@@ -527,43 +524,43 @@ symmetry is unnecessary for this conclusion.
 
 \step{The two other regular constraints.}
 They read
-\[
+\begin{equation}\label{eq:g17-7}
  \begin{aligned}
  (2-D)\eta_0-\mathcal L_B\eta_0
     &=\dv_{g_0}\widehat Y_0-\tfrac12\,d_\theta D,\\
  B C_0+(-1+D-4P_0)C_0
     &=-2K_0+2\dv_{g_0}\eta_0+2|\eta_0|^2 .
- \end{aligned}                                                       \tag{7}
-\]
+ \end{aligned}
+\end{equation}
 For a supplied solution the first follows from the incoming
 coordinate torsion equation with
 $\bar\eta=2d_\theta\log\Omega-\eta$ and the lapse relation, as
 in SR lines 2721--26. Constancy of $P_0$ removes $d_\theta P_0$.
 For the second use incoming expansion transport and Gauss as in
-GC-010, or SR lines 2924--31. The integrable increment estimates
+\S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior}, or SR lines 2924--31. The integrable increment estimates
 for $C,\eta$ remove the $v\partial_v$ terms and
-$v\Omega^2|H|^2\to0$. This proves (7) independently of the
-junction. In the direct construction (3) and (7) are the
-constraints solved in GC-027a.
+$v\Omega^2|H|^2\to0$. This proves \eqref{eq:g17-7} independently of the
+junction. In the direct construction \eqref{eq:g17-3} and \eqref{eq:g17-7} are the
+constraints solved in \S\ref{sec:the-constraint-problem-in-conformal-coordinates}.
 
 \step{A regular cell with nonzero curvature.}
 In the normalized physical screen write $Y_0=-\mathrm{Id}+Z$.
 After the fixed identification with the round screen,
-$Z=\tfrac12 S_qB+O_\gamma(\epsilon^2)$ by (2) and (5).
-The incoming derivative $\mathcal D Y$ of GC-010 is
+$Z=\tfrac12 S_qB+O_\gamma(\epsilon^2)$ by \eqref{eq:g17-2} and \eqref{eq:g17-5}.
+The incoming derivative $\mathcal D Y$ of \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} is
 $O_\gamma(\epsilon^2)$ at $v=0$. It annihilates the identity,
 $v\partial_v$ of the increment tends to zero, and both the drift
 and incoming spin are $O_\gamma(\epsilon)$. Incoming Sachs
 therefore gives
-\[
+\begin{equation}\label{eq:g17-8}
  \begin{aligned}
  F_0=r^2\Omega^2\underline\alpha\big|_0
      &=-\mathcal D Y|_0-Y_0-Y_0^2-4P_0Y_0\\
      &=\tfrac12 S_qB+O_\gamma(\epsilon^2).
- \end{aligned}                                                       \tag{8}
-\]
+ \end{aligned}
+\end{equation}
 Thus $|F_0|=\epsilon/\sqrt{2}+O_\gamma(\epsilon^2)$ on $a=1$.
-For a supplied interior, GC-011b (4) gives
+For a supplied interior, \S\ref{sec:interior-estimates-in-the-original-gauge} \eqref{eq:g11-4} gives
 $F-F_0=O_\gamma(\epsilon|v|^{.90})$ at $r=1$.
 Fix a sufficiently small negative $v_c$ and then decrease the
 amplitude. A compact subcell about $u=-1,v=v_c$, within an open
@@ -571,41 +568,40 @@ band where $a=1$, has nonzero curvature. Its homothetic copies
 give regular points at every smaller scale. For a direct cap
 the same nonvanishing follows from the identified incoming
 extreme at the front and its one-sided continuity, taking a
-regular cell for each fixed nonzero amplitude, as in UE-014
-and MS-R2.
+regular cell for each fixed nonzero amplitude, as in \S\ref{sec:construction-of-the-homogeneous-interior}
+and \S\ref{sec:the-obstruction-at-the-centre}.
 The assertion is tensorial and does not require a nonzero
 scalar curvature invariant.
 
 \step{Hawking mass.}
-Integrating the second equation of (7) and using Gauss--Bonnet,
+Integrating the second equation of \eqref{eq:g17-7} and using Gauss--Bonnet,
 \[
  (1+4P_0)\int C_0\,dA_0=8\pi-2\int|\eta_0|^2\,dA_0 .
 \]
 In the unit normalization $-\check\rho=K_0+C_0\mu_0/4$.
 Since $\mu_0=-2+D$ and $D$ has zero integral,
-\[
+\begin{equation}\label{eq:g17-9}
  \int(-\check\rho)\,dA_0
      =\frac{16\pi P_0+\int|\eta_0|^2\,dA_0}{1+4P_0}
              +\tfrac14\int(C_0-2)D\,dA_0
-     \asymp_\gamma\epsilon^2 .                                   \tag{9}
-\]
+     \asymp_\gamma\epsilon^2 .
+\end{equation}
 Indeed the last term is $O_\gamma(\epsilon^3)$ and $P_0$ has
-the positive leading coefficient in (5). Dividing the integral
+the positive leading coefficient in \eqref{eq:g17-5}. Dividing the integral
 by $8\pi$ gives the ratio of Hawking mass to area radius. This
 ratio on the homogeneous cuts is independent of scale.
 
-
-\subsection{GC-017c. The shear equation and its frozen evolution}
+\subsection{The shear equation and its frozen evolution}\label{sec:the-shear-equation-and-its-frozen-evolution}
 
 \step{Coefficient and sign.}
 Write $\mathsf D=\partial_u+b$ and let
 $\nabla_{\mathsf D}$ be the projected derivative. The incoming
 equation for the outgoing shear gives
-\[
+\begin{equation}\label{eq:g17-10}
  \nabla_{\mathsf D}H+(\mu/2-4P)H
       ={\cal E}-\tfrac12 C\widehat Y,\qquad
- {\cal E}=\nabla\hh\eta+\eta\hh\eta .                              \tag{10}
-\]
+ {\cal E}=\nabla\hh\eta+\eta\hh\eta .
+\end{equation}
 Indeed the original shear equation has
 $+2\underline\omega\widehat\chi$ on the right.
 Differentiating $\Omega^{-1}$ contributes another $+2P H$
@@ -622,17 +618,17 @@ The last identity is homogeneity of degree one. Put
     =(\mathcal L_b M)_{AB}-(S_g b)^C{}_{(A}M_{B)C}
                               -\tfrac12(\dv_g b)M_{AB}.
 \]
-Substituting (2) in (10), the contribution
+Substituting \eqref{eq:g17-2} in \eqref{eq:g17-10}, the contribution
 $-v\Omega^2 C H/2$ on the right combines with the trace term
 on the left. In projected and then coordinate form the result is
-\[
+\begin{equation}\label{eq:g17-11}
  \begin{aligned}
  v\Omega\nabla_4H+\mathscr L_{g,b}H-4PH+v\Omega\tr\chi\,H
         &={\cal E}-\tfrac14 C S_g b,\\
  v\partial_v H+\mathscr L_{g,b}H-4PH
         &={\cal E}-\tfrac14 C S_g b+v\Omega^2|H|^2g .
- \end{aligned}                                                       \tag{11}
-\]
+ \end{aligned}
+\end{equation}
 The second line uses the two-dimensional identity
 $2(\Omega\chi)^C{}_{(A}H_{B)C}
  =\Omega\tr\chi\,H+\Omega^2|H|^2g$.
@@ -651,36 +647,35 @@ affine and rough characteristic estimates with reserve. Set
  F_*=\nabla_0\hh\eta_0+\eta_0\hh\eta_0-\tfrac14 C_0 S_{g_0}B .
 \]
 Here $F_*$ is the forcing of the shear equation. The symbol $F$
-in GC-010 denotes instead the incoming extreme curvature.
+in \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} denotes instead the incoming extreme curvature.
 Write $\Phi_s$ for the flow of $B$, $s\ge0$.
 
-\begin{lemma}[Damping at a fixed nonzero amplitude]
+\begin{lemma}[Damping at a fixed nonzero amplitude]\label{lem:damping-at-a-fixed-nonzero-amplitude}
 Choose $\beta_*>0$ with $J\beta_*<1/100$, taking $J$ large enough
-also for the signed estimates. When using GC-017d (18), take
+also for the signed estimates. When using \S\ref{sec:matching-in-a-common-affine-chart} \eqref{eq:g17d-18}, take
 $J\beta_*<\alpha_*/2$ as well, with $\alpha_*$ prescribed there
 before choosing the shape. For sufficiently small fixed
 $\gamma$, then sufficiently small preliminary ball radii where
 applicable, and finally sufficiently small $\epsilon>0$, one has
-\[
+\begin{equation}\label{eq:g17-12}
                \|d\Phi_s\|_{q,\infty}\le C_{\epsilon,\gamma}
-                                    e^{\beta_*\epsilon^2 s}.       \tag{12}
-\]
+                                    e^{\beta_*\epsilon^2 s}.
+\end{equation}
 The operator on symmetric covariant two-tensors is
-\[
+\begin{equation}\label{eq:g17-13}
  {\cal A}=\nabla^0_B+{\cal R}+(D/2-2\kappa)\mathrm{Id},\qquad
-                    D/2-2\kappa\le-\epsilon^2/5 .                 \tag{13}
-\]
+                    D/2-2\kappa\le-\epsilon^2/5 .
+\end{equation}
 Here $\nabla^0$ is the connection of $g_0$ and $\mathcal R$ is
 skew for that metric. The solution operator $S_s$ of
 $\partial_s M={\cal A}M$ satisfies
-\[
+\begin{equation}\label{eq:g17-14}
  \|S_s M\|_{C^J}\le C_{\epsilon,\gamma,J}
-                          e^{-\epsilon^2s/8}\|M\|_{C^J}.           \tag{14}
-\]
+                          e^{-\epsilon^2s/8}\|M\|_{C^J}.
+\end{equation}
 These assertions apply also to the preliminary inputs of
-GC-027a,e. The transported tensor need not be axisymmetric.
+\S\ref{sec:the-constraint-problem-in-conformal-coordinates} and \S\ref{sec:the-return-map-in-the-marked-directions}. The transported tensor need not be axisymmetric.
 \end{lemma}
-
 
 \begin{proof}
 First verify the strict hypotheses on the angular velocity in
@@ -690,7 +685,7 @@ $B=p\nabla_q x+h\partial_\phi$. The limits of $p$ at $1,-1$
 are $-f'(0)>0$ and $f'(\pi)<0$. The required $C^1$ regularity
 of $p,h$ as functions of $x$ up to the endpoints follows by
 the diameter argument in that lemma. If $\theta_*$ is the
-middle zero and $z=\cos\theta_*$, (6) gives
+middle zero and $z=\cos\theta_*$, \eqref{eq:g17-6} gives
 \[
         (x-z)p(x)>0\quad(x\ne z),\qquad
         (1-z^2)p'(z)=f'(\theta_*).
@@ -702,14 +697,14 @@ there. Choose the normalized $C^1$ error smaller than both
 $\beta_*/8$ and half that lower bound, and small enough to keep
 the polar derivatives and the signs on the compact intervening
 bands. This preserves exactly one interior zero. In the preliminary
-construction the calculation following GC-027a (8) gives these
+construction the calculation following \S\ref{sec:the-constraint-problem-in-conformal-coordinates} \eqref{eq:g27-8} gives these
 same strict estimates by taking the radii first. In particular
 at the fixed low orders the errors in the expansions for
 $D/\epsilon^2,\kappa/\epsilon^2,f/\epsilon^2$ are
-$O_\gamma(r_0+\delta_0+\epsilon)$ there, by (3) of GC-027a,
+$O_\gamma(r_0+\delta_0+\epsilon)$ there, by \eqref{eq:g27-3} of \S\ref{sec:the-constraint-problem-in-conformal-coordinates},
 integration of the divergence and Sobolev embedding.
 Take $d=\beta_*\epsilon^2/4$ in
-Lemma~\ref{lem:axial-distortion}. This proves (12) on the whole
+Lemma~\ref{lem:axial-distortion}. This proves \eqref{eq:g17-12} on the whole
 sphere. Only the forward flow is used. The perturbation assertion
 of the same lemma is what is needed in the signed evolution.
 
@@ -717,20 +712,20 @@ Decompose $\nabla^0 B$ into its symmetric and skew parts in
 the Lie derivative. The trace-free symmetric part cancels the
 $S_{g_0}B$ term. The action of the skew part on the two tensor
 slots is $\mathcal R$, and the remaining scalar is the one in
-(13). Both the trace-free and pure trace bundles are invariant.
-From (5) the leading scalar equals
+\eqref{eq:g17-13}. Both the trace-free and pure trace bundles are invariant.
+From \eqref{eq:g17-5} the leading scalar equals
 $\epsilon^2(a^2-A)/4$. We may take $\gamma\le1/8$, so
 $2\ge A\ge2\cos(2\gamma)\ge19/10$. Since $a^2\le1$, errors
 of at most $\epsilon^2/100$ in each of $D$ and $\kappa$ suffice
-for (13). The preceding choices ensure this also on the preliminary
-balls. In particular (12)--(13) give the two bounds in
+for \eqref{eq:g17-13}. The preceding choices ensure this also on the preliminary
+balls. In particular \eqref{eq:g17-12}--\eqref{eq:g17-13} give the two bounds in
 \eqref{eq:frozen}.
 
 The value of $S_s M$ at an angular point is the initial tensor at
 its forward image under $\Phi_s$, acted on by an isometry times a
 scalar bounded by $e^{-\epsilon^2s/5}$. Commute $j\le J$
 derivatives $\nabla^0$. The principal equation on the original
-two slots is still (13). Each additional covariant derivative
+two slots is still \eqref{eq:g17-13}. Each additional covariant derivative
 slot contributes the action of $\nabla_i^0 B^k$ on that slot.
 The remaining terms have strictly fewer derivatives of $M$, by
 the product rule and the Ricci commutator. On the derivative
@@ -745,7 +740,7 @@ Induction by variation of constants gives a polynomial in $s$
 times the slowest of these exponentials. The strict gap to
 $1/8$ absorbs this polynomial at fixed $\epsilon>0$.
 Equivalence of the $q$ and $g_0$ norms at the available orders
-gives (14).
+gives \eqref{eq:g17-14}.
 \end{proof}
 
 \step{Stationary solution and terminal value.}
@@ -756,33 +751,33 @@ Define
 This converges in $C^J$. Differentiation in $s$ gives
 $\mathcal A H_0=F_*$ in one lower angular order.
 Any stationary difference at that order is fixed by $S_s$ and
-so vanishes by (14). The outgoing frozen problem is
-\[
+so vanishes by \eqref{eq:g17-14}. The outgoing frozen problem is
+\begin{equation}\label{eq:g17-15}
  \lambda\partial_\lambda H_*+\mathcal A H_*=F_*,\qquad
-                H_*(a_0)=0,\qquad \lambda>0 .                    \tag{15}
-\]
+                H_*(a_0)=0,\qquad \lambda>0 .
+\end{equation}
 With $s=-\log(\lambda/a_0)$ its solution is $H_0-S_s H_0$.
 The difference from $H_0$ is
 $O_{\epsilon,\gamma}(\lambda^{\epsilon^2/8})$ in the available
 angular orders. The same holds after conormal differentiation,
 since each $\lambda\partial_\lambda$ trades for one angular
-derivative by (15).
+derivative by \eqref{eq:g17-15}.
 
 This estimate is at fixed nonzero amplitude. For a uniform upper
-bound away from the trace we use GC-010 (4), obtained from
+bound away from the trace we use \S\ref{sec:dyadic-estimates-for-the-auxiliary-exterior} \eqref{eq:g10-4}, obtained from
 small coefficients, small forcing and the zero terminal value.
 For the final data these coefficients and forcing are
 $O_\gamma(\epsilon)$ at the required lower orders. The preliminary
-bound uses the ball size of GC-027a. No constant from (12)--(14)
+bound uses the ball size of \S\ref{sec:the-constraint-problem-in-conformal-coordinates}. No constant from \eqref{eq:g17-12}--\eqref{eq:g17-14}
 or the stationary inverse enters this uniform estimate.
 
 \step{Interior limit.}
 Set $x=-v$. For an interior with the weak power estimates of
-GC-011b, (11) gives
-\[
+\S\ref{sec:interior-estimates-in-the-original-gauge}, \eqref{eq:g17-11} gives
+\begin{equation}\label{eq:g17-16}
  v\partial_v H+\mathcal A H=F_*+R_H,\qquad
-                  R_H=O_\gamma(\epsilon x^{3/4}) .               \tag{16}
-\]
+                  R_H=O_\gamma(\epsilon x^{3/4}) .
+\end{equation}
 Here and below we retain the needed reserve of angular and
 $v\partial_v$ derivatives. Indeed the bounds are
 \[
@@ -798,16 +793,16 @@ $\mathscr L_{g,b}-\mathscr L_{g_0,B}$ acting on $H$ costs at
 most one angular derivative. Choose the finitely many losses
 in these powers sufficiently small before fixing the data.
 The pure $g_0$ trace of $H$ is $O_\gamma(\epsilon x^{1-})$
-by the changing metric. In any event (13)--(14) apply to
+by the changing metric. In any event \eqref{eq:g17-13}--\eqref{eq:g17-14} apply to
 the entire tensor.
 
 For $s=-\log(2x)$, variation of constants gives the homogeneous
 term $S_s(H(-1/2)-H_0)$ and an integral of $-S_{s-t}R_H(t)$
 over $0\le t\le s$. The latter forcing decays as $e^{-3t/4}$.
-Thus (14) yields
-\[
-                 H-H_0=O_{\epsilon,\gamma}(x^{\epsilon^2/8}).    \tag{17}
-\]
+Thus \eqref{eq:g17-14} yields
+\begin{equation}\label{eq:g17-17}
+                 H-H_0=O_{\epsilon,\gamma}(x^{\epsilon^2/8}).
+\end{equation}
 The same estimate holds for the lower conormal derivatives by
-(16), with one angular derivative per logarithmic transverse
+\eqref{eq:g17-16}, with one angular derivative per logarithmic transverse
 derivative. This proves equality of the two shear traces.
