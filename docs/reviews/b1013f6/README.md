@@ -1,0 +1,5 @@
+# Independent internal review
+
+The [report](b1013f6.md) and [direct build output](b1013f6.check.log) concern the two local statements in [b1013f6](https://github.com/arhamzahid235711/vacuum-naked-singularities/tree/b1013f65dff6e4e60af259cd88e375ebe87fee7f). The source was exported and built separately by an AI reviewer who did not implement the two compared proofs or their conversions. The reviewer worked elsewhere on related global geometry. This review is internal. It makes no determination of the full spacetime result or of later revisions.
+
+[Input hashes](b1013f6.sha256) are relative to the root of that export. The [script](check-b1013f6.py) is the exact internal run, with fixed local paths to the pinned Lean and Mathlib distributions. To reproduce it, put the export in a sibling folder named `b1013f6-src`, set the two paths in a copy to your corresponding installations and run it from a fresh directory. The audit uses its own empty project build directory. For the separate sandboxed check see the [comparison record](../../../verification/records/comparator.json).

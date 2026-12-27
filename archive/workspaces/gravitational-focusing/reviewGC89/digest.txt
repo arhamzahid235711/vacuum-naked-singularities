@@ -1,2 +1,0 @@
-67df16194d89579494d7b5a63ca234549a03dd537f1d994fde003f376c7b6c95  frozen/GC-008-quadrupole.md
-e9425ddbe198fa7f1876c7dd568178fdf3e0417d1c850c208f7ad2c2ba771cbb  frozen/GC-009-all-finite.md

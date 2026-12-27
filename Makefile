@@ -1,21 +1,23 @@
+# SPDX-License-Identifier: Apache-2.0
 SHELL := /bin/sh
-.PHONY: paper multiscale experiments lean verify
+.PHONY: paper check-paper experiments lean kernels compare verify
 
 paper:
-	mkdir -p build
-	cd manuscripts && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build bridge.tex
-	cp build/bridge.pdf manuscripts/bridge.pdf
+	python3 verification/build-paper.py --write
 
-multiscale:
-	mkdir -p build
-	python3 manuscripts/ms/assemble.py
-	cd manuscripts && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build multiscale.tex
-	cp build/multiscale.pdf manuscripts/multiscale.pdf
+check-paper:
+	python3 verification/build-paper.py --check
 
 experiments:
-	sh experiments/check.sh
+	sh verification/experiments/check.sh
 
 lean:
 	verification/check-lean.sh
 
-verify: paper multiscale experiments lean
+kernels:
+	verification/check-lean.sh --external
+
+compare:
+	verification/compare.sh
+
+verify: check-paper experiments kernels compare
