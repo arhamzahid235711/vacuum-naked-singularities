@@ -52,9 +52,10 @@
       "Vacuum.Repair.spatial_repair": "Vacuum.Repair.Spatial",
       "Vacuum.Repair.Wave.Law.growth": "Vacuum.Repair.OneStep",
       "Vacuum.Repair.Wave.Launch.higher": "Vacuum.Repair.Launch",
-      "Vacuum.Repair.Wave.Launch.jets": "Vacuum.Repair.Launch"
+      "Vacuum.Repair.Wave.Launch.jets": "Vacuum.Repair.Launch",
+      "Vacuum.Repair.Wave.local_existence": "Vacuum.Repair.LocalExistence"
     },
-    "remaining": "The smooth spatial construction from Raw is proved for the Cartesian equations. Identify the actual slice and geometric constraints. The centered-difference launch has uniform estimates. Its continuum limit, harmonic reduction, constraint propagation, local uniqueness and scale-uniform vacuum launch are required.",
+    "remaining": "The spatial construction from Raw gives smooth positive data satisfying Cartesian constraints. The full smooth continuum launch is proved for autonomous symmetric systems. The physical slice, harmonic Einstein reduction, constraint propagation, local uniqueness and assembly on the scaled domains are outstanding.",
     "status": "partial"
   },
   "evo-improvement": {
@@ -71,9 +72,11 @@
       "Vacuum.Geometry.Spin.Spherical.Calc.annular_recovery": "Vacuum.Geometry.AnnularRecovery",
       "Vacuum.Geometry.Spin.Spherical.Round.annular_current": "Vacuum.Geometry.AnnularCurrent",
       "Vacuum.Geometry.Spin.Spherical.Round.clocks_closed": "Vacuum.Geometry.ClockClosed",
-      "Vacuum.Geometry.Spin.Spherical.Round.origin_reserve": "Vacuum.Geometry.OriginLift"
+      "Vacuum.Geometry.Spin.Spherical.Round.origin_reserve": "Vacuum.Geometry.OriginLift",
+      "Vacuum.Geometry.Spin.Spherical.Round.Front.dyadic_recovery": "Vacuum.Geometry.FrontRecovery",
+      "Vacuum.Geometry.Spin.Spherical.Round.Front.actual_frames": "Vacuum.Geometry.FrontGauge"
     },
-    "remaining": "Combine the chart, frame, clock and shift estimates on actual repaired solutions. The high curvature and initial flux controls, metric and frame bounds, and continuation of both charts remain to be proved together.",
+    "remaining": "The moving-front estimate now covers dyadic seams and the shift and clock from the chart budgets. Close all source, curvature and frame budgets on the actual solutions and continue the charts.",
     "status": "partial"
   },
   "evo-domain": {
@@ -115,17 +118,21 @@
       "Vacuum.Cap.Comparison.Face.Cut.incoming": "Vacuum.Cap.CutEstimate",
       "Vacuum.Cap.Comparison.Face.Cut.outgoing": "Vacuum.Cap.CutEstimate",
       "Vacuum.Cap.Comparison.Sheet.incoming_gain": "Vacuum.Cap.IncomingRecovery",
-      "Vacuum.Cap.Comparison.Sheet.angular_recovery": "Vacuum.Cap.LaterSheet"
+      "Vacuum.Cap.Comparison.Sheet.angular_recovery": "Vacuum.Cap.LaterSheet",
+      "Vacuum.Cap.Comparison.Sheet.signed_recovery": "Vacuum.Cap.SheetCost",
+      "Vacuum.Cap.Comparison.physical_recovery": "Vacuum.Cap.PhysicalRecovery"
     },
-    "remaining": "The two physical charts have sheet estimates for incoming shear and four angular gradients from samples and right traces. Recover velocity and the remaining connection coefficients, absorb the weighted differences and integrate the full comparison on actual limits.",
+    "remaining": "The full scaled connection and angular costs can be absorbed and integrated on the positive band under the two-chart and trace hypotheses. These must be verified for the actual limits and joined to the central estimate.",
     "status": "partial"
   },
   "prop:uniqueness-on-the-timelike-side": {
     "statement_sha256": "9ee46072c0b17e1bd0422200f5191b892c0c1480bf76b42d78f1fa827099877b",
     "components": {
-      "Vacuum.Cap.Comparison.annular": "Vacuum.Cap.Annular"
+      "Vacuum.Cap.Comparison.annular": "Vacuum.Cap.Annular",
+      "Vacuum.Cap.Comparison.Windows.blended_gauss": "Vacuum.Cap.CurrentGauss",
+      "Vacuum.Cap.Comparison.signed_window": "Vacuum.Cap.PhysicalRecovery"
     },
-    "remaining": "The signed divergence inequality on an annulus is pointwise. Integrate and absorb all difference terms, control the shrinking tube and complete the centre comparison.",
+    "remaining": "The signed current and its error integral are controlled on strictly positive truncations. The face terms, limiting front, shrinking tube and central comparison are outstanding.",
     "status": "partial"
   },
   "rem:a-planar-vacuum-example": {
@@ -211,9 +218,14 @@
     "components": {
       "Vacuum.Axial.choose_metric": "Vacuum.Analysis.AxialProfile",
       "Vacuum.Axial.uniform_distortion": "Vacuum.Analysis.AxialGrowth",
-      "Vacuum.Axial.all_slots": "Vacuum.Analysis.SlotFlow"
+      "Vacuum.Axial.all_slots": "Vacuum.Analysis.SlotFlow",
+      "Vacuum.Exterior.Rotation.mixed": "Vacuum.Exterior.SphereFlow",
+      "Vacuum.Exterior.Rotation.distortion": "Vacuum.Exterior.FirstVariation",
+      "Vacuum.Exterior.Rotation.chart_growth": "Vacuum.Exterior.Distortion",
+      "Vacuum.Exterior.Rotation.invariant": "Vacuum.Exterior.InvariantDisk",
+      "Vacuum.Exterior.Rotation.drift_lipschitz": "Vacuum.Exterior.PolarLipschitz"
     },
-    "remaining": "The verified estimate uses a compact family of heights and quantitative profile and derivative errors in ambient coordinates. The identification of the intrinsic norms and verification of all constants for the geometric angular velocity remain.",
+    "remaining": "The exact axial flow and its two chart estimates follow from relative derivatives and the sign and slope assumptions. The profile expansion from both seeds and the perturbed physical coefficients in the evolution still need verification.",
     "status": "implication"
   },
   "prop:conformal-slab": {
@@ -256,9 +268,12 @@
     "statement_sha256": "4583baaad4eaf7b3f0efc75aa76b81ba05766c174ff9495aba46e18bf491d810",
     "components": {
       "Vacuum.Global.Cylinder.Reduced.LocalComparison.nc": "Vacuum.Global.CylinderAtlas",
-      "Vacuum.Global.Cylinder.Reduced.LocalComparison.comparison": "Vacuum.Global.PositiveCylinder"
+      "Vacuum.Global.Cylinder.Reduced.LocalComparison.comparison": "Vacuum.Global.PositiveCylinder",
+      "Vacuum.Cylinder.profile_energy": "Vacuum.Cylinder.EnergyLimit",
+      "Vacuum.Cylinder.System.unit_exists": "Vacuum.Cylinder.UnitEnergy",
+      "Vacuum.Cylinder.System.chart_launch": "Vacuum.Cylinder.ChartLaunch"
     },
-    "remaining": "The cylinder argument assumes the auxiliary solution, the comparison on a neighborhood and its quantitative geometric hypotheses. Existence for the conformal equations and the past endpoint statement for the evolved ball remain.",
+    "remaining": "Local smooth existence for nonautonomous symmetric systems now propagates order m ≥ 7 in each box. Verify and assemble the reduced conformal system, check the input order, construct physical comparison and prove the endpoint statement on the actual solution.",
     "status": "partial"
   },
   "thm:the-joined-future-of-a-smooth-repair": {
@@ -347,9 +362,10 @@
       "Vacuum.Exterior.Front.transport_bound": "Vacuum.Exterior.MetricDecay",
       "Vacuum.Exterior.Forward.JetsStep.estimate": "Vacuum.Exterior.PullbackOrder",
       "Vacuum.Exterior.Forward.Travel.exponential": "Vacuum.Exterior.LongTime",
-      "Vacuum.Exterior.Front.angular_decay": "Vacuum.Exterior.TensorJets"
+      "Vacuum.Exterior.Front.angular_decay": "Vacuum.Exterior.TensorJets",
+      "Vacuum.Exterior.Front.side_decay": "Vacuum.Exterior.StationaryShear"
     },
-    "remaining": "Order-J decay is proved on a compact invariant chart from signed damping and differential growth. Verify both for the actual profiles, including preliminary data, and identify the transported tensors on overlapping charts.",
+    "remaining": "The fixed-amplitude order-J estimate is proved on both closed axial disks for profiles with the stated pointwise shape and damping bounds. Obtain those bounds from the actual data, identify tensors across charts and verify global intrinsic norms.",
     "status": "partial"
   },
   "prop:spatial-estimates-through-finite-order": {
@@ -406,9 +422,12 @@
       "Vacuum.Exterior.Sheet.Clock.physical_reading": "Vacuum.Exterior.RecoverAxis",
       "Vacuum.Exterior.Front.solve_frozen": "Vacuum.Exterior.FrozenSolution",
       "Vacuum.Exterior.Front.terminal_jets": "Vacuum.Exterior.TensorJets",
-      "Vacuum.Exterior.Front.outgoing": "Vacuum.Exterior.Outgoing"
+      "Vacuum.Exterior.Front.outgoing": "Vacuum.Exterior.Outgoing",
+      "Vacuum.Exterior.Front.source_algebra": "Vacuum.Exterior.ShearSource",
+      "Vacuum.Exterior.Forward.Travel.invert": "Vacuum.Exterior.StationaryInverse",
+      "Vacuum.Exterior.Front.construct_shear": "Vacuum.Exterior.StationaryShear"
     },
-    "remaining": "The frozen terminal solution and the outgoing ray construction use a stationary compatible front. Construct the front, prove the uniform angular and conormal controls for the actual profiles, and solve the full characteristic vacuum problem including the limit, continuation and uniqueness.",
+    "remaining": "Shear construction on each invariant disk now uses the source without assuming a stationary solution. Identify its full jet on overlapping charts, construct the other stationary fields, verify the uniform weak power estimates and solve the actual characteristic problem with its limiting data and continuation.",
     "status": "partial"
   },
   "rem:an-alternative-way-to-obtain-local-strips": {
