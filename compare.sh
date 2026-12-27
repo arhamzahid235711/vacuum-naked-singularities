@@ -2,14 +2,14 @@
 # SPDX-License-Identifier: Apache-2.0
 # Run the shipped Linux comparator on a fresh copy of the local source.
 set -euo pipefail
-cd "$(dirname "$0")/../formalization"
+cd "$(dirname "$0")"
 [[ "$(id -u)" != 0 ]] || { echo "Comparator requires a non-root account" >&2; exit 1; }
 for binary in lake bwrap leanexport lean python3 con-ron nanoda_bin; do
   command -v "$binary" >/dev/null
 done
 export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-2}"
 prefix="$(lean --print-prefix)"
-out="$(realpath -m "${1:-../build/comparison}")"
+out="$(realpath -m "${1:-build/comparison}")"
 mkdir -p "$out"
 run="$(mktemp -d "$out/run-XXXXXXXX")"
 echo "Temporary project $run"

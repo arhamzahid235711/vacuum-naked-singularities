@@ -1,5 +1,0 @@
-'Vacuum.OpticalEnd.infinite_affine_length' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Vacuum.OpticalEnd.optical_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Vacuum.OpticalEnd.optical_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Vacuum.OpticalEnd.exclude_puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Vacuum.OpticalEnd.zero_null_ODE' depends on axioms: [propext, Classical.choice, Quot.sound]

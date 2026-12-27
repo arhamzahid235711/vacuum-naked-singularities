@@ -1,21 +1,30 @@
-# Marked null cones and twisted self-similar vacuum singularities
+# Signed Weyl transport and a distributional vacuum junction
 
-[Working manuscript](paper/main.pdf) · [Source](paper/main.tex) · [Correspondence](docs/formalization-map.md) · [Archived manuscript](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/0c03fd2c651e419574a9b996eeac92c838524e3d/manuscripts/multiscale.pdf) · [Precise problem](docs/baseline.md) · [Lean library](formalization/) · [Verification record](docs/progress.md) · [Review history](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/0c03fd2c651e419574a9b996eeac92c838524e3d/audit/README.md)
+[Statements](Challenge.lean) · [Proofs](Solution.lean) · [Metadata](formalization.yaml) · [Comparison](comparator.json) · [Library](Vacuum/)
 
-**Publication branch · work in progress.** The manuscript proposes a characteristic approximation theorem for a restricted family of four-dimensional vacuum solutions. The complete Einstein theorem has not been machine verified. Internal AI reviews concern the exact revisions they name.
+This code-only research checkpoint isolates **two local implications** in the analysis of vacuum light cones. The library, statement and solution files are identical to the ones in the [publication branch at b1013f6](https://github.com/arhamzahid235711/vacuum-naked-singularities/tree/b1013f65dff6e4e60af259cd88e375ebe87fee7f/formalization). The [working manuscript](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/b1013f65dff6e4e60af259cd88e375ebe87fee7f/paper/main.pdf) describes a much larger proposed theorem. No global instability result, registration or external endorsement is claimed here.
 
-## The mathematical question
+## Local results
 
-Can a vacuum light cone with a genuine regular vertex and an incomplete future end be approximated by smooth constrained cones with future-null-complete developments? The proposed construction fixes the marking, the nonzero twist and the entire outgoing continuation before the repair scale tends to zero. It distinguishes prescribing two geometric curls in axis directions from prescribing a conformal shift.
+**Signed transport.** Fix a positive twist, a first-derivative bound on the drift, and an axial model with an expansion gap. For each positive integer order satisfying the stated gap, there is a tolerance for the first jet. Choose the launch and transition ratios and a bound for the other fields. One constant then controls all mixed derivatives of the scaled extreme component through that order, independently of the positive repair radius, on every classical trajectory satisfying the stated hypotheses. Those hypotheses include a genuine metric and frame realizing vacuum on germs along the trajectory. They require one additional derivative of the first non-extreme component. See [the strip proof](Vacuum/Analysis/SignedStrip.lean).
 
-The convergence problem is global along the marked generators. It includes the affine derivative of the area radius, a weighted quadratic shear integral on each ray, a uniform positive lower bound for the limiting slopes and additional subcritical curvature estimates. Completeness for every interior null geodesic, completeness at the designated end and maximality in the specified extension class are separate assertions. The theorem would address individual characteristic data. It would give neither generic censorship nor fixed ADM mass perturbations on a complete spacelike slice.
+**Vacuum junction.** For a family of vacuum metrics with uniform first-jet convergence on a product box, assume uniform power envelopes around the moving cuts and uniform convergence away from each fixed neighborhood of the limiting cut. Under the measurability, signature and limit hypotheses of the [junction result](Vacuum/Geometry/WeakCurvature.lean), all curvature components converge strongly in the integral norm. They give the full distributional Riemann tensor on interior tests, including tests crossing the cut, with vanishing Ricci contraction almost everywhere. A singular measure on the cut is thereby excluded. Obtaining these hypotheses for the repaired metrics is a separate problem.
 
 ## Reproduction
 
-Run `python3 verification/build-paper.py --check` from the repository root to reproduce the working PDF from a TeX-only source archive. The build uses pdfLaTeX, Latin Modern, TikZ and the packages listed in the [preamble](paper/main.tex). See the [recorded output](verification/records/paper.txt) for the engine and checksums. Use `--write` when updating the draft. The editorial revision and the review of its proofs are ongoing.
+Use the release in `lean-toolchain`, including its shipped checker binaries, on Linux with Git, Python 3, bubblewrap and a non-root account. Keep the pinned Lake manifest. Run
 
-See [build and verification instructions](formalization/README.md) for the pinned Lean project. The [immutable archive](docs/baseline.md) retains the complete earlier tree, source ledgers, mathematical working notes, older manuscripts, checks and scope of each review. New results and unresolved hypotheses are tracked in the [verification record](docs/progress.md).
+~~~sh
+lake exe cache get
+lake build
+lake env leanchecker -v Vacuum Solution
+./compare.sh
+~~~
 
-## Credits and terms
+The comparison stages the sources with fresh project build state, obtains external dependencies and checks the two signatures, their definitions, axiom policy and proof closures in the sandbox. Inspect `build/comparison/comparator.json`. Each public definition has a value. The two intentional theorem-body placeholders are confined to Challenge. The default build of the library and Solution is independent of it. The standalone statements use Mathlib only. The proofs use the local library and its pinned dependencies. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. The [full library audit](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/b1013f65dff6e4e60af259cd88e375ebe87fee7f/verification/check-lean.sh) runs in the publication layout.
 
-Arham Zahid maintains the repository. AI systems contributed to the mathematical research, proof drafting, exposition, formalization and internal checks. Human review and authorship confirmation remain pending. See [authorship and submission notes](docs/submission.md), [historical provenance](https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/0c03fd2c651e419574a9b996eeac92c838524e3d/PROVENANCE.md) and the [license notice](LICENSE). The original software is under Apache-2.0 and the original manuscript and figures under CC BY 4.0 to the extent of the maintainer's rights.
+## Provenance and rights
+
+[Arham Zahid](https://github.com/arhamzahid235711) is the repository maintainer. His proposed human authorship remains subject to personal review and eligibility. AI assistants performed extensive mathematical research, developed proofs, prepared the exposition and formalization, and carried out internal checks. No personal verification, signed declaration or submission is implied. See the [research history](https://github.com/arhamzahid235711/vacuum-naked-singularities/tree/0c03fd2c651e419574a9b996eeac92c838524e3d) and metadata for the exact scope.
+
+The original software in this snapshot is licensed under the [Apache License, Version 2.0](LICENSE) to the extent of rights held. External packages retain their respective licenses and credits. They are referenced through the manifest and are not vendored. No license to the separate manuscript or any third-party publication is granted by this code snapshot.
