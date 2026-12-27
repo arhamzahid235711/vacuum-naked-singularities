@@ -48,9 +48,13 @@
       "Vacuum.Repair.Potential.inverse": "Vacuum.Repair.Schauder",
       "Vacuum.Repair.Problem.fixed": "Vacuum.Repair.FixedPoint",
       "Vacuum.Repair.Problem.corrected_size": "Vacuum.Repair.FixedPoint",
-      "Vacuum.Repair.Problem.vacuumAt": "Vacuum.Repair.Positive"
+      "Vacuum.Repair.Problem.vacuumAt": "Vacuum.Repair.Positive",
+      "Vacuum.Repair.spatial_repair": "Vacuum.Repair.Spatial",
+      "Vacuum.Repair.Wave.Law.growth": "Vacuum.Repair.OneStep",
+      "Vacuum.Repair.Wave.Launch.higher": "Vacuum.Repair.Launch",
+      "Vacuum.Repair.Wave.Launch.jets": "Vacuum.Repair.Launch"
     },
-    "remaining": "The nonlinear fixed point on prepared inputs gives a positive metric and Cartesian constraints where the cutoff equals one. Derive the input bounds for actual fillings, identify the geometric equations, prove smoothness, and construct the scale-uniform local vacuum developments.",
+    "remaining": "The smooth spatial construction from Raw is proved for the Cartesian equations. Identify the actual slice and geometric constraints. The centered-difference launch has uniform estimates. Its continuum limit, harmonic reduction, constraint propagation, local uniqueness and scale-uniform vacuum launch are required.",
     "status": "partial"
   },
   "evo-improvement": {
@@ -65,9 +69,11 @@
       "Vacuum.Geometry.Spin.Spherical.Round.frame_closed": "Vacuum.Geometry.FrameClosed",
       "Vacuum.Geometry.Spin.Spherical.Calc.weighted_recovery": "Vacuum.Geometry.WeightedRecovery",
       "Vacuum.Geometry.Spin.Spherical.Calc.annular_recovery": "Vacuum.Geometry.AnnularRecovery",
-      "Vacuum.Geometry.Spin.Spherical.Round.annular_current": "Vacuum.Geometry.AnnularCurrent"
+      "Vacuum.Geometry.Spin.Spherical.Round.annular_current": "Vacuum.Geometry.AnnularCurrent",
+      "Vacuum.Geometry.Spin.Spherical.Round.clocks_closed": "Vacuum.Geometry.ClockClosed",
+      "Vacuum.Geometry.Spin.Spherical.Round.origin_reserve": "Vacuum.Geometry.OriginLift"
     },
-    "remaining": "RecoveryNorms and the annular current follow from a regular unit chart with four high bounds. Establish those bounds by closing the evolution on the actual geometry. The centre transition, existence of the frame tubes and continuation are still required.",
+    "remaining": "Combine the chart, frame, clock and shift estimates on actual repaired solutions. The high curvature and initial flux controls, metric and frame bounds, and continuation of both charts remain to be proved together.",
     "status": "partial"
   },
   "evo-domain": {
@@ -107,9 +113,11 @@
       "Vacuum.Cap.Comparison.Face.incoming_bound": "Vacuum.Cap.PhysicalHodge",
       "Vacuum.Cap.Comparison.Face.outgoing_bound": "Vacuum.Cap.PhysicalHodge",
       "Vacuum.Cap.Comparison.Face.Cut.incoming": "Vacuum.Cap.CutEstimate",
-      "Vacuum.Cap.Comparison.Face.Cut.outgoing": "Vacuum.Cap.CutEstimate"
+      "Vacuum.Cap.Comparison.Face.Cut.outgoing": "Vacuum.Cap.CutEstimate",
+      "Vacuum.Cap.Comparison.Sheet.incoming_gain": "Vacuum.Cap.IncomingRecovery",
+      "Vacuum.Cap.Comparison.Sheet.angular_recovery": "Vacuum.Cap.LaterSheet"
     },
-    "remaining": "The two-cut Codazzi estimates control the differentiated shear gaps by measured costs on two physical charts. Complete the transport recovery, absorb those costs and integrate the comparison.",
+    "remaining": "The two physical charts have sheet estimates for incoming shear and four angular gradients from samples and right traces. Recover velocity and the remaining connection coefficients, absorb the weighted differences and integrate the full comparison on actual limits.",
     "status": "partial"
   },
   "prop:uniqueness-on-the-timelike-side": {
@@ -334,9 +342,14 @@
       "Vacuum.Axial.uniform_distortion": "Vacuum.Analysis.AxialGrowth",
       "Vacuum.Exterior.Front.generator_eq": "Vacuum.Exterior.Generator",
       "Vacuum.Exterior.Front.metric_generator": "Vacuum.Exterior.Generator",
-      "Vacuum.Exterior.Forward.Travel.intertwine": "Vacuum.Exterior.Propagator"
+      "Vacuum.Exterior.Forward.Travel.intertwine": "Vacuum.Exterior.Propagator",
+      "Vacuum.Exterior.Front.metric_action": "Vacuum.Exterior.TensorAction",
+      "Vacuum.Exterior.Front.transport_bound": "Vacuum.Exterior.MetricDecay",
+      "Vacuum.Exterior.Forward.JetsStep.estimate": "Vacuum.Exterior.PullbackOrder",
+      "Vacuum.Exterior.Forward.Travel.exponential": "Vacuum.Exterior.LongTime",
+      "Vacuum.Exterior.Front.angular_decay": "Vacuum.Exterior.TensorJets"
     },
-    "remaining": "The generator and its action on the moving metric have proofs in a differentiable angular chart. The global frozen solution, the decay with all derivatives, the pole charts and the estimates for the actual seed are required.",
+    "remaining": "Order-J decay is proved on a compact invariant chart from signed damping and differential growth. Verify both for the actual profiles, including preliminary data, and identify the transported tensors on overlapping charts.",
     "status": "partial"
   },
   "prop:spatial-estimates-through-finite-order": {
@@ -390,9 +403,12 @@
       "Vacuum.Exterior.Sheet.Clock.SmallProfile.regime": "Vacuum.Exterior.FrozenRay",
       "Vacuum.Exterior.Sheet.Clock.SmallProfile.metric_equation": "Vacuum.Exterior.FrozenRay",
       "Vacuum.Exterior.Sheet.Clock.SmallProfile.focusing": "Vacuum.Exterior.FrozenRay",
-      "Vacuum.Exterior.Sheet.Clock.physical_reading": "Vacuum.Exterior.RecoverAxis"
+      "Vacuum.Exterior.Sheet.Clock.physical_reading": "Vacuum.Exterior.RecoverAxis",
+      "Vacuum.Exterior.Front.solve_frozen": "Vacuum.Exterior.FrozenSolution",
+      "Vacuum.Exterior.Front.terminal_jets": "Vacuum.Exterior.TensorJets",
+      "Vacuum.Exterior.Front.outgoing": "Vacuum.Exterior.Outgoing"
     },
-    "remaining": "The affine metric and Raychaudhuri equations are solved for a continuous trace-free profile satisfying an integrated smallness condition, with the optical-coordinate identities for W = 1. Construct the actual frozen profile with all angular bounds, solve the characteristic vacuum problem and prove the limiting estimates, continuation and uniqueness.",
+    "remaining": "The frozen terminal solution and the outgoing ray construction use a stationary compatible front. Construct the front, prove the uniform angular and conormal controls for the actual profiles, and solve the full characteristic vacuum problem including the limit, continuation and uniqueness.",
     "status": "partial"
   },
   "rem:an-alternative-way-to-obtain-local-strips": {

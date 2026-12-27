@@ -38,9 +38,9 @@ Principal defines a proposition. It has no proof. In particular neither existenc
 
 **Partially formalized argument** · [Page 12](../paper/main.pdf#page=12)
 
-[`Vacuum.Repair.Newton.source_mass`](../formalization/Vacuum/Repair/Fundamental.lean), [`Vacuum.Repair.Newton.Input.localPower`](../formalization/Vacuum/Repair/Single.lean), [`Vacuum.Repair.Newton.Input.uniform`](../formalization/Vacuum/Repair/Single.lean), [`Vacuum.Repair.Newton.inverse`](../formalization/Vacuum/Repair/Schauder.lean), [`Vacuum.Repair.Potential.inverse`](../formalization/Vacuum/Repair/Schauder.lean), [`Vacuum.Repair.Problem.fixed`](../formalization/Vacuum/Repair/FixedPoint.lean), [`Vacuum.Repair.Problem.corrected_size`](../formalization/Vacuum/Repair/FixedPoint.lean), [`Vacuum.Repair.Problem.vacuumAt`](../formalization/Vacuum/Repair/Positive.lean)
+[`Vacuum.Repair.Newton.source_mass`](../formalization/Vacuum/Repair/Fundamental.lean), [`Vacuum.Repair.Newton.Input.localPower`](../formalization/Vacuum/Repair/Single.lean), [`Vacuum.Repair.Newton.Input.uniform`](../formalization/Vacuum/Repair/Single.lean), [`Vacuum.Repair.Newton.inverse`](../formalization/Vacuum/Repair/Schauder.lean), [`Vacuum.Repair.Potential.inverse`](../formalization/Vacuum/Repair/Schauder.lean), [`Vacuum.Repair.Problem.fixed`](../formalization/Vacuum/Repair/FixedPoint.lean), [`Vacuum.Repair.Problem.corrected_size`](../formalization/Vacuum/Repair/FixedPoint.lean), [`Vacuum.Repair.Problem.vacuumAt`](../formalization/Vacuum/Repair/Positive.lean), [`Vacuum.Repair.spatial_repair`](../formalization/Vacuum/Repair/Spatial.lean), [`Vacuum.Repair.Wave.Law.growth`](../formalization/Vacuum/Repair/OneStep.lean), [`Vacuum.Repair.Wave.Launch.higher`](../formalization/Vacuum/Repair/Launch.lean), [`Vacuum.Repair.Wave.Launch.jets`](../formalization/Vacuum/Repair/Launch.lean)
 
-The nonlinear fixed point on prepared inputs gives a positive metric and Cartesian constraints where the cutoff equals one. Derive the input bounds for actual fillings, identify the geometric equations, prove smoothness, and construct the scale-uniform local vacuum developments.
+The smooth spatial construction from Raw is proved for the Cartesian equations. Identify the actual slice and geometric constraints. The centered-difference launch has uniform estimates. Its continuum limit, harmonic reduction, constraint propagation, local uniqueness and scale-uniform vacuum launch are required.
 
 ## Section 5
 
@@ -48,9 +48,9 @@ The nonlinear fixed point on prepared inputs gives a positive metric and Cartesi
 
 **Partially formalized argument** · [Page 21](../paper/main.pdf#page=21)
 
-[`Vacuum.Geometry.Spin.Spherical.Calc.commuted_shell`](../formalization/Vacuum/Geometry/CommutedShell.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.word_integral`](../formalization/Vacuum/Geometry/WordIntegral.lean), [`Vacuum.Geometry.Spin.Spherical.Round.angular_signed`](../formalization/Vacuum/Geometry/AngularSigned.lean), [`Vacuum.Geometry.Spin.Spherical.Round.tilted_upgrade`](../formalization/Vacuum/Geometry/RoundTileUpgrade.lean), [`Vacuum.Geometry.Spin.Spherical.Round.incoming_closed`](../formalization/Vacuum/Geometry/IncomingClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.geometry_sobolev`](../formalization/Vacuum/Geometry/GaugeSobolev.lean), [`Vacuum.Geometry.Spin.Spherical.Round.frame_closed`](../formalization/Vacuum/Geometry/FrameClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.weighted_recovery`](../formalization/Vacuum/Geometry/WeightedRecovery.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.annular_recovery`](../formalization/Vacuum/Geometry/AnnularRecovery.lean), [`Vacuum.Geometry.Spin.Spherical.Round.annular_current`](../formalization/Vacuum/Geometry/AnnularCurrent.lean)
+[`Vacuum.Geometry.Spin.Spherical.Calc.commuted_shell`](../formalization/Vacuum/Geometry/CommutedShell.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.word_integral`](../formalization/Vacuum/Geometry/WordIntegral.lean), [`Vacuum.Geometry.Spin.Spherical.Round.angular_signed`](../formalization/Vacuum/Geometry/AngularSigned.lean), [`Vacuum.Geometry.Spin.Spherical.Round.tilted_upgrade`](../formalization/Vacuum/Geometry/RoundTileUpgrade.lean), [`Vacuum.Geometry.Spin.Spherical.Round.incoming_closed`](../formalization/Vacuum/Geometry/IncomingClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.geometry_sobolev`](../formalization/Vacuum/Geometry/GaugeSobolev.lean), [`Vacuum.Geometry.Spin.Spherical.Round.frame_closed`](../formalization/Vacuum/Geometry/FrameClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.weighted_recovery`](../formalization/Vacuum/Geometry/WeightedRecovery.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.annular_recovery`](../formalization/Vacuum/Geometry/AnnularRecovery.lean), [`Vacuum.Geometry.Spin.Spherical.Round.annular_current`](../formalization/Vacuum/Geometry/AnnularCurrent.lean), [`Vacuum.Geometry.Spin.Spherical.Round.clocks_closed`](../formalization/Vacuum/Geometry/ClockClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Round.origin_reserve`](../formalization/Vacuum/Geometry/OriginLift.lean)
 
-RecoveryNorms and the annular current follow from a regular unit chart with four high bounds. Establish those bounds by closing the evolution on the actual geometry. The centre transition, existence of the frame tubes and continuation are still required.
+Combine the chart, frame, clock and shift estimates on actual repaired solutions. The high curvature and initial flux controls, metric and frame bounds, and continuation of both charts remain to be proved together.
 
 ## Section 6
 
@@ -94,9 +94,9 @@ Local isometric continuation through a level does not establish the tapered doma
 
 **Partially formalized argument** · [Page 42](../paper/main.pdf#page=42)
 
-[`Vacuum.Cap.Comparison.Face.incoming_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean), [`Vacuum.Cap.Comparison.Face.outgoing_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean), [`Vacuum.Cap.Comparison.Face.Cut.incoming`](../formalization/Vacuum/Cap/CutEstimate.lean), [`Vacuum.Cap.Comparison.Face.Cut.outgoing`](../formalization/Vacuum/Cap/CutEstimate.lean)
+[`Vacuum.Cap.Comparison.Face.incoming_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean), [`Vacuum.Cap.Comparison.Face.outgoing_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean), [`Vacuum.Cap.Comparison.Face.Cut.incoming`](../formalization/Vacuum/Cap/CutEstimate.lean), [`Vacuum.Cap.Comparison.Face.Cut.outgoing`](../formalization/Vacuum/Cap/CutEstimate.lean), [`Vacuum.Cap.Comparison.Sheet.incoming_gain`](../formalization/Vacuum/Cap/IncomingRecovery.lean), [`Vacuum.Cap.Comparison.Sheet.angular_recovery`](../formalization/Vacuum/Cap/LaterSheet.lean)
 
-The two-cut Codazzi estimates control the differentiated shear gaps by measured costs on two physical charts. Complete the transport recovery, absorb those costs and integrate the comparison.
+The two physical charts have sheet estimates for incoming shear and four angular gradients from samples and right traces. Recover velocity and the remaining connection coefficients, absorb the weighted differences and integrate the full comparison on actual limits.
 
 ### [Proposition 9.3](../paper/sections/interface.tex#L1109-L1115) · Uniqueness on the timelike side
 
@@ -336,9 +336,9 @@ Transport of all incoming trace fields with these gauge constants has no verifie
 
 **Partially formalized argument** · [Page 106](../paper/main.pdf#page=106)
 
-[`Vacuum.Axial.uniform_distortion`](../formalization/Vacuum/Analysis/AxialGrowth.lean), [`Vacuum.Exterior.Front.generator_eq`](../formalization/Vacuum/Exterior/Generator.lean), [`Vacuum.Exterior.Front.metric_generator`](../formalization/Vacuum/Exterior/Generator.lean), [`Vacuum.Exterior.Forward.Travel.intertwine`](../formalization/Vacuum/Exterior/Propagator.lean)
+[`Vacuum.Axial.uniform_distortion`](../formalization/Vacuum/Analysis/AxialGrowth.lean), [`Vacuum.Exterior.Front.generator_eq`](../formalization/Vacuum/Exterior/Generator.lean), [`Vacuum.Exterior.Front.metric_generator`](../formalization/Vacuum/Exterior/Generator.lean), [`Vacuum.Exterior.Forward.Travel.intertwine`](../formalization/Vacuum/Exterior/Propagator.lean), [`Vacuum.Exterior.Front.metric_action`](../formalization/Vacuum/Exterior/TensorAction.lean), [`Vacuum.Exterior.Front.transport_bound`](../formalization/Vacuum/Exterior/MetricDecay.lean), [`Vacuum.Exterior.Forward.JetsStep.estimate`](../formalization/Vacuum/Exterior/PullbackOrder.lean), [`Vacuum.Exterior.Forward.Travel.exponential`](../formalization/Vacuum/Exterior/LongTime.lean), [`Vacuum.Exterior.Front.angular_decay`](../formalization/Vacuum/Exterior/TensorJets.lean)
 
-The generator and its action on the moving metric have proofs in a differentiable angular chart. The global frozen solution, the decay with all derivatives, the pole charts and the estimates for the actual seed are required.
+Order-J decay is proved on a compact invariant chart from signed damping and differential growth. Verify both for the actual profiles, including preliminary data, and identify the transported tensors on overlapping charts.
 
 ## Section C
 
@@ -408,9 +408,9 @@ The difference system and uniqueness for rectangles with the stated boundary reg
 
 **Partially formalized argument** · [Page 127](../paper/main.pdf#page=127)
 
-[`Vacuum.Exterior.Sheet.Regime.exists_cut`](../formalization/Vacuum/Exterior/AxisODE.lean), [`Vacuum.Exterior.Sheet.Equations.unique`](../formalization/Vacuum/Exterior/AxisUnique.lean), [`Vacuum.Exterior.Sheet.Clock.solve`](../formalization/Vacuum/Exterior/AffineClock.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.regime`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.metric_equation`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.focusing`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.physical_reading`](../formalization/Vacuum/Exterior/RecoverAxis.lean)
+[`Vacuum.Exterior.Sheet.Regime.exists_cut`](../formalization/Vacuum/Exterior/AxisODE.lean), [`Vacuum.Exterior.Sheet.Equations.unique`](../formalization/Vacuum/Exterior/AxisUnique.lean), [`Vacuum.Exterior.Sheet.Clock.solve`](../formalization/Vacuum/Exterior/AffineClock.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.regime`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.metric_equation`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.focusing`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.physical_reading`](../formalization/Vacuum/Exterior/RecoverAxis.lean), [`Vacuum.Exterior.Front.solve_frozen`](../formalization/Vacuum/Exterior/FrozenSolution.lean), [`Vacuum.Exterior.Front.terminal_jets`](../formalization/Vacuum/Exterior/TensorJets.lean), [`Vacuum.Exterior.Front.outgoing`](../formalization/Vacuum/Exterior/Outgoing.lean)
 
-The affine metric and Raychaudhuri equations are solved for a continuous trace-free profile satisfying an integrated smallness condition, with the optical-coordinate identities for W = 1. Construct the actual frozen profile with all angular bounds, solve the characteristic vacuum problem and prove the limiting estimates, continuation and uniqueness.
+The frozen terminal solution and the outgoing ray construction use a stationary compatible front. Construct the front, prove the uniform angular and conormal controls for the actual profiles, and solve the full characteristic vacuum problem including the limit, continuation and uniqueness.
 
 ### [Remark F.2](../paper/sections/exterior.tex#L2127-L2150) · An alternative way to obtain local strips
 
