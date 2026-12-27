@@ -1,0 +1,24 @@
+# The high metric row of (14)
+
+The 21 Lean files in [the source inventory](../../verification/records/products.sha256) extend the six-file moments batch. Import Vacuum.Fixed.AngularSolutions. The source comparison is with 75bcb67, paper/sections/prescriptions.tex 3569–3666. The proof below obtains the high-order estimate of lines 3598–3604 by moments. It needs no symbolic product or Sobolev multiplication theorem at the interface.
+
+## Calculation
+
+1. Gaunt.lean, GradientProduct.lean and CurlCoupling.lean. Write \(Y_i\) for the normalized degree \(2i\) zonal mode and \(e_i=2i(2i+1)\). The integral \(G_{ijl}=\langle Y_iY_j,Y_l\rangle\) vanishes off the triangle and is bounded by \(2\min(i,j)+1\). Put \(R=1-t^2\). The product \(R Y_i'Y_j'\) has coefficient \(c_{ijl}G_{ijl}\) with \(c=(e_i+e_j-e_l)/2\). The correction \((R^2Y_i'Y_j'')'\) has coefficient \(((e_i-e_l)c-e_i e_j)G_{ijl}\). The flux identity \(R(R f'g')'=R(\Delta f)g'+R^2 f'g''\) in the height coordinate supplies the cancellation. Every step includes both pole traces for integration by parts.
+2. FrequencyInteractions.lean through Schur.lean. On the triangle the two extra symbols have orders \((1,1)\) and \((2,3)\) with constants 7 and 85. For a symbol of order \((p,q)\), transfer weights from \(H^{k+p}\times H^{k+q}\) to \(H^k\). At \(k\ge4\) the resulting kernel is bounded by \(2^{k+1}C(1+\min(i,j))^{-3}\). The triangle imposes at most \(2i+1\) allowed indices once the smaller index \(i\) and the output are fixed. The same count holds for outputs at fixed inputs. Finite row and column sums are uniformly bounded including the zero mode. The finite Schur estimate controls the output on the tensor of the weighted arrays.
+3. ScalarSpace.lean through Exponential.lean. Scalar Estimate means continuous, even, and represented by an order-k array with the stated norm bound. Finite moment tests give closure under uniform convergence. Continuous finite Legendre products converge on the whole closed interval. This identifies the Schur estimate with the classical fields, and gives the scalar algebra, absolutely convergent series and \(\|e^f-1\|_k\le a\exp(C_k a)\) for \(\|f\|_k\le a\).
+4. CurlInteraction.lean, CurlBilinear.lean and MetricHigh.lean. For actual regular even \(g=e^{2\varphi}q\) and odd coefficient \(b\) with round first curl array \(x\), synthesize the potential \(\psi\), \(b=\psi'\). Its order \(k+4\) norm is bounded by \(7\|x\|/6\). Apply the product estimates with \(\psi\) lowered to \(k+2\) or \(k+3\). Thus at every \(k\ge7\), if \(\|\varphi\|_{k+2}\le1\),
+\[
+ \|B_g Z-B_q Z\|_k\le \mathrm{highBudget}(k)\|\varphi\|_{k+2}\|x\|,\qquad
+ \|A_g Z-A_q Z\|_{k+1}\le 2\,\mathrm{pairBudget}(k+1,7)\|\varphi\|_{k+2}\|x\|.
+\]
+The two bounds are metric_high and metric_first. The exact change from the order \(k+3\) invariant vector norm to the curl norm is in the parent's CurlRadius and in CurlCoordinates. No derivative of the full meridional drift enters.
+
+## Closing the equations
+
+MetricControl.lean, LinearRecord.lean and GeometricOperators.lean construct both linear operators from the metric and the synthesized twist. The metric bound on the high row, recording of the same curls in both angular systems and both projected low estimates follow. LowContinuity.lean gives scalar continuity in the lower-order norm from joint continuity of the metric logarithm and the uniform high ball. ChartAssembly.lean constructs the operators on each trial cap. The input A and B fields of the cap are ignored. AngularSolutions.lean proves Vacuum.Fixed.angular_solutions for \(k\ge8\), with both exact physical prescriptions and the same iterated quantifier over \(d,\epsilon\) as cap_solutions.
+
+The geometric assumptions AngularData still require the scalar angular transport as an equivalence of order-k arrays, its small change on the finite auxiliary band and on the one prescribed smooth target, regular angular charts including their marked height displacement, the trial cut data and the ray bounds. Explicitly, Transport says for every order-k scalar v, the moments of its composition with the actual height F are those of the inverse transport applied to v. It contains no operator norm estimate on arbitrary v. None of these results alone proves construction of spacetime caps or their estimates.
+
+
+Lean 4.37.1 accepted the 21 new modules. The imported declaration audit of Vacuum.Fixed.AngularSolutions checked 1,634 declarations including 1,058 proof constants with only propext, Classical.choice and Quot.sound. Kernel replay accepted 84 modules in the local Vacuum.Fixed tree, including the unchanged CurlRadius and excluding the separate Model module in the parent tree. The local logs are [the axiom inventory](../../verification/records/products-audit.txt) and [the replay log](../../verification/records/products-replay.txt).
