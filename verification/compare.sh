@@ -54,6 +54,10 @@ import json, sys
 from pathlib import Path
 data = json.loads(Path(sys.argv[1]).read_text())
 if sys.argv[2] != "0" or data.get("judgement") != "accepted" or not data.get("sandboxed"):
+    print("Comparator exit code", code, "and judgement", data.get("judgement"), file=sys.stderr)
+    for key, stage in data.get("report", {}).items():
+        if stage.get("judgement") == "failure":
+            print(key, json.dumps(stage.get("output"))[-1800:], file=sys.stderr)
     raise SystemExit("Comparator did not accept in sandbox. Inspect " + sys.argv[1])
 report = data["report"]
 for stage in ["resolve_dependencies", "build_challenge", "build_solution",
