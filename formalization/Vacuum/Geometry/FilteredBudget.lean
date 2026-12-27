@@ -68,22 +68,27 @@ theorem sq_singular_power (hs : Band s) : singular s * s^2 ≤ power s := by
 
 theorem Allowed.leak (hv : x 1 ∈ Icc (1:ℝ) 2) (hs : Band (x 0/x 1))
     (h : Allowed (x 0/x 1) w) (i j : ℕ) :
-    w i * (x 0^2)^(i-j) ≤ 4*w j := by
+    w i * (x 0^2)^(i-j) ≤ 4^i*w j := by
   by_cases hi : i ≤ j
   · rw [Nat.sub_eq_zero_of_le hi,pow_zero,mul_one]
-    linarith [h.mono hi,h.nonneg j]
+    exact (h.mono hi).trans (le_mul_of_one_le_left (h.nonneg j) (one_le_pow₀ (by norm_num)))
   have ht : x 0^2 ≤ 4 * (x 0/x 1)^2 := by
     have he : x 0^2 = x 1^2*(x 0/x 1)^2 := by
       rw [← mul_pow,mul_div_cancel₀ _ (by linarith [hv.1])]
     rw [he]
     exact mul_le_mul_of_nonneg_right (by nlinarith [hv.1,hv.2]) (sq_nonneg _)
-  have hu : x 0^2 ≤ 1 := by linarith [hs.sq_upper]
-  have hc : (x 0 ^ 2)^(i-j) ≤ x 0^2 := by
-    exact pow_le_of_le_one (sq_nonneg _) hu (by omega)
+  have hc : (x 0 ^ 2)^(i-j) ≤ 4^i*(x 0/x 1)^2 := by
+    apply (pow_le_pow_left₀ (sq_nonneg _) ht (i-j)).trans
+    rw [mul_pow]
+    exact mul_le_mul (pow_le_pow_right₀ (by norm_num) (Nat.sub_le i j))
+      (pow_le_of_le_one (sq_nonneg _) hs.sq_upper (by omega))
+      (by positivity) (by positivity)
   calc
-    _ ≤ singular (x 0/x 1) * (4*(x 0/x 1)^2) :=
-      mul_le_mul (h.upper i) (hc.trans ht) (by positivity) (by linarith [hs.strong])
-    _ ≤ 4 * w j := by linarith [sq_singular_power hs,h.lower j]
+    _ ≤ singular (x 0/x 1) * (4^i*(x 0/x 1)^2) :=
+      mul_le_mul (h.upper i) hc (by positivity) (by linarith [hs.strong])
+    _ ≤ 4^i * w j := by
+      rw [mul_left_comm]
+      exact mul_le_mul_of_nonneg_left ((sq_singular_power hs).trans (h.lower j)) (by positivity)
 
 namespace Inputs
 
@@ -111,7 +116,7 @@ theorem graded_estimate (hf : Level J.scale n h f) (hc : IsCompact K) (hk : K �
 
 theorem graded_le (n h : ℕ) (q : Q) (hv : x 1 ∈ Icc (1:ℝ) 2)
     (hs : Band (x 0/x 1)) (hw : Allowed (x 0/x 1) w) :
-    w h * J.graded n h q x ≤ 4*J.total w n q x := by
+    w h * J.graded n h q x ≤ 4^h*J.total w n q x := by
   rw [graded,total,Finset.mul_sum,Finset.mul_sum]
   apply Finset.sum_le_sum
   intro i _
@@ -123,7 +128,7 @@ theorem weighted (hf : Level J.scale n h f) (hc : IsCompact K) (hk : K ⊆ patch
       Band (x 0/x 1) → ∀ w, Allowed (x 0/x 1) w →
       w h * normSq (f q x) ≤ C * J.total w n q x := by
   obtain ⟨C,hC,hd⟩ := J.graded_estimate hf hc hk
-  refine ⟨C*4,by positivity,fun q x hx hr hv hs w hw => ?_⟩
+  refine ⟨C*4^h,by positivity,fun q x hx hr hv hs w hw => ?_⟩
   apply (mul_le_mul_of_nonneg_left (hd q x hx hr) (hw.nonneg h)).trans
   rw [mul_left_comm,mul_assoc]
   exact mul_le_mul_of_nonneg_left (J.graded_le n h q hv hs hw) hC

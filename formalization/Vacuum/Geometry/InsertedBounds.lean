@@ -26,7 +26,7 @@ theorem Annular.radius_id (h : Annular x) : (x 1-x 0)*(polar x).ρ = 1 := by
 
 theorem Annular.radius_bound (h : Annular x) : (x 1*(polar x).ρ)^2 ≤ 4 := by
   have hp : 0 < x 1 := zero_lt_one.trans_le h.scale.1
-  have hs := (div_le_iff₀ hp).mp ((le_abs_self _).trans h.band.upper)
+  have hs := (div_le_iff₀ hp).mp h.band.upper
   have hr := radius_pos h.inside.1
   have hb : x 1 * (polar x).ρ ≤ 2 := by
     change x 1 * (1/radius x) ≤ 2

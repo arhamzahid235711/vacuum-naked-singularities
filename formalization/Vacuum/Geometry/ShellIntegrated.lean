@@ -24,7 +24,8 @@ structure NormalizedAt (M : Lorentz) (E : Tetrad) (x : Vec) : Prop extends Frame
   dual : ∀ᶠ y in 𝓝 x, ∀ a, M.g y (E 0 y) a = -2*a 1
   parallel : ∀ᶠ y in 𝓝 x, ParallelN M E y
   scale : 1 ≤ x 1
-  width : |x 0/x 1| ≤ 1/3
+  width : x 0/x 1 ≤ 1/3
+  magnitude : |x 0/x 1| ≤ 1
 
 def shellCurrent (M : Lorentz) (E : Tetrad) (C : Cutoff) (x : Vec) :=
   physicalCurrent M E x (C.weights (coord 0) (coord 1))
@@ -43,7 +44,7 @@ theorem NormalizedAt.chart (h : NormalizedAt M E x) (hx : x 0 ≠ 0) :
     ChartAt M E (coord 0) (coord 1) x := by
   have hp : 0 < x 1 := by linarith [h.scale]
   refine ⟨h.toFrameAt,(coord 0).differentiableAt,(coord 1).differentiableAt,hp,
-    ⟨div_ne_zero hx hp.ne',h.width⟩,?_,?_⟩
+    ⟨div_ne_zero hx hp.ne',h.width,h.magnitude⟩,?_,?_⟩
   · simp [D,h.incoming]
   · intro a; simpa [D] using h.dual.self_of_nhds a
 

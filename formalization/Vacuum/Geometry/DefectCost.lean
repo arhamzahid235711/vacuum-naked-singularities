@@ -97,13 +97,13 @@ theorem estimate (J : List Mode) {K : Set Vec} (hc : IsCompact K) (hk : K ⊆ pa
       rowEnergy (x 0/x 1) (error J q x) ≤ C * cost J.length q x := by
   apply (expansion J).charge hc hk
   rintro h _ ⟨i,r,I,L,hI,hL,hs,rfl⟩
-  refine ⟨4,by norm_num,fun q x _ _ hx => ?_⟩
+  refine ⟨4^h.val,by positivity,fun q x _ _ hx => ?_⟩
   simp only [weight,U,normSq_mul,map_pow,normSq_ofReal,← sq]
   rw [← mul_assoc]
   apply (mul_le_mul_of_nonneg_right
     ((equation_allowed hx.band).leak hx.scale hx.band h.val r.val) (normSq_nonneg _)).trans
   rw [mul_assoc]
-  exact mul_le_mul_of_nonneg_left (term_cost i r q hx hI hL hs) (by norm_num)
+  exact mul_le_mul_of_nonneg_left (term_cost i r q hx hI hL hs) (by positivity)
 
 end Defect
 end Vacuum.Geometry.Spin.Spherical.Calc

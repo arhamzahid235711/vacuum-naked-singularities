@@ -57,10 +57,12 @@ theorem cutoff_exists : Nonempty Cutoff := by
     exact (mul_le_mul_of_nonneg_left (show |deriv (χ:ℝ→ℝ) s| ≤ 1+|C| by
       linarith [le_abs_self C]) hm.le).trans he.le
 
-/-- The open signed shell. Bounds here are deliberately dimensionless. -/
+/-- The signed shell from the fixed outer collar s=−1 to the interior join
+s=1/3. The current is differentiated away from the common front. -/
 structure Band (s : ℝ) : Prop where
   ne : s ≠ 0
-  upper : |s| ≤ 1/3
+  upper : s ≤ 1/3
+  magnitude : |s| ≤ 1
 
 def singular (s : ℝ) := |s| ^ (-(1/2):ℝ)
 

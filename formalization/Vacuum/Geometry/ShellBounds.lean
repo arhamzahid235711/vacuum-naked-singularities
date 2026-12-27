@@ -24,9 +24,9 @@ namespace Band
 
 theorem pos (h : Band s) : 0 < |s| := abs_pos.mpr h.ne
 
-theorem unit (h : Band s) : |s| ≤ 1 := by linarith [h.upper]
+theorem unit (h : Band s) : |s| ≤ 1 := h.magnitude
 
-theorem sq_upper (h : Band s) : s^2 ≤ 1/9 := by nlinarith [h.upper,sq_abs s,abs_nonneg s]
+theorem sq_upper (h : Band s) : s^2 ≤ 1 := by nlinarith [h.unit,sq_abs s,abs_nonneg s]
 
 theorem strong (h : Band s) : 1 ≤ singular s :=
   one_le_rpow_of_pos_of_le_one_of_nonpos h.pos h.unit (by norm_num)
@@ -65,7 +65,7 @@ theorem pow_deriv_bound (h : Band s) : |dPower s| ≤ 4/3 := by
   exact mul_le_of_le_one_right (by norm_num) hp
 
 theorem polar_ratio (h : Band s) {ρ : ℝ} (hr : (1-s)*ρ=1) : 0 < ρ ∧ ρ ≤ 3/2 := by
-  have hu := le_trans (le_abs_self s) h.upper
+  have hu := h.upper
   have hp : 0 < 1-s := by linarith
   have he := (eq_div_iff hp.ne').mpr (show ρ*(1-s)=1 by rw [mul_comm,hr])
   rw [he]

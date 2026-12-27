@@ -25,13 +25,13 @@ def timeFlux (n : ℕ) (C : Cutoff) (M : Lorentz) (E : Tetrad) (x : Vec) :=
 variable {K : Set Vec} {M : Lorentz} {E : Tetrad} {x : Vec} {n : ℕ} {ε : ℝ}
 
 theorem time_frame (h : ClassicalAt M E n x)
-    (hg : GeometrySmall (low n) M E x ε) (he : ε ≤ 1/8) :
+    (hg : GeometrySmall (low n) M E x ε) (he : ε ≤ 1/16) :
     time (E 0 x) = 1 ∧ |time (E 1 x)-1| ≤ 1/8 ∧
     |time (E 2 x)| ≤ 1/8 ∧ |time (E 3 x)| ≤ 1/8 := by
   have ht (i : Slot) (hi : i ≠ 0) : |E i x 0| ≤ 1/8 := by
     have hv := hg.shift i hi
     simp only [D,ContinuousLinearMap.fderiv,coord_apply] at hv
-    linarith only [hv,he,mul_le_mul_of_nonneg_left h.annulus.band.upper hg.nonneg]
+    linarith only [hv,he,mul_le_mul_of_nonneg_left h.annulus.band.unit hg.nonneg]
   have hp (i : Slot) := (h.chart h.off).v_normal i
   simp only [D,ContinuousLinearMap.fderiv,coord_apply] at hp
   have h₁ : E 1 x 1 = 1 := by simp [hp,normalGram]
@@ -42,7 +42,7 @@ theorem time_frame (h : ClassicalAt M E n x)
   exact ⟨by simp,ht 1 (by decide),ht 2 (by decide),ht 3 (by decide)⟩
 
 theorem time_mass (h : ClassicalAt M E n x)
-    (hg : GeometrySmall (low n) M E x ε) (he : ε ≤ 1/8) (C : Cutoff) :
+    (hg : GeometrySmall (low n) M E x ε) (he : ε ≤ 1/16) (C : Cutoff) :
     (1/2) * hierarchyMass n C M E x ≤ timeFlux n C M E x ∧
     timeFlux n C M E x ≤ 2 * hierarchyMass n C M E x := by
   obtain ⟨h₀,h₁,h₂,h₃⟩ := time_frame h hg he
@@ -61,7 +61,7 @@ theorem time_mass (h : ClassicalAt M E n x)
 
 theorem time_comparison (n : ℕ) (hc : IsCompact K) (hk : K ⊆ patch) :
     ∃ A : ℝ, 1 ≤ A ∧ ∀ {M : Lorentz} {E : Tetrad} {x : Vec} {ε : ℝ},
-      x ∈ K → ClassicalAt M E n x → 0 ≤ ε → ε ≤ 1/8 →
+      x ∈ K → ClassicalAt M E n x → 0 ≤ ε → ε ≤ 1/16 →
       geometrySum (low n) M E x ≤ ε^2 → ∀ C : Cutoff,
       C.μ * fieldSum n (W M E) x ≤ A * timeFlux n C M E x ∧
       timeFlux n C M E x ≤ A * (fieldSum n (W M E) x + sumSq n (correction M E) x) := by

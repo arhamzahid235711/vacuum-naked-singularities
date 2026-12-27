@@ -23,7 +23,7 @@ structure Annular (x : Vec) : Prop where
 
 theorem Annular.inside {x : Vec} (h : Annular x) : x ∈ patch := by
   have hp : 0 < x 1 := zero_lt_one.trans_le h.scale.1
-  have hh := (div_le_iff₀ hp).mp ((le_abs_self _).trans h.band.upper)
+  have hh := (div_le_iff₀ hp).mp h.band.upper
   exact ⟨show 0 < x 1-x 0 from by linarith,hp⟩
 
 variable {Q : Type*} {R : Test Q} {A : Atoms Q} {f : Family Q} {e : Q → Vec → ℝ}

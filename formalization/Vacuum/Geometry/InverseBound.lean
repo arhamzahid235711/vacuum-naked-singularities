@@ -45,7 +45,7 @@ theorem graded_estimate (hf : Raw n h f) (hc : IsCompact K) (hk : K ⊆ patch) :
       (fun L _ => Finset.sum_nonneg fun i _ => hn L i) hj)
 
 theorem graded_le (n h : ℕ) (Y : Input) (hx : Annular x) (hw : Allowed (x 0/x 1) w) :
-    w h * graded n h Y x ≤ 4 * total w n Y x := by
+    w h * graded n h Y x ≤ 4^h * total w n Y x := by
   simp only [graded,total,Finset.mul_sum]
   apply Finset.sum_le_sum
   intro J _
@@ -59,7 +59,7 @@ theorem weighted (hf : Raw n h f) (hc : IsCompact K) (hk : K ⊆ patch) :
       ∀ w, Allowed (x 0/x 1) w →
       w h * normSq (f Y x) ≤ C * total w n Y x := by
   obtain ⟨C,hC,he⟩ := graded_estimate hf hc hk
-  refine ⟨C*4,by positivity,fun Y x hx hr ha w hw => ?_⟩
+  refine ⟨C*4^h,by positivity,fun Y x hx hr ha w hw => ?_⟩
   apply (mul_le_mul_of_nonneg_left (he Y x hx hr) (hw.nonneg h)).trans
   rw [mul_left_comm,mul_assoc]
   exact mul_le_mul_of_nonneg_left (graded_le n h Y ha hw) hC

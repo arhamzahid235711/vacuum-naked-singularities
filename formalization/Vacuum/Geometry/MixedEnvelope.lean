@@ -17,7 +17,7 @@ namespace Vacuum.Geometry.Spin.Spherical.Calc
 
 open Real MeasureTheory Filter Shell Set
 
-def kernel (u : ℝ) := (Icc (-1:ℝ) 1).indicator envelope u
+def kernel (u : ℝ) := (Icc (-2:ℝ) 2).indicator envelope u
 
 def kernelMass : ℝ := ∫ u, kernel u
 
@@ -26,7 +26,7 @@ theorem kernel_nonneg (u : ℝ) : 0 ≤ kernel u :=
 
 theorem kernel_finite : Integrable kernel volume := by
   apply IntegrableOn.integrable_indicator _ measurableSet_Icc
-  exact (intervalIntegrable_iff_integrableOn_Icc_of_le (by norm_num : (-1:ℝ) ≤ 1)).mp
+  exact (intervalIntegrable_iff_integrableOn_Icc_of_le (by norm_num : (-2:ℝ) ≤ 2)).mp
     (abs_rpow_integrable (by norm_num : (-1:ℝ)< -(5/6)) _ _)
 
 theorem kernel_measurable : Measurable kernel := by
@@ -37,9 +37,9 @@ theorem kernelMass_nonneg : 0 ≤ kernelMass := integral_nonneg kernel_nonneg
 theorem Annular.kernel_le {x : Vec} (h : Annular x) :
     mag (-(5/6)) x ≤ 2*kernel (x 0) := by
   have hv := h.inside.2
-  have hs := h.band.upper
+  have hs := h.band.unit
   rw [abs_div,abs_of_pos hv,div_le_iff₀ hv] at hs
-  have hi : x 0 ∈ Icc (-1:ℝ) 1 := abs_le.mp (by linarith [h.scale.2])
+  have hi : x 0 ∈ Icc (-2:ℝ) 2 := abs_le.mp (by linarith [h.scale.2])
   have hh : (x 1)^(5/6:ℝ) ≤ 2 := by
     apply le_trans _ h.scale.2
     simpa only [rpow_one] using rpow_le_rpow_of_exponent_le h.scale.1

@@ -99,7 +99,8 @@ theorem norms (n : ℕ) (hk : Icc a b ⊆ K) (hD : 0 ≤ D)
   · simpa using zero_low
   · filter_upwards [ht,hh.ae_not_front] with x hx hu
     have hm := h.width hx
-    exact low_at n ⟨hm.2,div_ne_zero hu (zero_lt_one.trans_le hm.2.1).ne',width_ratio hm⟩
+    exact low_at n ⟨hm.2,div_ne_zero hu (zero_lt_one.trans_le hm.2.1).ne',
+      (le_abs_self _).trans (width_ratio hm),(width_ratio hm).trans (by norm_num)⟩
 
 end Tile
 end Vacuum.Geometry.Spin.Spherical.Calc.Reference

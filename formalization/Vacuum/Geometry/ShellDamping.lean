@@ -36,12 +36,16 @@ theorem correction_estimate (h : Band s) (hr : (1-s)*U.ρ=1) (Y : Pack) (P : ℂ
     H s * correctionCost s 1 U.ρ Y P ≤ normSq (Y 2)/16+4096*normSq P := by
   have he : |H s * (4*s + 4*U.ρ*(2*s^2+1^2))| ≤ 14 := by
     have hb : |4*s + 4*U.ρ*(2*s^2+1^2)| ≤ 12 := by
-      have ha := abs_le.mp h.upper
+      have ha := abs_le.mp h.unit
       have hp := h.polar_ratio hr
       rw [abs_le]
       constructor
       · nlinarith [ha.1,hp.1,mul_nonneg hp.1.le (sq_nonneg s)]
-      · nlinarith [ha.2,hp.2,h.sq_upper,mul_le_mul_of_nonneg_right hp.2 (sq_nonneg s)]
+      · rcases le_total s 0 with hs|hs
+        · have hh : U.ρ ≤ 1 := by nlinarith [hp.1]
+          nlinarith [h.sq_upper,mul_le_mul_of_nonneg_right hh (sq_nonneg s)]
+        · have hh : s^2 ≤ 1/9 := by nlinarith [h.upper]
+          nlinarith [h.upper,hp.2,mul_le_mul_of_nonneg_right hp.2 (sq_nonneg s)]
     rw [abs_mul,abs_of_nonneg (by linarith [h.H_range.1] : 0 ≤ H s)]
     exact (mul_le_mul h.H_range.2 hb (abs_nonneg _) (by norm_num)).trans (by norm_num)
   unfold correctionCost

@@ -28,6 +28,29 @@ variable {ι : Type*} {l : Filter ι} {X Y E V : Type u}
 variable {K L : Set X} {S : Set E} {f : ℝ → E → E} {F : ι → ℝ → E → E}
   {p : X → E} {P : ι → X → E} {y : ℝ → X → E} {Z : ι → ℝ → X → E}
 
+theorem Bunch.variations [FiniteDimensional ℝ X] [FiniteDimensional ℝ E]
+    (h : Bunch a b K S f p y) (hab : a ≤ b) (hc : IsCompact S) (hs : Convex ℝ S)
+    (hK : IsCompact K) (hBK : L ⊆ interior K)
+    (hf' : Converges l a b S F f) (hp : Data l K (n+1) P p)
+    (hz : ∀ᶠ i in l, Bunch a b K S (F i) (P i) (Z i)) :
+    ∃ T : ℝ, let S' := S ×ˢ closedBall (0 : X →L[ℝ] E) T
+      IsCompact S' ∧ Convex ℝ S' ∧ Bunch a b L S' (tangent X f) (seed p) (first y) ∧
+      ∀ᶠ i in l, Bunch a b L S' (tangent X (F i)) (seed (P i)) (first (Z i)) := by
+  let _ := FiniteDimensional.completeSpace ℝ E
+  obtain ⟨hd,hd'⟩ := hp.diff
+  obtain ⟨M,hM,hm,hm'⟩ := Band.range_bound (isCompact_Icc.prod hc)
+    hf'.ref.dcont hf'.derivative
+  obtain ⟨R,hR,hr,hr'⟩ := hp.bound hK
+  let T := factor M (b-a) * R
+  let S' := S ×ˢ closedBall (0 : X →L[ℝ] E) T
+  have ha := h.lift hab hf'.ref hc hs hBK hd hM.le hm hR.le hr
+  have hi : ∀ᶠ i in l, Bunch a b L S' (tangent X (F i)) (seed (P i)) (first (Z i)) := by
+    filter_upwards [hz,hf'.app,hd',hm',hr'] with i hzi hfi hdi hmi hri
+    exact hzi.lift hab hfi hc hs hBK hdi hM.le hmi hR.le hri
+  have hk : IsCompact S' := hc.prod (isCompact_closedBall _ _)
+  have hv : Convex ℝ S' := hs.prod (convex_closedBall _ _)
+  exact ⟨T,hk,hv,ha,hi⟩
+
 theorem Bunch.iterate [FiniteDimensional ℝ X] [FiniteDimensional ℝ E]
     (h : Bunch a b K S f p y) (hab : a ≤ b) (hc : IsCompact S) (hs : Convex ℝ S)
     (hK : IsCompact K) (hL : IsCompact L) (hl : L ⊆ interior K)
@@ -46,17 +69,7 @@ theorem Bunch.iterate [FiniteDimensional ℝ X] [FiniteDimensional ℝ E]
     · filter_upwards [hz,hf'.app,hd'] with i hi hi' hdi
       exact hi.first_active hab hi' hc hs hl hdi
     obtain ⟨B,hB,hLB,hBK⟩ := exists_compact_between hL isOpen_interior hl
-    obtain ⟨M,hM,hm,hm'⟩ := Band.range_bound (isCompact_Icc.prod hc)
-      hf'.ref.dcont hf'.derivative
-    obtain ⟨R,hR,hr,hr'⟩ := hp.bound hK
-    let T := factor M (b-a) * R
-    let S' := S ×ˢ closedBall (0 : X →L[ℝ] E) T
-    have ha := h.lift hab hf'.ref hc hs hBK hd hM.le hm hR.le hr
-    have hi : ∀ᶠ i in l, Bunch a b B S' (tangent X (F i)) (seed (P i)) (first (Z i)) := by
-      filter_upwards [hz,hf'.app,hd',hm',hr'] with i hzi hfi hdi hmi hri
-      exact hzi.lift hab hfi hc hs hBK hdi hM.le hmi hR.le hri
-    have hk : IsCompact S' := hc.prod (isCompact_closedBall _ _)
-    have hv : Convex ℝ S' := hs.prod (convex_closedBall _ _)
+    obtain ⟨T,hk,hv,ha,hi⟩ := h.variations hab hc hs hK hBK hf' hp hz
     exact ih ha hk hv hB hLB (hf.tangent hc T)
       (hp.next.mono (hBK.trans interior_subset)) hi
 

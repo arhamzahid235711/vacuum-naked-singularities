@@ -34,7 +34,7 @@ theorem SmoothBox.reserve (h : SmoothBox M E n a b) (hx : x ∈ Icc a b) : Reser
   have hm := h.chart x hx
   refine ⟨hm.toFrameTwo,?_,h.high x hx,h.frame_high x hx⟩
   have hv : 0 < x 1 := zero_lt_one.trans_le hm.scale
-  have hu := (div_le_iff₀ hv).mp ((le_abs_self _).trans hm.width)
+  have hu := (div_le_iff₀ hv).mp hm.width
   exact ⟨show 0 < x 1 - x 0 from by linarith,hv⟩
 
 theorem SmoothBox.weaken (h : SmoothBox M E n a b) (hk : k ≤ n) : SmoothBox M E k a b :=

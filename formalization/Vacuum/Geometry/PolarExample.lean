@@ -21,18 +21,22 @@ open scoped Topology
 
 variable {x : Vec}
 
-theorem normalized (hv : 1 ≤ x 1) (hx : |x 0/x 1| ≤ 1/3) :
+theorem normalized_wide (hv : 1 ≤ x 1) (hx : x 0/x 1 ≤ 1/3) (hm : |x 0/x 1| ≤ 1) :
     NormalizedAt spacetime field x := by
   have hp : 0 < x 1 := zero_lt_one.trans_le hv
-  have hh := (div_le_iff₀ hp).mp ((le_abs_self _).trans hx)
+  have hh := (div_le_iff₀ hp).mp hx
   have hr : x ∈ region := show 0 < x 1-x 0 from by linarith
   refine ⟨frame hr,rfl,Eventually.of_forall (fun y a => ?_),
-    (region_open.eventually_mem hr).mono (fun _ hy => (model hy).parallel),hv,hx⟩
+    (region_open.eventually_mem hr).mono (fun _ hy => (model hy).parallel),hv,hx,hm⟩
   change form y (axis 0) a = _
   simp [form_apply]
 
+theorem normalized (hv : 1 ≤ x 1) (hx : |x 0/x 1| ≤ 1/3) :
+    NormalizedAt spacetime field x :=
+  normalized_wide hv ((le_abs_self _).trans hx) (hx.trans (by norm_num))
+
 theorem classical (n : ℕ) (hx : Annular x) : ClassicalAt spacetime field n x :=
-  ⟨normalized hx.scale.1 hx.band.upper,hx,vacuum,form_regular _ _,
+  ⟨normalized_wide hx.scale.1 hx.band.upper hx.band.unit,hx,vacuum,form_regular _ _,
     field_regular hx.inside.1 _,Eventually.of_forall (fun _ => rfl)⟩
 
 theorem connection_zero (hx : x ∈ region) (i : Entry) :
