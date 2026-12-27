@@ -1,0 +1,16 @@
+lean command via ./check (j2). 529 modules, 14 to check.
+[1/14] FrontDensity: 0, 1.2s, 0 bytes output
+[2/14] FrontPayment: 0, 1.4s, 0 bytes output
+[3/14] NullLabels: 0, 1.3s, 0 bytes output
+[4/14] AnnularFaces: 0, 1.0s, 0 bytes output
+[5/14] MovingBudget: 0, 1.2s, 0 bytes output
+[6/14] MovingEnergy: 0, 1.2s, 0 bytes output
+[7/14] DoubledWeight: 0, 1.5s, 0 bytes output
+[8/14] DoubledIntegral: 0, 1.0s, 0 bytes output
+[9/14] DoubledRegular: 0, 1.0s, 0 bytes output
+[10/14] DoubledGauss: 0, 1.0s, 0 bytes output
+[11/14] DoubledFaces: 0, 1.0s, 0 bytes output
+[12/14] DoubledOuter: 0, 1.1s, 0 bytes output
+[13/14] DoubledCurrent: 0, 1.3s, 0 bytes output
+[14/14] NegativeCurrent: 0, 1.2s, 0 bytes output
+0 failed: []. Blocked 0.

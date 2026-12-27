@@ -1,0 +1,635 @@
++ ./env lean --version
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
++ ./env lean -j2 Tests/Milestone71.lean
+'Vacuum.Geometry.Spin.Spherical.Launch.signed_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Geometry.Spin.Spherical.Launch.Evolved.assembled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Geometry.Spin.Spherical.Launch.Evolved.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Geometry.Spin.Spherical.Launch.Evolved.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Geometry.Spin.Spherical.Launch.Evolved.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Geometry.Spin.Spherical.Launch.Evolved.low_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Geometry.Spin.Spherical.Launch.Evolved.high_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Vacuum.Geometry.Spin.Spherical.Launch.signed_frame {n : ℕ} (hn : 1 ≤ n) :
+  ∃ δ L,
+    0 < δ ∧
+      0 ≤ L ∧
+        ∀ {a b B η : ℝ} {h l : Spin.Spherical.Launch.Side},
+          Spin.Spherical.Launch.SignedStep n a b B η h l →
+            0 ≤ η →
+              B ^ 2 ≤ δ →
+                Spin.Spherical.Round.IncomingAtlas (Spin.Spherical.Round.ratios a b) n h.M l.M h.E l.E h.f l.f →
+                  Spin.Spherical.Launch.Paid n a b h (L * Spin.Spherical.Launch.sheetCost h l n a b η B)
+Vacuum.Geometry.Spin.Spherical.Launch.Evolved.assembled {n : ℕ} (hn : 8 ≤ n) (C : Spin.Shell.Cutoff) :
+  ∃ δ K,
+    0 < δ ∧
+      0 ≤ K ∧
+        ∀ {N : ℕ} {c B η : ℝ} {H J : ℕ → Spin.Spherical.Launch.Side},
+          Spin.Spherical.Launch.Evolved n N c B η H J →
+            B ≤ δ →
+              η ≤ δ →
+                have A := K * Spin.Spherical.Launch.Evolved.cost n N c η B H J;
+                (∀ i ≤ N, Spin.Spherical.Launch.Paid n (-c) (1 / 5) (H i) A) ∧
+                  ∃ Q R,
+                    Spin.Spherical.Round.Front.PhysicalChain Q R N A B ∧
+                      ∀ (t : Spin.Spherical.Round.Front.Channel),
+                        ∀ i ≤ N, t.field (Q i) = Spin.Spherical.Launch.FrontData.component t (H i).M (H i).E
+Vacuum.Geometry.Spin.Spherical.Launch.Evolved.combined {n : ℕ} (hn : 8 ≤ n) (C : Spin.Shell.Cutoff) :
+  ∃ δ K,
+    0 < δ ∧
+      0 ≤ K ∧
+        ∀ {N : ℕ} {c B η : ℝ} {H J : ℕ → Spin.Spherical.Launch.Side},
+          Spin.Spherical.Launch.Evolved n N c B η H J →
+            B ≤ δ →
+              η ≤ δ →
+                ∀ i ≤ N,
+                  Spin.Spherical.Launch.Evolved.Improved n c (H i)
+                    (K * (Spin.Spherical.Launch.Evolved.cost n N c η B H J + B ^ 3))
+Vacuum.Geometry.Spin.Spherical.Launch.Evolved.strict {n : ℕ} (hn : 8 ≤ n) (C : Spin.Shell.Cutoff) :
+  ∃ δ,
+    0 < δ ∧
+      ∀ {N : ℕ} {c B η : ℝ} {H J : ℕ → Spin.Spherical.Launch.Side},
+        Spin.Spherical.Launch.Evolved n N c B η H J →
+          B ≤ δ →
+            η ≤ δ →
+              Spin.Spherical.Launch.Evolved.cost n N c η B H J ≤ δ * B ^ 2 →
+                ∀ i ≤ N, Spin.Spherical.Launch.Evolved.Improved n c (H i) (B ^ 2 / 4)
+Vacuum.Geometry.Spin.Spherical.Launch.Evolved.shifted {n : ℕ} (hn : 8 ≤ n) (C : Spin.Shell.Cutoff) :
+  ∃ δ K,
+    0 < δ ∧
+      0 ≤ K ∧
+        ∀ {N : ℕ} {c B η : ℝ} {H J : ℕ → Spin.Spherical.Launch.Side},
+          Spin.Spherical.Launch.Evolved n N c B η H J →
+            Spin.Spherical.Launch.Evolved.Positioned N H →
+              B ≤ δ →
+                η ≤ δ →
+                  ∀ i ≤ N,
+                    Spin.Spherical.Round.ShiftBound n (H i).f (K * Spin.Spherical.Launch.Evolved.cost n N c η B H J)
+Vacuum.Geometry.Spin.Spherical.Launch.Evolved.low_slope {n : ℕ} (hn : 8 ≤ n + 1) (C : Spin.Shell.Cutoff) :
+  ∃ δ K,
+    0 < δ ∧
+      0 ≤ K ∧
+        ∀ {N : ℕ} {c B η : ℝ} {H J : ℕ → Spin.Spherical.Launch.Side},
+          Spin.Spherical.Launch.Evolved (n + 1) N c B η H J →
+            Spin.Spherical.Launch.Evolved.Positioned N H →
+              B ≤ δ →
+                η ≤ δ →
+                  ∀ i ≤ N,
+                    Spin.Spherical.Launch.Evolved.slopeCharge n (H i) ≤
+                      K * Spin.Spherical.Launch.Evolved.cost (n + 1) N c η B H J
+Vacuum.Geometry.Spin.Spherical.Launch.Evolved.high_origin {n : ℕ} (hn : 8 ≤ n) (C : Spin.Shell.Cutoff) :
+  ∃ δ K,
+    0 < δ ∧
+      0 ≤ K ∧
+        ∀ {N : ℕ} {c B η : ℝ} {H J : ℕ → Spin.Spherical.Launch.Side},
+          Spin.Spherical.Launch.Evolved n N c B η H J →
+            Spin.Spherical.Launch.Evolved.Positioned N H →
+              B ≤ δ →
+                η ≤ δ →
+                  ∀ i ≤ N,
+                    have U :=
+                      K *
+                        (Spin.Spherical.Launch.Evolved.cost n N c η B H J +
+                          Spin.Spherical.Launch.Evolved.slopeCharge n (H i));
+                    Spin.Spherical.Calc.Attains (Spin.Spherical.Calc.RatioBand.strip (-c) (1 / 5))
+                        (Spin.Spherical.Calc.sumSq (n + 1) (Spin.Spherical.Round.liftReal (H i).f)) U ∧
+                      Spin.Spherical.Calc.Attains (Spin.Spherical.Calc.RatioBand.strip (-c) (1 / 5))
+                        (Spin.Spherical.Round.tiltSize n (H i).f (H i).z) U
++ sha256sum Vacuum/Geometry/AffineConstraints.lean Vacuum/Geometry/AlgebraicCost.lean Vacuum/Geometry/Along.lean Vacuum/Geometry/AngularGauss.lean Vacuum/Geometry/AngularIncrement.lean Vacuum/Geometry/AngularProduct.lean Vacuum/Geometry/AngularRescale.lean Vacuum/Geometry/AngularShear.lean Vacuum/Geometry/AngularSigned.lean Vacuum/Geometry/AngularVolume.lean Vacuum/Geometry/AngularWedge.lean Vacuum/Geometry/AngularWindow.lean Vacuum/Geometry/AngularWords.lean Vacuum/Geometry/AnnularBulk.lean Vacuum/Geometry/AnnularConnection.lean Vacuum/Geometry/AnnularCurrent.lean Vacuum/Geometry/AnnularCurvature.lean Vacuum/Geometry/AnnularFaces.lean Vacuum/Geometry/AnnularGauss.lean Vacuum/Geometry/AnnularMeasure.lean Vacuum/Geometry/AnnularRecovery.lean Vacuum/Geometry/AnnularTile.lean Vacuum/Geometry/Area.lean Vacuum/Geometry/Bianchi.lean Vacuum/Geometry/BilinearControl.lean Vacuum/Geometry/BoxGauss.lean Vacuum/Geometry/ChartCurvature.lean Vacuum/Geometry/ChartDensity.lean Vacuum/Geometry/ChartDivergence.lean Vacuum/Geometry/ChartIsometry.lean Vacuum/Geometry/ClockClosed.lean Vacuum/Geometry/ClockHomogeneous.lean Vacuum/Geometry/ClockMixed.lean Vacuum/Geometry/Codazzi.lean Vacuum/Geometry/CoefficientSizes.lean Vacuum/Geometry/CollarAmounts.lean Vacuum/Geometry/CollarComposition.lean Vacuum/Geometry/CollarCoordinate.lean Vacuum/Geometry/CollarCost.lean Vacuum/Geometry/CollarCurvature.lean Vacuum/Geometry/CollarFlux.lean Vacuum/Geometry/CollarFramePrice.lean Vacuum/Geometry/CollarGauge.lean Vacuum/Geometry/CollarGaugeLaws.lean Vacuum/Geometry/CollarLedger.lean Vacuum/Geometry/CollarLongitudinal.lean Vacuum/Geometry/CollarMajor.lean Vacuum/Geometry/CollarMass.lean Vacuum/Geometry/CollarModel.lean Vacuum/Geometry/CollarPortion.lean Vacuum/Geometry/CollarRotation.lean Vacuum/Geometry/CollarSplit.lean Vacuum/Geometry/CollarTame.lean Vacuum/Geometry/CollarTrace.lean Vacuum/Geometry/CollarTransform.lean Vacuum/Geometry/CombinedPrice.lean Vacuum/Geometry/CommutedEquation.lean Vacuum/Geometry/CommutedShell.lean Vacuum/Geometry/CompactDivergence.lean Vacuum/Geometry/ConformalJet.lean Vacuum/Geometry/Congruence.lean Vacuum/Geometry/Conjugate.lean Vacuum/Geometry/Connection.lean Vacuum/Geometry/ConormalBudget.lean Vacuum/Geometry/ConormalCalculus.lean Vacuum/Geometry/ConormalLift.lean Vacuum/Geometry/ConormalProjection.lean Vacuum/Geometry/ConormalRaw.lean Vacuum/Geometry/ConormalRows.lean Vacuum/Geometry/ConormalScale.lean Vacuum/Geometry/ConormalSpan.lean Vacuum/Geometry/ConormalTame.lean Vacuum/Geometry/ConormalWeight.lean Vacuum/Geometry/ConormalWeights.lean Vacuum/Geometry/ContractedBianchi.lean Vacuum/Geometry/CoordinateCartan.lean Vacuum/Geometry/CorrectedCost.lean Vacuum/Geometry/CorrectedEquation.lean Vacuum/Geometry/CorrectionRecovered.lean Vacuum/Geometry/CorrectionScale.lean Vacuum/Geometry/CovariantCurvature.lean Vacuum/Geometry/CrossFactor.lean Vacuum/Geometry/CrossInitial.lean Vacuum/Geometry/CrossPrimitive.lean Vacuum/Geometry/CrossTransport.lean Vacuum/Geometry/CrossWords.lean Vacuum/Geometry/Curvature.lean Vacuum/Geometry/CurvatureEnergy.lean Vacuum/Geometry/CurvatureSobolev.lean Vacuum/Geometry/DefectBracket.lean Vacuum/Geometry/DefectCost.lean Vacuum/Geometry/DefectRows.lean Vacuum/Geometry/DefectScale.lean Vacuum/Geometry/DensityMeasure.lean Vacuum/Geometry/Determinant.lean Vacuum/Geometry/DirectionMetric.lean Vacuum/Geometry/Directional.lean Vacuum/Geometry/DominantEnergy.lean Vacuum/Geometry/DoubledCurrent.lean Vacuum/Geometry/DoubledFaces.lean Vacuum/Geometry/DoubledGauss.lean Vacuum/Geometry/DoubledIntegral.lean Vacuum/Geometry/DoubledOuter.lean Vacuum/Geometry/DoubledRegular.lean Vacuum/Geometry/DoubledWeight.lean Vacuum/Geometry/DriftCost.lean Vacuum/Geometry/DriftDirections.lean Vacuum/Geometry/DyadCurvature.lean Vacuum/Geometry/DyadTransition.lean Vacuum/Geometry/EquationLinear.lean Vacuum/Geometry/Evolved.lean Vacuum/Geometry/ExceptionalProducts.lean Vacuum/Geometry/ExteriorChain.lean Vacuum/Geometry/ExtremeSobolev.lean Vacuum/Geometry/FilteredBudget.lean Vacuum/Geometry/FilteredEnergy.lean Vacuum/Geometry/FixedClock.lean Vacuum/Geometry/FixedPrice.lean Vacuum/Geometry/FixedTilt.lean Vacuum/Geometry/FlatCone.lean Vacuum/Geometry/FrameCheck.lean Vacuum/Geometry/FrameClosed.lean Vacuum/Geometry/FrameControl.lean Vacuum/Geometry/FrameDensity.lean Vacuum/Geometry/FrameDivergence.lean Vacuum/Geometry/FrameEntries.lean Vacuum/Geometry/FrameForces.lean Vacuum/Geometry/FrameInitial.lean Vacuum/Geometry/FrameLaws.lean Vacuum/Geometry/FrameModels.lean Vacuum/Geometry/FrameRate.lean Vacuum/Geometry/FrameReserve.lean Vacuum/Geometry/FrameResolve.lean Vacuum/Geometry/FrameScale.lean Vacuum/Geometry/FrameSeries.lean Vacuum/Geometry/FrameTransport.lean Vacuum/Geometry/FrontBalance.lean Vacuum/Geometry/FrontBracket.lean Vacuum/Geometry/FrontClock.lean Vacuum/Geometry/FrontCoercive.lean Vacuum/Geometry/FrontCommutation.lean Vacuum/Geometry/FrontCommuteCost.lean Vacuum/Geometry/FrontCompensated.lean Vacuum/Geometry/FrontCost.lean Vacuum/Geometry/FrontDamping.lean Vacuum/Geometry/FrontDensity.lean Vacuum/Geometry/FrontDrift.lean Vacuum/Geometry/FrontDuhamel.lean Vacuum/Geometry/FrontDyad.lean Vacuum/Geometry/FrontDyadic.lean Vacuum/Geometry/FrontDyadicEnergy.lean Vacuum/Geometry/FrontEnlargement.lean Vacuum/Geometry/FrontExpansion.lean Vacuum/Geometry/FrontFlux.lean Vacuum/Geometry/FrontGauge.lean Vacuum/Geometry/FrontGerm.lean Vacuum/Geometry/FrontGradient.lean Vacuum/Geometry/FrontInverse.lean Vacuum/Geometry/FrontLoss.lean Vacuum/Geometry/FrontMass.lean Vacuum/Geometry/FrontOuterDrift.lean Vacuum/Geometry/FrontPayment.lean Vacuum/Geometry/FrontPhysical.lean Vacuum/Geometry/FrontPhysicalGain.lean Vacuum/Geometry/FrontPiece.lean Vacuum/Geometry/FrontPieceGain.lean Vacuum/Geometry/FrontPriced.lean Vacuum/Geometry/FrontRecovery.lean Vacuum/Geometry/FrontReduced.lean Vacuum/Geometry/FrontRegular.lean Vacuum/Geometry/FrontRotations.lean Vacuum/Geometry/FrontSeam.lean Vacuum/Geometry/FrontShear.lean Vacuum/Geometry/FrontShift.lean Vacuum/Geometry/FrontShiftSmall.lean Vacuum/Geometry/FrontSlice.lean Vacuum/Geometry/FrontSobolev.lean Vacuum/Geometry/FrontSources.lean Vacuum/Geometry/FrontSteps.lean Vacuum/Geometry/FrontSwitch.lean Vacuum/Geometry/FrontTemporal.lean Vacuum/Geometry/FrontTrace.lean Vacuum/Geometry/FrontTransport.lean Vacuum/Geometry/FullBox.lean Vacuum/Geometry/GaugeSobolev.lean Vacuum/Geometry/Gauss.lean Vacuum/Geometry/GeometricChain.lean Vacuum/Geometry/HierarchyCausal.lean Vacuum/Geometry/HierarchyCoercive.lean Vacuum/Geometry/HierarchyGauss.lean Vacuum/Geometry/HierarchyIntegral.lean Vacuum/Geometry/HierarchyMass.lean Vacuum/Geometry/HighRecovery.lean Vacuum/Geometry/Incoming.lean Vacuum/Geometry/IncomingClosed.lean Vacuum/Geometry/IncomingLimits.lean Vacuum/Geometry/IncomingRecovery.lean Vacuum/Geometry/InfinitesimalFrame.lean Vacuum/Geometry/InsertedBounds.lean Vacuum/Geometry/InverseAtoms.lean Vacuum/Geometry/InverseBound.lean Vacuum/Geometry/InverseEnergy.lean Vacuum/Geometry/InverseExpansion.lean Vacuum/Geometry/IterLinear.lean Vacuum/Geometry/JetCartan.lean Vacuum/Geometry/JetComparison.lean Vacuum/Geometry/JetConnections.lean Vacuum/Geometry/JetConormal.lean Vacuum/Geometry/JetCurvature.lean Vacuum/Geometry/JetFrame.lean Vacuum/Geometry/JetReal.lean Vacuum/Geometry/JetVanishing.lean Vacuum/Geometry/JetVelocity.lean Vacuum/Geometry/JetWeights.lean Vacuum/Geometry/Launch.lean Vacuum/Geometry/LaunchCover.lean Vacuum/Geometry/LaunchCurrent.lean Vacuum/Geometry/LaunchFaces.lean Vacuum/Geometry/LaunchFlux.lean Vacuum/Geometry/LaunchHigh.lean Vacuum/Geometry/LaunchOutgoing.lean Vacuum/Geometry/LaunchQuantities.lean Vacuum/Geometry/LaunchTilt.lean Vacuum/Geometry/LaunchTrace.lean Vacuum/Geometry/LaunchVolume.lean Vacuum/Geometry/LieBracket.lean Vacuum/Geometry/LieMatrices.lean Vacuum/Geometry/LiftCalculus.lean Vacuum/Geometry/LiftComparison.lean Vacuum/Geometry/LiftOperator.lean Vacuum/Geometry/LiftWords.lean Vacuum/Geometry/LightRecovery.lean Vacuum/Geometry/LineCurvature.lean Vacuum/Geometry/LineTransport.lean Vacuum/Geometry/Longitudinal.lean Vacuum/Geometry/Lorentz.lean Vacuum/Geometry/LowCurvature.lean Vacuum/Geometry/LowGeometry.lean Vacuum/Geometry/LowRowsControl.lean Vacuum/Geometry/LowRowsCost.lean Vacuum/Geometry/LowRowsFields.lean Vacuum/Geometry/MarkedConnection.lean Vacuum/Geometry/MarkedCurvature.lean Vacuum/Geometry/MarkedFlux.lean Vacuum/Geometry/MarkedFrame.lean Vacuum/Geometry/MarkedIncoming.lean Vacuum/Geometry/MarkedMetric.lean Vacuum/Geometry/MarkedScalars.lean Vacuum/Geometry/MaxwellDivergence.lean Vacuum/Geometry/MaxwellModel.lean Vacuum/Geometry/MetricDet.lean Vacuum/Geometry/MetricScale.lean Vacuum/Geometry/MixedArithmetic.lean Vacuum/Geometry/MixedEnvelope.lean Vacuum/Geometry/MixedNorm.lean Vacuum/Geometry/MixedSlice.lean Vacuum/Geometry/MixedSobolev.lean Vacuum/Geometry/MovingBudget.lean Vacuum/Geometry/MovingEnergy.lean Vacuum/Geometry/NegativeCurrent.lean Vacuum/Geometry/NonlinearShell.lean Vacuum/Geometry/NormalAlgebra.lean Vacuum/Geometry/NormalLift.lean Vacuum/Geometry/NormalLimits.lean Vacuum/Geometry/NormalWords.lean Vacuum/Geometry/NullFrame.lean Vacuum/Geometry/NullGeometry.lean Vacuum/Geometry/NullLabels.lean Vacuum/Geometry/OperatorCalculus.lean Vacuum/Geometry/OperatorRegular.lean Vacuum/Geometry/OpticalClocks.lean Vacuum/Geometry/OpticalEquations.lean Vacuum/Geometry/OpticalFront.lean Vacuum/Geometry/OrderRestriction.lean Vacuum/Geometry/OrdinaryAlgebra.lean Vacuum/Geometry/OrdinaryBounds.lean Vacuum/Geometry/OrdinaryConvert.lean Vacuum/Geometry/OriginLift.lean Vacuum/Geometry/OriginPay.lean Vacuum/Geometry/PairCurrent.lean Vacuum/Geometry/PairDivergence.lean Vacuum/Geometry/ParallelFrame.lean Vacuum/Geometry/PhysicalSeam.lean Vacuum/Geometry/PlaneWave.lean Vacuum/Geometry/PointCodazzi.lean Vacuum/Geometry/PointControl.lean Vacuum/Geometry/PointCorrection.lean Vacuum/Geometry/PointScreen.lean Vacuum/Geometry/PolarBracket.lean Vacuum/Geometry/PolarExample.lean Vacuum/Geometry/PolarTerms.lean Vacuum/Geometry/PolarVacuum.lean Vacuum/Geometry/PrimitiveAverage.lean Vacuum/Geometry/PrimitiveCommute.lean Vacuum/Geometry/PrimitiveControl.lean Vacuum/Geometry/PrimitiveCurve.lean Vacuum/Geometry/PrimitiveEnergy.lean Vacuum/Geometry/PrimitivePowers.lean Vacuum/Geometry/PrincipalCommutator.lean Vacuum/Geometry/ProductControl.lean Vacuum/Geometry/ProjectedCorrection.lean Vacuum/Geometry/RadialSobolev.lean Vacuum/Geometry/Rated.lean Vacuum/Geometry/RatedFeedback.lean Vacuum/Geometry/RatedProduct.lean Vacuum/Geometry/RatioBand.lean Vacuum/Geometry/RatioEstimate.lean Vacuum/Geometry/RatioLabels.lean Vacuum/Geometry/RatioLine.lean Vacuum/Geometry/RayBand.lean Vacuum/Geometry/RayBudget.lean Vacuum/Geometry/RayConnection.lean Vacuum/Geometry/RayControl.lean Vacuum/Geometry/RayDomination.lean Vacuum/Geometry/RayDrift.lean Vacuum/Geometry/RayEstimate.lean Vacuum/Geometry/RayForce.lean Vacuum/Geometry/RayFubini.lean Vacuum/Geometry/RayMass.lean Vacuum/Geometry/RayMixed.lean Vacuum/Geometry/RayPrimitive.lean Vacuum/Geometry/RaySource.lean Vacuum/Geometry/RayTrace.lean Vacuum/Geometry/RayUpgrade.lean Vacuum/Geometry/RayWeights.lean Vacuum/Geometry/RecoveryExample.lean Vacuum/Geometry/RecoveryInputs.lean Vacuum/Geometry/RecoverySigned.lean Vacuum/Geometry/ReducedPair.lean Vacuum/Geometry/ReferenceSigned.lean Vacuum/Geometry/ReferenceTile.lean Vacuum/Geometry/RepairLaunch.lean Vacuum/Geometry/Riemann.lean Vacuum/Geometry/Rotation.lean Vacuum/Geometry/RoundAtlas.lean Vacuum/Geometry/RoundAtlasFlow.lean Vacuum/Geometry/RoundAtlasGain.lean Vacuum/Geometry/RoundBaseCost.lean Vacuum/Geometry/RoundBoost.lean Vacuum/Geometry/RoundBounds.lean Vacuum/Geometry/RoundCasimir.lean Vacuum/Geometry/RoundChart.lean Vacuum/Geometry/RoundCodazzi.lean Vacuum/Geometry/RoundCollar.lean Vacuum/Geometry/RoundCommutator.lean Vacuum/Geometry/RoundCovariant.lean Vacuum/Geometry/RoundCurrent.lean Vacuum/Geometry/RoundDelta.lean Vacuum/Geometry/RoundDrift.lean Vacuum/Geometry/RoundDriftSplit.lean Vacuum/Geometry/RoundEquivariant.lean Vacuum/Geometry/RoundError.lean Vacuum/Geometry/RoundEstimate.lean Vacuum/Geometry/RoundForward.lean Vacuum/Geometry/RoundForwardBound.lean Vacuum/Geometry/RoundFrozen.lean Vacuum/Geometry/RoundGain.lean Vacuum/Geometry/RoundGauss.lean Vacuum/Geometry/RoundGenerators.lean Vacuum/Geometry/RoundGlobal.lean Vacuum/Geometry/RoundHierarchy.lean Vacuum/Geometry/RoundHodge.lean Vacuum/Geometry/RoundHodgeLocal.lean Vacuum/Geometry/RoundInverse.lean Vacuum/Geometry/RoundInverseBound.lean Vacuum/Geometry/RoundLift.lean Vacuum/Geometry/RoundLocalization.lean Vacuum/Geometry/RoundMeasure.lean Vacuum/Geometry/RoundMeasured.lean Vacuum/Geometry/RoundMixed.lean Vacuum/Geometry/RoundModes.lean Vacuum/Geometry/RoundOutgoingMass.lean Vacuum/Geometry/RoundOverlap.lean Vacuum/Geometry/RoundPartition.lean Vacuum/Geometry/RoundPatch.lean Vacuum/Geometry/RoundPhase.lean Vacuum/Geometry/RoundPhysical.lean Vacuum/Geometry/RoundPullback.lean Vacuum/Geometry/RoundRaw.lean Vacuum/Geometry/RoundScalar.lean Vacuum/Geometry/RoundSigns.lean Vacuum/Geometry/RoundSwitch.lean Vacuum/Geometry/RoundSymbol.lean Vacuum/Geometry/RoundSystem.lean Vacuum/Geometry/RoundSystemBound.lean Vacuum/Geometry/RoundTemporalGain.lean Vacuum/Geometry/RoundTileControl.lean Vacuum/Geometry/RoundTileGain.lean Vacuum/Geometry/RoundTileMass.lean Vacuum/Geometry/RoundTileUpgrade.lean Vacuum/Geometry/RoundTilt.lean Vacuum/Geometry/RoundTiltIdentity.lean Vacuum/Geometry/RoundTiltSeparation.lean Vacuum/Geometry/RoundTiltSource.lean Vacuum/Geometry/RoundTransport.lean Vacuum/Geometry/RoundTurns.lean Vacuum/Geometry/RoundTwoTiles.lean Vacuum/Geometry/RoundValue.lean Vacuum/Geometry/RoundWords.lean Vacuum/Geometry/RowAssembly.lean Vacuum/Geometry/RowLedger.lean Vacuum/Geometry/RowNorm.lean Vacuum/Geometry/RowProduct.lean Vacuum/Geometry/RowSize.lean Vacuum/Geometry/Sachs.lean Vacuum/Geometry/ScaledPrimitive.lean Vacuum/Geometry/Screen.lean Vacuum/Geometry/ScreenCalc.lean Vacuum/Geometry/ShapeCodazzi.lean Vacuum/Geometry/ShearEnergy.lean Vacuum/Geometry/ShellAbsolute.lean Vacuum/Geometry/ShellBounds.lean Vacuum/Geometry/ShellBox.lean Vacuum/Geometry/ShellClassical.lean Vacuum/Geometry/ShellClock.lean Vacuum/Geometry/ShellConnection.lean Vacuum/Geometry/ShellControl.lean Vacuum/Geometry/ShellDamping.lean Vacuum/Geometry/ShellErrors.lean Vacuum/Geometry/ShellEstimate.lean Vacuum/Geometry/ShellFlux.lean Vacuum/Geometry/ShellFront.lean Vacuum/Geometry/ShellGauss.lean Vacuum/Geometry/ShellHierarchy.lean Vacuum/Geometry/ShellInputs.lean Vacuum/Geometry/ShellIntegral.lean Vacuum/Geometry/ShellIntegrated.lean Vacuum/Geometry/ShellJet.lean Vacuum/Geometry/ShellNorms.lean Vacuum/Geometry/ShellProduction.lean Vacuum/Geometry/ShellRegular.lean Vacuum/Geometry/ShellReserve.lean Vacuum/Geometry/ShellRows.lean Vacuum/Geometry/ShellSlices.lean Vacuum/Geometry/ShellVacuum.lean Vacuum/Geometry/ShellWeight.lean Vacuum/Geometry/ShiftInitial.lean Vacuum/Geometry/ShiftReserve.lean Vacuum/Geometry/SignedFrame.lean Vacuum/Geometry/SignedHierarchy.lean Vacuum/Geometry/SignedRay.lean Vacuum/Geometry/SlopeEstimate.lean Vacuum/Geometry/SlopePrice.lean Vacuum/Geometry/SlopeWindow.lean Vacuum/Geometry/SlopeWords.lean Vacuum/Geometry/SobolevAngles.lean Vacuum/Geometry/SobolevInterval.lean Vacuum/Geometry/SobolevPath.lean Vacuum/Geometry/SobolevRatio.lean Vacuum/Geometry/SourceControl.lean Vacuum/Geometry/SphericalCartan.lean Vacuum/Geometry/SphericalFrame.lean Vacuum/Geometry/SphericalGenerator.lean Vacuum/Geometry/SphericalHarmonic.lean Vacuum/Geometry/SphericalLift.lean Vacuum/Geometry/SphericalMetric.lean Vacuum/Geometry/SphericalSpan.lean Vacuum/Geometry/SpinAction.lean Vacuum/Geometry/SpinBianchi.lean Vacuum/Geometry/SpinCodazzi.lean Vacuum/Geometry/SpinCorrected.lean Vacuum/Geometry/SpinCurvature.lean Vacuum/Geometry/SpinDerivative.lean Vacuum/Geometry/SpinFrame.lean Vacuum/Geometry/SpinLie.lean Vacuum/Geometry/SpinPrincipal.lean Vacuum/Geometry/SpinRegular.lean Vacuum/Geometry/SpinRepresentation.lean Vacuum/Geometry/SpinTransport.lean Vacuum/Geometry/StripDensity.lean Vacuum/Geometry/StripEnvelope.lean Vacuum/Geometry/StripFull.lean Vacuum/Geometry/StripSobolev.lean Vacuum/Geometry/TangentSum.lean Vacuum/Geometry/TangentWords.lean Vacuum/Geometry/TiltAngular.lean Vacuum/Geometry/TiltBudget.lean Vacuum/Geometry/TiltCommutation.lean Vacuum/Geometry/TiltFactors.lean Vacuum/Geometry/TiltForces.lean Vacuum/Geometry/TiltFrame.lean Vacuum/Geometry/TiltIntegral.lean Vacuum/Geometry/TiltLaws.lean Vacuum/Geometry/TiltLong.lean Vacuum/Geometry/TiltNonlinear.lean Vacuum/Geometry/TiltPhysical.lean Vacuum/Geometry/TiltPolynomial.lean Vacuum/Geometry/TiltPrice.lean Vacuum/Geometry/TiltRateForce.lean Vacuum/Geometry/TiltRates.lean Vacuum/Geometry/TiltSourceBound.lean Vacuum/Geometry/TiltSpin.lean Vacuum/Geometry/TiltedFlux.lean Vacuum/Geometry/TimeFlux.lean Vacuum/Geometry/TraceAbsolute.lean Vacuum/Geometry/TraceControl.lean Vacuum/Geometry/TraceFields.lean Vacuum/Geometry/TraceJet.lean Vacuum/Geometry/TraceLine.lean Vacuum/Geometry/TraceLong.lean Vacuum/Geometry/TraceNormal.lean Vacuum/Geometry/TracePatch.lean Vacuum/Geometry/TracePolar.lean Vacuum/Geometry/TraceRates.lean Vacuum/Geometry/TraceRecovery.lean Vacuum/Geometry/TraceUniform.lean Vacuum/Geometry/TraceWeighted.lean Vacuum/Geometry/TransportBudget.lean Vacuum/Geometry/TransportInitial.lean Vacuum/Geometry/TransportPass.lean Vacuum/Geometry/TransportRate.lean Vacuum/Geometry/TwoForm.lean Vacuum/Geometry/UniformDensity.lean Vacuum/Geometry/UnitMeasure.lean Vacuum/Geometry/VacuumBulk.lean Vacuum/Geometry/Vertex.lean Vacuum/Geometry/VertexExpansion.lean Vacuum/Geometry/VertexLimits.lean Vacuum/Geometry/VolumeDivergence.lean Vacuum/Geometry/WaveCut.lean Vacuum/Geometry/WaveMetric.lean Vacuum/Geometry/WaveRays.lean Vacuum/Geometry/WaveVacuum.lean Vacuum/Geometry/WedgeFaces.lean Vacuum/Geometry/WedgeFlux.lean Vacuum/Geometry/WedgeGauss.lean Vacuum/Geometry/WedgeIntegral.lean Vacuum/Geometry/WedgeMap.lean Vacuum/Geometry/WedgePiola.lean Vacuum/Geometry/WedgeRecovery.lean Vacuum/Geometry/WeightedExpansion.lean Vacuum/Geometry/WeightedNormal.lean Vacuum/Geometry/WeightedPairs.lean Vacuum/Geometry/WeightedRecovery.lean Vacuum/Geometry/WeylTable.lean Vacuum/Geometry/WideReference.lean Vacuum/Geometry/WordIntegral.lean Vacuum/Geometry/WordRegular.lean Vacuum/Geometry/WordTrace.lean
+89ddcb0a1bc393fedfcb028c6c7e51bb9495ace1e2b9513b7284a3b10546d299  Vacuum/Geometry/AffineConstraints.lean
+fb973457a5045c1df48bf396f1b3c98b3febb830605e0c129afed2ba82a22577  Vacuum/Geometry/AlgebraicCost.lean
+c252f69bbf3f9d5877e584ed2aa862389248b68e9218bfcdb4a9c9769e865761  Vacuum/Geometry/Along.lean
+f5ed5650efb0d7e4e1e30752918d65cad3d5735098c30629f9a8aa08e29ada54  Vacuum/Geometry/AngularGauss.lean
+0f8bd4bfc4c6de74e9d4acd7013e585f3483523dc0e1e11317bf142db5a9f7e4  Vacuum/Geometry/AngularIncrement.lean
+84290295732aea30edd1524b2d955e1fb3f32b4fa015144567175ad50bdecb7d  Vacuum/Geometry/AngularProduct.lean
+13972721e7636c2ecb5952221d50729431cbaa1aa5ec7490fa7fc6dc9b306e5e  Vacuum/Geometry/AngularRescale.lean
+d7ef3717bac8fd2d9ea6c7df3c236a3961af2d09048e1c4161616b6dbee42092  Vacuum/Geometry/AngularShear.lean
+9b75b0ee6d1dcf0ba116e33916ac32d34dd3cec0d3c3d68bc9be90e27ec7e197  Vacuum/Geometry/AngularSigned.lean
+5d721ae963515393246e30f05deb5ce51010e0aecf4bd7c5122b5b29e8d8a882  Vacuum/Geometry/AngularVolume.lean
+c7b60f428460b1ed2c539922f979b699bc449c4d40f6c4995939be3225aff20c  Vacuum/Geometry/AngularWedge.lean
+6289a42dc1520dc88303942e9af8b20ed0596ac77299b5c8e73d5301039b2bf1  Vacuum/Geometry/AngularWindow.lean
+9c5f56964eb971f8fb073adb237ac649a76c6950b55bb55052525451f68b5537  Vacuum/Geometry/AngularWords.lean
+17b523d9e0ea3b2421918f6fdc299e754595012b2f0139ada690d1117260d3a1  Vacuum/Geometry/AnnularBulk.lean
+5a1bb2ca737e360c005ae95f6f542f943fdaad424dbd8011ec643b693c01d533  Vacuum/Geometry/AnnularConnection.lean
+f70e63da1015737ec14e373439b903b24e12f9a4fff0bfe370d1af2b75e449fa  Vacuum/Geometry/AnnularCurrent.lean
+d583f69fd66c04c70d3605bc229eee08bf7f220285504af7837f2f84a774e72e  Vacuum/Geometry/AnnularCurvature.lean
+9832033621f2f74658afb9e53d1b1bf9c82c2a24aac79ec4b842cb4dff6ee7bf  Vacuum/Geometry/AnnularFaces.lean
+8c5d54940cf51e9155bbd0adb914a9cb777296be99ede1b4ce0dee233b02b597  Vacuum/Geometry/AnnularGauss.lean
+b75f68b427992dcea54cb3316f7f71a65673a561565e1b288b9ef552a2b7721a  Vacuum/Geometry/AnnularMeasure.lean
+432bff34bbd19593552cfe1a21d17b427a0416fbf87930057b6788167132d7e9  Vacuum/Geometry/AnnularRecovery.lean
+c0828df61d749bbf33c4076cc07f7cce9db35cd24893bb3808c59867d5792755  Vacuum/Geometry/AnnularTile.lean
+58995de72e3dcbc42f5805071d3cf52c7eb1bd0d0e9c037d0d2f3530eb629605  Vacuum/Geometry/Area.lean
+039f698ecfa7d1ecf5e1c4bfcdd8fcd913459b18e5864e06f1b9e6631d38950c  Vacuum/Geometry/Bianchi.lean
+ba65712bce4d1e5c4a32c228935f5819f4f25284d7dfdf4c7786a74574fa9bc9  Vacuum/Geometry/BilinearControl.lean
+ee739415a21db76160188ef6f8406fdf90a11b35d025ffb50cfc8fc806ccd0f0  Vacuum/Geometry/BoxGauss.lean
+eea7a960f8cf31b6e4d502e35bc24d3efc7001b03164a98f1227d6a5dfde4c80  Vacuum/Geometry/ChartCurvature.lean
+b46ddf4f2a15fc82bc29b260372380e5ab24c6a1537cccc152203c1f4f75a2e9  Vacuum/Geometry/ChartDensity.lean
+919c3fccb214d940913b358889ba37fe8fed378c38db1334b53ddde3a2efa0e5  Vacuum/Geometry/ChartDivergence.lean
+28e40200f069c4bd5c82ff3c9f0ec1c33768542e90f221193a439c4d3c4602c4  Vacuum/Geometry/ChartIsometry.lean
+d506f22953d45e15932385ec2ae7b77df6b4f78f27e5e362f9ed98d349e7e292  Vacuum/Geometry/ClockClosed.lean
+353afa23aa2da49f16793b7cc0bc3ca6bef12322a41b2aad438b7154e447e696  Vacuum/Geometry/ClockHomogeneous.lean
+c980e9bef04e0fc013bed4e226e73f43b144a174a3a9f08e52b1544ee709cecd  Vacuum/Geometry/ClockMixed.lean
+ef2cfa839c9bd66353b4dd3bc575bfac962b68b4a0cc6302a1464a9250f411c1  Vacuum/Geometry/Codazzi.lean
+c391d7886079d5d278e56d72678393a51eb508a3210b19b04b1f16cdf004f834  Vacuum/Geometry/CoefficientSizes.lean
+5c5cb75fc01cea7725c3e93d714124ee8b58fb844367a72e69d6d479515362f8  Vacuum/Geometry/CollarAmounts.lean
+3f6548ee343b926b41d32a7a345797520755e40bfbe511ccce99a2b0b410281d  Vacuum/Geometry/CollarComposition.lean
+b6e89497ff728f15803cfe56e61d20f1f300b5ec7a5bf5d2d435038a0e3a2210  Vacuum/Geometry/CollarCoordinate.lean
+b3cd81cba2bf2251761b9ab639a4bd366795e4c58a4f98faa023eb74700b7e79  Vacuum/Geometry/CollarCost.lean
+ed8036dc6655e66511e7e8b0d5d0ea8d9dde27abc038bc9596082ec813c8f0b1  Vacuum/Geometry/CollarCurvature.lean
+8836ec8b63943120c094f2e3a3f815ffa65d87bb7d763f5cac0f436d1ce95173  Vacuum/Geometry/CollarFlux.lean
+d6aa063dfaa8cc7cf01d5033a4654d4b4ec8c885122c172e9629456ee66aceeb  Vacuum/Geometry/CollarFramePrice.lean
+2e29044a6f7033647d0fdf446be8c8b54441923e19a065290d582e41f7d77430  Vacuum/Geometry/CollarGauge.lean
+fc76a47af8920514d9f305462fd5675c51187c6a820ff2bf82937cd910a9b323  Vacuum/Geometry/CollarGaugeLaws.lean
+42bc5c9c25ca7ae4e66ca083cfa3a9ea8fb24153a2b4174b16a6837abb52d4c8  Vacuum/Geometry/CollarLedger.lean
+18c4227f8bc821984544d08a1713f7da092acfafc95569f92d3dd6bc6f402618  Vacuum/Geometry/CollarLongitudinal.lean
+96a0ecb26d26e2735a682216dd5c8b4feb13d34e7716ebd62b999f5458909065  Vacuum/Geometry/CollarMajor.lean
+56bca92e4f26afe6ba78af49bdf52a2da478cdd1ee41a6958a9b8405f317ef5f  Vacuum/Geometry/CollarMass.lean
+7500a1bf3f14513808d35a291ba729dc85340e262fec7f80a6c87d367c30d925  Vacuum/Geometry/CollarModel.lean
+4c2f75900b61ed5ed057dd31273aefb984b77371d841b3e63b1650c02b580ca8  Vacuum/Geometry/CollarPortion.lean
+70ad5fff5ef3d01ca56a1e75c040a1f8e9fba2ddcf2ade5bfd0a8353e15e56ab  Vacuum/Geometry/CollarRotation.lean
+c467ee09c3c0e4c4c9f6799d1a208e3871e5d78a40f5445bf61fabe77fde8f81  Vacuum/Geometry/CollarSplit.lean
+4f7d3844e4b1353b78f7c43b3e605d6ea1cf69fdad1c6e21e2fc705570a9fc36  Vacuum/Geometry/CollarTame.lean
+5f486eb8f6cfb36c39d9c7b3e0bfd33b4d2e6f1b8e16af6cfad6646ec5e893ab  Vacuum/Geometry/CollarTrace.lean
+0b2eaa954792bedf1d6af46c041dd9a69299c6a7a10c824997b36b281b0a0152  Vacuum/Geometry/CollarTransform.lean
+6d671108ccac687943a269f8b4616f105c4d528835cf7d905cdfc629c00a0431  Vacuum/Geometry/CombinedPrice.lean
+d84dad6e1394448310dd4a3f7e920d0ffe450955e066f17b935bcf9f0a4d88a9  Vacuum/Geometry/CommutedEquation.lean
+19179356c33bf305ce9b257c08a77166c6dd953f17e8e2e4071bd053272625cb  Vacuum/Geometry/CommutedShell.lean
+ddea659893a3d7a6112f8737abe4e1282469a18415d14eb5473b78b6ca25c40b  Vacuum/Geometry/CompactDivergence.lean
+1fd86b96f06031fbbdfc5381f7d3a8b61924738b50059df81016f3db32d803f5  Vacuum/Geometry/ConformalJet.lean
+abae76c4adc2b2474586eadfa2897b0972f3abb09ccff6706e810e6f0682a118  Vacuum/Geometry/Congruence.lean
+310f1f77bcabfd869f7edd60f567a32ae9e7e02e620c328c679ab8ee99e98979  Vacuum/Geometry/Conjugate.lean
+db313742b82a258c3ee913499b66f965dfe6005a961c55ce7fc055db11982d63  Vacuum/Geometry/Connection.lean
+41cea79407116be4539703d07e94485a941cd8f5c41bb70d6d02612491283af4  Vacuum/Geometry/ConormalBudget.lean
+6b584d4b1c1298129413ccbd49f9e38d14b0eae38a71ce433fcf4797a76b622b  Vacuum/Geometry/ConormalCalculus.lean
+f10425e96c32f02ad1ecb2a3b128414e0bca7af5591002854002f45e0a8532fb  Vacuum/Geometry/ConormalLift.lean
+ac48b784e58dbc205d086eb953bd3b2b6767c1139c195f2ab8bcdea1ceb904cd  Vacuum/Geometry/ConormalProjection.lean
+ecb7b40eb93db04a3421289bb745ccd9cdf0139e98c3f84f123e15b82b524379  Vacuum/Geometry/ConormalRaw.lean
+2e52d149b40094b188a31e13ca5d7aada32000c9fa89fd9890d8853afda34a9e  Vacuum/Geometry/ConormalRows.lean
+bcc945c0c73dc83e91bde48707e3eac668f20e49f18d74d91dab52a161b1a6d6  Vacuum/Geometry/ConormalScale.lean
+03c550792683b26965748d595665f22f750bb88f4a33afaea57a189a83330d9f  Vacuum/Geometry/ConormalSpan.lean
+ddfc819a21278c9a89feba919bbdbac996aa14e52d5f828d633689452a4799ef  Vacuum/Geometry/ConormalTame.lean
+039d569e786b612706cd1f4472a17ac49c2bffc53ee3b309554221b52395bf4c  Vacuum/Geometry/ConormalWeight.lean
+fd2772ee4b65361dd3d24fff478242ff7262eba29d96fb84558f0055e1b9430c  Vacuum/Geometry/ConormalWeights.lean
+3a96bf959d256700bba3008a62afa2671f5ba6727b538944e356688af40eb904  Vacuum/Geometry/ContractedBianchi.lean
+ee4494809dce96a281afd3870896baa03602c95dcae9ce5706206e335c492bdf  Vacuum/Geometry/CoordinateCartan.lean
+662db9a06e559feb9b0d62f1ba0b0e25e800f477df22e0012cd3402213975026  Vacuum/Geometry/CorrectedCost.lean
+4afc5ff06667fa667d8aafcbfc79cb9dde290f1a1e8436cbe8ca99661acf6ccc  Vacuum/Geometry/CorrectedEquation.lean
+eaad3e228dd042db9d53bcd71c705f8189f1553fa4a2406cce369f4fc901e448  Vacuum/Geometry/CorrectionRecovered.lean
+f572d1958d3048d494cd0049d235b3494cd69027a1be14a916b1d32abdeca7aa  Vacuum/Geometry/CorrectionScale.lean
+a66c271f7a3fc38b453c5b3abaefbba258b329c20bcdd9a150afdcc29226e352  Vacuum/Geometry/CovariantCurvature.lean
+88c7ff79c37375a5124654223cdde991519f534403aecb7e10ff96e2dba8ea21  Vacuum/Geometry/CrossFactor.lean
+6d551449f71226608fbc5f2c8f28f069c8452c8e1db4b26e84442c42cdf26ecc  Vacuum/Geometry/CrossInitial.lean
+ffd72b4c134ed6a1081160fe7391acd7e32bfc9703f45740127c952e8ff3ac4e  Vacuum/Geometry/CrossPrimitive.lean
+06c5fcd39991cef97b64b88af978e7b86ee1b79fadff91c730fa7e3f088c069b  Vacuum/Geometry/CrossTransport.lean
+a0061af3bbcb367f1457ad58db71ba67888d48d67a408203e67ef44a4fe8601b  Vacuum/Geometry/CrossWords.lean
+424603c6c56dd7f2b3df61655bfe8b4a09fef07aaadb4c100df63cf154302aac  Vacuum/Geometry/Curvature.lean
+0bb20b51d63a7ff0229dd1a65ef33191c35adb6290e9d2dd3924b0a2f9047fa6  Vacuum/Geometry/CurvatureEnergy.lean
+29c354010c15acb745e64a88cded229c18c5fe4bfec12c6b86185e594b473182  Vacuum/Geometry/CurvatureSobolev.lean
+9ee948c37322cf81325a3ae3d2ac767453765cdb61ea110f816d4bf2c4e7e377  Vacuum/Geometry/DefectBracket.lean
+aa4c680de84c1807a4cb61d64c10384bd5011518612b65556d594ff6a74c7e3d  Vacuum/Geometry/DefectCost.lean
+aa05ce321602abcd8c105a36fe274a6184266329b902dab94c1cdbff3ca1d0b4  Vacuum/Geometry/DefectRows.lean
+094253f152697ec0fecf6fd6bfb0108aec77009b83adfc45b84250c20860baab  Vacuum/Geometry/DefectScale.lean
+d2600051ed3a1a156b8c6457edc3bd5ae5d96d434022e1340780d32aa1587cb3  Vacuum/Geometry/DensityMeasure.lean
+8aa788bb41cadb8fff293bc7cacb7346e5f2e04037b7f0a5b4a08169442e90aa  Vacuum/Geometry/Determinant.lean
+5fa5b11732c6338fee4d475f47398c6a47a9922f4a76eee52c70757baa783470  Vacuum/Geometry/DirectionMetric.lean
+94887a921d51efb81f4cd0b94cd63efb00b3e2e78f833e38304bd2db2ffcc598  Vacuum/Geometry/Directional.lean
+5dde6576575521e7c2f56d47dd74a71a2fc797ae66ba673cf6b5a891795b48b5  Vacuum/Geometry/DominantEnergy.lean
+910bbacbf3ad08d3c0e9a42550e672b8b06459bfe734110607041ef96e9ddc78  Vacuum/Geometry/DoubledCurrent.lean
+11d006c7bd422829fdcedc68802846a341245a886c3cb3820519bf20d59a773f  Vacuum/Geometry/DoubledFaces.lean
+df80e7c71b39f65c80de4485bb146db51ad898641e34e3a9ac411260507b4bee  Vacuum/Geometry/DoubledGauss.lean
+d9d3d7a10c991cfb456d6a9c119b8c2044308e6e7b3d4e4e2abbf1238766ec12  Vacuum/Geometry/DoubledIntegral.lean
+ff0cd0014fb24d3d586824563ced049bf4b59601526d9960ccc6c49baa7d1094  Vacuum/Geometry/DoubledOuter.lean
+30c62c923b76de36dbdee267f67be94981b1d3e824cbc32baff5fb917fef2e53  Vacuum/Geometry/DoubledRegular.lean
+e01154979c2f5c3b8ffab65a226ab58cfd9db9d1c12783ce39f2519cf2cdb07f  Vacuum/Geometry/DoubledWeight.lean
+812965d4b1b53b8e7b688c33409ad44ea74fef33fcaf58767b6b2f1f7c0d3f85  Vacuum/Geometry/DriftCost.lean
+a51eb7658403d463325b0925b44ce25a6a1f163f5f942f0d21b3b5f2bc9ee522  Vacuum/Geometry/DriftDirections.lean
+2bfda861568952330025a1e5d4c9de5ce736f71c2fc2f2f951991434988d45d1  Vacuum/Geometry/DyadCurvature.lean
+7825f8527f8e8a157679855f2c70b8cafcf52c2c06923c4aec7b84d0a0e0fbd4  Vacuum/Geometry/DyadTransition.lean
+8e99f3b6fd1b5709981613488c003bc8f0deed42adbf7480971c1111740f2855  Vacuum/Geometry/EquationLinear.lean
+0ccb687d0e2e770f567529fcb3e55eae03470aa6823aa1e4f541a4b084c7ba86  Vacuum/Geometry/Evolved.lean
+e5cc6f1cdfc56f1ffb16c4bcc60dc06fdee63184067633d2b41e9f8f6b5ab8ee  Vacuum/Geometry/ExceptionalProducts.lean
+45c92481660618565745970a53ecdbce4e0a9c79e358f83924c0dbff28b2f18a  Vacuum/Geometry/ExteriorChain.lean
+c0e3a9b1940a16d322fae4c28881f56cd4eed3f39bbf96f8c47e948a07ea95a6  Vacuum/Geometry/ExtremeSobolev.lean
+fe610b73a1db03b13f331957a3798b1ea2608a395fa3f1d8867cc92e41f17f0b  Vacuum/Geometry/FilteredBudget.lean
+93082cd472c30cbecbecf529c622efe7ee46679ca38afddacc5ba57108fe2e76  Vacuum/Geometry/FilteredEnergy.lean
+eb06e28fddd63b6ec5f7149b3f17c028dbc1c3b4abf1cbb05f1736100842abca  Vacuum/Geometry/FixedClock.lean
+30941b7871a1eacbbb439119fa0a98129ce7b548d199d3cfd84ad6dfba278e1f  Vacuum/Geometry/FixedPrice.lean
+298f6a90bed675c5d3ae8dea1ee78a70a2441db0f4b123fc54274dc73e4a4dc4  Vacuum/Geometry/FixedTilt.lean
+b5d1e8725c7b1410c5a67f98f0bc7b1de1b3b5f06f619c10944b2de84db9e144  Vacuum/Geometry/FlatCone.lean
+f30ea12c3fe247e3cfd450fce321116cf035d5eb7edd2e9e4842b00825f34fcb  Vacuum/Geometry/FrameCheck.lean
+000d8e461e3902bcf215e17044b9ba1d5d945b24d2d619fe3b67d0dcd98e391f  Vacuum/Geometry/FrameClosed.lean
+25d3af7a863c990067df84034c4c80215b2f267f99ab5b0513b654db062cdbf2  Vacuum/Geometry/FrameControl.lean
+d0ced9ad8c5253ad83664ea979e4b208bbc9afa6ce53bdbacdd7f701d805ceb4  Vacuum/Geometry/FrameDensity.lean
+6a812f587605ae892c9ae76318a3f66f628c1ce5fa2807f33d7f550a9339772c  Vacuum/Geometry/FrameDivergence.lean
+66218563d8fa2039888b5525bde54607ee128dd6da882f3c250a6b45111f34f2  Vacuum/Geometry/FrameEntries.lean
+b6e8ff3e245379fe780a42cabdea841ec2fa3c7ad27ed57c7112e0a32bd1eb5f  Vacuum/Geometry/FrameForces.lean
+173f295f74aab61d81709651336037f721dbce38148319bb62b568dbdb255c04  Vacuum/Geometry/FrameInitial.lean
+f83f1f9bafc230ed02141e1c14c058b86837107dbcd064243f1db63181dceafa  Vacuum/Geometry/FrameLaws.lean
+4b94868219fb1ec41e122e2599da13a8f5d1ddb0692196591cc10160aa37d319  Vacuum/Geometry/FrameModels.lean
+47306c74bb147979f3b58a1a6bd0767af120b6ce5894e763bb55296741452eba  Vacuum/Geometry/FrameRate.lean
+a199dad4664a925e55daeddbe41396ace7c4765ffcec5499b4d6f84fbb5ff00b  Vacuum/Geometry/FrameReserve.lean
+672d12bb0a870662a52654ddac6c3ac689e927b6e74d1eee64ee9eb6d1a9e999  Vacuum/Geometry/FrameResolve.lean
+1dfaab627d524e553dee567f68ebb53972bb30e028b915df76196d2908f74131  Vacuum/Geometry/FrameScale.lean
+ea52139edd6af53f31ecabb9b3ae7ea5c9497800b286c71d07aa3e58851b3d3f  Vacuum/Geometry/FrameSeries.lean
+d7cfc1190093eebb2062a1de920dfcdeb9d71be8e8dc397a5a34208c457b097f  Vacuum/Geometry/FrameTransport.lean
+1a4051c7031234eb872c320e46c25df3ff2735489edb99286b26594a0dfd854e  Vacuum/Geometry/FrontBalance.lean
+f8f4fa4759783a004596ce588a119c0ca0ef5857a52703ea43d8d8d3e6a24781  Vacuum/Geometry/FrontBracket.lean
+35cc3d5b94c907135b648806d52cbbee66b9902a3c8c9e62b0699b1dbf1313af  Vacuum/Geometry/FrontClock.lean
+7fda099ece53f775c560f377a6d0e15d361d1dc13c187d20104e6a6687789615  Vacuum/Geometry/FrontCoercive.lean
+d2a67ed274295f14f67bc9c647210a4351a5df981be191d476e46f06dac967bc  Vacuum/Geometry/FrontCommutation.lean
+efd45db209f467acde72737918553dc30a8bc2bb3604da56d333ac40b73365ba  Vacuum/Geometry/FrontCommuteCost.lean
+d0a86e86c63e5943100693da733eeca1ebb4ae74f86aed4460d7c0d7c7362087  Vacuum/Geometry/FrontCompensated.lean
+c66533e70bfc5349bcf95b18babf0d4394569f724d9894517ec2489e04c46ede  Vacuum/Geometry/FrontCost.lean
+3d82f0e6dec7a693ab40f4177f082c7aa748387fcc219219cbc7d75a6c830523  Vacuum/Geometry/FrontDamping.lean
+3cc0ee2d2ce6f5f84d847f64a7bd61ec43350cbd9a747a321795cb9afd0f47c5  Vacuum/Geometry/FrontDensity.lean
+667fecbda051d3d22f3a00d8e018e9c57a9d37afefc2392db6bcbce69fbfdd81  Vacuum/Geometry/FrontDrift.lean
+37abebc2fd4702249341d8e3e3a2b5dc2ee272cc91ba4e2015140bbbd3ceb698  Vacuum/Geometry/FrontDuhamel.lean
+019e4b916d55c543651c4dd363fe76329a4d4b4d4471adba0923c3a81c334164  Vacuum/Geometry/FrontDyad.lean
+b5d82a64da8da084dfd705d73f8459722219c7ffe9b0b507b64d871ef2c7ba5b  Vacuum/Geometry/FrontDyadic.lean
+d6784cb210e95f93636014fe50ac87936bac810d5d895d7bd5ce59142b1b865d  Vacuum/Geometry/FrontDyadicEnergy.lean
+77196c1674e8e10d89fa2e8d17003d0675abc918674674d15ec3136284880791  Vacuum/Geometry/FrontEnlargement.lean
+3f5fa9ba85dbc11abe98fe93af21fa7aabe3fe2c995c136e9165ea583cf22f73  Vacuum/Geometry/FrontExpansion.lean
+87186a434588c9f22daf8e6f79a4235ece1caf87d1ffd295890615b89b78843b  Vacuum/Geometry/FrontFlux.lean
+9dfc2a28ecfb4a4d3b93b3fe1d5670da8a3bfc38123934765474e9e01063c218  Vacuum/Geometry/FrontGauge.lean
+1ddabc226185ab0eaf1eaff98a83af3796306e194b7522866bd4e965b5328420  Vacuum/Geometry/FrontGerm.lean
+03e014ba12f36d9410f1627a537108b93d2e9a7096478a0cc691975b97c0c6d9  Vacuum/Geometry/FrontGradient.lean
+d9acc03515f0c3f33e97778b75c6ce0127c2657f62b778395112b72789c5c54d  Vacuum/Geometry/FrontInverse.lean
+17ff5647be0d909a55d88021c7d44f57779f4b23dcbf682a98041c4f19705d53  Vacuum/Geometry/FrontLoss.lean
+21a7fdbba232224ece9f84547bc65118bb9fa3c992b2abce9bd340fc7327a8fb  Vacuum/Geometry/FrontMass.lean
+aa4cb052af9b46869fa18972f5618c8247919f991f895eaef3e9c6cb561c7080  Vacuum/Geometry/FrontOuterDrift.lean
+336a4bff0d55eb16d9626d1649a73b1391869fa8b3118d9cdf8409f2fcc6e132  Vacuum/Geometry/FrontPayment.lean
+9c44bc44bd661c1dcbfefb751403992e1804da8fdc9a5cbadcd1ae4743c3bf85  Vacuum/Geometry/FrontPhysical.lean
+3329b30c48b90a03e6cbedd3ace146644fcdae56943e53304b06261cd7bd9e0c  Vacuum/Geometry/FrontPhysicalGain.lean
+004f90ddd983b7d2d906cdc83169d3426954a6571b8a477c3a7c54715d8bc2f4  Vacuum/Geometry/FrontPiece.lean
+ec697a9da6d2647f49c8cb438eff79dffac38dc7b39585676b30c80df5323ab1  Vacuum/Geometry/FrontPieceGain.lean
+c5769411101b889e9253993d6267575b2dfe5eaa7c97c759583b739c27698c5f  Vacuum/Geometry/FrontPriced.lean
+1ffe7ef9cfae359e9f631c401391e9240040565065e2f7631e1f29855f798563  Vacuum/Geometry/FrontRecovery.lean
+34cc3b804a1029eacadfe2a36717087dd829c42b63fffe75c5ddfbb34b37a691  Vacuum/Geometry/FrontReduced.lean
+3488f69b161f8942967705cfdeadca96f511b9dd79a4b33d1583560ebdfc7e1a  Vacuum/Geometry/FrontRegular.lean
+fca824f2776e31812c26646a4cb91dfdfdf171897fc1f18426a2efb7cb20a193  Vacuum/Geometry/FrontRotations.lean
+7f988e9c3318f3e681dc83101123091bccc6a961b306c0fd1a48daa3b9c465bb  Vacuum/Geometry/FrontSeam.lean
+a31424b34e9cc0e5f48966d329de77aa6a993c28c6021fec8b197cca3062860a  Vacuum/Geometry/FrontShear.lean
+2b41c64d7009d741df62739c14431d428c588e332e7b3e472675e70787749eba  Vacuum/Geometry/FrontShift.lean
+693f33e1072a272de86a3ae9cf5dcfe46e985a701cde56658109117675bc4078  Vacuum/Geometry/FrontShiftSmall.lean
+7c28a72307f37f02b5c5901d485d3f8373fb9d517a910d498803432552689edf  Vacuum/Geometry/FrontSlice.lean
+e169618b828810df76fe307a91c6890ec6a3b4fdbded36b369bef760820b4cc2  Vacuum/Geometry/FrontSobolev.lean
+040cf93c46ada6f6af70a85bd86decdec8ee38414afdd3e26e950a2d39471cd9  Vacuum/Geometry/FrontSources.lean
+6622d6bbc330c4a929977d41ba02073cca2cf6195d860dd5331e6d991493f877  Vacuum/Geometry/FrontSteps.lean
+456daf660a9884503d9593e2bc6c86196347cee4073c549db4fc735995231d28  Vacuum/Geometry/FrontSwitch.lean
+fe69b5b8ba4be065925686bc0bd558ed72243f2f697175e495305672ebcb30d7  Vacuum/Geometry/FrontTemporal.lean
+8a1ca6afb2ee8599416c81f97005e65063421ba84d7d40658b22c4017854479e  Vacuum/Geometry/FrontTrace.lean
+9c5b508a3bce44ebb9e0d8ed521f6a2771ea6d0292b9518dde51308bb4a40c33  Vacuum/Geometry/FrontTransport.lean
+251958fde0de5701b81c49a733f0c1346671946cc5c7c9e2562e75f597ec43d1  Vacuum/Geometry/FullBox.lean
+f48f1f3b5e853e2d0c88faea2b086cf07fdf964164e1355cf45d0abfa76cb8c9  Vacuum/Geometry/GaugeSobolev.lean
+240f01e71ea450c6b0c6ea130871e87b569d410d9f2e080e790de46aafd3d448  Vacuum/Geometry/Gauss.lean
+754ea8a0bc6c602a66c760fdf9fe5edac3da0c1390c23c1648d9ded8ee10c510  Vacuum/Geometry/GeometricChain.lean
+d444f9f4826bf7df1646af42e0148d6eae091a377623897214884f8facacef9e  Vacuum/Geometry/HierarchyCausal.lean
+70a7e0bd8f6a8bc340acd099ca19effa5f932ced4063f39d4778ef708674d183  Vacuum/Geometry/HierarchyCoercive.lean
+6840cebd3ee79601f71f4fbe0dec6f262488c37076f70b2d552b0a609624b891  Vacuum/Geometry/HierarchyGauss.lean
+6d014a863652dfa87285937f2f55ee6c384bf6e8748f5c41bef03e15732f1449  Vacuum/Geometry/HierarchyIntegral.lean
+6bbf7dc0ddb617339a6afb1c00d5f30f227c46228151700a56e6c45d1e8ce797  Vacuum/Geometry/HierarchyMass.lean
+407384efbebd0ad3830d94952ebfb15761dfd8a4f170139dfd5fec210e42b8a7  Vacuum/Geometry/HighRecovery.lean
+4d4dc218d5d78844e2d9731ce77dff0ee0d7eed2c830aa993bf82c3aaa2412b5  Vacuum/Geometry/Incoming.lean
+d3fb0698f0e1fe724085a07c5f6996067799a757bbecb6a3457c6511ba059a6b  Vacuum/Geometry/IncomingClosed.lean
+1b3565f84487f2bd5cb069b9daf529b6c21eb3a373ff25ff6de1c7efbdea6b14  Vacuum/Geometry/IncomingLimits.lean
+98f57c94fd4f238162dec18bac7f495e19858ea23cd49d519c5c086314810dcc  Vacuum/Geometry/IncomingRecovery.lean
+757dc948d78fa7ef1980639e56b31c6cb13720b0cd3c1ebe00eb75d623ae2bb7  Vacuum/Geometry/InfinitesimalFrame.lean
+f4b0fdc78ea9c23de95c18a19ecc13d0a4dcf13acf2d5535c4832ec11911aaab  Vacuum/Geometry/InsertedBounds.lean
+23623c937a10517f2c8d06289d54af48c2c4e9725196bf9e56c100aa3b1ab119  Vacuum/Geometry/InverseAtoms.lean
+13064b14ee5a7234e36b90f0b725851d946354106263773d8bc7605f99e41fc4  Vacuum/Geometry/InverseBound.lean
+9f922249ef3207a0715cf2fddd4425b28ad43d22ed51316370011cde4f87b3b8  Vacuum/Geometry/InverseEnergy.lean
+9fa60c72a21c12b88d412e667cf28f477b8986506c7b28d1e4f0f369ca665e7d  Vacuum/Geometry/InverseExpansion.lean
+d4eb2202f3f9a80039dceda74d864a5308ff3c105824d5296e0e81cadfd34bb6  Vacuum/Geometry/IterLinear.lean
+c64b2782dce5f5b277b76a52bc8b22a3ce9d329efbb4540f5784a48e682feb77  Vacuum/Geometry/JetCartan.lean
+4c1a828413735542d9423126812c619cf3552bed56ff6f1ac0eb246b6946f054  Vacuum/Geometry/JetComparison.lean
+6cbecfb1406c74a1b3248ad3af294a54a994ef4b376b3a9bf00edaff475d7771  Vacuum/Geometry/JetConnections.lean
+3ff8c704aa7b8d2dfacef750f98412a39062297b7b302b9b3beb95e7170e01da  Vacuum/Geometry/JetConormal.lean
+4ed2af7a399f6cd38cfd91a7edf0a425ce9e1da498423903910d5f1d801fc4da  Vacuum/Geometry/JetCurvature.lean
+eae35d375bda6f26237b08607c086104a8c2c94f4bfb4edc138b9f27fd808758  Vacuum/Geometry/JetFrame.lean
+7383b8acfcc598e775e8a3147c2ca36bb5a35cf6256c6ec6bd17d008dae0cfb3  Vacuum/Geometry/JetReal.lean
+8b6873ec0cf8b0450f4d27a9300a5c5986ba59f6bbdd8f727f1282942459fd79  Vacuum/Geometry/JetVanishing.lean
+65a63ee527384b1b18373e2f61d73771a3b9e664ba57780df74e5627d516a199  Vacuum/Geometry/JetVelocity.lean
+2ffafaeccf15f11cbbba19614a32999f183c12941549be37888c7f1311fc745b  Vacuum/Geometry/JetWeights.lean
+086c0bc289e1620736192326c388b85be2d32c3942db1c1266a453c833f84adc  Vacuum/Geometry/Launch.lean
+6896c9c089dcc0a926fc744816a4a65c1680db78cc285f97b90091a5be9bcacb  Vacuum/Geometry/LaunchCover.lean
+8ba1b885e9e1772ddfc39fe298a105495f398f0f979cbac5f2e02be32c22e4dc  Vacuum/Geometry/LaunchCurrent.lean
+daf3780407aa2273714ab982d0628648d79a0d7806341bd22afff506cbf73d86  Vacuum/Geometry/LaunchFaces.lean
+92200846efeb0871c4598cda46305eaab0224a38ab8a6193fbac7894eb70bd54  Vacuum/Geometry/LaunchFlux.lean
+1c926b2b1bd920507977f2d3d7e3016d89e5d1446c74322ad909aebb43e1775d  Vacuum/Geometry/LaunchHigh.lean
+20875c067412e605a6bae2d32671d7848f48a27864333160046ac89e19525788  Vacuum/Geometry/LaunchOutgoing.lean
+974235a6122d7195d5bf0e2498b11b85e45c2157355362b38d23b2006fc06d6c  Vacuum/Geometry/LaunchQuantities.lean
+319696139052863df3e341d23fc6734210ffdd42950c4c7fd49c396212b236e5  Vacuum/Geometry/LaunchTilt.lean
+0ca5f6ff885bbb753d376ffe6a3055fb3d84a800ee05c14163342b340df507a6  Vacuum/Geometry/LaunchTrace.lean
+7fd6fa3f8603ffef826b4a7c7a9b2b3e2777b3656c6672a52a800e610c5439cf  Vacuum/Geometry/LaunchVolume.lean
+e220969ede85b39a27bf928e03f97e630c4a72c5d886cad4c03a6feee2e36c3c  Vacuum/Geometry/LieBracket.lean
+9332f835e4350ec77d02fd47ef402f8199d939b0e5cc4949353cf04db1014178  Vacuum/Geometry/LieMatrices.lean
+255f7314aae7e1f5ea4c1998ab6b6d3b311cf858063b7e6836a9c97ed86c9afe  Vacuum/Geometry/LiftCalculus.lean
+63758cfa3773050572426db19eaefd5cd41e4cc9cabb4d77a4561e9516ca737e  Vacuum/Geometry/LiftComparison.lean
+799c5b518be062a69cb701df1c927f1519055a739ae540d73fbd632be8a9008f  Vacuum/Geometry/LiftOperator.lean
+6be3ce755ebaf9e77ca3843bcf19c74a946e60ffe234abb624b479dbcd1729d8  Vacuum/Geometry/LiftWords.lean
+1bb5401ce4a947f109a0825046c72336eb0ba4890038cb915b60688167eb15a9  Vacuum/Geometry/LightRecovery.lean
+176b76dd050255d930d69ebbcb37301dab1e33235982b3f3581a7caa3150bb6c  Vacuum/Geometry/LineCurvature.lean
+f3216c1cbfd1eb522f0b28384ac9e01ff266c171a963962e44066e0f506565fb  Vacuum/Geometry/LineTransport.lean
+9613765c6a0851574962efeb919367a3beec005bee6743f796f3ecb3d1da9244  Vacuum/Geometry/Longitudinal.lean
+9a4aee7c9b0840a0d35df20e154a4f5e3e0fb87895c5e069ca467f9edda5ab7b  Vacuum/Geometry/Lorentz.lean
+a01caf803ea980bdf265d4b0b544274bbdc4315ab71bcc959ffd59d79772cec0  Vacuum/Geometry/LowCurvature.lean
+db45771cc50a3ae6bc364df60216965f0b8fc27deebc39915dc6e9c6d98d2852  Vacuum/Geometry/LowGeometry.lean
+33fe7923ada8a5fe844ab8e57fa5aadd93574cccd0b0e75d71b38ec22c7c5d8c  Vacuum/Geometry/LowRowsControl.lean
+aabda7837bdd338923573cdd3cdf8b334d5fdf0ba5031e44288b236495702e40  Vacuum/Geometry/LowRowsCost.lean
+158e55704ce95dfcec153bb85ebc124a2ffc5da394bedc440fb3b6c439db734a  Vacuum/Geometry/LowRowsFields.lean
+4529538ba7ee2e43157e1165d02ea0fb31e59344dc66a4b5b12cffe0df032809  Vacuum/Geometry/MarkedConnection.lean
+63a6da4346557e51f8beff049183266f3cc49c5a4893c4243a2b25e6dbc41237  Vacuum/Geometry/MarkedCurvature.lean
+5fdffaae8cc9ed6dea4d6f006db419e0f724e1f2b1213aa857dc251a900127ab  Vacuum/Geometry/MarkedFlux.lean
+d27f46b7e113f7ed308743f6110bfb192731f27773520c8e508536f7353eb1fd  Vacuum/Geometry/MarkedFrame.lean
+714ca785982e0676253aa6076eed4676cc4f90bb60e87c546a01e932abad095b  Vacuum/Geometry/MarkedIncoming.lean
+be8c4d01303d218c0d4cd7103c7de3a8ca002cf096f1b294d06aec955f52ff89  Vacuum/Geometry/MarkedMetric.lean
+008b5a27d9466ce6a394fce267482d1bdca51bae1e9be283f1d9f071b2ab40d5  Vacuum/Geometry/MarkedScalars.lean
+b36f7a5d85a253e249e092b5f90389a95937bcf680a99f3ac81baff6b10e830b  Vacuum/Geometry/MaxwellDivergence.lean
+8d66d499c0ba3bbe320a3b6fbb414dba45ceadf54f8d1abc704f721f3622bfea  Vacuum/Geometry/MaxwellModel.lean
+9e9214e9546440709ab6dc38f7f2315f5b045e513cb647a2e420c098d644c139  Vacuum/Geometry/MetricDet.lean
+576725a434244a82e6099d7188baef3d2a31f8fec46d84dba3d0e658e8535e6c  Vacuum/Geometry/MetricScale.lean
+115506f8c7f3a7b8559662bd053505b0a2d27c9ed365e2ab03eaf6bb3d50839f  Vacuum/Geometry/MixedArithmetic.lean
+5ef2e2a714c0f0dba58ba26068c7f4f029c72e2a2f6536ae617868143780e045  Vacuum/Geometry/MixedEnvelope.lean
+e514dbca37961918cf0af8203a7fa06e4b1a4fb93fd0d15477c2a329b346a44b  Vacuum/Geometry/MixedNorm.lean
+17b69bc2021f12eb1870110bc3a2d4c340f7d7ef5fe4fdeb462984944dbf88f6  Vacuum/Geometry/MixedSlice.lean
+26d05303b5cb860d7f58d46fca00a2d0cea6f074a64602811a15f36bca34fb82  Vacuum/Geometry/MixedSobolev.lean
+5682a11cce1ae6350454ab37d1a3ef9199e7cc9ca3683649c110e35d4f27c942  Vacuum/Geometry/MovingBudget.lean
+ed464e5a0fd3c9aea6bf0b66f76365fe94031ebfa6d9e0eb68afa4e1a5b53a3c  Vacuum/Geometry/MovingEnergy.lean
+bed25ee50b4e67d76631f2e994ca083aebbec0cc1b9c5e55c294d6cbbd139e06  Vacuum/Geometry/NegativeCurrent.lean
+ef4c0221eaa9783d6aa5a94382dd572dbe8c3de722aa0ec03df57855046aa23f  Vacuum/Geometry/NonlinearShell.lean
+d1d1b68c7014f09a437951930104ab4e13654cd4a9eea9bbc259dc9ca7050e5c  Vacuum/Geometry/NormalAlgebra.lean
+466fee28ee52129dd99ac0462e5438d719b7c679437a40ee53fa47b9fd947d7e  Vacuum/Geometry/NormalLift.lean
+e5bcc026e0b446ee238af7cc8b90907689e412bb9ae7dbf715ef96dd7fa6f936  Vacuum/Geometry/NormalLimits.lean
+a42b3ea3d30621cab6e24be2e7bb4316b3f575097b44b928eecb2b5638a02796  Vacuum/Geometry/NormalWords.lean
+4403cbc20c827686aa3f1659ede6f8a66825d92848fa76bdfc30f1e3f5292bb8  Vacuum/Geometry/NullFrame.lean
+e42053841865d539c2b08d782f99bd62751ac476dcc93aa5ab1b6318a1e4528b  Vacuum/Geometry/NullGeometry.lean
+cfe9af6b4a02d07b31f0e137efcdf8e64cadb8eaf77ff27fd201b8234763d7ab  Vacuum/Geometry/NullLabels.lean
+efe59a9b1e8fb9391e7b521287cf81e70a2e5eed03eaa0d1bf70c0760d83acd3  Vacuum/Geometry/OperatorCalculus.lean
+f06c856803b13a9753e27eaac164fcb77fdd8d6715d8e8b9528b46776a2ae9bb  Vacuum/Geometry/OperatorRegular.lean
+f55a49324058f360cf1c58d563142734b864d111c3b54d95fb68460b899653d2  Vacuum/Geometry/OpticalClocks.lean
+dd25c472f885e82b23735411162fbdceadf58123da56208bfdbc6a44e5f97e04  Vacuum/Geometry/OpticalEquations.lean
+dd8c48e9c313f7ae7e0f98c6a94204b69f45160f6e7341f2107d86e3457ea545  Vacuum/Geometry/OpticalFront.lean
+0b3d4915500bb07e7388a7bdd54ac0e3f4e2916e9a52e0fffe9f9ebe6b76fd51  Vacuum/Geometry/OrderRestriction.lean
+7250e634f4744b15f3bc2721f4a2ac93cb98ae6a1d5fcee935154ad1fc71a768  Vacuum/Geometry/OrdinaryAlgebra.lean
+6a96c310d01aacd027cfe8e5b6c06ea61f3a6e9716bec8961b121cc65ff7e54e  Vacuum/Geometry/OrdinaryBounds.lean
+fe9bf5935fe6a95e394433c27d87b3d9ee151d6658d17f5d680d0d9ee09fc43c  Vacuum/Geometry/OrdinaryConvert.lean
+3d9b9085575adf681e6e8aff99a36b787c0551e3b30c1debb280286d0b82c997  Vacuum/Geometry/OriginLift.lean
+d331bc077eb0d6ac8bf350b7c8637c2a99930ccbfb6dc924c72de9184e648b07  Vacuum/Geometry/OriginPay.lean
+efcb733054b99c04879d163b717440701185478b05603e1398f8d77b40bc823d  Vacuum/Geometry/PairCurrent.lean
+aa2f0c2800a090aca89d28cf2bfb47a457e543abef864efd3a79cfa828079f2d  Vacuum/Geometry/PairDivergence.lean
+ddcd5cb56d69377c254d2aaf25ba299b7b39292865e238ac0e4b507b92e18023  Vacuum/Geometry/ParallelFrame.lean
+7801193366e0437006291111f5991f168efce09b5a3bb02e23e052b042154b66  Vacuum/Geometry/PhysicalSeam.lean
+e870c7815ad8f0cbc95c04a6b52fb6c9cfebce9b25ca77adb27df1ea7197d1bd  Vacuum/Geometry/PlaneWave.lean
+72d121e0006a2eda5db199fd3bad903bf8331761e3514e32382e0933b9c74a6e  Vacuum/Geometry/PointCodazzi.lean
+bf6e6dc9f4eb6b47ce073471971bf9f7de0c5fcfafc5ef06802ac28cbbe04bda  Vacuum/Geometry/PointControl.lean
+64371ee615ada07e8b16da478977c49b82efe60bf6b83179ec4541347dd03ebb  Vacuum/Geometry/PointCorrection.lean
+aed90be9fc12943d4f00878a8ffaf488626ca07b359eb68739b390d6e0f35601  Vacuum/Geometry/PointScreen.lean
+410485ec9b6a7e4d9bd5630d8e6d0b32e8a803afda512635dd80ca4ca87ecfb7  Vacuum/Geometry/PolarBracket.lean
+a98721132a2b584b5c4399ffeaccd376b60aa72b6a488590e3a5f3be77c4e0d4  Vacuum/Geometry/PolarExample.lean
+193538448425a8e627e59e85d01dfb12270a3c16c3ef54bda7e0c4d7dd396dd6  Vacuum/Geometry/PolarTerms.lean
+73fa17a717bc8bc8b771d364d950ad710e91aecb2a313586521fa4b95fa06fec  Vacuum/Geometry/PolarVacuum.lean
+4974dce91187d2044ca847868d58779bd6b9d2e6ea7ebab4bfae36efaedb7813  Vacuum/Geometry/PrimitiveAverage.lean
+1153c6ac615d9b30f7c80999b188cd6494ad1d108e5a3dd5b630d010e4bef202  Vacuum/Geometry/PrimitiveCommute.lean
+86618f86cd1f9e72429a0c2581a4513eeb99a64997ef3764adb9271bd3b93a7a  Vacuum/Geometry/PrimitiveControl.lean
+9e2e0c56464d6e85fa5950a565e5756152cb0646c346811e235f7999fed234e4  Vacuum/Geometry/PrimitiveCurve.lean
+9d7aa4e1fe6441031dc66c09b1fe251a948b24504d8ec7f7154745d6bea77d59  Vacuum/Geometry/PrimitiveEnergy.lean
+edf5ec50ea4d04191dd917a1434e53bc7b126359e14149de53e097311f89972f  Vacuum/Geometry/PrimitivePowers.lean
+3fec50f0701f329c3bf343d63af818b6f4a890c0ed7fcd7607eea7192b6265ba  Vacuum/Geometry/PrincipalCommutator.lean
+047a2f12684e6936e09531b0a6232b9646b6fdbc343c6b9f5af5e71c3425430f  Vacuum/Geometry/ProductControl.lean
+1f903c5e47aedaa01c23b722b15f733583fa8c02daaf9f1b5a3ac7dcdc0d6add  Vacuum/Geometry/ProjectedCorrection.lean
+b9eba88e23c557131a2446f80d2f9ef00b61d8db2a405febea0ad550040e7a6e  Vacuum/Geometry/RadialSobolev.lean
+c8465a5f1ce83131e1c07673b8b5dd0f9d0311cbdf4d98da043776a1aa127696  Vacuum/Geometry/Rated.lean
+520f80e01013efca8e15e25deb8ade5b72939249aeb29fc60795e3e3a040f089  Vacuum/Geometry/RatedFeedback.lean
+64b4dfc980982111c399538b6a563c88804144b163ea6552a7bae7803baad946  Vacuum/Geometry/RatedProduct.lean
+2bec425b2c989366bd8a7b4ad28303f8f15abd52b3ce2832a95aad61d8a979fe  Vacuum/Geometry/RatioBand.lean
+14a8d9a9289c859ce911c159ee90e5e0c10259b01553d440d4e3810ed6734d9c  Vacuum/Geometry/RatioEstimate.lean
+d493200707f0d4acbf35660fc85be366e5df0a4216bd22d21266c5bc539be606  Vacuum/Geometry/RatioLabels.lean
+2ff8c4b12ae2c5f69eac44a3f5ea8e1f464dbe02195f9c7e3ddf65faeedeea8e  Vacuum/Geometry/RatioLine.lean
+884c3e6feaca51a8362a0bb1136bba054c2b5367e55332dd19f20da47e50616d  Vacuum/Geometry/RayBand.lean
+180849d528dd524742646b26667a9cf2c02188058322f39d7252bbf641eb9b7d  Vacuum/Geometry/RayBudget.lean
+9ec33971501d6f82d044ed74d617b3e3854bc54e58182b749cd25d0ce9783a8c  Vacuum/Geometry/RayConnection.lean
+5c4f1bfe3cbe3c6adda2b38bbd0b51d51b3a2d37bc76270a6fd6eb97d3c34cf0  Vacuum/Geometry/RayControl.lean
+84b3e81df80a5230bf9415d6e3aa155ef44367f0a46b350e2c0f328205cfc9b5  Vacuum/Geometry/RayDomination.lean
+cdcf68f9bf99b1aaa295374785d785645f380eaf2ea528aa412fe21612b43b9e  Vacuum/Geometry/RayDrift.lean
+614729028b78a2d1d6b59c6da1d6c088aa7ff32dc4a5490e0ba9a388824792b7  Vacuum/Geometry/RayEstimate.lean
+4aeb022fac071cf2d35c16d7a70365762e6b84027573f8645ee90feb1cd14645  Vacuum/Geometry/RayForce.lean
+6003251813ce89774dcc4a13a666749e34448dbbced1141b1a4a0e20599841b7  Vacuum/Geometry/RayFubini.lean
+87f8710190eec2a37fbbf62eb9bcd49518ecabd6fea112a3e9c0693a1bb2ae34  Vacuum/Geometry/RayMass.lean
+624737ddd60785db51134f362a1ab5c245a3326e00b8f41ec59b95aaf48cc60a  Vacuum/Geometry/RayMixed.lean
+20144aefde70c3187ec87fbb1f31a131975d9fc724b81e1a0961a4f8e261dfe6  Vacuum/Geometry/RayPrimitive.lean
+d17c346b88e4c75a4fef65a8df5268f0841f9305b8f61fbf44e94c27d642bf2a  Vacuum/Geometry/RaySource.lean
+efe5ef677d7f88cfeb3cfbdfcce67c606a556e1650b5c65d9dc2d38b1b2f7e01  Vacuum/Geometry/RayTrace.lean
+72fa2e2930e964e03e30e80a64a129184877e6b7b60682d914f95bcb5a14d66b  Vacuum/Geometry/RayUpgrade.lean
+33d07a7706131bdea3f18a5ddba0e54ca3fea576ef61e9cd3847c56aa3620387  Vacuum/Geometry/RayWeights.lean
+c7f32eeeb121e3ae0e0a8ef2f45febd5683b718194055b114be17fa43aca269c  Vacuum/Geometry/RecoveryExample.lean
+2bab529d46c5e5b524ee7d44dd93431579f4cb2a42ee4d6e30d0aabf029a3b3d  Vacuum/Geometry/RecoveryInputs.lean
+36f37d1ec1732e9d01c5b1cecdae3166db1173d01cb5cc94f8e3aeab4703df00  Vacuum/Geometry/RecoverySigned.lean
+443342db628fa18e97c3bd400928aa78a61cce8a05a31adb7276650673a93602  Vacuum/Geometry/ReducedPair.lean
+b1e40b4e3f9ead509fdd31e541226875ee9ba6bdc97d33a1202f481b0bce56a8  Vacuum/Geometry/ReferenceSigned.lean
+6e2eaa9f7087bef68db9e71bbd6bb41d5971c16ed3a2a2e0ec5b395783e0d4e4  Vacuum/Geometry/ReferenceTile.lean
+f4e60c9c33c775e71b89c36d19d3e02778a22f111474661e6fe3469b9158c781  Vacuum/Geometry/RepairLaunch.lean
+5cda713134ca18c00f0ce8e9a4d0a8623fb9c45b1d3975b4657451700c65ae0f  Vacuum/Geometry/Riemann.lean
+0a727c499ace141c91228e21adf0f9530ddc195ca3e7c385caec08cb6381578f  Vacuum/Geometry/Rotation.lean
+09bb447ccef82f81db4c4e7e0b508e056f7b3179479b0aa220418ce1b6d6c796  Vacuum/Geometry/RoundAtlas.lean
+af3e183a826dc94752313fe07e8514e75180256e84bfdae06f71babaf3190aac  Vacuum/Geometry/RoundAtlasFlow.lean
+be545bda271b6be0bf70f5345353fc986a7bcf4a8b5195f8951c385f89b07611  Vacuum/Geometry/RoundAtlasGain.lean
+e169f82b00f494a4c4abd453c6ad961a7ee35fae33afd9f1ad481e48aa639f8c  Vacuum/Geometry/RoundBaseCost.lean
+4fef319622166bb1f19576d42481bf1040d7ab9615e2b059eaeba74232189258  Vacuum/Geometry/RoundBoost.lean
+93c60f1f3c74cb1667c83de42e8ea323e40b9941c5973c4df59b1471d0f78d47  Vacuum/Geometry/RoundBounds.lean
+af8da7bea60f561ad71c5abf59dfb1334c380ac2cff9a92cb39511e451841dd0  Vacuum/Geometry/RoundCasimir.lean
+e1b13445938d18b2a1fd33d702bd9f4444638397b7c5212c4318e46d2e9c162f  Vacuum/Geometry/RoundChart.lean
+85d6820fd44944deefff18874d87b9d1e2167c2fbc2ab3bdb3e4c71bcc0153c4  Vacuum/Geometry/RoundCodazzi.lean
+8f49b74d6e65c4170da2703922baac584f71a6b4dc8ec1cd3c1a38cae2122610  Vacuum/Geometry/RoundCollar.lean
+beacea23797cc73ffa96e303e2629222158cd56c29d44ef7189aab61db90c787  Vacuum/Geometry/RoundCommutator.lean
+c80ac8579c63084adbd54a233d45901c272a43357101a8f9d001bb8062db7cb4  Vacuum/Geometry/RoundCovariant.lean
+04d3435599b8eb7ffa58e5a78b9fd66bf2bf47f16ce9a9555dcc4e2953bcacbc  Vacuum/Geometry/RoundCurrent.lean
+1fb32ce7a8ef56ba245ad26663b1bc36d05fb75a7f26d3389a1d15f0798c0784  Vacuum/Geometry/RoundDelta.lean
+d811ab2f015d9fe86666724c937d02d5bd5298c76f99759ab8ea79627d2dd430  Vacuum/Geometry/RoundDrift.lean
+766ece2aae7d2fb494701b72f80c32a7915bb08bef811068378d1d1ba0f24647  Vacuum/Geometry/RoundDriftSplit.lean
+3ce69a02b10b0189ffc0e0466d97240bd6d3ce629d88c97a6881e69d8349e09c  Vacuum/Geometry/RoundEquivariant.lean
+d53766c102b528c93f758f4c59115cd0d0f98620fdaa9e1fe6bd40cdc0d9b8c2  Vacuum/Geometry/RoundError.lean
+46e4910c01f76d83229913e8998c6936f3af2ece7d2d7c576b8c4d64221e4ad3  Vacuum/Geometry/RoundEstimate.lean
+027a72b4038fb77447811cf726a89fc749aec65533e7b7718721112efc59e2ec  Vacuum/Geometry/RoundForward.lean
+c2f03a04cafcf236e8ad74c80bbd8da10af7f6103a26fc09ec76ee581deb36f9  Vacuum/Geometry/RoundForwardBound.lean
+df4730fc5880b4a5b9974fb1be06661280ccf68faf022393a8aafc6699c9cc4a  Vacuum/Geometry/RoundFrozen.lean
+48d93dd176b2e5253edf55664c40ab204b6869e5d91c6981e6563ea1b68ea185  Vacuum/Geometry/RoundGain.lean
+db9cb4b5a32bb9a1230b6b3bf11864f4b88f7b6f62969357fdee67054ac345f0  Vacuum/Geometry/RoundGauss.lean
+c8011f3da852e589fe682c80ae11eba997a0b46113ee95c6a00ecf2801ded292  Vacuum/Geometry/RoundGenerators.lean
+4c5f93a874b3b02adfd396b931b86a80e9564f9cc0a68a9a3d6dd500a4cd7b5c  Vacuum/Geometry/RoundGlobal.lean
+02663fbdf0a7916f6845bda6b53c43fa136640be49615686027bd35411a9a459  Vacuum/Geometry/RoundHierarchy.lean
+aca923b239e980ad4f75512ea3b0865a677dea6c844000c520abbbe569c7e920  Vacuum/Geometry/RoundHodge.lean
+e547309cee52f4af826960346961e037a170e2bf5026bb305807231c45f28df8  Vacuum/Geometry/RoundHodgeLocal.lean
+1e27d1f97ffa77789b253f973af64b0fad68c7217d4dbaed9a78c1f698674433  Vacuum/Geometry/RoundInverse.lean
+1dd01ac7eddd3d2f2716f791c88701100760be7b77cfa2059250d67d07072390  Vacuum/Geometry/RoundInverseBound.lean
+2f980da86e182873b7a4bdc94b41bd93cfae94baf1b8f3f6631c778a58ffd753  Vacuum/Geometry/RoundLift.lean
+aedfc5b6e9bf557589b6ea2930e81b30a65ae8f19184e6a73c7096186e134722  Vacuum/Geometry/RoundLocalization.lean
+f4fa531ebc0e3c9d154417b594a584e749315bf1c1223a71b08b9e4b415c1c28  Vacuum/Geometry/RoundMeasure.lean
+67b8b1a88d4fa48a89aa50ef3acea72a11e378f9f86baa7cf9ab8bd7f6a33f58  Vacuum/Geometry/RoundMeasured.lean
+4c1667ddf6fbf3f55758123bcad17693b2046c4a4a3ee80023db0567fb197715  Vacuum/Geometry/RoundMixed.lean
+ce593579e5e594af3d700740cb57ec0c0c048dce406ea21eb27243f5d371359c  Vacuum/Geometry/RoundModes.lean
+f2f77b8d19b3400d04cbae2fef214e47ff6d231c1febf426743146ca7232bad1  Vacuum/Geometry/RoundOutgoingMass.lean
+27aa67254d452fe6e3959a7e81cc17e5b7210516f9bada270794770201365c5d  Vacuum/Geometry/RoundOverlap.lean
+bbc9c5c0336141d827b533654650f15e003280606cebe77e3ca1a6a3b528001c  Vacuum/Geometry/RoundPartition.lean
+c16f4bf95c1fe8b46ecc1a53b1cccd96ff9a3e7c38a4e576bce64ab59554197e  Vacuum/Geometry/RoundPatch.lean
+78b9288f004895c6c066c6948ed98bffceea1368926f47e3d2ca9fddd36b705f  Vacuum/Geometry/RoundPhase.lean
+0bb4182f9d7155f3956266b9f673426edbbcc7b11582da8405b02586a0e5835d  Vacuum/Geometry/RoundPhysical.lean
+a3a09c714fd4230cfd5e7408d6dd7479b4e2d2a77cfb826cbb00bd79e39681a6  Vacuum/Geometry/RoundPullback.lean
+c2aa5356c9bfe99a53d045a7a817e96812bb681b2e87e621af8569c9b9c8b03c  Vacuum/Geometry/RoundRaw.lean
+1b8b9fea54ec6968ae7ece8fd09e4478fbd78d698ae8c549437cce99e925caaa  Vacuum/Geometry/RoundScalar.lean
+eb29f46f066c927201578f30eb8fecc1d083d7b6173d62818d56299c1f2c3ae7  Vacuum/Geometry/RoundSigns.lean
+0350746877917af04d3af9b203b890da98df359b0cac6e5825495428475baa06  Vacuum/Geometry/RoundSwitch.lean
+c16ac8cb406548e43e056176530ada5736d59563cfb24f47195aeea50d61e08a  Vacuum/Geometry/RoundSymbol.lean
+a2e7f13f4111814ce0f2078893a40cc8ea0871fd77b4ead28aa329580caeef18  Vacuum/Geometry/RoundSystem.lean
+3a498f07a94a2d12cc38f31738c0219fd1ab468adbb6d37ec7351cb04d290f28  Vacuum/Geometry/RoundSystemBound.lean
+4f4a808670ca41f4746f3e5d9c04a7fccd5da1467fbf6d79c175883940fce1b7  Vacuum/Geometry/RoundTemporalGain.lean
+21552f8eb9c136ecb9217dfd978a3b9cfb03308e316f9db4658b98bdde3ab13a  Vacuum/Geometry/RoundTileControl.lean
+40263201cce3636458e353514fec86b07f9d3bb797df53171661c96bb35df8bd  Vacuum/Geometry/RoundTileGain.lean
+d34f6ba7a3ac7103c17104e548d9c4f36a3fbe2634dc4bb8e3fd39ecd0d60172  Vacuum/Geometry/RoundTileMass.lean
+56e46ca420c25894f2ff05b844667c9ef7c81944edd581ece7f3d492a1ddf677  Vacuum/Geometry/RoundTileUpgrade.lean
+a418dfaeb6be2352f3cf830c98d67e4d355d7ad2c6d12733fd6e1f96e06cbdd9  Vacuum/Geometry/RoundTilt.lean
+6b0240984b56efe78023d2d8cd4a32c8af8cbabc8435db37cc752c89d05cc933  Vacuum/Geometry/RoundTiltIdentity.lean
+ed890543f4fe556dd85f971ce405420155c6b5a3806e31cb5c7b3b96f1e5b17e  Vacuum/Geometry/RoundTiltSeparation.lean
+fd80b8f4f63741e39707bd375e8d8a697de291ca54330ca282f42cc641df4d21  Vacuum/Geometry/RoundTiltSource.lean
+2fa624928261f55aeb0ac0700802969c7b7d0b5155f0348c133d0b5c2ff7a664  Vacuum/Geometry/RoundTransport.lean
+887af73bec3416c9db63cec2c22051b225dcd577debcd61a4eec3c3666e52122  Vacuum/Geometry/RoundTurns.lean
+7f88054d95efae40e064175b91bc8eaffaf3a7c831429d956ccb3dc301650cdd  Vacuum/Geometry/RoundTwoTiles.lean
+94ab52f867d6d691b29a50fd1a5b94ce7950acd6264d07e08ce42bbd35d51525  Vacuum/Geometry/RoundValue.lean
+0eabc054b451da029cd694b551087a2f5fdd993a3c783dbe316c96f651310a39  Vacuum/Geometry/RoundWords.lean
+f40f452ddc3c46e88906b36b8ac252e1cd43ffca4b03916d394e5cda3f352e2f  Vacuum/Geometry/RowAssembly.lean
+ba9f9fc83e0ec993855d0b0851341c10ba53cdead5a42dbb5da2118b6d1a10e5  Vacuum/Geometry/RowLedger.lean
+d05bb9ea9362c74b375f249a51ced03790e015a5da3f2cde736b0a4384c74ff8  Vacuum/Geometry/RowNorm.lean
+bea3ff4ecd8ccdb3c0e2f1c7c04412978f522a22976b70a2aedb93e9b91640ae  Vacuum/Geometry/RowProduct.lean
+215be28a83c3f34200ecdc260263b89f9bf550ed161f0a43d18f1d2bcc6b5a24  Vacuum/Geometry/RowSize.lean
+034e203fa2c6160df27213412d4c7eaf85a6822ba0e52ef08fb7bb94ee56a794  Vacuum/Geometry/Sachs.lean
+eceebcc08c86fa48e0533f9b12dfa632267817e338263b3b693c6e5b05d34ba0  Vacuum/Geometry/ScaledPrimitive.lean
+b16fe2ce7443c5b34470801027da2cfe01db7e265e80ae13ae3100c5f7af1ff1  Vacuum/Geometry/Screen.lean
+b163c3a8a31e5d3785c7fdb740f0f0aae48ac19312a0b938e24877bf1e886561  Vacuum/Geometry/ScreenCalc.lean
+f20a3459f68751e769a030be4ef18b68c0106aeb7de0268da794282ca349fb4a  Vacuum/Geometry/ShapeCodazzi.lean
+211a28ccfa672fab96b3f8edf48d84fa391f2f75482ae598b1e409602e8a58ab  Vacuum/Geometry/ShearEnergy.lean
+be787f41aee144a82f8ad86cfc72391b65f66ba4d8b714541e6ea1f14ede311c  Vacuum/Geometry/ShellAbsolute.lean
+baad02a7074e24e860cdc87d4fdb8c20aaba363b77dde1c440ab2172d50f0990  Vacuum/Geometry/ShellBounds.lean
+66f53fcc64a6e4d7a416e854d9fe5cc511da0a92a308b0d516fc6107f3201265  Vacuum/Geometry/ShellBox.lean
+2e9b5592217ec88edb3a903848b847253a05f449353d4ac8d59c2bd785c34d5e  Vacuum/Geometry/ShellClassical.lean
+4dd4c8e7b11a9901a00e639ea6e2982707a7976180e1483d00d6fbdcc576eb21  Vacuum/Geometry/ShellClock.lean
+0d90ef54ed14689b1b1a6afbe341b80600975dc7fb37fa55a97483622f83d50f  Vacuum/Geometry/ShellConnection.lean
+af4056c1ab5b8c83c25771d6b433cb3addf5caff6d60821e27cf115e43d426ad  Vacuum/Geometry/ShellControl.lean
+b6329243ee860c7ea3a74ac33f9a237d271ba4bdc9e0cb73ba40efb258eec2b7  Vacuum/Geometry/ShellDamping.lean
+7ee0bb1b799035756b95e459e5d104295b93fb66686c15866a3638bde4ad9cc6  Vacuum/Geometry/ShellErrors.lean
+7df0c4fd5cc9f139a194d4b429cdb4485f95f70f2c845d0e6a374dfa7bf54ab4  Vacuum/Geometry/ShellEstimate.lean
+458ea74e8e6f88f209ce02551fcaa8528aebe928a9e10b4f0963c0aa0f337999  Vacuum/Geometry/ShellFlux.lean
+4fe134b861230be0a776b6ca6f888a3208a7982e520d0ea6d7cd0f4f288c26ad  Vacuum/Geometry/ShellFront.lean
+2694db7cf789f8072de4c9d6e1d6b158a72a6e671723ee0456d1bb3d57b11691  Vacuum/Geometry/ShellGauss.lean
+630fcbdf9f6a462a5c27d7bbf8da21d598d4bb390f90ba7a9b637525305fe5ac  Vacuum/Geometry/ShellHierarchy.lean
+2c5693e849232813688b4d14b908f93a46e4a35905670ca6f9c424b12a490d14  Vacuum/Geometry/ShellInputs.lean
+980bebe91046790e76dd77acefe34e83a709d03e8a817006606ff3f7a850060c  Vacuum/Geometry/ShellIntegral.lean
+6d44e7aec431c50f8800b629ea76220c7fe4c4ba52570d83d785a782e8a8fa17  Vacuum/Geometry/ShellIntegrated.lean
+286bd80363657e9ec40826f8270fb3e7febaf73096a6020a7c5a1e044f943351  Vacuum/Geometry/ShellJet.lean
+1259c735cf77ae63c1c1bf27ed98236eaf864e06136efee067d6cd16d46d04e0  Vacuum/Geometry/ShellNorms.lean
+4e747129a4c9f10736accad6ffde788477a3b335331d54cf235fe509202d7987  Vacuum/Geometry/ShellProduction.lean
+96cd13a7e6a0069235bbe95a7947a3299462195fe84ad3d52902f64528d97a5a  Vacuum/Geometry/ShellRegular.lean
+35964c25b885305e9493b8907c6915ff1f47b6927b906e264e946ec2fc5c6ad6  Vacuum/Geometry/ShellReserve.lean
+fe53995e1295f36be1ed1eb8b98eab0fd8e858257d78966e60080e53e98e83de  Vacuum/Geometry/ShellRows.lean
+a416de1beb5dd898534cb3d73e487a16a209c56348f84af0febcf0fd956ad695  Vacuum/Geometry/ShellSlices.lean
+8c6b09c08c07487710315b2b23acf1542a9771a01ed98cf2267c14fae44ca582  Vacuum/Geometry/ShellVacuum.lean
+1009a4b87b73046ba1762c48606a2a3bc795cf82e17732d4edf5b682c5811022  Vacuum/Geometry/ShellWeight.lean
+a36e2c653ad1cd7b3e2cc053aff70433fa85bb520e206a005dd6d59ed241b124  Vacuum/Geometry/ShiftInitial.lean
+42b0e7fa96c1c4422757cefee39780bdc87dc3013a30576bac8a9f7ce8171e53  Vacuum/Geometry/ShiftReserve.lean
+69452f5cc6213cd0debd5826354a9f3944ba8d0672cfcf03aabad47cfa27dd68  Vacuum/Geometry/SignedFrame.lean
+f08b8c814957abd28a668f940b0ba602bfec8767e73ae28e75e6825f59eda006  Vacuum/Geometry/SignedHierarchy.lean
+b36f711c5a4819e9abdd553d0b388e375d600e61f29761b231d36df301ace838  Vacuum/Geometry/SignedRay.lean
+d7ce861d9e55c81d5c027c421631034a00db80cb97618f81899b383e9427e23d  Vacuum/Geometry/SlopeEstimate.lean
+84ece8aa180bcb1c532e585ee817cc05dd934e7105bf360af6fa9de927ac0769  Vacuum/Geometry/SlopePrice.lean
+d7f5aa72c85daf516718e4b218112c1bc23e61e7dc1098bcd97f95824bf157f0  Vacuum/Geometry/SlopeWindow.lean
+bb9d393c283cc28e74375dfc6a676e43bc91ffe9fd8e3778815acd8b8d386d8a  Vacuum/Geometry/SlopeWords.lean
+db363578f8a54a4fc2306c96b220454c7b0951ba6b2bbcda28c54f728df00bb8  Vacuum/Geometry/SobolevAngles.lean
+0fd8836710f6b6f7a8015da925a822dc9924069390b3659bd3bb4c27074a7bc0  Vacuum/Geometry/SobolevInterval.lean
+f121975145de53aa8b40c0b8c863e7e718d95677c995591f961d127289dac073  Vacuum/Geometry/SobolevPath.lean
+aa8aa4fde625be29ceb5a32d38c2066955ecee314cd346b4b1354cb6c926dad7  Vacuum/Geometry/SobolevRatio.lean
+00dd398a5d34dd46690eee21f6625e1911e83089114688c0353448b598fcad64  Vacuum/Geometry/SourceControl.lean
+2bfe33cda436423cdbbb4644b7191c5fdbcf3240c8fa698585758668faf63014  Vacuum/Geometry/SphericalCartan.lean
+50013c40c35910ba8ecf810bf350ad586b510c874725eab1d8ef17c41be19cbf  Vacuum/Geometry/SphericalFrame.lean
+6f459d0e890c5cfb02358cbbee545e558044ad23cc436797878caca95b156ab4  Vacuum/Geometry/SphericalGenerator.lean
+81390c0c8a8d22f0c1b9c1088318544d8145a6e702ff3c835cac367bc37f23e1  Vacuum/Geometry/SphericalHarmonic.lean
+99346ea6a1aca3ce734ac01a8f1ccdd127bc9bff7c4fc0d829a7f72ced9c770b  Vacuum/Geometry/SphericalLift.lean
+7ada54d428d5e26d7b177e47f2e9ee2e9eb3ce3f32d0cdaabae944d5500db73e  Vacuum/Geometry/SphericalMetric.lean
+27c4b17aa29d2e8d0f0e0acf20634ae0361fccfb942dc02cf08f12f13456db3a  Vacuum/Geometry/SphericalSpan.lean
+ea36e2f53a3feb113c35c712442584d6b65bcb2b41891c8809ab065e1183cba3  Vacuum/Geometry/SpinAction.lean
+d1a6f4009fa622d2f07ce2a8e2391eb177226c37141867f4a3d396f97afad6ab  Vacuum/Geometry/SpinBianchi.lean
+8aa8a9c4271aa86cc69c30bae5ffb012a6639d4de9e0d139880e2e55945a3cbf  Vacuum/Geometry/SpinCodazzi.lean
+aaf35fdc20f30097f49559d401552233bb67ef01ff68d8039e937ed8b49e6b7c  Vacuum/Geometry/SpinCorrected.lean
+ff02e793449a9fc4d47813921c97c2bf050fa0dea0a60cc62cc1899dadb5d84b  Vacuum/Geometry/SpinCurvature.lean
+02cec4762b08df20e95eb1141fd93451e115f80ae9530699fbf47b473e21afd9  Vacuum/Geometry/SpinDerivative.lean
+6b7f6919df05c9223311b30f520224b196babee35b40ffc58ffab360303574b0  Vacuum/Geometry/SpinFrame.lean
+30fa86a02050b29edbfefa0a3f6a338e623a9ab5b8554491db2acdb8a0075b33  Vacuum/Geometry/SpinLie.lean
+e5aba31024de93ccd6e335cd371260dbfa94fecd2b0335bb30aba638bb70d9da  Vacuum/Geometry/SpinPrincipal.lean
+5ecfee456330a5a5d8a6d104291e89116805727a8ed6d7ff08717505563f8ee1  Vacuum/Geometry/SpinRegular.lean
+3543ef84d71d9bb4c10ca664fdf2901f8a11b02925d11b1eff94601dac46e125  Vacuum/Geometry/SpinRepresentation.lean
+15fe19f06ec8d218738612e49077a758b5500993aac69c60f6a50b19ff7b7320  Vacuum/Geometry/SpinTransport.lean
+a535b6efaf671020087d3a79405c2ac9c318a51d2427886c012f38b7291a33ac  Vacuum/Geometry/StripDensity.lean
+fd1ee0a11b858ad6cf6b5ddb3277841cbdd56bf3f10567f7e076421dfd47d694  Vacuum/Geometry/StripEnvelope.lean
+097a6783532582f6b73c1abf630601f92421d49027cb212ac9dcdcd8f6827649  Vacuum/Geometry/StripFull.lean
+bf46b0cf6d2739a72abbb6740524dd6ac14d26fa130dff5c98e7acfd9a08770e  Vacuum/Geometry/StripSobolev.lean
+79bcfdba25c289b7f24cb952ae4e57dd56db1885f68f86f4d2d91f562fc5a0f6  Vacuum/Geometry/TangentSum.lean
+24714a26dec3e4e8db44d0f90d8272024a2698e0edbd79cae58ea8f24de9ffdf  Vacuum/Geometry/TangentWords.lean
+0e7225868a16c0fce95bfdf10e4e3fa2f04fc38401fba4a9ec00876bc0dfdae5  Vacuum/Geometry/TiltAngular.lean
+adbf351f935ab72967b4f8e303feda11cca365eab6fab898ef03c7c02590c105  Vacuum/Geometry/TiltBudget.lean
+0ce956e4d2569608a933af0091d87c012a6bb3b712a3c3def9ae57f19f9985c7  Vacuum/Geometry/TiltCommutation.lean
+1e9601f505f22594bf92a88ebd744fd2478181f5fdfbcd5af12f56878a8e48f9  Vacuum/Geometry/TiltFactors.lean
+6eade99ab4b46fe1097c423902f085a17359b5d298eec8e721951f1cd710bbc2  Vacuum/Geometry/TiltForces.lean
+bf3c8987c08b8c113e3a578d9e24f9fffce35b2180c774a4ee8d60fab9e05a14  Vacuum/Geometry/TiltFrame.lean
+dbe2cf55413707905fef3a815c7ad7bf6975e01732210bd6c855ad3a340ce560  Vacuum/Geometry/TiltIntegral.lean
+362d6fb5e6bad160f653f3a44e46f4ea47f5d7d08ed6aef625fa916c09b856ca  Vacuum/Geometry/TiltLaws.lean
+032d9d522f8ca4cc676d22bea96009b56a657bf2b4208d5b74bf33d79ce4a023  Vacuum/Geometry/TiltLong.lean
+a66dfcf462399547fdded31798f4abbcdba6dc9282a9b4c437458acd9698159a  Vacuum/Geometry/TiltNonlinear.lean
+d3a77788205295655702ddcddf462d16c2c96111f3cacb7dc52a0a0bdc726feb  Vacuum/Geometry/TiltPhysical.lean
+b0219658dd4c4b3913562c1f9b67267af8a9f05fdd159e0f2ba0b23f910fd3a3  Vacuum/Geometry/TiltPolynomial.lean
+5c516db94b7677cc83d9a10d464d1c3bd1201ee3ae32d71f508765df58ae3349  Vacuum/Geometry/TiltPrice.lean
+acd990fc4a78f465fc68a715b915857ac7fb30700b5db92c5d650b311bc20916  Vacuum/Geometry/TiltRateForce.lean
+3d5deb3901428a42644a018d44ab6cce3d597e155f8bf92c38debc05d9f0ef74  Vacuum/Geometry/TiltRates.lean
+9e833fd72285233272404e498176e5eb1ed8f6eb760daf4cc2d26d1c465b6542  Vacuum/Geometry/TiltSourceBound.lean
+54f783de17d65f249ca4e750e11611fde8ea9bbe1eeea7294fa1c671b9dd3ed3  Vacuum/Geometry/TiltSpin.lean
+15a49ce03a1cd59fb9c430039c92563c7f7799c622a7268be49d3307ccc41fe0  Vacuum/Geometry/TiltedFlux.lean
+5476494068ea6ed7b415e201c5ca62083cec428a4d7298e75669d28222a4827a  Vacuum/Geometry/TimeFlux.lean
+9aeb57c9272aa7b9ca9b8f0733b459e049246160555cba3f768437c9d91b405a  Vacuum/Geometry/TraceAbsolute.lean
+c759293c1a62de07978deb1e031beeb6f787d43f5ca6a372e3e4a3be8521e547  Vacuum/Geometry/TraceControl.lean
+76a677ae2817e68e6033f89834f10fc0b5ecf2978ea3f768066c57ae2997337c  Vacuum/Geometry/TraceFields.lean
+b721245c3680c6ab47ca7030899f0971b72adab2ab08ccbe64e156615749f94f  Vacuum/Geometry/TraceJet.lean
+c08cab3f3b71aca9de41d42984d468f4d2b89ed58194e4b0ef15d117865e3a0e  Vacuum/Geometry/TraceLine.lean
+556b310dfa956d22fff4633b61910bbf4d03d523ef98a00fa6bbbc2735fb91fb  Vacuum/Geometry/TraceLong.lean
+e02e6d8de7d7a6d974d4225528d546d02a96cec82fae92bdc094a86fe8ccb4d4  Vacuum/Geometry/TraceNormal.lean
+1b0af1ab0265727fa7a5ac7a025749ca655c06901e4a806ca56553a9041e659c  Vacuum/Geometry/TracePatch.lean
+3b40a9eb2750546f2a96517cf99e4e8793c0e683224051fd6e85507da46fa447  Vacuum/Geometry/TracePolar.lean
+b5c2aba722cd6a8ddca82c367cb9e16a48516309bffd061393bea4f1ee6dae98  Vacuum/Geometry/TraceRates.lean
+adce69ccf1bba92596780060db52810ac84e9f7c573ab536076b1169410cba55  Vacuum/Geometry/TraceRecovery.lean
+e5946c409baf5a0983f18855f89393f87651293742bd46439a0e420ef9c417e0  Vacuum/Geometry/TraceUniform.lean
+de20f96aa039bb6ac813586e79b618df80f36d07f344fcb1b0568823f2919575  Vacuum/Geometry/TraceWeighted.lean
+8ba930c62f9e7034fe13304f74e98d2745e72ae2b6e1627c0a3363b0a6981e83  Vacuum/Geometry/TransportBudget.lean
+042eabe6a473a9affe505748c864a6e027daff8d1b9811e3b4b5661a5671ea8d  Vacuum/Geometry/TransportInitial.lean
+17055e77ef36e1a674ecb681d6cb5b5e3351bade2a7950cdb19281f5eff472cb  Vacuum/Geometry/TransportPass.lean
+2c186d738c0769ade98ed30324197f0648127446bf80c5b67cb5d74ddfc1c64e  Vacuum/Geometry/TransportRate.lean
+5a746f117e2235360f1dbe1e489dcd4d0347c07eb072cf7d735c2990bd524604  Vacuum/Geometry/TwoForm.lean
+01bf3d2c89b3adbf9710f9e69efdc76e7140c8b5d83226a522806016a1418f26  Vacuum/Geometry/UniformDensity.lean
+09bb6c20c22c43f06e65da2c7576d8fa7150d0926764d3c2ca93831a9e8c4e82  Vacuum/Geometry/UnitMeasure.lean
+3dfa9fd480ef395d83ab217c2ada278ce7c3d2853ac9919389d29f486676b180  Vacuum/Geometry/VacuumBulk.lean
+63431e5c3840b8f36f55adf9fc662df5be2595ab0302e9694b0344f41d46752f  Vacuum/Geometry/Vertex.lean
+e7b706071fd65add4990366b24eb4238688a2c1c0615cc7b92384d8eb9039f27  Vacuum/Geometry/VertexExpansion.lean
+d7703959de392645181203fe8c7fad1ed4f08674a4fee2719d842843c6f017bc  Vacuum/Geometry/VertexLimits.lean
+288dc9544050c70e2c73e6e8f713e99793a203b72ef31877056b47a0d594d49e  Vacuum/Geometry/VolumeDivergence.lean
+3409edc361b1c7b8c4bf413e48604bcb6ef9896817e070770375407360c43a24  Vacuum/Geometry/WaveCut.lean
+7ff1405b0354cd45618ae47102c5c526106981e6b79539e3d2e0483f68f519e1  Vacuum/Geometry/WaveMetric.lean
+7f1c08f816fc6a0f6b696193df0313806061408f769ce515f3b162f62f514d2e  Vacuum/Geometry/WaveRays.lean
+db0e2de0eba22f9bff86ef1983ee8ac45255090c694c28b22bf274548d493fb3  Vacuum/Geometry/WaveVacuum.lean
+fef5ea659bd2b1700f8564103144c782429124b88a4c8ae22cdfb41e566c302b  Vacuum/Geometry/WedgeFaces.lean
+18d9d667c28377ad745e1dcf70117dbc80a3257dae98a7131c1d96fda8e00948  Vacuum/Geometry/WedgeFlux.lean
+e7ba29257d37188726df3a16386ce182177c1109c665d7270b0f872016d1a928  Vacuum/Geometry/WedgeGauss.lean
+3eb4702a31c4690e4b35a358c03d535d7cecf8ee148a23e7bea33f0ed2f00ee1  Vacuum/Geometry/WedgeIntegral.lean
+114dcc86ad76057428d4b6ed0b15a04f4b831e19d0a2de7e1b72c3b6ef9252ca  Vacuum/Geometry/WedgeMap.lean
+dd903af64af8c9fae9d81ff768c2cc0e9a95f8339dcd4a66b9f191620d8bd7fd  Vacuum/Geometry/WedgePiola.lean
+084324d89365f9e03b1da76a60f859067915e737d0e4e1b7a238092a45522a9f  Vacuum/Geometry/WedgeRecovery.lean
+63415127da17ffb97de1655773bf1c30b5c7290c1c6ebfe5c0c4c196cf4b222c  Vacuum/Geometry/WeightedExpansion.lean
+c8313886657b9016affe209ed2ea19c512f71401f4d819a2853e3f1552884699  Vacuum/Geometry/WeightedNormal.lean
+fdee5855d3df4c2d44744a566e93984fb0f97f76800f82104c96706d63a5eda2  Vacuum/Geometry/WeightedPairs.lean
+07eeaeebbede8115e137eae2d4f7285ca06a9830f68ac232cb3c149d79043f0e  Vacuum/Geometry/WeightedRecovery.lean
+64309a67bc1c19c1bd57cba7ca987d1f9638c31b135f9956401b4f7caa149999  Vacuum/Geometry/WeylTable.lean
+18cdf5fce5d0549cb2515e036e5d81d412280ab4822dd2e02a4cafdb2f800141  Vacuum/Geometry/WideReference.lean
+50045e3955c4a0b9d4a52f89ad1fc0b2a848eff061f26b94ad945e1ab2d7d281  Vacuum/Geometry/WordIntegral.lean
+66852d9960edd0dc5af34b41362f7ec0726ae5cc1032898f0b3a6302038f127a  Vacuum/Geometry/WordRegular.lean
+f2540319ff97091638433e06776d5febc6ab514caf125a84ccf1ea40e430ff25  Vacuum/Geometry/WordTrace.lean

@@ -1,0 +1,6 @@
+lean command via ./check (j2). 533 modules, 4 to check.
+[1/4] ClockHomogeneous: 0, 1.5s, 0 bytes output
+[2/4] PhysicalSeam: 0, 1.3s, 0 bytes output
+[3/4] GeometricChain: 0, 0.8s, 0 bytes output
+[4/4] ExteriorChain: 0, 1.5s, 0 bytes output
+0 failed: []. Blocked 0.

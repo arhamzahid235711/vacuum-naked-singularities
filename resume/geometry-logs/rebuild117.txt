@@ -1,0 +1,11 @@
+lean command via ./check (j2). 515 modules, 9 to check.
+[1/9] CollarRotation: 0, 2.2s, 0 bytes output
+[2/9] CollarGaugeLaws: 0, 1.4s, 0 bytes output
+[3/9] CollarModel: 0, 1.6s, 0 bytes output
+[4/9] CollarLongitudinal: 0, 1.0s, 0 bytes output
+[5/9] CollarTrace: 0, 1.6s, 0 bytes output
+[6/9] CollarCoordinate: 0, 1.9s, 0 bytes output
+[7/9] CollarFramePrice: 0, 1.0s, 0 bytes output
+[8/9] CollarAmounts: 0, 1.4s, 0 bytes output
+[9/9] CollarMass: 0, 1.5s, 0 bytes output
+0 failed: []. Blocked 0.
