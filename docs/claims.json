@@ -3,9 +3,12 @@
     "statement_sha256": "16c81b5490e65962f5acb3b3ecf1b8e637e74d331ac99b175908a80ef37dbc0a",
     "components": {
       "Vacuum.Global.Attachment": "Vacuum.Global.Attachment",
-      "Vacuum.Global.Attachment.MarkedImage": "Vacuum.Global.Attachment"
+      "Vacuum.Global.Attachment.MarkedImage": "Vacuum.Global.Attachment",
+      "Vacuum.Instability.Cone.maximal": "Vacuum.Instability.Development",
+      "Vacuum.Instability.Attached.embedding": "Vacuum.Instability.Attachment"
     },
-    "remaining": "Marked extensions are modelled by maps on attached interiors. Identification of the full collared category including the distributional metric class is open."
+    "remaining": "The current statement tests open marked embeddings and C² interior isometries. Audit the boundary chart formulation and its equivalence to the collared extension class.",
+    "status": "context"
   },
   "def:null-lengths": {
     "statement_sha256": "88d1572e12f85f8b2f9656dc8d599d809297bb1b001844ddcc299a507667337b",
@@ -13,9 +16,12 @@
       "Vacuum.Global.CompleteEnd": "Vacuum.Global.EndLength",
       "Vacuum.Global.IncompleteEnd": "Vacuum.Global.EndLength",
       "Vacuum.Global.PhysicalAtlas.NC": "Vacuum.Global.Geodesic",
-      "Vacuum.Global.PhysicalAtlas.NC.complete_end": "Vacuum.Global.NormalLength"
+      "Vacuum.Global.PhysicalAtlas.NC.complete_end": "Vacuum.Global.NormalLength",
+      "Vacuum.Instability.Cone.lengths": "Vacuum.Instability.Normal",
+      "Vacuum.Instability.Interior.nullComplete": "Vacuum.Instability.Interior"
     },
-    "remaining": "The end test quantifies over cut lengths. The atlas test quantifies over null states of a physical metric. A launch patch must realize the prescribed normalization to pass from one to the other."
+    "remaining": "The marked and interior tests have distinct definitions on physical spacetimes. The physical atlas, the affine launch and the starting charts still have to be identified in the construction.",
+    "status": "context"
   },
   "thm:instability": {
     "statement_sha256": "e29057c6630cb8b26ff1f66f0ab889b3d48277f352f36b5a58070a077b7825cc",
@@ -24,14 +30,25 @@
       "Vacuum.Flow.Optical.cone_profiles": "Vacuum.Vertex.Optics",
       "Vacuum.Band.finite_optics": "Vacuum.Splice.Finite",
       "Vacuum.Global.PhysicalAtlas.Joined.nc": "Vacuum.Global.JoinedFuture",
-      "Vacuum.Global.Ambient.HomogeneousFront.maximal": "Vacuum.Global.HomogeneousFront"
+      "Vacuum.Global.Ambient.HomogeneousFront.maximal": "Vacuum.Global.HomogeneousFront",
+      "Vacuum.Instability.Principal": "Vacuum.Instability.Statement",
+      "Vacuum.Instability.Realization": "Vacuum.Instability.Approximation",
+      "Vacuum.Instability.Approximation": "Vacuum.Instability.Approximation"
     },
-    "remaining": "These independent implications take different inputs. No Lean declaration produces both prescribed references, the constraint-preserving family and the comparisons, or relates all these inputs for the same family."
+    "remaining": "Principal defines a proposition. It has no proof. In particular neither existence assertion, the uniform family of vacuum developments, the complete reference construction nor the causal coverage has been discharged. Exact equivalence of the formal definitions to all clauses awaits independent review.",
+    "status": "open"
   },
   "evo-repair": {
     "statement_sha256": "62fc5fcf14d50f13aa68645f2cd776f2978224d500306099ec156f339466e88c",
-    "components": {},
-    "remaining": "A weighted elliptic right inverse, the nonlinear vacuum constraint solve, conormal and interior bounds and Cauchy development on the collars are missing."
+    "components": {
+      "Vacuum.Repair.Newton.source_mass": "Vacuum.Repair.Fundamental",
+      "Vacuum.Repair.Newton.Input.localPower": "Vacuum.Repair.Single",
+      "Vacuum.Repair.Newton.Input.uniform": "Vacuum.Repair.Single",
+      "Vacuum.Repair.Newton.inverse": "Vacuum.Repair.Schauder",
+      "Vacuum.Repair.Potential.inverse": "Vacuum.Repair.Schauder"
+    },
+    "remaining": "The Newton kernel now gives weighted Schauder inversion for compactly supported Cartesian sources, component by component and uniformly in the support radius. Applying this to the constraint system still needs its scalar and vector operators, nonlinear estimates, smooth repairs and the local Einstein launch.",
+    "status": "partial"
   },
   "evo-improvement": {
     "statement_sha256": "e3e09f66c10f287c4a0d106e7c43d3f7dee964c15fb0190c053953429fa16fa5",
@@ -40,48 +57,59 @@
       "Vacuum.Geometry.Spin.Spherical.Calc.word_integral": "Vacuum.Geometry.WordIntegral",
       "Vacuum.Geometry.Spin.Spherical.Round.angular_signed": "Vacuum.Geometry.AngularSigned",
       "Vacuum.Geometry.Spin.Spherical.Round.tilted_upgrade": "Vacuum.Geometry.RoundTileUpgrade",
-      "Vacuum.Geometry.Spin.Spherical.Round.incoming_closed": "Vacuum.Geometry.IncomingClosed"
+      "Vacuum.Geometry.Spin.Spherical.Round.incoming_closed": "Vacuum.Geometry.IncomingClosed",
+      "Vacuum.Geometry.Spin.Spherical.Calc.geometry_sobolev": "Vacuum.Geometry.GaugeSobolev",
+      "Vacuum.Geometry.Spin.Spherical.Round.frame_closed": "Vacuum.Geometry.FrameClosed",
+      "Vacuum.Geometry.Spin.Spherical.Calc.weighted_recovery": "Vacuum.Geometry.WeightedRecovery"
     },
-    "remaining": "The incoming bounds require controlled atlas geometry, a reach condition, curvature, bootstrap hypotheses and initial graph masses. The full bootstrap including centre, frame and transition estimates and absorption has no verified closure."
+    "remaining": "Pointwise annular recovery uses the high curvature volume and mixed geometry bounds. Neither of those high estimates, the required chart existence and reach, the centre transition nor the full nonlinear bootstrap is established on the repaired family.",
+    "status": "partial"
   },
   "evo-domain": {
     "statement_sha256": "0661872e92f17553ec62f1379b2e9c5addbc4507d669ab67e2293bb2386827c7",
     "components": {},
-    "remaining": "The scale-uniform domain, coordinate continuation and overlap are unproved in Lean. Finite-dimensional flow existence would only apply after the metric and its derivatives had been controlled."
+    "remaining": "The scale-uniform domain, coordinate continuation and overlap are unproved in Lean. Finite-dimensional flow existence would only apply after the metric and its derivatives had been controlled.",
+    "status": "open"
   },
   "lem:regular-trace-list": {
     "statement_sha256": "7b6e5f92cdf252e160f8e21bfe8def517df8a022bc1931ecf0d3ac1af7f00037",
     "components": {},
-    "remaining": "The regular trace list and its indicated tangential orders and compactness for the evolving sequence have no verified derivation from the shell estimates."
+    "remaining": "The regular trace list and its indicated tangential orders and compactness for the evolving sequence have no verified derivation from the shell estimates.",
+    "status": "open"
   },
   "lem:a-first-improvement-for-the-extreme-curvature": {
     "statement_sha256": "bbb6c27c9cbf96405a0c67e7549f39eea1243f34634bd2dd391b619eae0bea87",
     "components": {
       "Vacuum.Extreme.signed_strip": "Vacuum.Analysis.SignedStrip"
     },
-    "remaining": "This estimates a model of the signed row with drift assumptions. The preliminary power estimate in the lemma is earlier and requires different hypotheses."
+    "remaining": "This estimates a model of the signed row with drift assumptions. The preliminary power estimate in the lemma is earlier and requires different hypotheses.",
+    "status": "partial"
   },
   "prop:exterior-identification": {
     "statement_sha256": "95b677a227663858ee0a76370cfc570a9fa294557d1599758795a920b788fdc9",
     "components": {
       "Vacuum.Global.Restart.spacelike": "Vacuum.Global.SpacelikeRestart"
     },
-    "remaining": "Local isometric continuation through a level does not establish the tapered domain of dependence, limiting-data equality or identification of the exterior front."
+    "remaining": "Local isometric continuation through a level does not establish the tapered domain of dependence, limiting-data equality or identification of the exterior front.",
+    "status": "partial"
   },
   "lem:recovery-without-prescribing-the-transverse-shear": {
     "statement_sha256": "7a72fa5b2dd96e91f714a080881047b3a012b9e42c1a969707275ddd91755ebc",
     "components": {},
-    "remaining": "The homogeneous annulus estimate comparing two different metrics in the matched marking is absent. An estimate on the connection of a single metric is insufficient."
+    "remaining": "The homogeneous annulus estimate comparing two different metrics in the matched marking is absent. An estimate on the connection of a single metric is insufficient.",
+    "status": "open"
   },
   "prop:uniqueness-on-the-timelike-side": {
     "statement_sha256": "9ee46072c0b17e1bd0422200f5191b892c0c1480bf76b42d78f1fa827099877b",
     "components": {},
-    "remaining": "The comparison current on the positive annulus together with flux through a shrinking tube and regular centre comparison is open."
+    "remaining": "The comparison current on the positive annulus together with flux through a shrinking tube and regular centre comparison is open.",
+    "status": "open"
   },
   "rem:a-planar-vacuum-example": {
     "statement_sha256": "ed5eb44278b59822a9553fdd5c1954d76bc6e4494d3789038b9f4a07e5d52cf5",
     "components": {},
-    "remaining": "The computation for a particular Lipschitz plane metric with a jump of the transverse trace-free derivative has no corresponding distributional calculation in Lean."
+    "remaining": "The computation for a particular Lipschitz plane metric with a jump of the transverse trace-free derivative has no corresponding distributional calculation in Lean.",
+    "status": "open"
   },
   "prop:marked-data-through-the-spatial-collar": {
     "statement_sha256": "4859411b4bca10a683b037237b7b31613ef762f0c2d8149d66349a6d8c854063",
@@ -90,14 +118,17 @@
       "Vacuum.Flow.Optical.start_data": "Vacuum.Vertex.Compact",
       "Vacuum.Band.finite_optics": "Vacuum.Splice.Finite"
     },
-    "remaining": "The optical estimates require the regular launch, the chartwise metric and derivative bounds and the reference congruence. Enclosure of the repaired solution and the estimates on that actual family remain."
+    "remaining": "The optical estimates require the regular launch, the chartwise metric and derivative bounds and the reference congruence. Enclosure of the repaired solution and the estimates on that actual family remain.",
+    "status": "partial"
   },
   "hyp:regular-completion": {
     "statement_sha256": "2036625d112279ce3aab1e19005c7e0ee24588c666af92cf25d2c7e01d02bf0b",
     "components": {
-      "Vacuum.Flow.Optical.EndSection": "Vacuum.Vertex.FiniteSamples"
+      "Vacuum.Flow.Optical.EndSection": "Vacuum.Vertex.FiniteSamples",
+      "Vacuum.Instability.Design.retained": "Vacuum.Instability.Completion"
     },
-    "remaining": "The formal tail hypotheses concern compactified regularity and the scalar ray equation. The regular overlap, clock, derivative budgets and round slicing in this assumption have additional content."
+    "remaining": "The formal tail hypotheses concern compactified regularity and the scalar ray equation. The regular overlap, clock, derivative budgets and round slicing in this assumption have additional content.",
+    "status": "context"
   },
   "prop:continuation-of-the-actual-rays": {
     "statement_sha256": "5ba8f8305d599f16f2b85a84435f8ebb5ec245985ad3d966185ef968067e25fa",
@@ -105,12 +136,14 @@
       "Vacuum.Optical.Ray.Straight.slope_two": "Vacuum.Optical.Straight",
       "Vacuum.Flow.Optical.tail_data": "Vacuum.Vertex.FiniteSamples"
     },
-    "remaining": "Two finite cuts determine convergence of a shear-free end with the scalar constraint. Constructing the smooth continuation with exact overlap and the controlled optical and conformal gauges is open."
+    "remaining": "Two finite cuts determine convergence of a shear-free end with the scalar constraint. Constructing the smooth continuation with exact overlap and the controlled optical and conformal gauges is open.",
+    "status": "partial"
   },
   "lem:front-rescale": {
     "statement_sha256": "b2b4291b15da0fd8aaecffa13c0c9714b2ca4628d634fe7eb5286ac5fd60a2d5",
     "components": {},
-    "remaining": "Compactness of the rescaled solutions, exterior identification, and uniform recovery of the three trace jets for all large ratios to the core size are open."
+    "remaining": "Compactness of the rescaled solutions, exterior identification, and uniform recovery of the three trace jets for all large ratios to the core size are open.",
+    "status": "open"
   },
   "prop:signed": {
     "statement_sha256": "4062a5b73982ffb7a2b3e8ace366de13ba09d9521d1f82499334c14c21078762",
@@ -120,7 +153,8 @@
       "Vacuum.Extreme.signed_strip": "Vacuum.Analysis.SignedStrip",
       "Marked.Extreme.uniform_extreme_estimate": "Solution"
     },
-    "remaining": "The derivative equation, launch and signed estimate use a prescribed family of trajectories, coefficient gaps and commutator bounds. These have to be supplied uniformly for the repaired metrics all the way through the core transition."
+    "remaining": "The derivative equation, launch and signed estimate use a prescribed family of trajectories, coefficient gaps and commutator bounds. These have to be supplied uniformly for the repaired metrics all the way through the core transition.",
+    "status": "implication"
   },
   "prop:strong-junction": {
     "statement_sha256": "7335ccf2112369b9b8981ea001da441f91ae1d0f2e3249d9aefa391c08fdadef",
@@ -128,7 +162,8 @@
       "Vacuum.Geometry.Lorentz.crossing_vacuum": "Vacuum.Geometry.WeakCurvature",
       "Marked.Geometry.Lorentz.vacuum_junction": "Solution"
     },
-    "remaining": "The distributional curvature calculation uses matching first metric jets and integrable second derivatives. These hypotheses and the strong convergence statements still have to follow from evolution. Agreement of the corrected middle component alone is insufficient."
+    "remaining": "The distributional curvature calculation uses matching first metric jets and integrable second derivatives. These hypotheses and the strong convergence statements still have to follow from evolution. Agreement of the corrected middle component alone is insufficient.",
+    "status": "implication"
   },
   "prop:marked-curvature": {
     "statement_sha256": "d3abea7754dc6ca1a3c798a68dd7593ce9d12fea3e5b39c2984341adcaef023a",
@@ -137,14 +172,16 @@
       "Vacuum.Band.finite_optics": "Vacuum.Splice.Finite",
       "Vacuum.Band.GraphLimit.weak": "Vacuum.Band.Weak"
     },
-    "remaining": "Uniform chart bounds, front control, realization and a reference scalar constraint give strong chart and affine conclusions. Identifying them with the intrinsic product derivatives on the actual emitted sky requires the atlas and the metric estimates of the proposed construction."
+    "remaining": "Uniform chart bounds, front control, realization and a reference scalar constraint give strong chart and affine conclusions. Identifying them with the intrinsic product derivatives on the actual emitted sky requires the atlas and the metric estimates of the proposed construction.",
+    "status": "implication"
   },
   "rem:the-marking-and-the-order-of-choices": {
     "statement_sha256": "5d5fc827f5cbf2ea215af9c76b796333a2c53ad06f1333e12d03519a09d5e027",
     "components": {
       "Vacuum.Optical.Data.dist_mark": "Vacuum.Optical.Marked"
     },
-    "remaining": "The formal distance is defined for compactified ray families. The smooth change of vertex frame, the transformation of the full mixed derivative norms and the parameter choices are separate arguments."
+    "remaining": "The formal distance is defined for compactified ray families. The smooth change of vertex frame, the transformation of the full mixed derivative norms and the parameter choices are separate arguments.",
+    "status": "context"
   },
   "lem:axial-distortion": {
     "statement_sha256": "11905cab63c966a81b2fdd619a994a2a19b25de08d70c294dfba76e5d9bc89c1",
@@ -153,37 +190,44 @@
       "Vacuum.Axial.uniform_distortion": "Vacuum.Analysis.AxialGrowth",
       "Vacuum.Axial.all_slots": "Vacuum.Analysis.SlotFlow"
     },
-    "remaining": "The verified estimate uses a compact family of heights and quantitative profile and derivative errors in ambient coordinates. The identification of the intrinsic norms and verification of all constants for the geometric angular velocity remain."
+    "remaining": "The verified estimate uses a compact family of heights and quantitative profile and derivative errors in ambient coordinates. The identification of the intrinsic norms and verification of all constants for the geometric angular velocity remain.",
+    "status": "implication"
   },
   "prop:conformal-slab": {
     "statement_sha256": "c2561bc3e87fab61b1aa5d534b22a43e2600cfe7271e6bb3015ff818fcd706bb",
     "components": {},
-    "remaining": "The conformal first order fields must be constructed and continued with scale-independent estimates. Existence of a physical slab in an atlas takes this input."
+    "remaining": "The conformal first order fields must be constructed and continued with scale-independent estimates. Existence of a physical slab in an atlas takes this input.",
+    "status": "open"
   },
   "lem:transverse-data-at-the-corner": {
     "statement_sha256": "9ce2b18e28ca41268c7704c7a8cadcf7ddc84d2f446a229044910cc4575469e5",
     "components": {},
-    "remaining": "The differentiated characteristic constraints in the rescaled gauge, their normalization and the order-thirty bounds at the corner are unformalized."
+    "remaining": "The differentiated characteristic constraints in the rescaled gauge, their normalization and the order-thirty bounds at the corner are unformalized.",
+    "status": "open"
   },
   "lem:control-in-the-outer-collar": {
     "statement_sha256": "4e30fc3f8bd5bd4a1ea0650faa307a0800991442bd643202a23cf6b7f55504dd",
     "components": {},
-    "remaining": "The fixed-width outer collar, continuation and order-twenty-six bounds require the actual conformal evolution."
+    "remaining": "The fixed-width outer collar, continuation and order-twenty-six bounds require the actual conformal evolution.",
+    "status": "open"
   },
   "lem:weighted-curvature-estimate": {
     "statement_sha256": "e1e3b3f1f57bf0eaadef12e47ee7ac7d1eca7d9ff9d1c30ea85865dc7cc82a79",
     "components": {},
-    "remaining": "The shifted conformal characteristic flux with its two traces is distinct from the physical vacuum shell current in the earlier chapter."
+    "remaining": "The shifted conformal characteristic flux with its two traces is distinct from the physical vacuum shell current in the earlier chapter.",
+    "status": "open"
   },
   "lem:improvement-of-the-geometric-bounds": {
     "statement_sha256": "0dfb561de2f8548d9e3d1f67d6ce0f4bfd41117a96594ba7d6e0f10f93311a0e",
     "components": {},
-    "remaining": "The Schouten, curvature, lapse, frame and gauge recovery with all commuted regularity and bootstrap constants is missing."
+    "remaining": "The Schouten, curvature, lapse, frame and gauge recovery with all commuted regularity and bootstrap constants is missing.",
+    "status": "open"
   },
   "lem:spacelike-ball": {
     "statement_sha256": "9f31163594bb2f1f5245d4496bc651d76e3e8b68d97b194fc9edd32a979222bc",
     "components": {},
-    "remaining": "Construction and uniform spacelikeness of the ball from the conformal solution have no formal counterpart."
+    "remaining": "Construction and uniform spacelikeness of the ball from the conformal solution have no formal counterpart.",
+    "status": "open"
   },
   "prop:a-complete-future-from-the-spacelike-ball": {
     "statement_sha256": "4583baaad4eaf7b3f0efc75aa76b81ba05766c174ff9495aba46e18bf491d810",
@@ -191,7 +235,8 @@
       "Vacuum.Global.Cylinder.Reduced.LocalComparison.nc": "Vacuum.Global.CylinderAtlas",
       "Vacuum.Global.Cylinder.Reduced.LocalComparison.comparison": "Vacuum.Global.PositiveCylinder"
     },
-    "remaining": "The cylinder argument assumes the auxiliary solution, the comparison on a neighborhood and its quantitative geometric hypotheses. Existence for the conformal equations and the past endpoint statement for the evolved ball remain."
+    "remaining": "The cylinder argument assumes the auxiliary solution, the comparison on a neighborhood and its quantitative geometric hypotheses. Existence for the conformal equations and the past endpoint statement for the evolved ball remain.",
+    "status": "partial"
   },
   "thm:the-joined-future-of-a-smooth-repair": {
     "statement_sha256": "7c75a24fcbe6edb4cf4a6279991b0f53d908e18c4c65a822e44b9c32487e0ea6",
@@ -199,14 +244,16 @@
       "Vacuum.Global.PhysicalAtlas.Joined.nc": "Vacuum.Global.JoinedFuture",
       "Vacuum.Global.PhysicalAtlas.Joined.end_complete": "Vacuum.Global.JoinedFuture"
     },
-    "remaining": "For specified joins, slab coverage and launch patches the atlas proof gives all-interior completeness and complete inward lengths. The actual complete development, global hyperbolicity and marked boundary conditions must still be constructed."
+    "remaining": "For specified joins, slab coverage and launch patches the atlas proof gives all-interior completeness and complete inward lengths. The actual complete development, global hyperbolicity and marked boundary conditions must still be constructed.",
+    "status": "partial"
   },
   "prop:extension-maximality-of-the-smooth-development": {
     "statement_sha256": "b9712d0440bf8bf0005d001afbc20e3851dd85cfe37c465b782b6e9815b379ca",
     "components": {
       "Vacuum.Global.PhysicalAtlas.Joined.maximal": "Vacuum.Global.JoinedFuture"
     },
-    "remaining": "The exit proof needs all-null completeness. Transfer between the smooth joined solution and the allowed extensions, including all boundary and regularity requirements, remains to be verified."
+    "remaining": "The exit proof needs all-null completeness. Transfer between the smooth joined solution and the allowed extensions, including all boundary and regularity requirements, remains to be verified.",
+    "status": "partial"
   },
   "prop:the-development-with-bounded-inward-null-lengths": {
     "statement_sha256": "a1d1dce3a49092c75beebd4a8e0c6108416c0f364205fde012918a620b8cf19a",
@@ -214,7 +261,8 @@
       "Vacuum.Global.Ambient.OpticalTail.incomplete": "Vacuum.Global.ReferenceEnd",
       "Vacuum.Global.incompleteEnd_of_clock_maximum": "Vacuum.Global.EndLength"
     },
-    "remaining": "The length estimate uses an optical tail and affine clock control. Obtaining the reference development with those properties, compact past and global hyperbolicity is open."
+    "remaining": "The length estimate uses an optical tail and affine clock control. Obtaining the reference development with those properties, compact past and global hyperbolicity is open.",
+    "status": "partial"
   },
   "lem:centre": {
     "statement_sha256": "483ddc60c73867510be36c1baeff328400280e001feff04755d470826828d7d2",
@@ -222,21 +270,24 @@
       "Vacuum.Global.Ambient.CentreScaling.small": "Vacuum.Global.CentreScaling",
       "Vacuum.Global.Ambient.CentreScaling.flat": "Vacuum.Global.CentreObstruction"
     },
-    "remaining": "The limiting parallel frame argument is checked with explicit coordinate contractions. Extraction of those data from the reference and a hypothetical extension is not part of the abstract estimate."
+    "remaining": "The limiting parallel frame argument is checked with explicit coordinate contractions. Extraction of those data from the reference and a hypothetical extension is not part of the abstract estimate.",
+    "status": "partial"
   },
   "cor:no-centre": {
     "statement_sha256": "dba684afd5c049f2334e6eec6fc032a7123c4e2124c67492de258141eaac21eb",
     "components": {
       "Vacuum.Global.Ambient.CentreScaling.no_endpoint": "Vacuum.Global.CentreObstruction"
     },
-    "remaining": "The nonflatness witness and scaling must be realized by the specified homogeneous solution."
+    "remaining": "The nonflatness witness and scaling must be realized by the specified homogeneous solution.",
+    "status": "partial"
   },
   "lem:finite-timelike-approach-to-a-conformal-boundary": {
     "statement_sha256": "490d4194be71726e090d016c5c565be035b11c9b26e7acb87b97e93b787c1003",
     "components": {
       "Vacuum.Global.Ambient.IsometricImage.outer_barrier": "Vacuum.Global.ConformalBarrier"
     },
-    "remaining": "The compactified timelike barrier uses specified coordinates, conformal estimates and a regular arc. The actual exterior must satisfy these hypotheses."
+    "remaining": "The compactified timelike barrier uses specified coordinates, conformal estimates and a regular arc. The actual exterior must satisfy these hypotheses.",
+    "status": "partial"
   },
   "prop:extension-maximality-of-the-reference": {
     "statement_sha256": "3a804a4c06c7214a4b98e067b8ded558bccd4618a5a71996942e4a804b9fd445",
@@ -244,7 +295,8 @@
       "Vacuum.Global.Ambient.HomogeneousFront.maximal": "Vacuum.Global.HomogeneousFront",
       "Vacuum.Global.Ambient.ScaledRegions.maximal": "Vacuum.Global.ReferenceMaximal"
     },
-    "remaining": "The exit alternatives are verified for specified geometric regions. The reference geometry must supply all of them."
+    "remaining": "The exit alternatives are verified for specified geometric regions. The reference geometry must supply all of them.",
+    "status": "implication"
   },
   "prop:comparison-over-the-common-earlier-region": {
     "statement_sha256": "a3b4ceb1c335740292ffa00b048a381047c32c999c1b27d635a3b78cd0e4fd1c",
@@ -252,169 +304,204 @@
       "Vacuum.Global.Restart.spacelike": "Vacuum.Global.SpacelikeRestart",
       "Vacuum.Global.PhysicalAtlas.NC.disk": "Vacuum.Global.DiskForms"
     },
-    "remaining": "A spacelike restart is available locally. The reference is incomplete and cannot be used as a null-complete comparison target. Its regular later domain and coverage argument are separate."
+    "remaining": "A spacelike restart is available locally. The reference is incomplete and cannot be used as a null-complete comparison target. Its regular later domain and coverage argument are separate.",
+    "status": "partial"
   },
   "lem:transport-on-the-incoming-cone": {
     "statement_sha256": "afd14c3d247de391ece4b336eeec80e52cdef6901d746d377defed156afe6438",
     "components": {},
-    "remaining": "Transport of all incoming trace fields with these gauge constants has no verified counterpart. Individual Sachs and frame identities do not suffice."
+    "remaining": "Transport of all incoming trace fields with these gauge constants has no verified counterpart. Individual Sachs and frame identities do not suffice.",
+    "status": "open"
   },
   "lem:damping-at-a-fixed-nonzero-amplitude": {
     "statement_sha256": "a21c5776b0d12f9c33c032bcc7e9562e3a5e49df03adb294af3c88155e390be6",
     "components": {
       "Vacuum.Axial.uniform_distortion": "Vacuum.Analysis.AxialGrowth"
     },
-    "remaining": "The adapted angular metric supplies control on the linearized flow. The full tensor damping estimate and its use to solve the stationary shear equation still need verification."
+    "remaining": "The adapted angular metric supplies control on the linearized flow. The full tensor damping estimate and its use to solve the stationary shear equation still need verification.",
+    "status": "partial"
   },
   "prop:spatial-estimates-through-finite-order": {
     "statement_sha256": "995e35cd8284ef9bb41bece70e8a5d45e7aec4f10a8019a7db003268c1911c85",
     "components": {},
-    "remaining": "Uniform characteristic estimates through the requested finite order, including the singular lower corner and the translated spatial face, are open."
+    "remaining": "Uniform characteristic estimates through the requested finite order, including the singular lower corner and the translated spatial face, are open.",
+    "status": "open"
   },
   "lem:transport-of-the-screen-connections": {
     "statement_sha256": "c8e53b128407319dad61d7ea28e528377e102e52baccde03820ee7cb86aee706",
     "components": {},
-    "remaining": "The angular screen connection, its bundle curvature and the commuted transport in the particular characteristic gauge remain to be identified."
+    "remaining": "The angular screen connection, its bundle curvature and the commuted transport in the particular characteristic gauge remain to be identified.",
+    "status": "open"
   },
   "lem:consistency-of-the-subtractions": {
     "statement_sha256": "4c5c03785b5f9646f4b02061949bea466f86efabafe77deeffc29772e302d7e8",
     "components": {},
-    "remaining": "The model subtractions and their consistency with the equations of the fixed bundle are not yet formalized."
+    "remaining": "The model subtractions and their consistency with the equations of the fixed bundle are not yet formalized.",
+    "status": "open"
   },
   "lem:mixed-derivatives": {
     "statement_sha256": "6a694e8b75915fe9d48ebea366d259137b776e2cf12c84f6af1852a39de40d44",
     "components": {},
-    "remaining": "The coupled hierarchy commuting both characteristic directions, including the derivative count, remains."
+    "remaining": "The coupled hierarchy commuting both characteristic directions, including the derivative count, remains.",
+    "status": "open"
   },
   "prop:the-constant-forcing-is-determined-by-the-match": {
     "statement_sha256": "72e76d521dcee8a8f910f8dd5120b557b32c97ac4ebd6e1ee46e66c91d65ab9c",
     "components": {},
-    "remaining": "The constraint determination of the constant forcing for the matched data is open."
+    "remaining": "The constraint determination of the constant forcing for the matched data is open.",
+    "status": "open"
   },
   "lem:regular-wedge": {
     "statement_sha256": "8e5e67dc7a962e5c3e5828c3a233cad28ad96afc54fb0a711e420a972bdd37f6",
     "components": {},
-    "remaining": "The localized regular wedge estimate and constants are missing."
+    "remaining": "The localized regular wedge estimate and constants are missing.",
+    "status": "open"
   },
   "prop:rectangle-uniqueness": {
     "statement_sha256": "e3fc9943116bb51720faeb1f94c070245c3adc6e4dd5e1e165d430abe4f48b2c",
     "components": {},
-    "remaining": "The difference system and uniqueness for rectangles with the stated boundary regularity are missing. Regular spacelike comparison cannot replace this argument."
+    "remaining": "The difference system and uniqueness for rectangles with the stated boundary regularity are missing. Regular spacelike comparison cannot replace this argument.",
+    "status": "open"
   },
   "thm:bounded-shear-exterior": {
     "statement_sha256": "026572d0990013e8a3826eecb5ccf796db1990150353a18fa11d06fe2573ef06",
     "components": {},
-    "remaining": "There is no verified quasilinear characteristic solver, passage to the bounded-shear solution or proof of uniqueness in this regularity class."
+    "remaining": "There is no verified quasilinear characteristic solver, passage to the bounded-shear solution or proof of uniqueness in this regularity class.",
+    "status": "open"
   },
   "rem:an-alternative-way-to-obtain-local-strips": {
     "statement_sha256": "9c384dd20028ceeaef98cc87a1cf70675490dd013696a199aff7dc0682445dc6",
     "components": {},
-    "remaining": "This optional strip theorem of Luk and Rodnianski has not been formalized."
+    "remaining": "This optional strip theorem of Luk and Rodnianski has not been formalized.",
+    "status": "context"
   },
   "lem:continuation-on-a-temporal-sublevel": {
     "statement_sha256": "e43f98eae7da23560319d2fd8dfd9c03dd28ff5878e31c9a6f1070c15c8c3cc7",
     "components": {},
-    "remaining": "Continuation on a temporal sublevel with ordinary derivative control and overlap of the smooth approximations is missing."
+    "remaining": "Continuation on a temporal sublevel with ordinary derivative control and overlap of the smooth approximations is missing.",
+    "status": "open"
   },
   "hyp:the-first-supplied-prescription": {
     "statement_sha256": "fa91458c801cb1344b9080ad46f0911d3f735e417ff73b71023368b2b15847fc",
-    "components": {},
-    "remaining": "An input class for an already given solution. Its Sobolev, symmetry, regularity and normalization requirements have no complete joint definition in Lean."
+    "components": {
+      "Vacuum.Instability.Options.supplied": "Vacuum.Instability.Trials"
+    },
+    "remaining": "Check the two-chart derivative budgets, loss exponents, normalization and meridian conventions against each prescribed bound.",
+    "status": "context"
   },
   "lem:transfer-to-the-actual-vertex-directions": {
     "statement_sha256": "debc0ae86cab135c5af1cd6fd80bfcc20884cb0861a1829d49f535e151e0bae9",
     "components": {},
-    "remaining": "The change between the given boundary labels and the marked emission angles still needs the geometric trace estimates."
+    "remaining": "The change between the given boundary labels and the marked emission angles still needs the geometric trace estimates.",
+    "status": "open"
   },
   "prop:shell-bounds-in-the-parallel-frame": {
     "statement_sha256": "b95c757a0f2debc03ea8703840f075a8c3b99c3c6d39b2c983447fa8b5c4f88b",
     "components": {
       "Vacuum.Geometry.Spin.FrameAt.bianchi_pairs": "Vacuum.Geometry.SpinBianchi"
     },
-    "remaining": "The curvature identities hold at classical points. The construction and all conormal estimates of the indicated parallel frame on a supplied interior are separate."
+    "remaining": "The curvature identities hold at classical points. The construction and all conormal estimates of the indicated parallel frame on a supplied interior are separate.",
+    "status": "partial"
   },
   "lem:the-trace-of-the-corrected-curvature": {
     "statement_sha256": "9beaa8ae36cb05904f7bcc1c70ba45aebbe52ed14210d2154d1ab526b3b2a759",
     "components": {},
-    "remaining": "The corrected middle trace and the regular incoming components with the stated orders are not established for a supplied metric in Lean."
+    "remaining": "The corrected middle trace and the regular incoming components with the stated orders are not established for a supplied metric in Lean.",
+    "status": "open"
   },
   "prop:regularity-through-the-timelike-axis": {
     "statement_sha256": "e427fe585298dfe8939e1529e6391e5865037c8e092a741478ed5dfc15d48a0e",
     "components": {},
-    "remaining": "The construction and elliptic regularity of the Cartesian wave chart through the regular axis are missing."
+    "remaining": "The construction and elliptic regularity of the Cartesian wave chart through the regular axis are missing.",
+    "status": "open"
   },
   "prop:regularity-of-the-junction": {
     "statement_sha256": "643013b7aba2a171ac925da2eeda53ea6d034cae4deebce84d399d6f52935a85",
     "components": {
       "Vacuum.Geometry.Lorentz.crossing_vacuum": "Vacuum.Geometry.WeakCurvature"
     },
-    "remaining": "A verified junction test starts with matched jets and normal integrability. Derivation of these data from the two geometric sides and the change of optical variable is open."
+    "remaining": "A verified junction test starts with matched jets and normal integrability. Derivation of these data from the two geometric sides and the change of optical variable is open.",
+    "status": "partial"
   },
   "pres-boundary": {
     "statement_sha256": "5583dd25bccfd01657cac4a53ac6b1439ec3fb21fc5fcc95f98d85c307abf709",
     "components": {},
-    "remaining": "The nonlinear elliptic system on the sphere, including its gauge constraints and full Sobolev reserve, is missing."
+    "remaining": "The nonlinear elliptic system on the sphere, including its gauge constraints and full Sobolev reserve, is missing.",
+    "status": "open"
   },
   "pres-cap": {
     "statement_sha256": "62749c8980b8e2972b0205754c7e1fdad9d9b6cea3348c1be3b57e55e45978c8",
     "components": {
-      "Vacuum.Flow.Optical.crossing_band": "Vacuum.Flow.CrossingBand"
+      "Vacuum.Flow.Optical.crossing_band": "Vacuum.Flow.CrossingBand",
+      "Vacuum.Cap.compact": "Vacuum.Cap.Atlas",
+      "Vacuum.Cap.VectorLimit.isometry": "Vacuum.Cap.Transitions"
     },
-    "remaining": "The local flow is constructed once the field and launch and chart hypotheses are available. Producing a homogeneous regular cap, its marking and global embedded rays is a separate problem."
+    "remaining": "The local flow is constructed once the field and launch and chart hypotheses are available. Producing a homogeneous regular cap, its marking and global embedded rays is a separate problem.",
+    "status": "partial"
   },
   "pres-stationary": {
     "statement_sha256": "8c215919d12977a42e440d8439ef57a7c431020e7cd8699a8279f3bcd16657f3",
     "components": {
       "Vacuum.Geometry.Spin.Spherical.Round.angular_signed": "Vacuum.Geometry.AngularSigned"
     },
-    "remaining": "This two-chart result concerns part of the shell calculation. It does not carry out the stationary induction, rotation regularization or trace verification on the entire trial family."
+    "remaining": "This two-chart result concerns part of the shell calculation. It does not carry out the stationary induction, rotation regularization or trace verification on the entire trial family.",
+    "status": "partial"
   },
   "pres-expansion": {
     "statement_sha256": "4b058bdc49cce17128cec3fc832a72ee13f36b943a3d8c1f5cbfbd9660037acd",
     "components": {
       "Vacuum.Fixed.cutoff_solutions": "Vacuum.Fixed.LabelSolutions"
     },
-    "remaining": "The fixed-point implication requires estimates on the measured trial cuts. Construction of the direction map from the emitted expansion with every required angular order remains."
+    "remaining": "The fixed-point implication requires estimates on the measured trial cuts. Construction of the direction map from the emitted expansion with every required angular order remains.",
+    "status": "partial"
   },
   "pres-graph": {
     "statement_sha256": "f8135671afadff0bb6131ab76997890b9b7d2e9323e551d4d788d7da836ba3fa",
     "components": {},
-    "remaining": "The global propagation and derivative estimates on the angular graph over an unbounded logarithmic interval are unformalized."
+    "remaining": "The global propagation and derivative estimates on the angular graph over an unbounded logarithmic interval are unformalized.",
+    "status": "open"
   },
   "prop:choice-of-the-free-extension": {
     "statement_sha256": "2430c46de70da026b16dda6b86724dcc2b917905f74dc37791d33ba47707e114",
     "components": {},
-    "remaining": "The Banach-space implicit solve, positive clock, overlap and round tail of the controlled continuation have no Lean construction."
+    "remaining": "The Banach-space implicit solve, positive clock, overlap and round tail of the controlled continuation have no Lean construction.",
+    "status": "open"
   },
   "lem:equality-in-marked-affine-coordinates": {
     "statement_sha256": "908cee5e081600c00e71be867a67be781dc06160b4a5de27106fb966bcafeb62",
     "components": {},
-    "remaining": "The equality from identical shifted inputs must be proved in the original and marked gauges. The comparison of two global characteristic products is not formalized."
+    "remaining": "The equality from identical shifted inputs must be proved in the original and marked gauges. The comparison of two global characteristic products is not formalized.",
+    "status": "open"
   },
   "lem:past-endpoints-in-product-coordinates": {
     "statement_sha256": "17313d66e9b1489d37c324b94b3a5cd670ebd49b449f6a0a6bc7c63a850e5cf8",
     "components": {},
-    "remaining": "Endpoint classification in the actual product coordinates requires a proof in addition to the abstract causal comparison lemmas."
+    "remaining": "Endpoint classification in the actual product coordinates requires a proof in addition to the abstract causal comparison lemmas.",
+    "status": "open"
   },
   "prop:agreement-on-the-retained-wedge": {
     "statement_sha256": "ead75e0e5baab1732051f410de7fabe8ffde851fc2f7c998865e9b64ae8f2feb",
     "components": {},
-    "remaining": "Identification on the wedge requires characteristic equality and a gauge transformation with the stated regularity."
+    "remaining": "Identification on the wedge requires characteristic equality and a gauge transformation with the stated regularity.",
+    "status": "open"
   },
   "prop:the-optical-product-from-the-common-wedge": {
     "statement_sha256": "e77e6f5ea554240a0f080b8b79c7ad083377332996b480af1829d7dfe634eaf1",
     "components": {},
-    "remaining": "Existence of the full product, optical clock range and generator coverage for the actual reference are open."
+    "remaining": "Existence of the full product, optical clock range and generator coverage for the actual reference are open.",
+    "status": "open"
   },
   "prop:the-specified-optical-exterior": {
     "statement_sha256": "1736a291a42b43496206d916fe69bb4621f052274da75727c4c1825bc42024f9",
     "components": {},
-    "remaining": "The common product gauge, inverse and rectangle uniqueness needed for comparison are missing."
+    "remaining": "The common product gauge, inverse and rectangle uniqueness needed for comparison are missing.",
+    "status": "open"
   },
   "prop:finite-order-on-the-open-exterior": {
     "statement_sha256": "460cbde89b21df56c89b2cabd8bda1741c28d284c844f64dcd850f0e4b478b67",
     "components": {},
-    "remaining": "Higher finite regularity on arbitrary positive rectangles and propagation of the unweighted orders are missing."
+    "remaining": "Higher finite regularity on arbitrary positive rectangles and propagation of the unweighted orders are missing.",
+    "status": "open"
   },
   "prop:separation": {
     "statement_sha256": "4afea83d9f071386707968483907acd44c5f79c39e924b5590e8170c6b5a544d",
@@ -423,7 +510,8 @@
       "Vacuum.Rough.marked_separation_of_shear": "Vacuum.Rough.Separation",
       "Vacuum.Optical.Convergence.blowup": "Vacuum.Rough.Optical"
     },
-    "remaining": "A local angular excitation and a quantified approximation of the actual outgoing field by the frozen field are required. The coefficient, measure transfer and divergence arguments alone do not provide them."
+    "remaining": "A local angular excitation and a quantified approximation of the actual outgoing field by the frozen field are required. The coefficient, measure transfer and divergence arguments alone do not provide them.",
+    "status": "implication"
   },
   "lem:a-magnetic-curvature-component-at-the-regular-vertex": {
     "statement_sha256": "3d06d74cfcc592cec578b911e9e59ebfd6174e6f828d1f1d528dbb6b4095d45e",
@@ -431,22 +519,28 @@
       "Vacuum.Geometry.Lorentz.magnetic": "Vacuum.Geometry.MaxwellModel",
       "Vacuum.Global.Ambient.nonflat_of_interior_balance": "Vacuum.Global.InteriorFront"
     },
-    "remaining": "Nonflatness is checked under explicit interior balance and jet conditions. The nonzero axial magnetic component at the regular vertex, including its higher radial transmission, is a different assertion."
+    "remaining": "Nonflatness is checked under explicit interior balance and jet conditions. The nonzero axial magnetic component at the regular vertex, including its higher radial transmission, is a different assertion.",
+    "status": "partial"
   },
   "lem:interior-rotation-isometries": {
     "statement_sha256": "ceae62ddf352db6b9d39f7d20592ba802f368d438e16a451de2d6c75c729a326",
     "components": {},
-    "remaining": "Constructing the family of exact rotation isometries from the original traces requires the characteristic and cap uniqueness arguments."
+    "remaining": "Constructing the family of exact rotation isometries from the original traces requires the characteristic and cap uniqueness arguments.",
+    "status": "open"
   },
   "hyp:products-for-the-marked-comparison": {
     "statement_sha256": "dd6cf17d5edd23be925068705f7b78bd1f49aecff4e825a08db41ed9a67f7cb0",
-    "components": {},
-    "remaining": "The complete homogeneous product class, attached characteristic and finite-regularity seam conditions are not yet expressed by a single verified definition."
+    "components": {
+      "Vacuum.Instability.Product.Admissible": "Vacuum.Instability.Axis"
+    },
+    "remaining": "The physical product models both optical clocks and the mixed regularity. The reference must actually be shown to belong to this class.",
+    "status": "context"
   },
   "thm:uniqueness-among-the-indicated-products": {
     "statement_sha256": "7fb7a58fbcc6eaf808a44ef6b305bc01f481883d580ca41be7f3e505115a2065",
     "components": {},
-    "remaining": "The proof must recover the axis direction, seam and smooth gauges from the marked data, then show surjectivity. The regular comparison statements start with more identification."
+    "remaining": "The proof must recover the axis direction, seam and smooth gauges from the marked data, then show surjectivity. The regular comparison statements start with more identification.",
+    "status": "open"
   },
   "prop:scope-of-the-exact-prescriptions": {
     "statement_sha256": "dcaf4f765bde3c6e26a2022dde3b60ea02f17926cac14bb5121f165e4229b962",
@@ -456,60 +550,73 @@
       "Vacuum.Fixed.AngularAudit.distinct": "Vacuum.Checks.AngleDistinct",
       "Vacuum.Fixed.physical_cutoff": "Vacuum.Fixed.HeightSolutions"
     },
-    "remaining": "For the two angular prescriptions the label estimate reduces to one measured inverse square at high order, with qualitative chart regularity, spectral, continuity and trial hypotheses. The separation test is a consistency model. Geometric realization and the full normalized tuple remain open in Lean."
+    "remaining": "For the two angular prescriptions the label estimate reduces to one measured inverse square at high order, with qualitative chart regularity, spectral, continuity and trial hypotheses. The separation test is a consistency model. Geometric realization and the full normalized tuple remain open in Lean.",
+    "status": "partial"
   },
   "lem:incoming-hawking-mass-and-shear": {
     "statement_sha256": "0d049667a1fb6383f6a6bbb1faa5ea83395729dd1bdba6088788b43e5fcc7f57",
     "components": {},
-    "remaining": "The Hawking mass with both expansions and the incoming shear calculation are absent. An affine slope estimate would not compute this mass."
+    "remaining": "The Hawking mass with both expansions and the incoming shear calculation are absent. An affine slope estimate would not compute this mass.",
+    "status": "open"
   },
   "rem:reproducing-the-alternative-offset": {
     "statement_sha256": "34930157911a0fe2b18851eb9e63115fcec26956c32c468060da09533804a40d",
     "components": {},
-    "remaining": "This check compares a source convention with the geometric formula and requires the preceding mass calculation."
+    "remaining": "This check compares a source convention with the geometric formula and requires the preceding mass calculation.",
+    "status": "open"
   },
   "prop:a-shear-component-before-the-free-extension": {
     "statement_sha256": "f6a69e16bf80eb36a268a1c8f43dec4e8ad6e69a47b3cf32763c9422a9d8f0ff",
     "components": {},
-    "remaining": "The nonvanishing component before the free splice, the lower bound after relabelling and the obstruction for the short completion are open."
+    "remaining": "The nonvanishing component before the free splice, the lower bound after relabelling and the obstruction for the short completion are open.",
+    "status": "open"
   },
   "def:regular-development": {
     "statement_sha256": "1228779f773685a88b66694d77e2f4fb227cdd8ab24ac4abc7e78a7c2368c3fa",
     "components": {
       "Vacuum.Global.Attachment": "Vacuum.Global.Attachment",
       "Vacuum.Global.Ambient.Collared": "Vacuum.Global.GlobalExit",
-      "Vacuum.Global.Ambient.SymbolsC3": "Vacuum.Global.AlignedRay"
+      "Vacuum.Global.Ambient.SymbolsC3": "Vacuum.Global.AlignedRay",
+      "Vacuum.Instability.Interior.indexSix": "Vacuum.Instability.Regularity",
+      "Vacuum.Instability.Cone.regular": "Vacuum.Instability.Development",
+      "Vacuum.Instability.Cone.regularMap": "Vacuum.Instability.Development"
     },
-    "remaining": "Atlas regularity and attachment are explicit. The spacetime Sobolev class and the implications of the prescribed atlas and boundary regularity have no complete translation."
+    "remaining": "The statement uses weak spatial and time derivatives, the slice norms through index six, extendible boundary charts and one-sided embeddings. The exact category and its consequences for comparison remain subject to review.",
+    "status": "context"
   },
   "lem:affine-reconstruction": {
     "statement_sha256": "2272274d679a2757b931a795318e8c7ceb603af680813b3caef87425f5b6fe89",
     "components": {},
-    "remaining": "The regular characteristic hierarchy and its initial derivatives at the axis must give equality from identical affine cone metrics."
+    "remaining": "The regular characteristic hierarchy and its initial derivatives at the axis must give equality from identical affine cone metrics.",
+    "status": "open"
   },
   "rem:incoming-extreme": {
     "statement_sha256": "be6042f4e2682f113e38047a63016670e74b1425d4a7bab63f837f7c868491bf",
     "components": {},
-    "remaining": "The calculation explaining why a transverse extreme is unnecessary is part of the outstanding characteristic reconstruction."
+    "remaining": "The calculation explaining why a transverse extreme is unnecessary is part of the outstanding characteristic reconstruction.",
+    "status": "open"
   },
   "lem:local-comparison": {
     "statement_sha256": "420dd28b8da03fe02a77f4951219a86d58ad4d8f88118d210527f76b84156db1",
     "components": {},
-    "remaining": "The local characteristic uniqueness argument and its boundary flux and vertex control require formalization."
+    "remaining": "The local characteristic uniqueness argument and its boundary flux and vertex control require formalization.",
+    "status": "open"
   },
   "lem:a-common-collar": {
     "statement_sha256": "3a052177ec422aaa089bc5cdc2c5d7c57858cdd7afec8068728c3e526d0e7bae",
     "components": {
       "Vacuum.Global.Attachment.germ": "Vacuum.Global.CommonGerm"
     },
-    "remaining": "Local isometries agreeing with a specified attachment on germs give a common map. Obtaining them from the marked characteristic data requires local uniqueness."
+    "remaining": "Local isometries agreeing with a specified attachment on germs give a common map. Obtaining them from the marked characteristic data requires local uniqueness.",
+    "status": "partial"
   },
   "lem:spacelike-restart": {
     "statement_sha256": "1ca7dae7aa10743923258ae83e9bad4ba6b03d13081d492b7e858a91f67c914f",
     "components": {
       "Vacuum.Global.Restart.spacelike": "Vacuum.Global.SpacelikeRestart"
     },
-    "remaining": "The verified strict-side comparison starts with a representative on an ambient neighborhood, smoothness and a spacelike level. It gives local continuation, with this data still to be supplied in the asserted spacetime classes."
+    "remaining": "The verified strict-side comparison starts with a representative on an ambient neighborhood, smoothness and a spacelike level. It gives local continuation, with this data still to be supplied in the asserted spacetime classes.",
+    "status": "partial"
   },
   "lem:pc": {
     "statement_sha256": "45ccca7e18accfcb19ed737639945e2d7f692ffefe5d6199b062e4653ac26d99",
@@ -517,7 +624,8 @@
       "Vacuum.Global.PhysicalAtlas.NC.disk": "Vacuum.Global.DiskForms",
       "Vacuum.Global.Ambient.PastBridge.forms": "Vacuum.Global.DiskForms"
     },
-    "remaining": "These are local and bridge steps for the null-complete target. The full regular past-set comparison with matching fundamental forms and the indicated global hypotheses has no exact counterpart."
+    "remaining": "These are local and bridge steps for the null-complete target. The full regular past-set comparison with matching fundamental forms and the indicated global hypotheses has no exact counterpart.",
+    "status": "partial"
   },
   "th:mg": {
     "statement_sha256": "f58b6e7373c4ef834f3cb42f266108adc16f2f667d0908ec822c8c0207e71a1e",
@@ -525,8 +633,10 @@
       "Vacuum.Global.PhysicalAtlas.Joined.collar": "Vacuum.Global.CommonGerm",
       "Vacuum.Global.PhysicalAtlas.Joined.marked": "Vacuum.Global.MarkedComparison",
       "Vacuum.Global.PhysicalAtlas.Joined.pointwise": "Vacuum.Global.PointwiseComparison",
-      "Vacuum.Global.Ambient.FirstImage.upgrade": "Vacuum.Global.FirstImage"
+      "Vacuum.Global.Ambient.FirstImage.upgrade": "Vacuum.Global.FirstImage",
+      "Vacuum.Global.PhysicalAtlas.Joined.synchronous": "Vacuum.Global.ConeComparison"
     },
-    "remaining": "For an attached isometric germ, realized compact order, endpoint and synchronous collar hypotheses, the atlas proof gives existence. Uniqueness also holds among competitors with pointwise marking and the specified one-sided first derivatives. Characteristic data must supply the germ and every regular competitor must meet the order and collar assumptions."
+    "remaining": "The latest comparison constructs the germ from agreement of the synchronous spatial metrics. Equality of affine data has to imply that agreement. Every admissible competitor must meet the chart, past and order conditions.",
+    "status": "implication"
   }
 }

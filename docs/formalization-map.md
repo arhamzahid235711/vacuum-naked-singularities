@@ -2,7 +2,7 @@
 
 Use the [statement index](manuscript-index.md) to find an individual numbered statement in the source and the PDF. The [reference key](reference-key.md) connects earlier review codes to the current sections.
 
-This is a working concordance. Entries refer to the actual Lean definitions. A declaration checked by a kernel can still leave a gap between its statement and the geometric claim. The [fixed target](baseline.md) has no verified principal declaration. The [build records](progress.md) give the scope of each run. The correspondence has not received an independent final review.
+This is a working concordance. Entries refer to the actual Lean definitions. A declaration checked by a kernel can still leave a gap between its statement and the geometric claim. The [fixed target](baseline.md) has a [principal proposition](principal.md) with no proof. The [build records](progress.md) give the scope of each run. The correspondence has not received an independent final review.
 
 ## Forward angular distortion
 

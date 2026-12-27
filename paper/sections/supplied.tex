@@ -182,13 +182,19 @@ $R$ estimates above give
 near $z=0$. Each $d\omega$ costs one inverse radius, and one
 Cartesian derivative at most one more. Extension by the
 flat value is continuous with the indicated weak derivatives.
-These bounds give $W^{1,12}$ since $12\check\delta<3$.
+Use $p=10$ throughout this argument. The radial integral in the
+$W^{1,10}$ bound satisfies
+\[
+  \int_0^1 r^{2-10\check\delta}\,dr=\frac{1}{3-10\check\delta}\le 2 .
+\]
+This gives a uniform constant even as $\check\delta$ approaches
+$1/4$. The endpoint $p=12$ would lose that uniformity.
 In \S\ref{sec:homogeneous-wave-coordinates-with-uniform-estimates} the lower coefficients of the reduced
-wave operator are therefore small in $L^{12}$. They define
-an $O(E)$ perturbation from $W^{2,12}$ to $L^{12}$ by
-$W^{2,12}\hookrightarrow C^1$. The same Neumann series
-gives the $W^{2,12}$ coordinate estimates, and the wave
-metric is controlled in $W^{1,12}$ by composition with
+wave operator are therefore small in $L^{10}$. They define
+an $O(E)$ perturbation from $W^{2,10}$ to $L^{10}$ by
+$W^{2,10}\hookrightarrow C^1$. The same Neumann series
+gives the $W^{2,10}$ coordinate estimates, and the wave
+metric is controlled in $W^{1,10}$ by composition with
 the bi-Lipschitz change and the product rule. Steps 3--4
 of \S\ref{sec:the-regular-cartesian-core-of-a-supplied-interior} then apply unchanged. Thus the original Cartesian
 marking is $C^1$ in a smooth chart at the vertex and
@@ -909,18 +915,18 @@ The metric components in these Cartesian coordinates are
 homogeneous of degree zero. By \S\ref{sec:interior-bounds-for-the-marked-prescription} and regularity on
 the intervening compact subintervals,
 \[
-              \|g-\eta_{\rm M}\|_{W^{1,12}(B_{.95})}\le Ce
+              \|g-\eta_{\rm M}\|_{W^{1,10}(B_{.95})}\le Ce
                            \qquad (t=1).
 \]
 Indeed the pointwise estimates near the centre are
 $Ce|z|^{1-\check\delta}$ for the deviation and
 $Ce|z|^{-\check\delta}$ for its derivatives, after extension
-by the flat value. We have $12\check\delta<3$. The time
+by the flat value. We have $10\check\delta<5/2$. The time
 derivative is controlled by homogeneity.
 
 \subsection{Homogeneous wave coordinates with uniform estimates}\label{sec:homogeneous-wave-coordinates-with-uniform-estimates}
 
-Let $p=12$ and solve for the degree-one wave coordinates
+Let $p=10$ and solve for the degree-one wave coordinates
 $y^\alpha=t f^\alpha(z)$ on $|z|<.94$ with Dirichlet
 values $(1,z)$ for $f$. The principal part is explicit,
 since for each scalar component

@@ -93,18 +93,24 @@ def render(rows):
         mismatch = names ^ set(keys)
         require(not mismatch, f"Statement mismatch with {target}: {sorted(mismatch)}")
     numbered = Counter(m[1] for m, *_ in entries)
-    linked = sum(bool(row["components"]) for row in rows.values())
+    status = {
+        "open": "Outstanding proof obligation",
+        "partial": "Partially formalized argument",
+        "implication": "Formalized implication with outstanding hypotheses",
+        "context": "Definition, assumption or explanatory remark",
+        "complete": "Complete Lean proof with reviewed correspondence",
+    }
     result = [
         "# Numbered statements and formal coverage", "",
         "This index links the full statements in the [manuscript](../paper/main.pdf) "
         "to checked components or open obligations. See the [mathematical concordance]"
         "(formalization-map.md) for definitions, hypotheses and derivations.", "",
 
-        f"Of {len(entries)} numbered items, {linked} link to one or more Lean "
-        f"components. The other {len(entries)-linked} have no mapped component. "
-        "A link indicates a related deduction, definition or test. No item is "
-        "certified here as fully equivalent. The proposed theorem has no "
-        "end-to-end Lean proof.", "",
+        "The [principal proposition](principal.md) specifies the intended conclusion. "
+        "It has no end-to-end Lean proof. Each entry distinguishes a proof obligation, "
+        "partial argument, proved implication with missing geometric hypotheses, "
+        "or context requiring no separate proof. Complete status requires a proof "
+        "and an independent correspondence review. No entry has that status.", "",
         "The index includes definitions, assumptions and remarks. Unnumbered arguments "
         "and external results need additional checks. The [records](claims.json) "
         "bind each entry to the TeX statement with whitespace normalized. A "
@@ -119,13 +125,18 @@ def render(rows):
         digest = hashlib.sha256(" ".join(m[0].split()).encode()).hexdigest()
         require(digest == row["statement_sha256"], f"Statement changed. Review {key} ({digest})")
         require(row["remaining"].strip(), f"No scope for {key}")
+        require(row["status"] in status, f"Unknown status for {key}")
+        if row["status"] in {"partial", "implication", "complete"}:
+            require(bool(row["components"]), f"No formalization linked to {key}")
+        if row["status"] == "complete":
+            require(row.get("review") and (DOCS / row["review"]).is_file(), f"No review for {key}")
         n, page = labels[key]
         if n.split(".")[0] != part:
             part = n.split(".")[0]
             result += [f"## Section {part}", ""]
         kind = "Proposed theorem" if env == "proposed" else env.capitalize()
         result += [f"### [{kind} {n}](../{file}#L{first}-L{last}) · {title}", "",
-                   f"[Page {page}](../paper/main.pdf#page={page})", ""]
+                   f"**{status[row['status']]}** · [Page {page}](../paper/main.pdf#page={page})", ""]
         components = [source_link(name, mod) for name, mod in row["components"].items()]
         result += [", ".join(components) if components else "No mapped declaration.", "",
                    row["remaining"], ""]
