@@ -1,0 +1,49 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+Build completed successfully (5797 jobs).
+module	Vacuum.Analysis.SignedFront
+module	Vacuum.Geometry.Screen
+module	Vacuum.Global.MarkedCut
+module	Vacuum.Global.OpticalEnd
+module	Vacuum
+declaration	Vacuum.Geometry.HasScreenDerivAt	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.Geometry.Screen	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.Geometry.area	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.Geometry.conformal	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.Geometry.cutShear	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.Geometry.mixed	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.Geometry.sdiff	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.Geometry.shear	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.Geometry.tidal	#[propext, Classical.choice, Quot.sound]
+declaration	Vacuum.MarkedCut.Side	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.MarkedCut.no_boost	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.MarkedCut.ordered	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.MarkedCut.same_terminal_cut	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.MarkedCut.transverse	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.OpticalEnd.affine_lower_bound	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.OpticalEnd.every_causal_direction	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.OpticalEnd.exclude_puncture	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.OpticalEnd.infinite_affine_length	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.OpticalEnd.optical_barrier	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.OpticalEnd.optical_slope	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.OpticalEnd.zero_null_ODE	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.SignedFront.affine_threshold	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.SignedFront.moving_strip	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.SignedFront.no_concentration	#[propext, Classical.choice, Quot.sound]
+theorem	Vacuum.Geometry.HasScreenDerivAt.sdiff_eq	#[propext, Classical.choice, Quot.sound]
+Checked 28 declarations, including 18 proof constants
+replaying Vacuum
+replaying Vacuum.Global.MarkedCut
+replaying Vacuum.Global.OpticalEnd
+replaying Vacuum.Geometry.Screen
+replaying Vacuum.Analysis.SignedFront
+Exporting 25 named public declarations and their dependencies
+Lean default kernel accepts the solution
+con-ron: accepted 42574 declarations (--verified)
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 44492 declarations with no errors

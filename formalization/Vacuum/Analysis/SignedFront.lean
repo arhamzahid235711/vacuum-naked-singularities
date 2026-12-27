@@ -1,7 +1,11 @@
-import Mathlib.Analysis.SpecialFunctions.Integrals
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 open Set Filter MeasureTheory Topology
 
@@ -104,8 +108,5 @@ theorem affine_threshold {κ R c : ℝ} (hk : 0 < κ) (hk' : 6 * κ < 1)
   have bad := (intervalIntegral.integrableOn_Ioo_rpow_iff hR).mp hp
   linarith
 
-#print axioms moving_strip
-#print axioms no_concentration
-#print axioms affine_threshold
 end
 end Vacuum.SignedFront

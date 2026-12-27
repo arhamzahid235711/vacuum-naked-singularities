@@ -16,6 +16,6 @@ experiments:
 	sh experiments/check.sh
 
 lean:
-	sh formalization/check.sh
+	verification/check-lean.sh
 
 verify: paper multiscale experiments lean

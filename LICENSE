@@ -1,0 +1,25 @@
+Licensing of original contributions
+
+This repository has two license scopes. The permissions below extend only to
+original material for which Arham Zahid has the necessary rights.
+
+1. The Lean formalization, software and verification scripts are licensed
+   under the Apache License, Version 2.0 (SPDX identifier Apache-2.0).
+   The complete terms appear in LICENSES/Apache-2.0.txt.
+   https://www.apache.org/licenses/LICENSE-2.0
+
+2. The mathematical manuscript, its PDF, LaTeX source and original figures
+   are licensed under Creative Commons Attribution 4.0 International
+   (SPDX identifier CC-BY-4.0).
+   The complete terms appear in LICENSES/CC-BY-4.0.txt.
+   https://creativecommons.org/licenses/by/4.0/
+   For attribution, retain the title, the notice identifying Arham Zahid
+   as project maintainer, the source URL, the license and AI disclosure.
+   Indicate changes as required by the license.
+   https://github.com/arhamzahid235711/vacuum-naked-singularities
+
+Existing third-party rights, licenses, credits and notices remain in force.
+No rights in external publications, historical third-party material, or a
+publisher's typeset version are granted here. No additional license is
+asserted for other material. These notices do not represent personal
+verification, endorsement or acceptance of the research.

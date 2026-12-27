@@ -1,15 +1,16 @@
-name = "vacuum"
-version = "0.1.0"
-defaultTargets = ["Horizon", "OpticalEnd", "SignedFront", "MarkedCut"]
+name = "Vacuum"
+version = "0.2.0"
+defaultTargets = ["Vacuum"]
+
+[[require]]
+name = "SpernerBrouwer"
+git = "https://github.com/DINGCHUAN-ZHENG/SpernerBrouwer.git"
+rev = "77683493231774aeae9103577fec93f107cf45f0"
+
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "v4.19.0"
+rev = "v4.37.1"
+
 [[lean_lib]]
-name = "Horizon"
-[[lean_lib]]
-name = "OpticalEnd"
-[[lean_lib]]
-name = "SignedFront"
-[[lean_lib]]
-name = "MarkedCut"
+name = "Vacuum"

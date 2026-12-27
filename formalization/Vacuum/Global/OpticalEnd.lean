@@ -1,10 +1,15 @@
-import Mathlib.Analysis.SpecialFunctions.Integrals
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 Scalar implications in the multiscale paper. No construction of a metric,
@@ -37,7 +42,7 @@ theorem affine_lower_bound (Ω : ℝ → ℝ) (K R δ : ℝ)
     have hi' := intervalIntegral.integral_eq_sub_of_hasDerivAt
       (a := δ) (b := R) (f := fun r : ℝ => -r⁻¹)
       (f' := fun r : ℝ => (r ^ 2)⁻¹)
-      (fun r hr => by simpa using (hasDerivAt_inv (nz r hr)).neg)
+      (fun r hr => by simpa [Pi.neg_def] using (hasDerivAt_inv (nz r hr)).neg)
       h1.intervalIntegrable
     simpa [sub_eq_add_neg, add_comm] using hi'
   rw [← hi, ← intervalIntegral.integral_const_mul]
@@ -45,7 +50,7 @@ theorem affine_lower_bound (Ω : ℝ → ℝ) (K R δ : ℝ)
     (continuousOn_const.mul h1).intervalIntegrable h2.intervalIntegrable
   intro r hr
   have h := hΩ r ⟨lt_of_lt_of_le hδ hr.1, hr.2⟩
-  rw [← mul_inv, ← mul_pow]
+  rw [Pi.mul_apply, ← mul_inv, ← mul_pow]
   simpa only [one_div] using one_div_le_one_div_of_le (sq_pos_of_pos h.1)
     (pow_le_pow_left₀ h.1.le h.2 2)
 
@@ -96,6 +101,7 @@ theorem optical_barrier (u v : ℝ → ℝ) (t α du dv : ℝ)
     (hu : HasDerivAt u du t) (hv : HasDerivAt v dv t)
     (hvpos : 0 < v t) (h : 0 ≤ du - dv*(α*u t/v t)) :
     0 ≤ deriv (fun s => u s * v s ^ (-α)) t := by
+  change 0 ≤ deriv (u * fun s => v s ^ (-α)) t
   rw [(hu.mul (hv.rpow_const (p := -α) (Or.inl hvpos.ne'))).deriv,
       Real.rpow_sub_one hvpos.ne']
   convert mul_nonneg h (Real.rpow_nonneg hvpos.le (-α)) using 1
@@ -145,9 +151,9 @@ theorem zero_null_ODE (Θ V P : ℝ → ℝ) (a b K : ℝ) (hab : a ≤ b)
     rw [interior_Icc] at ht
     have hder := (((hd t ht).pow 2).add ((hdv t ht).pow 2)).mul
       ((hasDerivAt_id' t).const_mul (-K)).exp
-    unfold E
+    change deriv ((Θ ^ 2 + V ^ 2) * fun x => Real.exp (-K * x)) t ≤ 0
     rw [hder.deriv]
-    norm_num
+    norm_num [Pi.pow_apply]
     have hle : 2 * Θ t * V t + 2 * V t * (-P t * Θ t)
                   - K * (Θ t ^ 2 + V t ^ 2) ≤ 0 := by
       nlinarith [sq_nonneg ((1 - P t)*Θ t - V t),
@@ -163,10 +169,5 @@ theorem zero_null_ODE (Θ V P : ℝ → ℝ) (a b K : ℝ) (hab : a ≤ b)
   exact ⟨sq_eq_zero_iff.mp (by nlinarith [sq_nonneg (V t)]),
          sq_eq_zero_iff.mp (by nlinarith [sq_nonneg (Θ t)])⟩
 
-#print axioms infinite_affine_length
-#print axioms optical_slope
-#print axioms optical_barrier
-#print axioms exclude_puncture
-#print axioms zero_null_ODE
 end
 end Vacuum.OpticalEnd

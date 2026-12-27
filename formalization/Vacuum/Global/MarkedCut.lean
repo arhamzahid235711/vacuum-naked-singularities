@@ -1,9 +1,13 @@
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
-import Mathlib.Topology.Order.Compact
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 Two steps of MS-R7a. The curvature decomposition, regular cone isometry,
@@ -11,7 +15,7 @@ homothetic double-null coordinates and the metric comparison are analytic
 inputs. We check the axial stabilizer and the two strict graph comparisons.
 -/
 
-namespace MarkedCut
+namespace Vacuum.MarkedCut
 
 /-- A transverse component of [E+iB,W+iD]=0 after removing the nonzero
 eigenvalue multiplier 3. No lower bound on the electric part is needed. -/
@@ -82,7 +86,5 @@ theorem same_terminal_cut {a b h₂ h₁ : X → ℝ}
     (D₂ : Side a b h₂) (D₁ : Side b a h₁) : a = b :=
   funext fun x => le_antisymm (ordered D₁ x) (ordered D₂ x)
 
-#print axioms no_boost
-#print axioms same_terminal_cut
 
-end MarkedCut
+end Vacuum.MarkedCut
