@@ -60,9 +60,11 @@
       "Vacuum.Repair.Hyper.wave_cauchy": "Vacuum.Repair.WaveCauchy",
       "Vacuum.Repair.Einstein.Reduced.vacuum": "Vacuum.Repair.GaugePropagation",
       "Vacuum.Repair.Einstein.uniform_launch": "Vacuum.Repair.Realized",
-      "Vacuum.Repair.Einstein.spacelike_cauchy": "Vacuum.Repair.UniformRepair"
+      "Vacuum.Repair.Einstein.spacelike_cauchy": "Vacuum.Repair.UniformRepair",
+      "Vacuum.Repair.Einstein.Realized.isometry": "Vacuum.Repair.ScaleOverlap",
+      "Vacuum.Repair.Einstein.fixed_annulus_cauchy": "Vacuum.Repair.ShellCauchy"
     },
-    "remaining": "Spacelike repair and uniform two-sided harmonic vacuum charts, including gauge initialization and propagation, are proved from Raw (n+6). The intended reference must supply Raw, and the local developments must agree on physical overlaps.",
+    "remaining": "The harmonic charts agree on physical overlaps of a single repair. Different repairs have Cauchy jets on fixed interior annuli. Obtain Raw (n+6) for the intended reference and pass to the chosen limiting geometry.",
     "status": "partial"
   },
   "evo-improvement": {
@@ -85,9 +87,16 @@
       "Vacuum.Geometry.Spin.Spherical.Round.Front.physical_contraction": "Vacuum.Geometry.FrontPhysicalGain",
       "Vacuum.Geometry.Spin.Spherical.Launch.first_measurements": "Vacuum.Geometry.LaunchHigh",
       "Vacuum.Geometry.Spin.Spherical.Launch.FrontData.first": "Vacuum.Geometry.LaunchTrace",
-      "Vacuum.Geometry.Spin.Spherical.Launch.outer_flux": "Vacuum.Geometry.CollarFlux"
+      "Vacuum.Geometry.Spin.Spherical.Launch.outer_flux": "Vacuum.Geometry.CollarFlux",
+      "Vacuum.Geometry.Spin.Spherical.Launch.outer_frame": "Vacuum.Geometry.CollarMass",
+      "Vacuum.Geometry.Spin.Spherical.Launch.doubled_current": "Vacuum.Geometry.DoubledCurrent",
+      "Vacuum.Geometry.Spin.Spherical.Launch.negative_current": "Vacuum.Geometry.NegativeCurrent",
+      "Vacuum.Geometry.Spin.Spherical.Launch.exterior_chain": "Vacuum.Geometry.ExteriorChain",
+      "Vacuum.Geometry.Spin.Spherical.Launch.Evolved.assembled": "Vacuum.Geometry.FrontBalance",
+      "Vacuum.Geometry.Spin.Spherical.Launch.Evolved.strict": "Vacuum.Geometry.CombinedPrice",
+      "Vacuum.Geometry.Spin.Spherical.Launch.Evolved.low_slope": "Vacuum.Geometry.OriginPay"
     },
-    "remaining": "Initial trace energies use First. The outer flux uses both StepBudget and Outer, with the change-of-chart window. Construct the optical charts, supply their measurements, close the high-order flux and coefficient budgets and continue them.",
+    "remaining": "The negative chain and interior recovery improvements depend on the optical charts, their actual curvature mass, and initial and transition estimates. Supply these, control the top shift and transverse derivatives and close the full annular and central continuation.",
     "status": "partial"
   },
   "evo-domain": {
@@ -135,9 +144,13 @@
       "Vacuum.Cap.Comparison.Sheet.angular_recovery": "Vacuum.Cap.LaterSheet",
       "Vacuum.Cap.Comparison.Sheet.signed_recovery": "Vacuum.Cap.SheetCost",
       "Vacuum.Cap.Comparison.physical_recovery": "Vacuum.Cap.PhysicalRecovery",
-      "Vacuum.Cap.Comparison.annular_slab": "Vacuum.Cap.FrontPass"
+      "Vacuum.Cap.Comparison.annular_slab": "Vacuum.Cap.FrontPass",
+      "Vacuum.Cap.select_pair": "Vacuum.Cap.SelectedPair",
+      "Vacuum.Cap.Facing.moving": "Vacuum.Cap.Facing",
+      "Vacuum.Cap.Behind.matched": "Vacuum.Cap.NegativeContact",
+      "Vacuum.Cap.actual_slab": "Vacuum.Cap.ActualSlab"
     },
-    "remaining": "The positive dyadic inequality includes the seam, the geometric recovery and the factor 2^σ. Verify the two-chart slab and trace hypotheses for the actual limiting spacetimes and join the central estimate.",
+    "remaining": "Actual slab comparison uses three high shells, matching of the gauges and agreement of the limiting regular negative regions. Supply these for the family including the s=1/5 edge, then join the central estimate.",
     "status": "partial"
   },
   "prop:uniqueness-on-the-timelike-side": {
@@ -145,9 +158,11 @@
     "components": {
       "Vacuum.Cap.Comparison.annular": "Vacuum.Cap.Annular",
       "Vacuum.Cap.Comparison.Windows.blended_gauss": "Vacuum.Cap.CurrentGauss",
-      "Vacuum.Cap.Comparison.signed_window": "Vacuum.Cap.PhysicalRecovery"
+      "Vacuum.Cap.Comparison.signed_window": "Vacuum.Cap.PhysicalRecovery",
+      "Vacuum.Cap.shells": "Vacuum.Cap.ShellSelection",
+      "Vacuum.Cap.actual_slab": "Vacuum.Cap.ActualSlab"
     },
-    "remaining": "The signed current and its error integral are controlled on strictly positive truncations. The face terms, limiting front, shrinking tube and central comparison are outstanding.",
+    "remaining": "The limiting face terms are controlled from the high shells, chart matches and negative-side identification. The shrinking tube, central comparison and realized hypothesis checks are outstanding.",
     "status": "partial"
   },
   "rem:a-planar-vacuum-example": {
@@ -238,16 +253,24 @@
       "Vacuum.Exterior.Rotation.distortion": "Vacuum.Exterior.FirstVariation",
       "Vacuum.Exterior.Rotation.chart_growth": "Vacuum.Exterior.Distortion",
       "Vacuum.Exterior.Rotation.invariant": "Vacuum.Exterior.InvariantDisk",
-      "Vacuum.Exterior.Rotation.drift_lipschitz": "Vacuum.Exterior.PolarLipschitz"
+      "Vacuum.Exterior.Rotation.drift_lipschitz": "Vacuum.Exterior.PolarLipschitz",
+      "Vacuum.Exterior.Latitude.Sample.Cluster.zero": "Vacuum.Exterior.LimitVelocity",
+      "Vacuum.Exterior.Latitude.Sample.Cluster.area_error": "Vacuum.Exterior.AreaGap",
+      "Vacuum.Exterior.Latitude.Sample.Conformal.recovery": "Vacuum.Exterior.ConformalDamping",
+      "Vacuum.Exterior.Latitude.Sample.Uniform.profile": "Vacuum.Exterior.Pinching"
     },
-    "remaining": "The exact axial flow and its two chart estimates follow from relative derivatives and the sign and slope assumptions. The profile expansion from both seeds and the perturbed physical coefficients in the evolution still need verification.",
+    "remaining": "The signed profile follows from the supplied conformal prescription. Verify it for the projected prescription and transfer to the evolving fields.",
     "status": "implication"
   },
   "prop:conformal-slab": {
     "statement_sha256": "c2561bc3e87fab61b1aa5d534b22a43e2600cfe7271e6bb3015ff818fcd706bb",
-    "components": {},
-    "remaining": "The conformal first order fields must be constructed and continued with scale-independent estimates. Existence of a physical slab in an atlas takes this input.",
-    "status": "open"
+    "components": {
+      "Vacuum.Repair.LocalWave.Equation.launch": "Vacuum.Repair.WaveWindow",
+      "Vacuum.Repair.LocalWave.Equation.classical": "Vacuum.Repair.LocalBackground",
+      "Vacuum.Repair.LocalWave.Quasi.Localized.finite": "Vacuum.Repair.VariableExistence"
+    },
+    "remaining": "The finite-time and wave existence results still require their application to the reduced conformal equations. Construct the compatible axis data, verify the localized background and budgets, propagate the constraints and recover the physical slab.",
+    "status": "partial"
   },
   "lem:transverse-data-at-the-corner": {
     "statement_sha256": "9ce2b18e28ca41268c7704c7a8cadcf7ddc84d2f446a229044910cc4575469e5",
@@ -451,9 +474,11 @@
       "Vacuum.Exterior.Latitude.Frame.supplied_cut": "Vacuum.Exterior.TracePositive",
       "Vacuum.Exterior.Latitude.Slice.velocity": "Vacuum.Exterior.TraceInput",
       "Vacuum.Exterior.Latitude.Velocity.round_div": "Vacuum.Exterior.IsothermalDrift",
-      "Vacuum.Exterior.Latitude.Defect.profile": "Vacuum.Exterior.SeedDrift"
+      "Vacuum.Exterior.Latitude.Defect.profile": "Vacuum.Exterior.SeedDrift",
+      "Vacuum.Exterior.Incoming.supplied_scalar": "Vacuum.Exterior.ScalarAtlas",
+      "Vacuum.Exterior.Latitude.conformal_profile": "Vacuum.Exterior.PhysicalDamping"
     },
-    "remaining": "The physical cut and its axial representative now follow from the supplied data at small amplitude. Derive the three lower constraints and the divergence defect for both prescriptions. Realize the two-chart shear inverse and outgoing data, all-frame covariance, angular and conormal bounds, characteristic existence and continuation on the physical wedge.",
+    "remaining": "For supplied cuts the metric, shift and scalar constraint are recovered in every physical frame. The conformal prescription supplies the signed coefficient and velocity profile. The projected prescription, lower torsion and expansion equations, all-frame angular and conormal estimates and realization of the characteristic vacuum wedge are still required.",
     "status": "partial"
   },
   "rem:an-alternative-way-to-obtain-local-strips": {
