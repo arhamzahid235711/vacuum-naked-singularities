@@ -1990,8 +1990,7 @@ The background fields of $G_0,\Theta_0$, with $d_0=0$,
 solve the reduced equations on the full cylinder.
 Indeed the trigonometric formulas give a locally flat
 physical metric where $\Theta_0\ne0$, and the identities
-extend over its zero set by continuity. Choose a fixed
-large $T_1$ as below. On $0\le\tau\le T_1$ the background
+extend over its zero set by continuity. Set $T_1=\pi$. On $0\le\tau\le T_1$ the background
 has uniformly spacelike $\tau$ slices and timelike
 $\partial_\tau$. These conditions persist in a fixed
 $C^0$ neighborhood.
@@ -2031,166 +2030,178 @@ particular the reduced solution is uniformly $C^2$ close
 to the background. Only the reduced Cauchy problem here
 uses the extension of its data beyond $K$.
 
-\step{The domain determined by the ball.}
-Set $E_{\rm out}=\Sigma\setminus\mathring K$ and define,
-with the causal relation of the reduced metric,
+\step{Which part of the cylinder is physical?}
+Beyond $K$ the extended Cauchy data need not satisfy any
+constraints. It is therefore necessary to recover the physical
+equations on a region large enough to contain every future
+geodesic up to infinite affine time. We do this using only
+compact sets on which $\Theta$ is bounded below. The sign of one
+component of its gradient is essential.
+
+Identify $K$ with its projection to $\mathbb S^3$. Write
+$U=\partial_\tau$, $F=U\Theta$ and $Y=\nabla_G\Theta$.
+On $[0,\pi]\times K$ the model fields satisfy
 \[
-                \mathcal D=\{\tau>0\}\setminus J^+(E_{\rm out}).
+ \begin{gathered}
+ T=H+\tau,\qquad F_0=-\sin T,\qquad
+ s_0=\tfrac12(\cos T-\cos\rho),\qquad
+ 2s_0+\Theta_0=2\cos T .
+ \end{gathered}
 \]
-Choose $T_1$ so the last full slices lie in $I^+(E_{\rm out})$.
-This choice can be made before taking $\nu$ small. A
-sufficiently small positive round speed in $\tau$ gives
-uniformly timelike curves by the strict timelikeness
-of $\partial_\tau$. The round diameter is $\pi$.
-Follow a spatial path from $E_{\rm out}$ to the desired
-position and then the time field.
+Indeed the last two formulas follow from the trace equation for
+$\Theta_0$ in the cylinder metric. On $K$ the two arctangents
+in MS-5e give $0<H<\pi$, including at the rim. Hence
+$0<T<2\pi$ throughout the compact product. Fix $d_0>0$ so that
+$\sin H$ and $\max(|\sin T|,-\cos T)$ are both at least $3d_0$.
+Take the errors in $F$ and $2s+\Theta$ to be less than $d_0$.
+Then $F<0$ at the base, $F>0$ on the last slice, and
+\begin{equation}\label{eq:conformal-sign}
+ \Theta\ge0,\quad |F|\le d_0 \quad\Longrightarrow\quad s<0 .
+\end{equation}
+In fact $|\sin T|\le 2d_0$ forces $-\cos T\ge3d_0$.
+The gauges at the base give $\Theta=\Theta_0$ on $K$,
+positive in the interior and zero on the rim.
 
-All causal curves parametrized by $\tau$ have a common
-upper bound on spatial speed. Compactness and the limit
-of such curves give closedness of $J^+(E_{\rm out})$ in
-the slab. Each $p\in\mathcal D$ has compact past down
-to $\Sigma$, disjoint from $J^+(E_{\rm out})$. Every
-past-inextendible causal curve of $\mathcal D$ from $p$
-ends on $\mathring K$. Indeed the part of this past with
-$\tau>0$ stays in $\mathcal D$ by transitivity. Bounded
-speed gives an endpoint, and any endpoint above $\Sigma$
-permits continuation.
+Call a point physical if in a neighborhood of it the factor is
+positive, $\Theta^{-2}G$ solves the vacuum equations, and the
+reduced fields agree with their geometric definitions in the
+specified gauges. Use relative neighborhoods at the initial slice.
+This is an open condition in the sense of germs. The interior
+base is physical by local uniqueness for the reduced system.
+The middle identity of (E1) holds on the closure of the
+physical set by continuity.
 
-\step{Recovery of the physical solution.}
-We show that $\Theta>0$ and that the definitions, gauges
-and vacuum equations hold on $\mathcal D$. Fix
-$p\in\mathcal D$. For a sufficiently small $\lambda>0$
-widen the cones using
+On any vertical segment starting at the base, as long as
+$\Theta>0$ and $G(Y,Y)=2\Theta s$, we have $F<0$. At a first
+zero of $F$, \eqref{eq:conformal-sign} would make $Y$ timelike
+and orthogonal to the timelike vector $U$. In particular such
+a segment cannot reach $\tau=\pi$.
+
+On these segments consider any future causal vector $V$ with
+$\dd\tau(V)=1$. These vectors have uniformly bounded spatial
+speed, by compactness of the cylinder and the strict temporal
+margin. Fix constants $S_0,B_0>0$ with $s\le S_0$ and
+$-G(U,V)\le B_0$. For $s\le0$ the vector $Y$ is future causal,
+so $\dd\Theta(V)\le0$. For $s>0$ we have $F<-d_0$.
+With $a=S_0\Theta/d_0$,
 \[
-              G_\lambda=G-\lambda\,\dd\tau^2,\qquad
-              B=J^-_{G_\lambda}(p)\cap\{\tau\ge0\}.
+ G(Y+aU,Y+aU)=2\Theta s+2aF+a^2G(U,U)\le0,\qquad
+ G(U,Y+aU)<0 .
 \]
-The compact set $B$ still meets $\Sigma$ only in
-$\mathring K$. Otherwise a sequence $\lambda\downarrow0$
-and the uniform speed bound would give a limiting
-$G$-causal curve from $E_{\rm out}$ to $p$. On compact
-charts this widening gives a strict margin between the
-two velocity sets.
+Thus $\dd\Theta(V)\le a B_0$. Choose $C>S_0B_0/d_0$ and put
+$w=e^{-C\tau}\Theta$. We have proved the strict inequality
+\begin{equation}\label{eq:physical-clock}
+        \dd w(V)\le -(C-S_0B_0/d_0)w<0
+\end{equation}
+in every normalized future causal direction.
 
-The desired assertions hold near the compact base of $B$
-by uniqueness of the reduced Cauchy problem and the given
-vacuum germs in the chosen gauges. Take the supremum of
-levels up to which they hold on a neighborhood of the
-part of $B$ below the level. All smooth identities already
-valid, in particular (E1), extend to the top of this
-portion by continuity. Every top point is approached
-from earlier levels within $B$ by a short past timelike
-segment. If $\Theta$ vanishes at such a point, (E1)
-makes its gradient null or zero there. Choose a nonzero
-past null tangent annihilated by $\dd\Theta$, parallel
-to that gradient when it is nonzero. Its past null
-geodesic stays in $B$ at earlier levels. Along a
-$G$-affine parametrization we have
+\step{Propagation on compact levels.}
+For $c>0$ consider
 \[
-             \Theta''=-P(\dot\gamma,\dot\gamma)\Theta
+ L_c=\big\{(\tau,x)\in[0,\pi]\times K:
+       w(t,x)\ge c \ \text{for all } 0\le t\le\tau\big\}.
 \]
-with both Cauchy values zero, contradicting positivity
-at earlier levels. Thus $\Theta$ is strictly positive
-on this compact top.
+This is compact, since $t=\alpha\tau$, $0\le\alpha\le1$,
+exhibits it as an intersection of closed sets. If any point of
+$L_c$ were not physical, there would be a first such point
+$q=(\tau_*,x_*)$ by compactness. We have $x_*\in\mathring K$
+and $\tau_*>0$. Its entire earlier vertical segment is physical.
+At $q$ the identity $G(Y,Y)=2\Theta s$ holds and $\Theta>0$,
+so the preceding sign argument applies up to and including $q$.
+In particular $\tau_*<\pi$. By compactness, $F$ remains negative
+on the vertical segments ending at all sufficiently nearby points.
+Membership in $L_c$ there is equivalent to $w\ge c$ at the
+endpoint alone. Indeed a positive final value of $\Theta$ implies
+positivity throughout the segment, on which both $\Theta$ and
+$e^{-C\tau}$ decrease.
 
-We detail the restart at a top point $q$, including
-a point on the lateral boundary of $B$. Take a fixed
-small coordinate box about $q$ with $\Theta$ bounded
-below. At time $\tau(q)-h$, $h>0$ small, take the
-physical spatial metric and second fundamental form
-induced by $\Theta^{-2}G$. In harmonic coordinates
-evolve the reduced physical equations on a smaller
-box with the given lapse and shift on this level and
-their transverse derivatives prescribed by the harmonic
-conditions. This gives a time bounded below independently
-of $h$ by smoothness, positivity and spacelikeness in
-the fixed box. For this local reduced problem the
-constraints need not hold on the whole base. On the
-domain determined by any already physical base patch
-the solution is vacuum, since the harmonic gauge vector
-solves the homogeneous wave equation with zero data by
-the constraints.
 
-On the new solution solve the scalar curvature equation
-for the conformal factor with the existing values and
-normal derivative at the base, and solve the wave map
-equation to $G_0$ with the existing gauge values and
-differential there. These problems have a common positive
-local time by the same smooth bounds. The initial
-metric components agree by the lapse and shift choice,
-so the map may be taken to be the identity to first
-order on the base. It stays invertible on a smaller
-box. On the interior of an already physical base
-patch, two-sided local geometric uniqueness followed by
-uniqueness for the scalar and map equations gives
-agreement of all reduced conformal Cauchy fields,
-including the first normal derivatives of $P,d,s$.
-
-It remains to see why no part of these constructions
-that uses unconstrained physical data can affect $q$.
-In spatial coordinates with $\dd\tau=1$, the compact
-velocity ellipsoid of $G$ at $q$ lies strictly inside
-that of $G_\lambda$. Choose two nested constant
-intermediate ellipsoids with strict margins. On shrinking
-the box these inclusions persist. The new harmonic
-and final metrics have the same initial cones as $G$
-and uniformly bounded first derivatives. Thus for
-small $h$ their causal velocities stay in the smaller
-intermediate ellipsoid on the short domains used here.
-The map and inverse have differential equal to the
-identity at the base and bounded second derivatives.
-Taking images or preimages of the short segments,
-and renormalizing their time speeds, still keeps their
-velocities in the larger ellipsoid.
-
-By convexity, all such past displacements from $q$
-to the base lie in the past straight cone of the
-larger velocities. Its base section is in the interior
-of $B$, since these straight directions are strictly
-$G_\lambda$-timelike and $q\in B$. The inclusion persists
-for a neighborhood of $q$ at each fixed sufficiently
-small $h$. Thus finite speed uses only the already
-physical base data, and uniqueness of the reduced
-conformal problem identifies the solutions near $q$.
-Compactness extends the assertions past the proposed
-stopping level or proves them at the last point $p$.
-This argument needs no uniform physical Cauchy time
-as $p$ approaches the conformal boundary.
-
-\step{Zeros on the future boundary.}
-Let $q$ be on the future boundary of $\mathcal D$ with
-$\tau(q)>0$. By closedness and openness respectively,
+Use coordinates $(\tau,y)$ about $q$. The vectors at $q$ with
+$\dd\tau=1$ that are future causal form a compact convex disk.
+By \eqref{eq:physical-clock} there is a bounded convex open
+enlargement $E$ of this disk in the same affine hyperplane with
+$\dd w_q(V)$ bounded above by a strictly negative constant on
+$\overline E$. Uniformly for $V\in\overline E$ and all sufficiently
+small $h>0$, differentiability gives
 \[
-              q\in J^+(E_{\rm out})\setminus I^+(E_{\rm out}) .
+           w(q-hV)>w(q)\ge c .
 \]
-A causal curve from $E_{\rm out}$ to $q$ must be an
-unbroken null geodesic by the timelike push-up property.
-The same holds up to every intermediate point. Its
-starting point lies on $\partial K$ and its initial
-tangent is the inward future null normal to that edge.
-In fact take a short initial segment in a normal
-neighborhood and vary the starting point on $\Sigma$
-within $E_{\rm out}$. The derivative of the squared
-interval in an allowed direction $Y$ is $-2G(Y,V)$
-for the initial tangent $V$ scaled to unit parameter.
-If the starting point were interior to $E_{\rm out}$,
-all spatial directions would be allowed and one would
-make the segment timelike. At the edge both signs of
-the tangential directions are allowed, forcing
-orthogonality. The outward direction is allowed, forcing
-the spatial part of $V$ to point inward.
+The whole enlarged backward disk at time $\tau_*-h$ lies in
+$L_c$ at earlier time. Every point of it is physical.
 
-Every positive-time point of this segment is a limit of
-$\mathcal D$. Moving it slightly to its timelike past
-places it outside $J^+(E_{\rm out})$, since otherwise
-the segment would yield a timelike relation to $q$.
-The initial normal is parallel to $\nabla_G\Theta$
-by the sign at $\partial K$ in MS-5e and the initial
-gauges. Thus $\Theta$ and its derivative along the
-segment vanish initially. Equation (E1) holds there
-by smooth limits from $\mathcal D$. Its null ODE
-proves $\Theta(q)=0$. We have not required regularity
-of the set of endpoints of the null generators.
+\step{The local comparison at positive factor.}
+Take a fixed small coordinate box about $q$ with $\Theta$ bounded
+below and strictly spacelike slices. At time $\tau_*-h$ take the
+physical spatial metric and second fundamental form induced by
+$\Theta^{-2}G$. In harmonic coordinates evolve the reduced physical
+equations on a smaller box. Use the given lapse and shift on this
+level and their transverse derivatives prescribed by the harmonic
+conditions. Smoothness, spacelikeness and positivity in the fixed
+box give a time bounded below independently of small $h$ at this
+particular $q$. The constraints need only hold on the enlarged
+backward disk. The harmonic gauge vector solves a homogeneous wave
+equation with vanishing data there by the constraints. Thus the
+solution is vacuum on the domain determined by the disk.
+
+On the new solution solve the scalar curvature gauge equation for
+the conformal factor with the existing values and normal derivative
+at the base, and solve the wave map equation to $G_0$ with the
+existing map and differential there. These problems have a common
+positive local time by the same smooth bounds. The initial metric
+components agree by the lapse and shift choice, so the map has
+identity first jet on this base. It stays invertible on a smaller
+box. At each interior point of the disk, two-sided local geometric
+uniqueness fixing the physical initial slice, followed by uniqueness
+for the scalar and map equations, gives equality of all reduced
+conformal Cauchy data. This includes the first normal derivatives of
+$P,d,s$, since the fields agree on germs.
+
+
+To check the domains of dependence, choose two nested open
+ellipsoids between the compact disk at $q$ and $E$, with strict
+inclusions of their closures. In a small box the normalized causal
+velocities of $G$ lie in the smaller ellipsoid. The harmonic
+physical metric and its conformal rescaling have the prescribed
+initial cones, with uniformly bounded first derivatives. Their
+velocities on the short comparison regions also lie in the smaller
+ellipsoid after shrinking the box and $h$. The map and its inverse
+have uniformly bounded second derivatives and identity differential
+at the base. After applying either and normalizing the time component
+again, velocities lie in the larger ellipsoid. Every backward
+causal segment, including a concatenation across the comparisons,
+has its average velocity in this convex enlargement. Uniform speed
+excludes a lateral exit for sufficiently small $h$. A past curve
+ending before the base has a limit in the box and continues.
+Consequently every past-inextendible causal curve from $q$ in
+these local problems reaches the enlarged base disk. The strict
+margins give the same conclusion on a neighborhood of $q$ for
+each fixed sufficiently small $h$. Finite speed and uniqueness
+of the reduced evolution now give a physical germ at $q$,
+a contradiction.
+
+\step{The open future and its boundary.}
+Retain precisely
+\[
+ \mathcal D=\big\{(\tau,x)\in(0,\pi]\times K:
+     \Theta(t,x)>0\ \text{for all }0\le t\le\tau\big\}.
+\]
+Together with its initial copy of $\mathring K$, this set is
+$\bigcup_{c>0}L_c$ by compactness of each segment. It is therefore
+physical. The strict history condition is open by compactness of
+$0\le\alpha\le1$, and the sign test excludes the last slice.
+Each segment has $\Theta(t,x)\ge\Theta(\tau,x)$ for $0\le t\le\tau$.
+Taking limits with $t=\alpha\tau$ gives this inequality on the
+closure as well. Any limit with positive factor belongs to
+$\mathcal D$ or its physical base. Every future boundary point
+has $\Theta=0$, including any degenerate tip.
+
+Parametrize a past-inextendible causal curve in $\mathcal D$ by
+$\tau$. Bounded speeds give a limit in the compact cylinder.
+By \eqref{eq:physical-clock} the value of $w$ can only increase
+towards the past, so the limit has positive factor. At positive time
+this gives an interior endpoint and continuation. The only possible
+past endpoint is therefore on $\mathring K$.
+
 
 \step{All future null geodesics in $\mathcal D$.}
 Fix any interior point and any nonzero future null tangent
@@ -2209,7 +2220,7 @@ The right side is bounded. The time speed is consequently
 bounded above and away from zero along this geodesic,
 with constants allowed to depend on the initial tangent.
 The geodesic ODE gives continuation at any interior limit.
-Since the final time slices are outside $\mathcal D$,
+Since its time coordinate is bounded,
 the unphysical geodesic reaches the future boundary in
 a finite parameter interval. If $b$ is its limiting
 parameter, the smoothness and boundary value just proved

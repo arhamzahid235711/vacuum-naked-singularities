@@ -3,237 +3,994 @@
 
 \section{GC-024c--e. The long completion}
 
+We first specify the full cone in the geometric and affine
+marking used for the approximation. There are three distinct
+choices to keep track of. The terminal condition for the
+auxiliary shear is imposed on an early outgoing sheet. The
+physical cone to be marked crosses the resulting solution
+on a later outgoing sheet. Finally one must choose its
+continuation beyond the old regular interval. We make that
+last choice using only the reference solution, before any
+of the final fillings.
+
 \subsection{GC-024c. Actual old sheet, collar and clocks}
 
-Write $r=-u$, $\rho=v/r$ for the old positive ratio and $r_*=a_0^2$, $a_0=\underline v$. The exterior auxiliary problem starts at $u=-1$. On that initial sheet use $W=v^\kappa\Omega=1$ and set, in the RSR chart,
+\step{The two outgoing sheets.}
+Use the undilated optical parameters $u,v$ and put
 \[
-\begin{aligned}
+       r=-u,\qquad \rho=v/r,\qquad a_0=\underline v,\qquad
+                                                    r_*=a_0^2 .
+\]
+The auxiliary exterior starts on $u=-1$. There take
+$W=v^\kappa\Omega=1$ and the profile of GC-028c,
+\[
+ \begin{aligned}
  (\rho\partial_\rho+\mathscr L_{g_0,B}-2\kappa)H_*
-   &=\nabla_0\widehat\otimes\eta_0+\eta_0\widehat\otimes\eta_0-
-                C_0 S_{g_0} B/4,\qquad H_*(a_0)=0,\\
+     &=\nabla_0\hh\eta_0+\eta_0\hh\eta_0-\tfrac14 C_0 S_{g_0}B,\qquad
+                                                 H_*(a_0)=0,\\
  (\Omega^{-1}\hat\chi)_{AB}
-   &=(H_*)_{C(A}(g_0^{-1})^{CD}\gamma_{B)D}.
-\end{aligned}
+     &=(H_*)_{C(A}(g_0^{-1})^{CD}\gamma_{B)D}.
+ \end{aligned}
 \]
-The last formula uses the actual symmetrization with factor $1/2$; it is trace free for $\gamma$. Start the area and metric equations at $v=0$ with $g_0,C_0$. On the incoming face use the homogeneous data from the common interior, including the geometric torsion equation of GC-028 (2). All these equations, the terminal condition, and the power and affine coordinates commute with every \emph{fixed angle-only} diffeomorphism above. The old solution can therefore be built in the raw marking and read in the final chart.
+We average the two permutations in parentheses. Contraction
+with $\gamma^{-1}$ gives $\tr_{g_0}H_*=0$.
+Use $g_0,C_0$ at $v=0$ to start the angular metric and
+area equations. The incoming face carries the homogeneous
+interior data with the geometric torsion equation of GC-028
+(2). These equations, the terminal condition and the power
+and affine parameter changes commute with any fixed angle-only
+diffeomorphism. Thus one can construct the wedge in the
+original marking and then express it in the selected chart.
 
-Use GC-010, GC-017b--d, GC-018 at any prescribed finite order on
+
+For any required finite order, apply GC-010, GC-017b--d
+and GC-018 on
 \[
-    -1\le u<0,\qquad 0\le v\le a_0,\qquad v/r\le a_0^{-1}.
+             -1\le u<0,\qquad 0\le v\le a_0,\qquad
+                                            v/r\le a_0^{-1}.
 \]
-For the estimates at the outermost regular endpoint one uses one-sided limits, or extends the initial data a little past $v=a_0$ by the same regular equations. The choice $a_0^{-1}$ is a fixed finite ratio after choosing $a_0$, before decreasing $\epsilon$. These cover the near ranges needed for \S{}8 (RSR 2437--69, 2531, 3380 and 3660ff), up to regular endpoints. The estimates, including the $C^1$ affine gluing, integrable second transverse derivative, high tangential regularity, nonflat cell and regular vertex, use the same actual interior on $v<0$. For a separately specified geometric construction it suffices to have the structural profile in GC-016a (1) with the specified terminal value, prescribed $W$, incoming homogeneity, local regularity and the common marked affine junction. They force this same right hand side and hence the identical old characteristic data, by GC-016a. Coincidence of the auxiliary solutions in that class follows from GC-001 on lower rectangles. In particular there is no assumption that mere values of the leading asymptotics determine a complete auxiliary solution.
+Use one-sided regular limits at the outer endpoints, or
+continue the initial data slightly beyond $v=a_0$ by the
+same regular equations. Here $a_0^{-1}$ is a fixed ratio
+bound chosen before the final smallness of $\epsilon$.
+This is the near range needed for RSR \S{}8, compare
+lines 2437--69, 2531, 3380 and 3660ff. We use the actual
+same $v<0$ interior for the regular vertex, the $C^1$
+affine junction with integrable second transverse derivative
+and high tangential regularity, and the nonflat cell in
+MS-R2.
 
-The original physical cone is \textbf{$u=-a_0^2=-r_*$}, not $u=-1$. This is the sheet at RSR lines 3733--36, 3757, 3773 and 4312--15. Put
+For comparison with a supplied geometric construction
+on this wedge, one may instead require the structural
+equation GC-016a (1), the same terminal condition and
+$W$, incoming homogeneity, the trace regularity there
+and the common homogeneous marked affine junction.
+By GC-016a these fix the constant on the right hand side
+and hence both characteristic data. For equality of
+solutions we require the GC-001 class on compact lower
+rectangles in the regularized power gauge, as furnished
+by GC-018 for the constructed wedge. The comparison then
+gives equality throughout the wedge. Leading asymptotic
+values alone would leave the auxiliary problem undetermined.
+
+The physical cone is $u=-r_*$. This is the sheet of
+RSR lines 3733--36, 3757, 3773 and 4312--15. Make the
+constant dilation
 \[
-        U=u/r_*,\qquad V_R=v/r_*,\qquad g_{\rm new}=r_*^{-2}g_{\rm old}.
+        U=u/r_*,\quad V_R=v/r_*,\qquad
+                                g_{\rm new}=r_*^{-2}g_{\rm old}.
 \]
-On the auxiliary spatial face $U+V_R=0,\ 0<V_R\le48$, one has $r=v\le48a_0^2$ and $\rho=1$. Choose $a_0<1/100$, so $48a_0^2<a_0/2$, with a fixed relative margin. This proves coverage including a two-sided regular scaled collar of every punctured annulus. Even on $u=-r_*$ through $V_R=48$, $\rho\le48<a_0^{-1}$. The larger auxiliary spatial face is already inside the near problem. The far theorem is a separate issue concerning $v/r\to\infty$ and the infinite outgoing end. In particular, a post-truncation existence statement with $r\le r_*$ cannot by itself supply the auxiliary larger ball. In the physical earlier part one keeps $-1\le U<0,\ U\le V_R\le -U$, with regular axis and homogeneous interior, just as in GC-017e.
+On the auxiliary spatial section $U+V_R=0$,
+$0<V_R\le48$, we have $r=v\le48a_0^2$ and $\rho=1$.
+Take $a_0<1/100$ so $48a_0^2<a_0/2$ with a relative
+margin. Each punctured annulus has a regular collar
+on both sides. Even along $u=-r_*$ through $V_R=48$
+we have $\rho\le48<a_0^{-1}$.
 
-Use $\xi$ for the original marked direction at the regular vertex and $F$ for the fixed map taking final angular labels to that marking. Until the shift change the old angular coordinates of the ray are $F^{-1}\xi$. The affine variable with zero at the crossing of $v=0$ is
-$z=\int_0^v\Omega^2(u,w,\theta)\,dw$.
-At $u=-r_*$ the marked vertex clock with zero at the vertex is
+
+Thus the larger punctured spatial ball already occurs
+in the near construction. We need it before restricting
+the earlier spacetime to
 \[
- \Lambda_H(\xi)=r_*^{-1}\int_{-r_*}^0\Omega^2(-r_*,w,F^{-1}\xi)\,dw,\qquad
- \Lambda(\xi,v)=\Lambda_H(\xi)+r_*^{-1}z(-r_*,v,F^{-1}\xi).
+                      -1\le U<0,\qquad U\le V_R\le -U ,
 \]
-Here $\Omega\to1$ at the axis and the Cartesian marking is $C^1$ in the regular chart, by GC-027g, or GC-023 and GC-015. The velocity in the new metric is the normalized marked one, with no free additional boost. A power parameter $v^{1-2\kappa}$ or $v^{1-2\kappa}/(1-2\kappa)$ is neither of these clocks in general. In either reparametrization $\Omega^2dv$ is invariant. The $z$ used here is precisely SR lines 6426--29, 6495--6500 after identifying angular labels and the constant dilation.
+with the regular axis and homogeneous interior of
+GC-017e. A theorem on $r\le r_*$ alone would not supply
+this larger ball. The far evolution concerns instead
+unbounded positive ratios and the infinite outgoing end.
 
-Use the shift change with initial angles on $u=-v$ from RSR lines 3677--3705. In the new angular labels $\theta=\Theta_v(\xi)$ along $u=-r_*$, throughout and after the overlap $a_0/2\le v\le a_0$,
+\step{The true marking and affine origins.}
+Let $\xi$ be the direction at the regular vertex.
+Write $F$ for the fixed change from the selected old
+angular chart to the marked directions. Thus a ray has
+old outgoing Lie label $\omega=F^{-1}\xi$. In the first
+prescription use $\omega=\xi$ after pulling back by the
+actual $\Theta$ of GC-027. In the second take
+$\omega=\Theta(\xi)$ in the conformal chart. In a
+supplied realization use its own change as in GC-023
+or GC-037. These choices can all be made while keeping
+the Cartesian charts of the spatial repair fixed.
+
+Before the shift change the lapse-renormalized parameter
+vanishing on the incoming cut is
 \[
- \partial_v\Theta_v(\xi)=b^{\rm out}(v,\Theta_v(\xi)),\qquad
- l(v,\xi)=\partial_v(r_*\Lambda)=\Omega^{2}(v,\Theta_v(\xi)).
+                  z(u,v,\omega)=\int_0^v\Omega^2(u,w,\omega)\,dw .
 \]
-The affine generator is $\Omega^{-2}(\partial_v+b^{\rm out})$ in old units. The nonaffinity coefficient is $\omega=-\tfrac12\Omega^{-1}(\partial_v+b^{\rm out})\log\Omega$ in the conventions of RSR lines 498, 663, 4278. Retaining instead the different coefficient at line 3741 together with the same Raychaudhuri equation is incompatible with general varying lapse, as checked in GC-028d. The angle flow and inverse on this compact old overlap are $O_\gamma(\epsilon)$ close to the identity in any prescribed finite mixed order by the regular estimates of GC-010 and GC-027h and the small fixed chart map. For the estimates through the endpoint one can extend a regular family a short way by a bounded finite-order extension at $a_0$, or keep a slightly larger regular vacuum overlap.
-
-\subsection{GC-024d. A fixed extension with exactly round \emph{physical} terminal spheres in the shifted old coordinates}
-
-Here is an explicit option for the free interval in the construction at RSR lines 3771--79. Besides the usual regularity and positive limiting area slope, it makes every positive angular derivative in the estimate at line 3779 vanish on the tail, even when norms and contractions are read as round. The option works for general controlled compact overlaps; no axial simplification is needed.
-
-Use the old units until the end of this construction. In marked directions write
+The marked clock vanishing at the physical vertex is
 \[
- \Theta_v^*\gamma^{\rm out}=R(v,\xi)^2 c(v,\xi),\qquad
-       \det_q c=1,\qquad s=r_*\Lambda,\quad \partial_v s=l>0 .
+ \begin{aligned}
+ \Lambda_H(\xi)&=r_*^{-1}\int_{-r_*}^0\Omega^2(-r_*,w,F^{-1}\xi)\,dw,\\
+ \Lambda(\xi,v)&=\Lambda_H(\xi)+r_*^{-1}z(-r_*,v,F^{-1}\xi).
+ \end{aligned}
 \]
-Thus $R$ is the area radius \textbf{density per marked direction}, with background $v+r_*$. In particular $s$ is the old marked affine length. The affine constraint in the $v$-clock is
+At the axis $\Omega\to1$ and the Cartesian marking is
+$C^1$ in the regular chart by GC-027g, or GC-023 and
+GC-015. This gives the normalized velocity in the
+dilated metric, as checked again in GC-028d. The power
+coordinates $v^{1-2\kappa}$ and $v^{1-2\kappa}/(1-2\kappa)$
+generally differ from both of the preceding clocks.
+The one-form $\Omega^2dv$ along each generator is
+invariant under either reparametrization. The parameter
+$z$ is that of SR lines 6426--29, 6495--6500 after the
+fixed change of angles and the constant dilation.
+
+
+\step{Shifted coordinates on the overlap.}
+Use the shifted angles of RSR lines 3677--3705 with
+initial values on $u=-v$. Denote the angle of direction
+$\xi$ on $u=-r_*$ by $\Theta_v(\xi)$ in this system,
+and put $s=r_*\Lambda$. Throughout and beyond the
+overlap $a_0/2\le v\le a_0$ the shift and lapse equations
+are
+\[
+     \partial_v\Theta_v(\xi)=b^{\rm out}(v,\Theta_v(\xi)),\qquad
+                  l(v,\xi)=\partial_v s=\Omega^2(v,\Theta_v(\xi)).
+\]
+In old units the affine generator is
+$\Omega^{-2}(\partial_v+b^{\rm out})$ and the Ricci
+coefficient is
+$-\tfrac12\Omega^{-1}(\partial_v+b^{\rm out})\log\Omega$
+in the conventions of RSR lines 498, 663 and 4278.
+GC-028d verifies these formulas and the discrepancy
+with line 3741.
+
+On this compact overlap the angle flow and inverse are
+$O_{\gamma,a_0}(\epsilon)$ close to the identity through
+the prescribed mixed orders. Indeed the regular estimates
+of GC-010 apply with the consistency cancellation of
+GC-027h. At the direct fixed points the required lower
+input size $d$ is $O_\gamma(\epsilon)$. For the supplied
+profiles use the $O(E)$ bounds of GC-023 and
+$E\lesssim_\gamma\epsilon$, together with GC-037 in
+the second case. The same cancellation uses only the
+geometric corner and frozen transport equations with
+$W_0=1$. The small fixed angular map preserves the bounds.
+All constants for the regular extension below may depend
+also on $a_0$ and the fixed derivative orders.
+
+\subsection{GC-024d. A fixed extension with round physical terminal spheres}
+
+\begin{proposition}[Choice of the free extension]
+For either prescription there is a continuation of the
+shifted data on the \emph{entire} overlap with a positive
+limiting area slope in every marked direction. In the
+shifted old coordinates the physical spheres are exactly
+round on $v\ge2$, and the free conformal representative,
+lapse and shift there are $(q,1,0)$. The profile satisfies
+the regular completion conditions of UE-006.
+\end{proposition}
+
+
+\begin{proof}
+The construction works for general controlled overlaps,
+without imposing an axial condition on the extension.
+Use the old units until the final dilation. Write
+\[
+        \Theta_v^*\gamma^{\rm out}=R(v,\xi)^2 c(v,\xi),\qquad
+                  \det_q c=1,\qquad \partial_v s=l>0 .
+\]
+Thus $R^2$ is the area density per marked direction
+relative to $q$, with model value $(v+r_*)^2$.
+For affine length $s$ the expansion and mixed shear
+are $2R_s/R$ and $c^{-1}c_s/2$. Writing affine
+Raychaudhuri in the $v$-clock gives
 \[
  R_{vv}-(\partial_v\log l)R_v+
-      \tfrac18\operatorname{tr}[(c^{-1}c_v)^2]R=0.                 \tag{3}
+                         \tfrac18\tr[(c^{-1}c_v)^2]R=0.          \tag{3}
 \]
-This follows from $\theta_s=2R_s/R,\ \hat\chi_s^{\ \#}=c^{-1}c_s/2$ and the null Raychaudhuri equation. All initial values used here are from the actual old overlap; in particular the initial $R_v$ is fixed. All constants below may depend on the chosen $a_0$ and derivative orders.
+In particular \emph{both} $R$ and $R_v$ at the starting
+cut are prescribed by the genuine solution.
 
-On $a_0/2\le v\le a_0$ keep the exact $c,l,\Theta_v$. Extend $\log(q^{-1}c)$, $\log l$ and the vector $Y_v$ defined by $\Theta_v(\xi)=\exp^q_\xi Y_v(\xi)$ using any bounded finite-order extension followed by a cutoff so they vanish on a neighborhood of $v\ge1/2$, until the later changes below. The first logarithm is pointwise symmetric trace free; preserve this condition in the extension. All three have the stated high mixed-order $O_\gamma(\epsilon)$ smallness by \S{}c. Bounded extensions at a regular endpoint can be constructed as finite linear combinations of reflected and dilated copies, with coefficients matching derivatives by the nonsingular Vandermonde system, and cutoff at a fixed distance. Choose their order above every required order. These extensions give a positive lapse and a family of diffeomorphisms. Solve (3) through $v_1=1/2$. The pair
+\step{Preparing the intermediate cut.}
+Keep $c,l,\Theta_v$ on $a_0/2\le v\le a_0$. Since
+$\Theta_v$ is close to the identity, write
+$\Theta_v(\xi)=\exp^q_\xi Y_v(\xi)$. Extend
 \[
- R_1=R(v_1,\cdot),\quad A_1=R_v(v_1,\cdot)
+                   \log(q^{-1}c),\qquad \log l,\qquad Y_v
 \]
-differs from $(v_1+r_*,1)$ by $O_\gamma(\epsilon)$ in as many fixed angular orders as needed, by finite-interval ODE estimates with the given initial overlap values. At this step $l=1,\ c=q,\ \Theta_{v_1}=\mathrm{Id}$ on a neighborhood of the cut.
-
-To arrange the area slope in the final \textbf{raw} angle chart, take an integer $m$ larger than all desired orders by a fixed reserve and $m>3$. Vary a small mean-zero $f\in H^{m+2}(q)$. Let
+from that interval and cut off to zero near and beyond
+$v_1=1/2$ until the modifications below. For a bounded
+finite-order extension use a linear combination of fixed
+reflected dilations at $a_0$, the coefficients matching
+the jets by a Vandermonde system, followed by a cutoff
+at fixed distance. Preserve symmetry and zero trace in
+the first expression. All three have small high mixed
+derivatives. This gives a positive lapse, a normalized
+positive metric and a family of diffeomorphisms. Solve
+(3) to $v_1$. Finite-interval ODE estimates give
 \[
- \Theta=\exp^q_\xi\nabla_q f(\xi),\qquad
- \Theta^*dA_q=J\,dA_q,\qquad c_\Theta=J^{-1}\Theta^*q .
+  R_1=R(v_1,\cdot)=v_1+r_*+O_\gamma(\epsilon),\qquad
+  A_1=R_v(v_1,\cdot)=1+O_\gamma(\epsilon)
 \]
-Here and below the exponential is the pointwise sphere exponential. $J$ is positive and has mean one, since $\Theta$ is an orientation-preserving diffeomorphism. Let $\chi(v)$ be a fixed smooth step from zero near $v\le v_1$ to one near $v\ge1$. In this interval use
+at the required angular orders. On a neighborhood of
+$v_1$ we have $l=1,c=q,\Theta_v=\mathrm{Id}$.
+
+
+\step{Making the slope round in the shifted coordinates.}
+Choose an integer $m>3$ with the reserve of MS-0 and
+vary a small mean-zero $f\in H^{m+2}(q)$. Set
 \[
- \Theta_v=\exp^q_\xi(\chi(v)\nabla_q f(\xi)),\quad
- c=q\exp\!\left[\chi(v)\log(q^{-1}c_\Theta)\right],\quad l=1.
+ \Theta_\infty(\xi)=\exp^q_\xi\nabla_q f(\xi),\qquad
+ \Theta_\infty^*dA_q=J\,dA_q,\qquad
+                  c_\infty=J^{-1}\Theta_\infty^*q .
 \]
-Use the same final angle and metric for $v\ge1$. All expressions defining $c,c_v,J$ depend smoothly on $f$ from $H^{m+2}$ to $H^m$ by the Sobolev algebra property and the chain rule in smooth local charts. There is no composition with $f$-dependent reparametrizations in this step. The slope $A=A(f;R_1,A_1)=R_v(1,\cdot)$ obtained by (3) is smooth into $H^m$ by the Banach algebra ODE or its absolutely convergent finite-interval integral series. At $f=0$ its derivative in $f$ is zero because $c_v=0$ there and the source is quadratic in $c_v$.
-
-Write $\langle\cdot\rangle$ for the round mean. Solve
+Here $\Theta_\infty$ denotes the final change of labels,
+independently of the earlier alignment $\Theta$. The
+Jacobian $J$ is positive
+and has mean one by the diffeomorphism property.
+On $[v_1,1]$ take a smooth step $\chi$ from zero
+near $v_1$ to one near $1$, and put
 \[
-               J-\frac{A^2}{\langle A^2\rangle}=0 .              \tag{4}
+ \begin{aligned}
+ \Theta_v(\xi)&=\exp^q_\xi(\chi(v)\nabla_q f(\xi)),\\
+ c&=q\exp[\chi(v)\log(q^{-1}c_\infty)],\qquad l=1 .
+ \end{aligned}
 \]
-This smooth map into $H^m$ of mean zero vanishes at the flat data and $f=0$. Its derivative in $f$ there is $\Delta_q$, an isomorphism on the mean-zero spaces. The ordinary Banach implicit function theorem yields $\|f\|_{H^{m+2}}=O_\gamma(\epsilon)$, hence $A=\alpha\sqrt J$, where the constant $\alpha=\langle A^2\rangle^{1/2}=1+O_\gamma(\epsilon)>0$. This proof works with $m$ arbitrarily large but fixed, and uses only the regular compact outgoing data. All solutions and derivatives invoked on the compact interval are true ordinary mixed derivatives, by (3), the finite-regularity extension, and the construction of $\chi$.
+Keep the terminal angle and conformal metric for $v\ge1$.
 
-Take $\beta_0=r_*$, and let $B_1=R(1)-A$. On $v>1$ fix a smooth unit-integral bump $h$ supported in $(5/4,7/4)$. Set
+The maps to $c,c_v,J$ are smooth from $H^{m+2}$ to
+$H^m$ by the chain rule and the Sobolev algebra
+property. There is no composition with an unknown
+inverse at this step. Equation (3), a linear ODE in
+the Banach algebra, makes
+$A(f;R_1,A_1)=R_v(1,\cdot)$ smooth into $H^m$.
+Equivalently use the absolutely convergent integral
+series on this fixed interval. Since $c_v=0$ at
+$f=0$, differentiation of the quadratic coefficient
+there gives $D_f A=0$.
+
+With $\langle\cdot\rangle$ denoting round mean, solve
 \[
-             l=1+h(v)\frac{\beta_0\sqrt J-B_1}{A}.
+                       J-\frac{A^2}{\langle A^2\rangle}=0 .       \tag{4}
 \]
-Its defect is $O_\gamma(\epsilon)$, so it is positive. The conformal class is already constant on each generator in this interval. By (3), $R_v/l=A$ there. Consequently for $v\ge2$
+The left side takes values of mean zero. At the flat
+data and $f=0$ it vanishes. The first variation of
+the Jacobian is $\dv_q\nabla_q f$ in direction $f$,
+so the derivative of (4) in the potential is the
+isomorphism $\Delta_q:H^{m+2}_0\to H^m_0$ on mean-zero
+spaces.
+
+
+The implicit function theorem now gives
+$\|f\|_{H^{m+2}}=O_\gamma(\epsilon)$. Since $A$ is
+close to one,
 \[
-            R=\sqrt J\,(\alpha v+\beta_0),\qquad
-            \gamma^{\rm out}=(\alpha v+\beta_0)^2 q,\qquad
-            \Omega=1,\quad b^{\rm out}=0 .                     \tag{5}
+             A=\alpha\sqrt J,\qquad
+             \alpha=\langle A^2\rangle^{1/2}
+                             =1+O_\gamma(\epsilon)>0 .
 \]
-In the first expression the functions are in the marked labels. The second expression is in the final shifted raw labels, since $c_\Theta=J^{-1}\Theta^*q$. Using $\beta_0=r_*$ makes the flat limiting construction exactly the background. In particular the correction does not require a non-small constant lapse bump. The entire calculation fixes free data as functions of the reference alone.
+For instance use $m=m_f=\mathcal D+8$ and the old
+mixed orders through $m_f+10$ of MS-0. The terminal
+Jacobian and normalized metric lie in
+$H^{m_f}\subset C^{m_f-2}$. Differentiating in $v$
+uses only the fixed interpolation and (3). The reserve
+allows the angular and clock changes below and two
+further derivatives for curvature, leaving $\mathcal D$
+ordinary orders in the continued data.
 
-Define the raw shift and lapse throughout by $b^{\rm out}=\partial_v\Theta_v\circ\Theta_v^{-1}$ and $\Omega^2=l\circ\Theta_v^{-1}$. Recover $\gamma^{\rm out}$ by pushing $R^2 c$ forward. To present this \textbf{as free conformal data} choose a smooth positive scalar $P(v)$, equal to one on the entire original overlap and $\alpha v+\beta_0$ on $v\ge2$, interpolating by a fixed logarithmic cutoff. Set $\hat\gamma^{\rm out}=P^{-2}\gamma^{\rm out}$. This agrees with the old metric on the original overlap, and $\hat\gamma^{\rm out}=q$ on the tail. Even though this description of the representative uses an already computed $R$, it is fixed before solving any spacetime problem. Re-solving (3) with this representative gives exactly the same solution by uniqueness. Its scalar conformal multiplier in RSR is $P$.
-
-On the compact old interval all fields and their derivatives to any preassigned finite order are controlled, and the angular derivatives of the defects from angle-independent multiples of the round background are $O_\gamma(\epsilon)$. This follows first from the marked estimates and then by differentiating $\Theta_v^{-1}$ and the pushforward, with the order reserve. The same bounds hold for $\operatorname{tr}\chi,\hat\chi,\alpha_{\mathrm{Weyl}}$ by the metric evolution and shear transport identities, costing at most two further $v$ derivatives. Thus the positive angular derivative estimates at RSR lines 3775 and 3779 hold for this particular construction on the compact interval, even with the extra $v^{2j}$ factors. On $v\ge2$ every differentiated term there vanishes exactly by (5), since $\hat\chi,\alpha_{\mathrm{Weyl}}$ vanish and the expansion is $2\alpha/(\alpha v+\beta_0)$. A different display, RSR line 3753, includes a global zeroth-order $L^2$ bound for the \emph{full} metric and lapse. It cannot hold if read as full physical area and physical contraction (even the constant lapse has unbounded norm), or if read as round area and round contraction of the full growing physical metric. We use the bounded normalized components or simply each finite interval for ordinary local existence, never such a global unweighted condition.
-
-Finally return to the marked variables. With $s=v+r_*d(\xi)$ on the tail one has $\Lambda=v/r_*+d(\xi)$, $d=1+O_\gamma(\epsilon)$ for fixed $a_0$. In the dilated metric,
+\step{Fixing the intercept by the lapse.}
+Let $\beta_0=r_*$, put $B_1=R(1)-A$ and choose a smooth
+unit-integral bump $h$ supported in $(5/4,7/4)$. For
+$v>1$ take
 \[
- c_\infty=J^{-1}\Theta^*q,\qquad
- \phi=R/r_*=A\Lambda+B,\qquad A=\alpha\sqrt J,\quad
- B=A\big(\beta_0/(\alpha r_*)-d\big).
+                       l=1+h(v)\frac{\beta_0\sqrt J-B_1}{A} .
 \]
-Generally $c_\infty\ne q$ and the marked slope $A$ is not a constant. This is compatible with the longer variant. On the regular marked interval beginning in the old crossing collar and extending through $L_b+2$, e.g. $L_b=3/r_*+4$, the clock is strictly increasing and its deviation from $v/r_*+1$ is small through all required finite orders. On the compact interval the estimates follow by differentiating $s(v,\xi)$, its inverse and the metric. On the tail use the last displays directly. Hence $c-q$ in $C^{87}$ and $\phi-\Lambda$ in $C^{86}$ are small there, $c$ is constant along each generator for $\Lambda\ge L_b$, and the slope is positive. This verifies the UE-006 longer-profile data with the true marked directions, with no use of the far spacetime theorem.
-
-\subsection{GC-024e. Equality of the whole marked data, and the precise comparison with a second realization}
-
-Select the interior and fixed charts in GC-027f or GC-027i, or use the supplied interior of GC-023, the auxiliary old problem in \S{}c, and the free data in \S{}d, all before any approximation. This defines an actual geometric matching prescription with the same old cone and pre-truncation, and satisfies the earlier source requirements in Part I of the MS manuscript by GC-010, GC-011, GC-015, GC-017b--e, GC-018 and GC-023. The only invocation of \S{}e of GC-017 is through the true crossing germ and its normalization. Its short continuation and (F) are not retained. The earlier piece is the \textbf{same vacuum spacetime} from the homogeneous interior, through the common affine junction and up to the spatial face. In particular the crossing has a two-sided vacuum neighborhood using the actual regular auxiliary solution. The free choice (5) is one admissible late end, with its specific generator labels and affine parameter. Any other controlled choice of the shifted raw data satisfying the longer variant can replace \S{}d if fixed and verified separately.
-
-Now suppose there is a second geometric RSR realization obtained with the same interior, identification, structural earlier prescription and the very same chosen $(\hat\gamma^{\rm out},\Omega,b^{\rm out})$. The earlier equality is immediate if that auxiliary solution itself is used, or follows as in \S{}c under the weaker structural profile and regularity assumptions there. In particular the two initial values of $R,R_v$ at the regular overlap coincide. The shift and lapse ODEs give identical $\Theta_v,\Lambda$ for every $v$ and every generator. The determinant-normalized $c$ is then identical, since the normalized conformal class is fixed by $\Theta_v^*\hat\gamma^{\rm out}$. Uniqueness of (3) gives identical $R$ on every finite interval and hence on the entire sheet. Relabeling the old angles by the common fixed $F$ and using the original Cartesian vertex normalization on both sides gives equality as marked affine tensors for all $\xi,\Lambda$, including the vertex and the singular cut. Angular derivatives of the clock do not affect pullbacks of the intrinsic metric because its radical is the generator. In particular this is an identity of the \emph{whole} marked data and labels, not just of asymptotic invariants.
-
-For MS-R4 assume the second realization has the classical positive-$v$ double-null product, with at least $C^8$ metric in compatible $C^9$ charts to every finite point of the later mixed data surface. These are regular $v>0$ regions since the spatial puncture is omitted. The original positive-side regularity statement in RSR's Theorem 1 gives this with sufficiently large order, provided one is using its actual geometric product. The shifted overlap and its inverse and the two clock ODEs give the $C^7$ marking with full rank up to finite points there. The two-sided spatial neighborhoods up to the crossing already lie in the auxiliary solution. The later finite part of the cone lies on $u=-r_*$. The open later portion is
+Its deviation is $O_\gamma(\epsilon)$, so the clock
+speed remains positive. Since $c_v=0$, (3) gives
+$R_v/l=A$. Integrating the bump changes the intercept
+from $B_1$ to $\beta_0\sqrt J$. Thus for $v\ge2$
 \[
-             -r_*<u<0,\qquad v>-u .
+ \begin{gathered}
+       R=\sqrt J\,(\alpha v+\beta_0),\qquad
+                        \gamma^{\rm out}=(\alpha v+\beta_0)^2 q,\\
+              \Omega=1,\qquad b^{\rm out}=0 .
+ \end{gathered}                                                      \tag{5}
 \]
-If a power coordinate $\dot v$ is used then $v$ here is its monotone inverse. For any $p$ there, every past-directed causal segment staying in that portion obeys
+Here $R$ is in the marked labels, and $\gamma^{\rm out}$
+is in the final shifted labels since
+$c_\infty=J^{-1}\Theta_\infty^*q$. The value $\beta_0=r_*$
+makes the flat limiting prescription exactly the model.
+
+
+\step{The prescribed raw data.}
+Set
 \[
-        -r_*\le u\le u_p<0,\qquad
-                0<-u_p\le -u\le v\le v_p.
+       b^{\rm out}=\partial_v\Theta_v\circ\Theta_v^{-1},
+       \qquad \Omega^2=l\circ\Theta_v^{-1},\qquad
+       \gamma^{\rm out}=(\Theta_v^{-1})^*(R^2c).
 \]
-Both $u$ and $v$ are nonincreasing. On the compact product with these bounds all coordinate transition and inverse sphere metric norms are bounded. The angular speed is bounded by $C_p(|\dot u|+|\dot v|)$ by the double-null causal inequality, including either shift. Thus there is a unique limit for every past-inextendible curve in the attached compact rectangle. An interior endpoint permits continuation. The only remaining endpoints are the spatial face $v=-u$, the outgoing sheet $u=-r_*$, or their common corner. The bounds exclude the puncture, future $u=0$, infinite $v$, the axis, and the old singular edge $v=0$. This verifies the full causal condition of MS-R4, not just the case of generators.
+Choose a smooth positive scalar $P(v)$ equal to one on
+the original overlap and to $\alpha v+\beta_0$ for
+$v\ge2$, interpolating with a fixed logarithmic cutoff.
+Prescribe
+\[
+                   \hat\gamma^{\rm out}=P^{-2}\gamma^{\rm out}.
+\]
+This raw representative is exactly the old metric
+throughout the overlap and $q$ on the tail. It uses
+the already computed $R$ but is fixed before the later
+spacetime problem. Re-solving the constraint gives the
+same $R$ by uniqueness, with scalar multiplier $P$ in
+the notation of RSR.
+
+On the compact old interval the angular derivatives
+of the deviations from angle-independent multiples of
+the round model are $O_\gamma(\epsilon)$. This follows
+by differentiating the inverse map and pushforward
+with the indicated reserve. Metric evolution and shear
+transport give the same statement for $\tr\chi,\hat\chi$
+and $\alpha_{\rm Weyl}$, using at most two further
+$v$ derivatives. Hence the positive angular derivative
+bounds of RSR lines 3775, 3779 hold on this interval,
+including the factors $v^{2j}$. On $v\ge2$ the
+differentiated terms vanish by (5), even with round
+measure and contractions. In particular $P$ is radial,
+$\hat\chi,\alpha_{\rm Weyl}$ vanish and
+$\tr\chi=2\alpha/(\alpha v+\beta_0)$.
+
+A different display at RSR line 3753 includes a global
+zeroth-order $L^2$ bound on the full metric and lapse.
+For physical contraction and area the norm of even the
+unit lapse grows without bound. With round contraction
+and area the full growing physical metric has unbounded
+norm. We use ordinary local estimates on finite intervals
+or bounded normalized components only.
+
+
+\step{Returning to the marked variables.}
+On the tail write $s=v+r_*d(\xi)$, so
+$\Lambda=v/r_*+d(\xi)$ with $d=1+O_\gamma(\epsilon)$
+at fixed $a_0$. In the dilated metric
+\[
+ \begin{aligned}
+  c_\infty&=J^{-1}\Theta_\infty^*q,\qquad
+                             \phi=R/r_*=A\Lambda+B,\\
+  A&=\alpha\sqrt J,\qquad
+                    B=A\big(\beta_0/(\alpha r_*)-d\big).
+ \end{aligned}
+\]
+Neither $c_\infty=q$ nor constancy of the marked slope
+is needed. Starting at the old crossing collar take
+the regular interval through $\Lambda=L_b+2$ with
+$L_b=3/r_*+4$. Differentiation of $s(v,\xi)$, its
+increasing inverse and the metric on the finite portion,
+followed by the exact tail formulas, gives
+\[
+ \|\Lambda-v/r_*-1\|_{C^{87}}
+        +\|c-q\|_{C^{87}}+\|\phi-\Lambda\|_{C^{86}}
+                                       \le C_{\gamma,a_0}\epsilon .
+\]
+Use $(v/r_*,\xi)$ in the first norm and $(\Lambda,\xi)$
+in the last two. For $\Lambda\ge L_b$ the tail has begun
+on every ray. The slope is strictly positive by the
+finite-interval estimates and the formula for $A$.
+This proves the longer-profile conditions of UE-006
+without a far spacetime theorem.
+\end{proof}
+
+\subsection{GC-024e. Whole marked data and comparison with a second realization}
+
+Choose the interior and angular identification of GC-027f
+or GC-027i, or the supplied interior of GC-023 or GC-037.
+Use the auxiliary problem of \S{}c and fix the regular
+completion of \S{}d before any final approximation. The
+hypotheses concerning the earlier region in MS-0 follow
+from GC-010, GC-011, GC-017b--e and GC-018 with the
+direct cap estimates or, for the supplied solutions,
+GC-015 and the stated individual bounds. We use
+GC-017e only through the true crossing germ and its
+normalization. Neither its shorter continuation nor (F)
+is used here.
+
+
+The same vacuum spacetime extends from the homogeneous
+interior through the common affine junction to the
+spatial face. The genuine regular auxiliary solution
+provides a two-sided neighborhood of the crossing.
+One may use a separately fixed shifted profile in
+place of \S{}d if it satisfies the longer variant of
+UE-006, including the clock bounds and any additional
+orders claimed for the product.
+
+\begin{lemma}[Equality in marked affine coordinates]
+Let a second geometric realization use the same
+interior, angular identification, earlier prescription
+and shifted triple
+$(\hat\gamma^{\rm out},\Omega,b^{\rm out})$.
+Assume the same auxiliary solution or the structural
+and regularity hypotheses of \S{}c. Then the two
+marked affine metrics agree on the entire physical cone.
+\end{lemma}
+
+\begin{proof}
+The earlier portions coincide by construction or by
+the comparison in \S{}c. In particular $R,R_v$ agree on
+the regular overlap. The two shift and lapse equations
+give exactly the same $\Theta_v$ and $\Lambda$ on each
+ray. The normalized pullback of
+$\Theta_v^*\hat\gamma^{\rm out}$ fixes $c$ independently
+of the chosen positive scalar representative. Equation
+(3) therefore gives identical $R$ on every finite
+interval. Changing cuts from $v$ to $\Lambda$ adds only
+radical directions to the angular variations. With the
+common change $F$ and the original Cartesian velocity
+normalization this gives identical marked tensors in
+$(\Lambda,\xi)$ everywhere, including the singular
+cut and, by the regular limits, the vertex.
+\end{proof}
+
+\begin{lemma}[The past condition of MS-R4 in product coordinates]
+Suppose the second realization has a classical positive-$v$
+double-null product with $C^8$ metric in compatible $C^9$
+charts to every finite point of the later mixed data
+surface. Assume the preceding whole-data identification
+and the common regular spatial collars. Then its later
+region satisfies the comparison hypotheses of MS-R4.
+\end{lemma}
+
+
+\begin{proof}
+The positive-side regularity stated in RSR Theorem 1,
+lines 193--215, supplies this regularity at sufficiently
+large order for an actual product having the stated
+properties. This observation does not specify its data.
+Here every finite point under consideration has $v>0$,
+since the spatial puncture is omitted. The shifted overlap
+and inverse, the two clock ODEs and the positive speed
+give the full-rank $C^7$ marking to the finite boundary.
+The two-sided spatial neighborhoods up to the crossing
+belong to the common earlier solution.
+
+In the undilated variables the open later region is
+\[
+                       -r_*<u<0,\qquad v>-u .
+\]
+Undo any increasing power change on $v>0$. For any point
+$p$ of this region each past-directed causal curve from
+$p$ stays, up to its first encounter with a face, in
+\[
+            -r_*\le u\le u_p<0,\qquad
+                         0<-u_p\le-u\le v\le v_p .
+\]
+Indeed both optical coordinates are nonincreasing.
+On this compact product with the faces attached, the
+inverse cut metric and the transition norms are bounded.
+The causal inequality in either shift convention gives
+\[
+               |\dot\omega|_q\le C_p(|\dot u|+|\dot v|).
+\]
+The total variation in angle is finite and its tail
+tends to zero. Hence there is a unique endpoint.
+An interior endpoint allows continuation. The remaining
+possibilities are the spatial face $v=-u$, the outgoing
+sheet $u=-r_*$ or their corner. In particular the
+puncture, $u=0$, infinite $v$, the axis and $v=0$
+are all excluded. This proves the required condition
+for every past-inextendible causal curve.
+\end{proof}
+
+MS-R4 gives inclusion under these hypotheses and equality
+under its additional maximality assumption. For the
+stronger comparison on a common full product see MS-R5.
+The free-data identity alone implies neither maximality
+nor general uniqueness through the rough crossing.
 
 \section{GC-028d--f. The exterior identification}
 
 \subsection{GC-028d. Shifted physical sheet and complete marked data}
 
-The old wedge of GC-010, GC-018 covers $-1\le u<0,\ 0\le v\le a_0,\ v/(-u)\le a_0^{-1}$, through its regular endpoints by one-sided limits or slight extension. For $a_0<1/100,\ r_*=a_0^2$, all the spatial face $u=-v,\ 0<v\le48r_*$ and its relative regular collars are inside, since $48r_*<a_0/2$. This larger auxiliary ball is part of the \textbf{near} construction, even though the final physical restriction is $u\ge-r_*$. The physical design cone is exactly $u=-r_*$. On it the original solution is kept all the way from its true vertex through $0\le v\le a_0$, including the whole overlap $a_0/2\le v\le a_0$ of RSR line 3773. Even the upper endpoint has ratio $a_0^{-1}$. No far theorem is needed to provide this segment.
+We verify the sign conventions, affine normalization and
+actual inputs of the preceding construction in each
+prescription. This will also give the data used in the
+regular double-null comparison.
 
-Let $\omega$ denote the old angular label as selected in \S{}c. Thus $\omega=\xi$ in prescription 1 and $\omega=\Theta(\xi)$ in prescription 2. Define shifted angles $P(u,v,\omega)$ by
+
+\step{The shifted gauge.}
+Keep $u=-r_*$ from the true vertex through $v=a_0$,
+including the entire overlap of RSR line 3773. As checked
+in GC-024c, the older wedge covers both this interval
+and the pre-truncation spatial ball up to $48r_*$. Use
+the selected old Lie labels $\omega$ there. In the
+first prescription $\omega=\xi$, incorporating the
+earlier fixed angular pullback, and in the second
+$\omega=\Theta(\xi)$. Set
 \[
- (\partial_u+b)P=0,\qquad P(-v,v,\omega)=\omega .
+              (\partial_u+b)P=0,\qquad P(-v,v,\omega)=\omega .
 \]
-This is exactly the change at RSR lines 3681--87. Every incoming characteristic used on the overlap travels within $1\le v/r\le1/a_0$ and $r\ge r_*$, with regular high mixed bounds on this compact interval. The shifted outgoing vector is $D_o=\partial_v+b^o$ where $b^o=\partial_vP\circ P^{-1}$ and $b^o|_{u=-v}=-b$. The metric is $-4\Omega^2du\,dv+\gamma^o_{AB}(dP^A-b^{oA}dv)(dP^B-b^{oB}dv)$ in symmetric notation. Thus $g_{vA}=-b^o_A,\ g_{vv}=|b^o|^2$, directly fixing the two signs in RSR lines 3718--19. Also $[\Omega e_3,\Omega e_4]=(\partial_u b^o)\cdot\partial_P$, so the angular projection of $[e_3,e_4]$ involves $\Omega^{-2}$ as well. The propagation $\partial_u b^o=4\Omega^2\zeta^\sharp$ at line 3691 is correct. The shift change, its inverse and the old fields through the overlap differ from the corresponding flat model by $O_{\gamma,a_0}(\epsilon)$ in all chosen mixed orders, by the lower quantitative estimates of GC-027, the consistency cancellation there and ordinary differentiated transport on a fixed compact interval. A fixed angle map in these estimates also differs from the identity by $O_\gamma(\epsilon)$ at the required lower orders.
+Here $P=P(u,v,\omega)$ is a map of angular coordinates,
+unrelated to the radial scalar representative in GC-024d.
+This is the transport of RSR lines 3681--87. On the
+overlap the entire incoming trajectory satisfies
+$1\le v/r\le a_0^{-1}$ and $r\ge r_*$. The regular
+estimates, including the lower-order consistency
+cancellation of GC-027h, give $O_{\gamma,a_0}(\epsilon)$
+deviations for the old fields there. Differentiating
+the compact-interval transport gives the same estimates
+for $P$, its inverse and the new coefficients, allowing
+a derivative for the shift and the fixed angular change.
 
-Write $\Lambda=s/r_*$ for the marked affine parameter after the common dilation, with $s$ physical length from the old vertex. There is no additional boost. Indeed the proper centre time is $-2\rho$ and $u=-\rho$. The unit normalized ray direction at the vertex is $K=T+\xi$, so $g(K,\partial_u p)=-2$. The same pairing with the generator variation remains constant along the ray by differentiation, even across the joined front. Since $-2\nabla u$ has precisely this pairing, $K=-2\nabla u$ on the ray. Hence on the unshifted portion
-\[
- s_H=r_*\Lambda_H=\int_{-r_*}^{0}\Omega^2(-r_*,w,\omega)\,dw,
- \qquad s=s_H+\int_0^v \Omega^2(-r_*,w,\omega)\,dw .
-\]
-The interior integral uses the actual opposite optical coordinate of GC-027g. It may equally be defined as the normalized length to the front, which is intrinsic. The power-coordinate change preserves $\Omega^2dv$. The controlled regular crossing and its marking give $s=r_*+v+O_{\gamma,a_0}(\epsilon)$ on its compact collar in the chosen lower mixed orders.
-
-For the whole remaining old sheet define $\Psi_v(\xi)$ by its overlap values $P(-r_*,v,\omega)$, continued by the outgoing shift. Then
-\[
- \partial_v\Psi_v=b^o(v,\Psi_v),\qquad
- l:=\partial_v s=\Omega^2(v,\Psi_v),\qquad
- \Psi_v^*\gamma^o=R^2 c,\qquad \det_q c=1 .
-\]
-Here the angular pullback at fixed $v$ uses the marked unit sphere. Since $-2\nabla u=\Omega^{-2}D_o$, the vector $e_4=\Omega^{-1}D_o$ has nonaffinity $e_4\log\Omega$, so
-\[
- \omega_{\rm Ric}=-\tfrac12\Omega^{-1}D_o\log\Omega.
-\]
-This restores the coefficient at RSR line 3741 in the convention of lines 498,663,4278 and the Raychaudhuri equation at line 3745. In marked variables the invariant equation is
-\[
- R_{vv}-\partial_v(\log l)R_v+
-                    \tfrac18\operatorname{tr}[(c^{-1}c_v)^2]R=0. \tag{5}
-\]
-Indeed the affine shape endomorphism has trace $2R_s/R$ and trace-free part $c^{-1}c_s/2$. The two initial values $R,R_v$ in (5) are the actual ones on the overlap. The two inconsistent versions of $\omega_{\rm Ric}$ with the same Raychaudhuri equation would force $D_o\log\Omega=0$ wherever the expansion is positive. General shifted profiles impose no such condition.
-
-In either prescription make the \textbf{same rule} for the free continuation as in GC-024d, applied to that prescription's actual overlap. To see exactly which inputs are needed there, extend the logarithms of $c,l$ and the small displacement of $\Psi_v$ to their model values near $1/2$ by bounded extension with cutoff. Equation (5) gives $(R_1,A_1)=(R(1/2),R_v(1/2))$ close to $(1/2+r_*,1)$. On $[1/2,1]$ use the mean-zero potential $f$ and interpolated diffeomorphisms of GC-024d, with $\Psi_\infty=\exp^q\nabla f,\ \Psi_\infty^*dA_q=J\,dA_q$ in area-form notation, and final $c_\infty=J^{-1}\Psi_\infty^*q$. The derivative of $R_v(1)=A$ in $f$ at zero vanishes by the quadratic term in (5), while the derivative of $J$ is $\Delta_q$. The mean-zero inverse therefore yields $J=A^2/\langle A^2\rangle$, with $H^{m+2}$ potential for $H^m$ data. The small lapse bump on $(5/4,7/4)$ in GC-024d then enforces $R=\sqrt J(\alpha v+r_*)$ for $v\ge2$, with $\alpha=\sqrt{\langle A^2\rangle}$. The actual shifted metric is $(\alpha v+r_*)^2q$ there. Dividing the computed metric by $P_0(v)^2$, where $P_0=1$ through the overlap and $P_0=\alpha v+r_*$ for $v\ge2$, gives exactly a raw representative equal to the old metric throughout the overlap and to $q$ on the tail. Here $P_0$ is only this chosen scalar, unrelated to the front connection coefficient. The shifted lapse and shift are $1,0$ there. Thus RSR lines 3773--75 are met for this chosen free input. The differentiated quantities in line 3779 vanish on the tail and obey the required smallness on the compact interval by the regular mixed bounds, allowing two more $v$ derivatives for curvature. No uniform unweighted bound on a growing physical metric with round contractions as in line 3753 is used.
-
-Since $s=v+r_*d(\xi)$ on this tail, the \textbf{marked} area density is $R/r_*=A\Lambda+A(1/\alpha-d)$, with $A=\alpha\sqrt J>0$; $c_\infty$ need not be round. The mixed-order smallness and $C^{87},C^{86}$ marked bounds through any fixed dilated compact interval, e.g. $L_b+2$ with $L_b=3/r_*+4$, follow exactly as in GC-024d. The same reasoning with a separately fixed profile requires its own verified bounds, but the whole-data identity is independent of choosing this special tail.
-
-For any second realization with the same actual earlier piece and shifted \textbf{free} input, $P$ on the overlap is the same, so the ODEs determine the same $\Psi_v,s$ for every finite $v$. The determinant-normalized pullback of the same raw representative fixes $c$, independently of its scalar multiplier. Equation (5) fixes the same $R$. Angular derivatives of the change of cuts $v=v(\Lambda,\xi)$ add only radical directions to the induced metric. The entire induced metric in the fixed $(\Lambda,\xi)$ marking therefore agrees exactly. This proves the equality needed by MS-R4, including finite cuts far beyond the compact interval of the gluing. The earlier piece itself agrees by construction or by the stronger structural comparison in GC-024c. Full comparison of later classical developments additionally uses the collared regularity and causal hypotheses of GC-024e. On the old positive-$v$ double-null product, every past curve from an interior point remains until it hits a data face inside $-r_*\le u\le u_p<0,\ 0<-u_p\le -u\le v\le v_p$. Monotonicity of $u,v$ and the angular causal speed bound by $C_p(|\dot u|+|\dot v|)$ give a single endpoint there. The only possible past faces are $u=-r_*$, $v=-u$, and their corner. Maximality is a separate condition for surjectivity. Equality of prescribed marked data alone does not imply maximality or uniqueness through a rough crossing.
-
-
-\subsection{GC-028e. Canonical gauge for compact mixed-rectangle comparison}
-
-Assume the MS-R1 limit in the future of the spatial face with its ordinary $C^{10}$ regularity on closed finite regular collars, and use the old positive optical coordinate $v$ (dilated as needed) on its outgoing cone. The condition is the \textbf{actual} $v$-clock of \S{}d at every finite cut, not the clock $\Lambda-1$ outside the initial collar. The near optical coordinate agrees at the spatial face by its prescription and the local eikonal equation. In fact on the face $v=-u$ its restriction is the original $v$, so the future ingoing null normal with this spatial restriction is uniquely determined by the choice of sign. The nearby eikonal flow therefore agrees with the old one. The interior and exterior clocks on the cone agree on a common regular open interval. Beyond the shift change, keeping the old $v$ makes $\Lambda=v/r_*+d(\xi)$ on the far tail of GC-024d, with derivative unchanged and zero physical nonaffinity there. A constant rescaling of units at the conformal join does not introduce an angular derivative in this affine derivative. The inverse $v=v(\Lambda,\xi)$ is strictly increasing on every generator. For a prescribed alternative profile the analogous statement requires its own verified clock bounds.
-
-Suppose the emitted cones from the spatial collar supply the full outgoing optical product $u=-\rho,\ v>0,\ \omega\in S^2$ in the regular later portion, with the level $u=-r_*$ exactly the boundary cone. Here $\omega$ is the original outgoing Lie label, transported along the rays, taken in the same fixed sphere chart on both sides of the intended comparison. In case 2 this means either using the conformal labels on both sides or pulling both back to $\xi$ using the same fixed $\Theta$. The angles in the parallel gauge or the shifted outgoing gauge are \textbf{not} used directly as those Lie labels. On the whole regular exterior the metric in the resulting product is necessarily
+In the new chart the outgoing vector is
+$D_o=\partial_v+b^o$, where
+$b^o=\partial_v P\circ P^{-1}$. Differentiating the
+diagonal condition gives $P_v=P_u=-b$ there. Completing
+the square gives
 \[
  g=-2\Omega^2(du\otimes dv+dv\otimes du)
-       +\gamma_{AB}(d\omega^A-b^Adu)(d\omega^B-b^Bdu).
+          +\gamma^o_{AB}(dP^A-b^{oA}dv)(dP^B-b^{oB}dv).
 \]
-Indeed $\partial_v$ is along the outgoing null normal and orthogonal to the cut. The two optical equations and completion of the square then give this form. In the affine chart $K=-2\nabla u=\Omega^{-2}\partial_v$ is the actual marked tangent on the boundary as shown in \S{}d. For example equality at any regular point in the earlier segment determines that normalization on the rest of the generator by the affine equation. The physical $u,v$ here are both old undilated units, so its lapse satisfies $\Omega^2=ds/dv$, or equivalently $\Omega^2=d\Lambda/d(v/r_*)$. Equality of metric data on the left boundary in this comparison therefore includes the lapse, even after the old shifted angle change. There is no assumption that the affine clock alone fixes an arbitrary continuation of a nonaffine coordinate.
-
-For a point $(u_p,v_p)$ in the retained physical bounded-ratio wedge with $v_p>0,\ -r_*\le u_p<0$, use
+Thus $g_{vA}=-b^o_A$ and $g_{vv}=|b^o|^2$. These are
+the signs required by RSR line 3687 in place of those
+in lines 3718--19. With
+$e_3=\Omega^{-1}\partial_u,\ e_4=\Omega^{-1}D_o$,
 \[
- [-r_*,u_p]\times[c,v_p]\times S^2,\qquad
-                 0<c<\min(v_p,-u_p).
+   [\Omega e_3,\Omega e_4]=(\partial_u b^o)\cdot\partial_P,
+   \qquad [e_3,e_4]^\top=\Omega^{-2}(\partial_u b^o)\cdot\partial_P .
 \]
-The entire rectangle is in the old wedge by monotonicity of $v/(-u)$. It lies in the new exterior product as well, taking its earlier portion from the original spacetime. At $v=c$ the whole segment is strictly earlier, so $b,\gamma,\Omega$ agree there, as does the corner torsion by a common regular neighborhood. At $u=-r_*$ the prescribed $\gamma,\Omega$ agree by \S{}d and the preceding calculation, all the way through the genuine overlap. The lapse on each compact rectangle has a positive lower bound and the angular metric is uniformly positive definite. No point lies on a singular characteristic or at the puncture. Thus these are precisely the face data of GC-001, not just an equality of induced degenerate tensors lacking a lapse.
+Consequently the torsion convention at line 3723 gives
+$\partial_u b^o=4\Omega^2\zeta^\sharp$ as at line 3691.
 
-For the regularity threshold, a parallel-chart $C^{10}$ metric is sufficient. In coordinates $(y,v,\vartheta)$ where $N=-2\nabla v=\partial_y$, the Hamiltonian for $y=F(v,\vartheta)$ is the metric expression
+
+\step{The affine speed.}
+The proper centre time is $-2\rho$ at $u=-\rho$,
+so a ray launched with $K=T+\xi$ has pairing
+$g(K,\partial_u p)=-2$ with the vertex variation.
+Along the ray let $X$ be the corresponding generator
+variation at fixed affine distance and direction. Then
 \[
-      F_v=-g^{yy}+2g^{yA}F_A-g^{AB}F_AF_B
-                      \quad\text{at }y=F .
+             K\,g(K,X)=g(K,\nabla_XK)=\tfrac12 Xg(K,K)=0 .
 \]
-The same identity holds in the $x$-chart and conformal metric since $N=-2\bar\nabla x$. It avoids a regularity loss from writing a separately propagated frame. The characteristic ODE uses first derivatives of the Hamiltonian. Starting in the regular collar with the ample fixed order, both the flow and the projected generator marking are $C^9$ on compact regular ranges, including the parameter $\rho$. At the optical join the charts are related by the actual regular collar isometry. A $C^2$ isometry between $C^{10}$ metrics is $C^{11}$ by the transformation equation for the Christoffels. Thus the same threshold suffices across the join. With the invertibility of the graph projection and $\partial_\rho F\ne0$, the resulting change and inverse are $C^9$, the transformed metric $C^8$ and the Ricci coefficients $C^7$. In particular the angular $H^7$ requirement of GC-001 is met, including one-sided values at the boundary. Applying it on each of the rectangles proves exact coincidence with the old canonical auxiliary spacetime throughout the bounded-ratio wedge, including regular endpoints by continuity. This proof compares only common gauges on strictly regular finite rectangles. It neither identifies two different prescribed profiles nor applies a classical comparison theorem across the rough front.
+Across the junction this pairing is continuous by the
+common affine first jet. Since $-2\nabla u$ is parallel
+to the outgoing direction and has the same pairing,
+it equals $K$. In particular, with undilated affine
+distance $s=r_*\Lambda$,
+\[
+ \begin{aligned}
+ s_H=r_*\Lambda_H&=\int_{-r_*}^{0}\Omega^2(-r_*,w,\omega)\,dw,\\
+ s&=s_H+\int_0^v\Omega^2(-r_*,w,\omega)\,dw
+ \end{aligned}
+\]
+on the original unshifted sheet. In the first integral
+use the actual opposite optical coordinate of GC-027g
+or of the supplied solution. Equivalently use the
+intrinsic normalized distance to the front. The
+power-coordinate change preserves the integrand as
+a one-form. The regular crossing bounds and the
+marking give $s=r_*+v+O_{\gamma,a_0}(\epsilon)$ on its
+fixed collar through the necessary mixed orders.
+
+For the remainder of the cone write
+$\Psi_v=\Theta_v$ of GC-024c. Start at the actual
+overlap values $P(-r_*,v,\omega)$ and continue with
+the prescribed outgoing shift. Hence
+\[
+ \partial_v\Psi_v=b^o(v,\Psi_v),\qquad
+ l=\partial_v s=\Omega^2(v,\Psi_v),\qquad
+                \Psi_v^*\gamma^o=R^2 c,\quad \det_q c=1 .
+\]
+Here the pullback uses the unit \emph{marked} sphere.
+The affine generator $\Omega^{-2}D_o$ makes the
+nonaffinity of $e_4$ equal to $e_4\log\Omega$.
+Therefore
+\[
+                \omega_{\rm Ric}=-\tfrac12\Omega^{-1}D_o\log\Omega .
+\]
 
 
-\subsection{GC-028f. Verification of the product used in \S{}e}
+This is the normalization at RSR lines 498, 663, 4278
+for the equation at line 3745. Indeed with
+$\theta_s=2R_s/R$ one has $\tr\chi=\Omega\theta_s$
+and $\hat\chi^\#=\Omega c^{-1}c_s/2$ in the Lie basis.
+Inserting these and $ds=l\,dv$ into that equation gives
+\[
+         R_{vv}-(\partial_v\log l)R_v+
+                           \tfrac18\tr[(c^{-1}c_v)^2]R=0.         \tag{5}
+\]
+Using instead the coefficient at line 3741 in the
+same equation would force $D_o\log\Omega=0$ wherever
+the expansion is positive. General shifted data carry
+no such restriction. We use the geometric equation
+(5) with the actual initial $R,R_v$.
 
-This gives the remaining application details of GC-026c on the future side, including the compactified slab. Use the dilated units $r_*=1$ in this subsection. Denote the desired old outgoing levels by $U=-\rho$, $0<\rho\le1$. In the near future chart write $v$ for the given positive optical parameter and $y$ for the affine coordinate with $y=-v$ on the spatial face, $u=y-f$ for its front-shifted value. The old $U$ is not identified with this $u$. Use the smooth \textbf{relative} collar of the spatial face, including the extended corner, and the inherited optical identification just established. The old labels on this collar exist at every scale by the actual old auxiliary wedge and the ordinary local Cauchy uniqueness there. Take $h>0$ fixed small with the whole strip $1\le v/\rho\le1+2h$ inside that collar for the graphs, and $1+2h<V_0$ inside the near chart. The bounds with an order reserve on that collar are scaled $C^j$ perturbations of the flat identification. The restriction to $\rho\le1$ is made only after using the corner collar. The boundary $C$ on the retained regular portion is precisely the ray family $U=-1$ there.
+\step{Which free extension is retained.}
+In each prescription apply GC-024d to \emph{its own}
+actual overlap in the assigned labels. A round elliptic
+choice need not commute with an arbitrary angular change.
+With $J$ the Jacobian of the terminal
+$\Psi_\infty=\exp^q\nabla_q f$, the construction solves
+$J=A^2/\langle A^2\rangle$ and then chooses the small
+lapse bump giving $R=\sqrt J(\alpha v+r_*)$ on
+$v\ge2$. In particular the shifted physical metric is
+$(\alpha v+r_*)^2q$. The raw representative equal to
+the genuine data throughout the overlap and to $q$ on
+the tail, together with the corresponding lapse and
+shift, realizes RSR lines 3773--75. The positive angular
+derivatives at line 3779 vanish there and satisfy the
+bounds on the compact portion by the two additional
+$v$ derivatives. We do not use the global unweighted
+condition at line 3753.
 
-Launch at $v_i=(1+h)\rho$. The graph $u=F_\rho(v,\vartheta)$ at $v_i$ has
+In the marked variables the corresponding identities are
+\[
+ \Lambda=v/r_*+d(\xi),\quad c_\infty=J^{-1}\Psi_\infty^*q,\quad
+     R/r_*=A\Lambda+A(1/\alpha-d),\qquad A=\alpha\sqrt J .
+\]
+For a separately fixed profile the mixed regularity
+and clock bounds must be checked on that profile.
+The whole-data comparison in GC-024e holds independently
+of this special tail, since (5) and both ODEs use only
+the identical overlap and the identical free triple.
+
+
+\subsection{GC-028e. Canonical gauge for comparison on regular rectangles}
+
+\begin{proposition}[Agreement on the retained wedge]
+Use the limit of MS-R1 with its $C^{10}$ metric on
+compact regular pieces and collars. On the boundary
+cone use the old optical parameter $v$ of \S{}d through
+every finite cut, with the constant changes of units
+at the joins. Suppose the outgoing null levels entering
+from the spatial collar supply a full regular optical
+product $-r_*\le u<0$, $v>0$, with transported generator
+labels and level $u=-r_*$ equal to the boundary cone.
+Then the metric in this gauge is $C^8$ on compact regular
+rectangles and agrees with the original auxiliary
+solution wherever that solution is retained.
+\end{proposition}
+
+The product hypothesis means that the graph
+characteristics of \S{}f exist over all the indicated
+levels with invertible angular projection and nonzero
+transverse label derivative. We shall prove it using only
+the MS-R1 bounds and the given local collars.
+
+\begin{proof}
+\step{Coincidence of the optical clocks.}
+On the spatial face $u=-v$ the restriction of the
+near optical coordinate is exactly the old $v$ by its
+prescription. The future-increasing root determines
+the normal covector there. The associated eikonal
+flows coincide on a common regular neighborhood, in
+particular on an open interval of the cone near the
+crossing. On the rest of the prescribed cone the clock
+is still the actual $v$. On the far tail of GC-024d
+we therefore have $\Lambda=v/r_*+d(\xi)$ with constant
+derivative along each generator and zero physical
+nonaffinity. The angular offset contributes nothing
+to this derivative. An arbitrary continuation by the
+simpler clock $\Lambda-1$ in scaled units would lose
+the identification. For an alternative profile use its
+own verified increasing inverse $v(\Lambda,\xi)$.
+
+Choose the same fixed sphere chart on both sides of
+the comparison and Lie transport the labels $\omega$
+along the outgoing rays. In case 2 either keep both
+conformal labels or pull both back to $\xi$ by the same
+fixed $\Theta$. The parallel-gauge angles and the
+shifted outgoing angles must first be changed to these
+Lie labels.
+
+
+Here $\partial_v$ is tangent to the outgoing generator
+and orthogonal to the cuts. The remaining optical equation
+and completion of the square yield
+\[
+ g=-2\Omega^2(du\otimes dv+dv\otimes du)
+        +\gamma_{AB}(d\omega^A-b^Adu)(d\omega^B-b^Bdu).
+\]
+On $u=-r_*$ the identity
+$K=-2\nabla u=\Omega^{-2}\partial_v$ propagates from
+the regular common interval along the entire generator
+by affinity. Since $u,v$ here are undilated physical
+parameters, this says
+\[
+                     \Omega^2=ds/dv=d\Lambda/d(v/r_*).
+\]
+In particular the prescribed metric and \emph{clock}
+fix the canonical lapse on this face even after the
+shift change.
+
+\step{Regularity of the coordinates.}
+To count derivatives use the metric in the parallel
+chart $(y,v,\vartheta)$, $N=-2\nabla v=\partial_y$.
+The Hamiltonian for a null graph $y=F(v,\vartheta)$ is
+\[
+           F_v=-g^{yy}+2g^{yA}F_A-g^{AB}F_AF_B
+                                      \quad\text{at }y=F .
+\]
+Indeed $g^{yv}=-1/2$ and $g^{vv}=g^{vA}=0$.
+The same formula holds in the $x$-chart with the
+conformal metric since $N=-2\bar\nabla x$. This
+calculation avoids the cost of a separately propagated
+frame. The characteristic ODE takes one derivative of
+the Hamiltonian. With the available initial regularity
+on the spatial collar, the flow and its generator
+marking therefore have nine continuous derivatives
+on compact regular pieces, including the launch label.
+At the optical join the two charts are related on an
+actual open overlap. A $C^2$ isometry between $C^{10}$
+metrics is $C^{11}$ by the Christoffel transformation
+law and induction. With the stated nondegeneracy the
+coordinate map and inverse are $C^9$, the new metric
+$C^8$ and the Ricci coefficients $C^7$. This gives
+the angular $H^7$ regularity of GC-001, including at
+the one-sided regular boundaries.
+
+
+\step{The two initial faces.}
+For $-r_*\le u_p<0,\ v_p>0$ in the retained
+bounded-ratio wedge take
+\[
+      [-r_*,u_p]\times[c,v_p]\times\Sph,\qquad
+                              0<c<\min(v_p,-u_p).
+\]
+It is contained in the old wedge by the order of
+$v/(-u)$, and in the new product by adjoining its
+earlier portion from the original spacetime. The
+entire lower face is strictly before the spatial
+section. Hence $b,\gamma,\Omega$ agree there, and
+the common regular neighborhood gives equality of
+corner torsion. On the left face the prescribed
+$\gamma$ and the lapse just computed agree throughout,
+up to the regular endpoint of the common overlap.
+The lapse and cut metric have positive lower bounds
+on the compact rectangle. No point lies at the
+spatial puncture or on a singular characteristic.
+These are exactly the data and regularity of GC-001.
+It gives equality on each rectangle and hence throughout
+the retained wedge, including regular endpoints by
+continuity.
+\end{proof}
+
+The comparison was entirely within a common regular
+gauge. It does not identify distinct continuations
+or use classical uniqueness across a rough front.
+
+\subsection{GC-028f. Construction of the full regular product}
+
+\begin{proposition}
+The MS-R1 development with the retained earlier region
+has the optical product required in GC-028e. Each outgoing
+level carries the generator labels transported from its
+old spatial collar, with no zero angular or transverse
+Jacobian at a finite regular point.
+\end{proposition}
+
+\begin{proof}
+Use dilated units with $r_*=1$ in this proof. Write
+$U=-\rho$, $0<\rho\le1$, for the desired old outgoing
+levels. In the near future chart use the given positive
+optical coordinate $v$, affine coordinate $y=-v$ on
+the spatial face and front-shifted value $u=y-f$.
+Here $u$ and $U$ have different meanings.
+
+\step{Launch at a regular ratio.}
+Use the regular relative collar of the spatial face,
+including the extended corner, with the optical
+identification at the beginning of GC-028e. This uses
+only the old auxiliary wedge and ordinary local Cauchy
+uniqueness at the relevant scale. In the collar the
+coordinate maps are scaled $C^j$ perturbations of their
+flat values with the required spare orders.
+
+
+Choose $h>0$ small and fixed with
+$1\le v/\rho\le1+2h$ inside this collar for all the
+graphs, and $1+2h<V_0$. Use the extension across the
+regular corner before restricting to $\rho\le1$.
+The retained boundary $C$ is the level $U=-1$ there.
+
+Start the graph $u=F_\rho(v,\vartheta)$ at
+$v_i=(1+h)\rho$. In the following estimates $e$ is the
+small geometry bound. The collar gives at launch
 \[
  F_\rho=-\rho+O(e\rho),\qquad
  \partial_\rho F_\rho|_v=-1+O(e),\qquad
- \|d_\vartheta\log(-F_\rho)\|_{C^1}\le C e .
+             \|d_\vartheta\log(-F_\rho)\|_{C^1}\le Ce .
 \]
-These follow by the regular collar bounds at the model ratio, with the derivative at \textbf{fixed} $v$. In particular $w_i=|F_\rho|/v_i\le c_1<1$ with strict margin fixed before $e$. GC-026c applies with $t=\log(v/v_i)$ and gives through the join
-\[
- w_i e^{-(1+Ce)t}\le w\le w_i e^{-(1-Ce)t},\qquad
-   R=|d\log(-F_\rho)|+|\nabla d\log(-F_\rho)|\le C e\,e^{t/32}.    \tag{6}
-\]
-The $w_i$ here are read along the characteristics, with a common positive lower bound. For $v<1$, the spatial face is at $-v-f$ with $|f|/v=O(e)$; the strict upper margin on $w$ excludes contact. For $v\ge1$ the other boundary is the actual outward null graph of $C$, initially below every graph with $\rho<1$. This strict order holds at a launch with $v_i>1$ by the old common collar, and at $v=1$ for a graph already launched by the spatial bound. On a compact regular band the difference of two classical graph solutions obeys a scalar transport equation with bounded zero-order coefficient by interpolation of their arguments in the same Hamiltonian. Before their first contact the intermediate values of the transverse coordinate lie in the allowed graph domain, and all derivatives are bounded near that boundary since it is regular. Strict order persists, excluding a first contact. At $\rho=1$ the actual graph is used directly and coincides by regular characteristic uniqueness. At fixed $v$, the derivative $\partial_\rho F_\rho$ obeys the linearized graph transport, so remains strictly negative at every finite point, including by a one-sided variation at the boundary. Bounds (6) exclude a finite projection caustic by GC-026c. These arguments provide the barriers needed for that continuation, without assuming an extension beyond the omitted front.
+The parameter derivative here is at fixed $v$.
+Equivalently subtract $(1+h)\partial_v F_\rho$ from
+the derivative of the launch value. This term is
+$O(e)$ by the graph equation GC-026c (8) at the
+starting ratio. Thus $w_i=|F_\rho|/v_i$ has a positive
+lower bound and $w_i\le c_1<1$ with the margin chosen
+before $e$.
 
-On the outer part write $x=1-V_0/v$, and use the compactified metric and $u$ in MS-5 units. At the join the front-subtracted $u$ is the old $u$ divided by $V_0$, and the angle change is a fixed regular sphere map, independent of $u$, since both charts transport along the same incoming generators. It has bounded $C^2$ norm and inverse. Thus for $t_0=\log(V_0/v_i)$ the outer initial graph has
+\step{The near region and its boundaries.}
+Apply GC-026c with $t=\log(v/v_i)$ and $w=|F_\rho|/v$.
+Through the join it gives along each characteristic
 \[
- c e^{-(1+Ce)t_0}\le w_0=|F_\rho(0)|\le C e^{-(1-Ce)t_0},
- \qquad R_0\le C e\,e^{t_0/32}.
+ \begin{aligned}
+ w_i\exp(-(1+Ce)t)&\le w\le w_i\exp(-(1-Ce)t),\\
+ R=|d\log(-F_\rho)|+|\nabla d\log(-F_\rho)|
+                                  &\le Ce\exp(t/32).
+ \end{aligned}                                                       \tag{6}
 \]
-Here the unitalicized constants $c,C>0$ in front of exponentials are independent of the small geometry bound $e$.
+We verify the barriers used in this continuation.
+For $v<1$ the spatial face lies at $-v-f$ with
+$|f|/v=O(e)$. The strict upper margin on $w$ excludes
+contact. The lower bound excludes contact with the
+missing front at any finite $t$. For $v\ge1$ the
+outer boundary is the actual null graph of $C$.
+At $\rho<1$ the launched graph lies strictly above
+it, by the common collar if $v_i>1$, and by the
+spatial margin at $v=1$ if already launched.
 
-In this chart put $w=|u|,\ \psi=\log w,\ A=a/u,\ B=b,\ G=c_i/u,\ D=E$, using $G$ for the screen-vector coefficient, and $p=d\psi$. The graph equation is
-\[
-                \psi_x=A-Bp+w|G-Dp|^2 .
-\]
-Exactly the lower coefficient bounds of GC-026c hold, now on a bounded $x$-interval. Explicitly $A,B,G=O(e),\ D=O(1)$ with two angular or logarithmic derivatives, and
-\[
-                 \partial_\psi^j(A,B)=O(e w^{2/3}),\qquad j=1,2 . \tag{7}
-\]
-To check the gain, in MS-5b--c the regular conformal frame has $N=\partial_u,\ \bar R=\Omega d+\bar g\owedge S,\ S_{aN}=0$. Consequently $\bar R_{LNNL}$ and $\bar R_{LNNi}$ receive \textbf{no} Schouten contribution. The $N h_L,N h_i$ equations use only curvature of indices two and one, hence give the $O(e(1+w^{-1/3}))$ bounds by step 7 of MS-5c. The same estimates hold after the low angular derivatives. Further $Nc_i=-h_i-n_{ij}c_j,\ NE_i=-n_{ij}E_j,\ n=O(1+e w^{-1/6})$. Integrate $Na=-h_L+2h_i c_i,\ Nb=2h_i E_i$ from $a(0)=0$ to obtain (7) exactly as in (10) of GC-026c. This uses the limit of $Na$ and the integrable $N^2a$ bound from the negative side. The regular outer collar away from the front uses the ordinary estimates. No inverse vanishing power of the compactification factor occurs.
 
-Along the angular characteristics the same Hessian computation as (12) of GC-026c gives
+For two graphs satisfying
+$F_v=\mathcal H(v,\vartheta,F,dF)$ their difference
+$\Delta$ satisfies
 \[
- \left|\frac{d}{dx}\log w\right|\le C e+C w(e+R)^2,\qquad
- \frac{d}{dx} R\le C e(1+R)+ C w^{2/3}(e+R)^2(1+R)^2 .
+          (\partial_v-\overline{\mathcal H_p}\cdot\nabla)\Delta
+                             =\overline{\mathcal H_u}\,\Delta ,
 \]
-The missing $-1$ in the logarithmic equation here is intentional. On $0\le x<1$ bootstrap $w\le C_1 e^{-t_0/2},\, R\le M e\,e^{t_0/32}$, with $C_1$ larger than twice its starting constant. The first inequality gives $w/w_0$ between $\exp(\pm C_M e)$ along a characteristic, improving the first bootstrap. In the second inequality the last term costs at most $C_M e^2\exp(-t_0/3+4t_0/32)$ on the entire finite interval. Gronwall, first choosing $M$ large and then $e$ small, improves the second bootstrap. This is uniform even though $R_0$ alone need not be uniformly bounded as $\rho$ decreases. The same order barrier with the actual null graph $C$, the derivative sign by the linearized equation and the noncaustic projection argument on compact regular segments complete the continuation. Every fixed finite $v$ remains before $x=1$.
+where the bars are averages along the line segment
+between their arguments. Before any first contact
+the intermediate heights remain in the graph domain.
+On compact regular intervals up to a putative contact
+with $C$ the coefficients are bounded by (6) and
+regularity at this boundary. Integration along the
+transport thus preserves strict order. At $\rho=1$
+use $C$ itself by regular characteristic uniqueness.
+The linearized transport has the same form for
+$\partial_\rho F_\rho|_v$, now with coefficients on
+the single graph. Its sign stays strictly negative,
+including the one-sided derivative at $\rho=1$.
+Bounds (6) and GC-026c exclude a finite projection
+caustic. Together these prove continuation up to
+$v=V_0$ within the available spacetime, with no
+extension through the omitted front.
 
-Finally, at each fixed near $v<1$, the label $\rho=v$ is the spatial boundary graph. For $v\ge1$ it is replaced by $\rho=1$ and the $C$ graph. The short launch sections are already present in the regular collar. The ordered family has $F_\rho\to0$ uniformly at each fixed $v$ as $\rho\downarrow0$, by (6) and the outer estimate. Strict pointwise monotonicity and continuity therefore cover all intermediate values exactly once. At fixed $\rho$, the angular characteristic projection and the initial regular marking give a diffeomorphism on every finite cut. This proves precisely the full regular optical product used in \S{}e. It makes no assertion of a uniform angular Jacobian for the limiting singular level $\rho=0$, which is excluded.
+\step{Launch into the compactified region.}
+Put $x=1-V_0/v$ and now measure $u$ in the MS-5
+units. On the overlap this front-subtracted affine
+coordinate is exactly the preceding $u$ divided by
+$V_0$. At $v=V_0$ the angle change is a fixed regular
+sphere map independent of $u$, since both systems
+transport along the incoming generators. The map and
+inverse have bounded $C^2$ norm. Continue to use
+$F_\rho$ for the transformed graph. At $x=0$, with
+$t_0=\log(V_0/v_i)$, we have
+\[
+ \begin{aligned}
+ c\exp(-(1+Ce)t_0)&\le w_0=|F_\rho(0)|\le C\exp(-(1-Ce)t_0),\\
+                                      R_0&\le Ce\exp(t_0/32).
+ \end{aligned}
+\]
+The positive constants $c,C$ are independent of $e$.
+The transverse derivative retains its sign because
+the angular change at the join is independent of
+the graph label.
+
+
+\step{Gains in the compactified Hamiltonian.}
+Write $w=|u|$, $\psi=\log w$ and $p=d\psi$ on the
+graph, and denote the frame coefficients by
+\[
+       A=a/u,\qquad B=b,\qquad G_i=c_i/u,\qquad D=E .
+\]
+Since $u<0$ the graph equation becomes
+\[
+                   \psi_x=A-B\cdot p+w|G-Dp|^2 .
+\]
+We have $A,B,G=O(e)$ and $D=O(1)$ with two angular
+or logarithmic derivatives and, for $j=1,2$,
+\[
+                     \partial_\psi^j(A,B)=O(e w^{2/3}).          \tag{7}
+\]
+Here $\partial_\psi=uN$ on the coefficients, and
+(7) includes the required low angular derivatives.
+
+Indeed MS-5b--c gives $N=\partial_u$,
+$\bar R=\Omega d+\bar g\owedge S$ and $S_{aN}=0$.
+Thus $\bar R_{LNNL}$ and $\bar R_{LNNi}$ receive
+no contribution from the Schouten terms, by
+$g_{NN}=g_{Ni}=0$. The equations for $Nh_L,Nh_i$
+involve curvature of indices two and one. Step 7 of
+MS-5c gives $O(e(1+w^{-1/3}))$ for these derivatives.
+Also
+\[
+ \begin{aligned}
+     Nc_i&=-h_i-n_{ij}c_j,\qquad NE_i=-n_{ij}E_j,
+                         \qquad n=O(1+e w^{-1/6}),\\
+     Na&=-h_L+2h_i c_i,\qquad Nb=2h_i E_i .
+ \end{aligned}
+\]
+It follows that $N^2a,N^2b=O(e(1+w^{-1/3}))$.
+In particular $Na$ has a limit from the negative
+side. Use $a(0)=0$ to write $a/u$ as the average
+of $Na$ between zero and $u$. Then
+$Na-a/u=O(e w^{2/3})$ and its $uN$ derivative obeys
+the same bound. For $b$ apply $uN$ directly. These
+arguments with the angular derivatives give (7), as
+in GC-026c (10). In the outer collar $w$ is separated
+from zero and one uses the ordinary estimates. There
+is no division by the vanishing conformal factor.
+
+
+\step{Continuation through every finite cut.}
+Apply the characteristic and Hessian calculation
+GC-026c (12) to the current logarithmic equation.
+Since $w=|u|$ now, there is no term $-1$ in
+$d\log w/dx$. With $R=|p|+|\nabla p|$ we have
+\[
+ \begin{aligned}
+  \left|\frac{d}{dx}\log w\right|&\le Ce+Cw(e+R)^2,\\
+  \frac{d}{dx}R&\le Ce(1+R)+Cw^{2/3}(e+R)^2(1+R)^2 .
+ \end{aligned}
+\]
+On $0\le x<1$ bootstrap
+\[
+       w\le C_1\exp(-t_0/2),\qquad
+                            R\le M e\exp(t_0/32),
+\]
+taking $C_1$ more than twice the initial constant.
+The first inequality places $w/w_0$ between
+$\exp(\pm C_M e)$ along the characteristic and improves
+the first bootstrap. The last term in the second
+inequality is at most
+\[
+                    C_M e^2\exp(-t_0/3+4t_0/32).
+\]
+This is uniform in $t_0$ on the full bounded $x$
+interval. Gronwall improves the second bootstrap by
+choosing $M$ large and then $e$ small. No uniform bound
+on the initial Hessian as $\rho\downarrow0$ is required.
+
+On each finite regular segment repeat the strict
+order argument with $C$, the sign argument for the
+label derivative and the noncaustic projection argument
+of GC-026c. The lower bound for $w$ at each fixed
+$\rho>0$ excludes any first contact with the omitted
+front. Every finite $v$ occurs before $x=1$.
+
+\step{Coverage.}
+At a fixed $v<1$ the spatial boundary is $\rho=v$.
+For $v\ge1$ the boundary is $\rho=1$ on $C$. The
+short parts before launch are already in the regular
+collar. At each fixed $v$ the heights $F_\rho$ approach
+zero uniformly in angle as $\rho\downarrow0$, by (6)
+and the compactified estimates. Strict decrease in
+$\rho$ and continuity give every intermediate height
+exactly once.
+
+
+Finally the characteristics transport precisely the
+desired Lie labels. In a parallel chart, set
+$\ell=d(y-F)$ and let $Z=g^{-1}\ell$. For a graph
+with parameter $v$ we have $Z^v=-1/2$ and
+\[
+      \frac{Z^A}{Z^v}=-2g^{yA}+2g^{AB}F_B
+                                      =-\mathcal H_{p_A}
+\]
+by the metric equation in \S{}e. The same calculation
+in the conformal chart uses $x$ in place of $v$.
+Thus the projected characteristics are the angular
+projections of the null normals. Their angular
+diffeomorphisms and the initial regular marking label
+every finite cut, and the nonzero transverse derivative
+gives a local product everywhere. The preceding coverage
+and the retained earlier portion give the full product
+of \S{}e. No angular Jacobian estimate at the excluded
+level $\rho=0$ is asserted.
+\end{proof}
