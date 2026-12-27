@@ -56,8 +56,8 @@ theorem N_long :
   ring
 
 theorem longCoord_diff (j : Slot) : DifferentiableAt ℝ (tiltLongCoord f z j) x :=
-  (realTwice_diff ((cnj_diff h.slope_diff).fun_mul
-    (mk_diff (h.coord_diff 2 _) (h.coord_diff 3 _)))).fun_sub
+  ((differentiableAt_const _).fun_add (realTwice_diff ((cnj_diff h.slope_diff).fun_mul
+    (mk_diff (h.coord_diff 2 _) (h.coord_diff 3 _))))).fun_sub
       (((h.slope_diff.fun_mul (cnj_diff h.slope_diff)).fun_add
         (ofReal_diff (D_diff _ h.regular))).fun_mul (differentiableAt_const _))
 
@@ -74,7 +74,9 @@ theorem N_longCoord (j : Slot) :
   have hd : D (axis 0) (D (axis 1) f) x = 0 := by
     rw [D_swap _ _ h.regular,D_congr h.fixed,D_const]
   unfold tiltLongCoord
-  rw [D_sub _ (realTwice_diff ha) (hs.fun_mul (differentiableAt_const _)),D_realTwice ha,
+  rw [D_sub _ ((differentiableAt_const _).fun_add (realTwice_diff ha))
+      (hs.fun_mul (differentiableAt_const _)),
+    D_add _ (differentiableAt_const _) (realTwice_diff ha),D_const,D_realTwice ha,
     D_product hs (differentiableAt_const _),D_const,D_add _ hb (ofReal_diff hv),
     D_ofReal hv,hd,D_product h.slope_diff (cnj_diff h.slope_diff),
     D_product (cnj_diff h.slope_diff) he,D_cnj h.slope_diff,h.N_slope,h.N_screen]

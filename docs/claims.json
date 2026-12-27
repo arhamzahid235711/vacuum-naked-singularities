@@ -105,9 +105,11 @@
     "statement_sha256": "7a72fa5b2dd96e91f714a080881047b3a012b9e42c1a969707275ddd91755ebc",
     "components": {
       "Vacuum.Cap.Comparison.Face.incoming_bound": "Vacuum.Cap.PhysicalHodge",
-      "Vacuum.Cap.Comparison.Face.outgoing_bound": "Vacuum.Cap.PhysicalHodge"
+      "Vacuum.Cap.Comparison.Face.outgoing_bound": "Vacuum.Cap.PhysicalHodge",
+      "Vacuum.Cap.Comparison.Face.Cut.incoming": "Vacuum.Cap.CutEstimate",
+      "Vacuum.Cap.Comparison.Face.Cut.outgoing": "Vacuum.Cap.CutEstimate"
     },
-    "remaining": "Two-cut differential Hodge estimates enter the required recovery. Control the Codazzi errors and transports and close the actual difference estimate.",
+    "remaining": "The two-cut Codazzi estimates control the differentiated shear gaps by measured costs on two physical charts. Complete the transport recovery, absorb those costs and integrate the comparison.",
     "status": "partial"
   },
   "prop:uniqueness-on-the-timelike-side": {
@@ -329,9 +331,12 @@
   "lem:damping-at-a-fixed-nonzero-amplitude": {
     "statement_sha256": "a21c5776b0d12f9c33c032bcc7e9562e3a5e49df03adb294af3c88155e390be6",
     "components": {
-      "Vacuum.Axial.uniform_distortion": "Vacuum.Analysis.AxialGrowth"
+      "Vacuum.Axial.uniform_distortion": "Vacuum.Analysis.AxialGrowth",
+      "Vacuum.Exterior.Front.generator_eq": "Vacuum.Exterior.Generator",
+      "Vacuum.Exterior.Front.metric_generator": "Vacuum.Exterior.Generator",
+      "Vacuum.Exterior.Forward.Travel.intertwine": "Vacuum.Exterior.Propagator"
     },
-    "remaining": "The adapted angular metric supplies control on the linearized flow. The full tensor damping estimate and its use to solve the stationary shear equation still need verification.",
+    "remaining": "The generator and its action on the moving metric have proofs in a differentiable angular chart. The global frozen solution, the decay with all derivatives, the pole charts and the estimates for the actual seed are required.",
     "status": "partial"
   },
   "prop:spatial-estimates-through-finite-order": {

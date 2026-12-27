@@ -26,7 +26,7 @@ def tiltLongitudinal (f : Vec → ℝ) (z : Slopes) (x : Vec) :=
   2 * (slope z x * conj (tiltBoost f z x)) + imaginaryTwice (slope z x * tiltSpin f z x)
 
 def tiltLongCoord (f : Vec → ℝ) (z : Slopes) (j : Slot) (x : Vec) :=
-  realTwice (conj (slope z x) * screenCoord (tiltScreen f z) j x) -
+  (↑(axis 1 j) + realTwice (conj (slope z x) * screenCoord (tiltScreen f z) j x)) -
     (slope z x * conj (slope z x) + ↑(D (axis 1) f x)) * ↑(axis 0 j)
 
 def deltaSpin (M : Lorentz) (E : Tetrad) (f : Vec → ℝ) (z : Slopes) :=

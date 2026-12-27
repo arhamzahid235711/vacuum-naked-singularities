@@ -55,7 +55,8 @@ theorem longitudinal_model (hx : x ∈ Calc.patch) : ContDiffAt ℝ n (tiltLongi
 theorem shift_model (j : Slot) : ContDiffAt ℝ n (tiltLongCoord f z j) x := by
   have hd : ContDiffAt ℝ n (fun y => (↑(D (axis 1) f y) : ℂ)) x :=
     ofRealCLM.contDiff.contDiffAt.comp _ (D_regular _ h.shift (by simp))
-  exact (regular_realTwice ((regular_cnj h.slope_reg).mul (h.screen j))).sub
+  exact (contDiffAt_const.add
+    (regular_realTwice ((regular_cnj h.slope_reg).mul (h.screen j)))).sub
     (((h.slope_reg.mul (regular_cnj h.slope_reg)).add hd).mul contDiffAt_const)
 
 theorem delta_long (hr : Reserve M E n x) : ContDiffAt ℝ n (deltaLong M E f z) x :=

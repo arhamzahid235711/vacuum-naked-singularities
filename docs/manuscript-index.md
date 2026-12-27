@@ -94,9 +94,9 @@ Local isometric continuation through a level does not establish the tapered doma
 
 **Partially formalized argument** · [Page 42](../paper/main.pdf#page=42)
 
-[`Vacuum.Cap.Comparison.Face.incoming_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean), [`Vacuum.Cap.Comparison.Face.outgoing_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean)
+[`Vacuum.Cap.Comparison.Face.incoming_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean), [`Vacuum.Cap.Comparison.Face.outgoing_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean), [`Vacuum.Cap.Comparison.Face.Cut.incoming`](../formalization/Vacuum/Cap/CutEstimate.lean), [`Vacuum.Cap.Comparison.Face.Cut.outgoing`](../formalization/Vacuum/Cap/CutEstimate.lean)
 
-Two-cut differential Hodge estimates enter the required recovery. Control the Codazzi errors and transports and close the actual difference estimate.
+The two-cut Codazzi estimates control the differentiated shear gaps by measured costs on two physical charts. Complete the transport recovery, absorb those costs and integrate the comparison.
 
 ### [Proposition 9.3](../paper/sections/interface.tex#L1109-L1115) · Uniqueness on the timelike side
 
@@ -336,9 +336,9 @@ Transport of all incoming trace fields with these gauge constants has no verifie
 
 **Partially formalized argument** · [Page 106](../paper/main.pdf#page=106)
 
-[`Vacuum.Axial.uniform_distortion`](../formalization/Vacuum/Analysis/AxialGrowth.lean)
+[`Vacuum.Axial.uniform_distortion`](../formalization/Vacuum/Analysis/AxialGrowth.lean), [`Vacuum.Exterior.Front.generator_eq`](../formalization/Vacuum/Exterior/Generator.lean), [`Vacuum.Exterior.Front.metric_generator`](../formalization/Vacuum/Exterior/Generator.lean), [`Vacuum.Exterior.Forward.Travel.intertwine`](../formalization/Vacuum/Exterior/Propagator.lean)
 
-The adapted angular metric supplies control on the linearized flow. The full tensor damping estimate and its use to solve the stationary shear equation still need verification.
+The generator and its action on the moving metric have proofs in a differentiable angular chart. The global frozen solution, the decay with all derivatives, the pole charts and the estimates for the actual seed are required.
 
 ## Section C
 
