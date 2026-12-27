@@ -66,7 +66,7 @@ theorem sumSq_add (hf : ContDiffAt ℝ n f x) (hg : ContDiffAt ℝ n g x) :
   apply Finset.sum_le_sum
   intro i hi
   rw [iter_add hf hg ((mem_bundle n i).mp hi)]
-  exact norm_add .. 
+  exact norm_add ..
 
 theorem sumSq_cnj (hf : ContDiffAt ℝ n f x) :
     sumSq n (fun y => conj (f y)) x = sumSq n f x := by

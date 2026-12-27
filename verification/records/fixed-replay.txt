@@ -1,0 +1,12 @@
+replaying Vacuum.Fixed.Compact
+replaying Vacuum.Fixed.Bands
+replaying Vacuum.Fixed.Continuity
+replaying Vacuum.Fixed.Spectrum
+replaying Vacuum.Fixed.Radii
+replaying Vacuum.Fixed.Perturbation
+replaying Vacuum.Fixed.Inverse
+replaying Vacuum.Fixed.Cut
+replaying Vacuum.Fixed.Round
+replaying Vacuum.Fixed.Closure
+replaying Vacuum.Fixed.Projection
+replaying Vacuum.Fixed.Strong
