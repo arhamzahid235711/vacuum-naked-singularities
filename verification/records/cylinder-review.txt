@@ -1,0 +1,25 @@
+EnergyLimit
+CoordinateSystem
+CoordinateData
+ExactCoordinates
+LocalRecovery
+UnitEnergy
+PhysicalBox
+ChartLaunch
+'Vacuum.Cylinder.profile_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Cylinder.System.unit_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Cylinder.System.unit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Cylinder.System.chart_launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Repair.Wave.smooth_launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Vacuum.Cylinder.System.chart_launch {ι : Type} [Fintype ι] {m : ℕ} {T : ℝ} (S : Vacuum.Cylinder.System ι)
+  {K : Set Vacuum.Repair.Wave.Event} (hK : IsCompact K) (h : ∀ p ∈ K, S.localAt p) (hm : 7 ≤ m) (hT : 0 < T) :
+  ∃ b > 0,
+    ∃ C > 0,
+      ∀ q ∈ K,
+        ∀ (ℓ : ℝ),
+          0 < ℓ →
+            ℓ ≤ b →
+              ∀ ε > 0,
+                ε ≤ b ^ 2 →
+                  ∀ (U : Vacuum.Repair.Wave.Field ι),
+                    Vacuum.Repair.Wave.Slice 4 U → Vacuum.Repair.Wave.size m U ≤ ε → ∃ W, S.Box m q ℓ T (C * ε) U W

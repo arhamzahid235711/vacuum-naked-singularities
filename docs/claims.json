@@ -53,9 +53,12 @@
       "Vacuum.Repair.Wave.Law.growth": "Vacuum.Repair.OneStep",
       "Vacuum.Repair.Wave.Launch.higher": "Vacuum.Repair.Launch",
       "Vacuum.Repair.Wave.Launch.jets": "Vacuum.Repair.Launch",
-      "Vacuum.Repair.Wave.local_existence": "Vacuum.Repair.LocalExistence"
+      "Vacuum.Repair.Wave.local_existence": "Vacuum.Repair.LocalExistence",
+      "Vacuum.Repair.Wave.local_unique": "Vacuum.Repair.InteriorPatch",
+      "Vacuum.Repair.Wave.local_stability": "Vacuum.Repair.LocalStability",
+      "Vacuum.Repair.Hyper.Development.solution": "Vacuum.Repair.SecondOrder"
     },
-    "remaining": "The spatial construction from Raw gives smooth positive data satisfying Cartesian constraints. The full smooth continuum launch is proved for autonomous symmetric systems. The physical slice, harmonic Einstein reduction, constraint propagation, local uniqueness and assembly on the scaled domains are outstanding.",
+    "remaining": "Smooth positive Cartesian constraint repair is proved from Raw. The symmetric continuum launch, local uniqueness and stability on strict subcones and the second-order wave reduction are checked. The physical slice, harmonic Einstein coefficients, gauge propagation and physical patching remain open.",
     "status": "partial"
   },
   "evo-improvement": {
@@ -74,9 +77,11 @@
       "Vacuum.Geometry.Spin.Spherical.Round.clocks_closed": "Vacuum.Geometry.ClockClosed",
       "Vacuum.Geometry.Spin.Spherical.Round.origin_reserve": "Vacuum.Geometry.OriginLift",
       "Vacuum.Geometry.Spin.Spherical.Round.Front.dyadic_recovery": "Vacuum.Geometry.FrontRecovery",
-      "Vacuum.Geometry.Spin.Spherical.Round.Front.actual_frames": "Vacuum.Geometry.FrontGauge"
+      "Vacuum.Geometry.Spin.Spherical.Round.Front.actual_frames": "Vacuum.Geometry.FrontGauge",
+      "Vacuum.Geometry.Spin.Spherical.Round.Front.physical_contraction": "Vacuum.Geometry.FrontPhysicalGain",
+      "Vacuum.Geometry.Spin.Spherical.Launch.first_measurements": "Vacuum.Geometry.LaunchHigh"
     },
-    "remaining": "The moving-front estimate now covers dyadic seams and the shift and clock from the chart budgets. Close all source, curvature and frame budgets on the actual solutions and continue the charts.",
+    "remaining": "The first optical chart gives the measurements. Front contraction uses the physical metric and frame germs and two improved fluxes. Construct the charts, close the flux and coefficient budgets on actual solutions and continue them.",
     "status": "partial"
   },
   "evo-domain": {
@@ -363,9 +368,11 @@
       "Vacuum.Exterior.Forward.JetsStep.estimate": "Vacuum.Exterior.PullbackOrder",
       "Vacuum.Exterior.Forward.Travel.exponential": "Vacuum.Exterior.LongTime",
       "Vacuum.Exterior.Front.angular_decay": "Vacuum.Exterior.TensorJets",
-      "Vacuum.Exterior.Front.side_decay": "Vacuum.Exterior.StationaryShear"
+      "Vacuum.Exterior.Front.side_decay": "Vacuum.Exterior.StationaryShear",
+      "Vacuum.Exterior.Change.Atlas.decay": "Vacuum.Exterior.GluedDecay",
+      "Vacuum.Exterior.Change.Glue.evolve": "Vacuum.Exterior.SkyCharts"
     },
-    "remaining": "The fixed-amplitude order-J estimate is proved on both closed axial disks for profiles with the stated pointwise shape and damping bounds. Obtain those bounds from the actual data, identify tensors across charts and verify global intrinsic norms.",
+    "remaining": "The fixed-amplitude decay estimate holds for the full jet on compact subsets of both pole charts, uniformly on the angular unit ball of tensors that agree on the overlap. Derive the profile, damping and finite-order bounds from the seed and verify the intrinsic norm conversion.",
     "status": "partial"
   },
   "prop:spatial-estimates-through-finite-order": {
@@ -425,9 +432,14 @@
       "Vacuum.Exterior.Front.outgoing": "Vacuum.Exterior.Outgoing",
       "Vacuum.Exterior.Front.source_algebra": "Vacuum.Exterior.ShearSource",
       "Vacuum.Exterior.Forward.Travel.invert": "Vacuum.Exterior.StationaryInverse",
-      "Vacuum.Exterior.Front.construct_shear": "Vacuum.Exterior.StationaryShear"
+      "Vacuum.Exterior.Front.construct_shear": "Vacuum.Exterior.StationaryShear",
+      "Vacuum.Exterior.Change.Atlas.stationary_equation": "Vacuum.Exterior.GlobalInverse",
+      "Vacuum.Exterior.Change.Atlas.inverse_smooth": "Vacuum.Exterior.GlobalInverse",
+      "Vacuum.Exterior.Change.Atlas.inverse_pulls": "Vacuum.Exterior.GlobalInverse",
+      "Vacuum.Exterior.Change.Atlas.terminal_rate": "Vacuum.Exterior.SelectedShear",
+      "Vacuum.Exterior.Change.Atlas.outgoing_pair": "Vacuum.Exterior.OutgoingAtlas"
     },
-    "remaining": "Shear construction on each invariant disk now uses the source without assuming a stationary solution. Identify its full jet on overlapping charts, construct the other stationary fields, verify the uniform weak power estimates and solve the actual characteristic problem with its limiting data and continuation.",
+    "remaining": "The two-chart stationary inverse and affine outgoing data are constructed from the lower constraints and chart estimates. Realize these inputs for both prescriptions. Verify all-frame covariance, angular and conormal weak-power estimates, and characteristic existence, matching and continuation on the physical wedge.",
     "status": "partial"
   },
   "rem:an-alternative-way-to-obtain-local-strips": {

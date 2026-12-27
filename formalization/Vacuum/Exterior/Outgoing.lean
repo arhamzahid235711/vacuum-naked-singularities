@@ -103,6 +103,37 @@ theorem ray (S : A.Push c.κ) (R : A.Regular c.κ) (hc : A.compatible c.κ)
     (Real.rpow_nonneg hv.1.le _)
 
 
+/-- The angular chart and the affine solution are tied to the same
+terminal field. In particular the smoothness is not asserted only
+for some representative with the right trace. -/
+def Solved (c : Clock) (A : Front) (n : ℕ) (P B : ℝ) (H : ℝ → Two) :=
+    (∀ v ∈ Ioc 0 c.a, ContDiff ℝ n (H v)) ∧
+      (∀ z : ℝ × Label, z.1 ∈ Ioo 0 c.a → ContDiffAt ℝ n (Function.uncurry H) z) ∧
+      ∃ hf : A.frozen c.a c.κ H,
+        ∀ x, c.SmallProfile A H x (1000*P*B) ∧
+        Equations c.length_pos.le (c.M hf x) (A.g x) (A.C x)
+          (cut c.length_pos.le (c.M hf x) (A.g x) (A.C x))
+          (expansion c.length_pos.le (c.M hf x) (A.g x) (A.C x))
+
+theorem outgoing_along (S : A.Push c.κ) (he : c.a ≤ 1 ∧ allowance P B c.a ≤ 1/8)
+    {n : ℕ} (hn : 1 ≤ n) (hc : A.compatible c.κ) (R : A.Regular c.κ)
+    (hh : ContDiff ℝ n A.h) (hb : ContDiff ℝ (n+1:ℕ) A.b)
+    (hl : ContDiff ℝ (n+1:ℕ) (A.spin c.κ))
+    {d K : ℝ} (hp : 0 < d) (hd : ∀ z, A.σ c.κ z ≤ -d)
+    (hk : ∀ z, ‖(A.g z)⁻¹ * A.h z‖ ≤ K)
+    (hB : ∀ z, ‖(A.g z)⁻¹ * A.shearSource z‖ ≤ B)
+    (hx : ∀ x, A.C x ∈ Icc (1:ℝ) 3 ∧ distortion (A.g x) ≤ P ∧ price (A.g x) ≤ P) :
+    Solved c A n P B (terminal S c.a) := by
+  have hh' : ContDiff ℝ (1:ℕ) A.h := hh.of_le (by exact_mod_cast hn)
+  have h₂ : ((2:ℕ) : WithTop ℕ∞) ≤ ↑(n+1:ℕ) := by exact_mod_cast Nat.succ_le_succ hn
+  have hf := solve_frozen S R hc hh' (hb.of_le h₂) (hl.of_le h₂) hd hp hk c.positive
+  refine ⟨fun _ hv => angular_regular S hh hb hl hv,
+    fun _ hv => interior_regular S hh hb hl hv,hf,?_⟩
+  intro x
+  have h := ray S R hc hh' (hb.of_le h₂) (hl.of_le h₂) hd hp hk hB he.1 he.2
+    (hx x).1 (hx x).2.1 (hx x).2.2
+  exact ⟨h,h.regime.exists_cut⟩
+
 /-- A single chart, with a pole at a fixed point of the angular motion.
 All data on the right of the front in this assertion are outputs. -/
 theorem outgoing (P B : ℝ) :
@@ -127,16 +158,8 @@ theorem outgoing (P B : ℝ) :
   rintro c ha A n hn hc hg hG hσ hh hb hl ⟨L,hL⟩ ⟨d,hp,hd⟩ ⟨K,hk⟩ hB hx
   have R : A.Regular c.κ := ⟨hg,hG,hσ,hl.continuous⟩
   obtain ⟨S⟩ := Travel.nonempty hL (A.regular_operator hl).continuous
-  have hh' : ContDiff ℝ (1:ℕ) A.h := hh.of_le (by exact_mod_cast hn)
-  have h₂ : ((2:ℕ) : WithTop ℕ∞) ≤ ↑(n+1:ℕ) := by exact_mod_cast Nat.succ_le_succ hn
-  have hf := solve_frozen S R hc hh' (hb.of_le h₂) (hl.of_le h₂) hd hp hk c.positive
-  have he := hw c.a ⟨c.positive,ha⟩
-  refine ⟨terminal S c.a,fun _ hv => angular_regular S hh hb hl hv,
-    fun _ hv => interior_regular S hh hb hl hv,hf,?_⟩
-  intro x
-  have h := ray S R hc hh' (hb.of_le h₂) (hl.of_le h₂) hd hp hk hB he.1 he.2
-    (hx x).1 (hx x).2.1 (hx x).2.2
-  exact ⟨h,h.regime.exists_cut⟩
+  exact ⟨terminal S c.a,outgoing_along S (hw c.a ⟨c.positive,ha⟩) hn hc R hh hb hl
+    hp hd hk hB hx⟩
 
 end Front
 end Vacuum.Exterior
