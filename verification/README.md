@@ -44,3 +44,7 @@ The [checks on f97a898](f97a898/README.md) cover the revised 191-page manuscript
 ## GitHub comparison
 
 [Recorded verification of 3164529](github-3164529.txt) checked both public branch heads, every checkpoint up to that commit, the mode, object ID and size of all 503 files in GitHub's recursive tree and 30 actual file payloads read via GitHub's blob API. These include the PDF and every TeX include, Lean modules and configurations, referee reports and the theorem and dependency list. A second checkout also verified every tracked checksum against the independently fetched files. To compare the current local commit to the live heads using Git and the authenticated GitHub CLI, run `python3 verification/github.py --contents`. This reads the repository without pushing. The head checks intentionally fail for an older checkout after new research commits have been pushed.
+
+## Full marked cone
+
+[The marked comparison checks](marked/README.md) cover the 200-page revision and its direct predecessors. They include the [four Lean modules](marked/lean.log), the [ten experiments](marked/experiments.log), the exact manuscript hashes, and separate direct readbacks from GitHub. The research branch has moved beyond the archived main-branch snapshot. The old two-head test above is specific to its archive checkpoint.

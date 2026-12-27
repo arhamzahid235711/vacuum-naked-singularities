@@ -52,3 +52,16 @@ The sector authors checked the new direct calculations in isolation. The checks 
 The [191-page draft at f97a898](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/f97a8982c2f4b06cec520f8b6fd9eb58e891e61d) received an [independent internal change review](multiscale/f97a898/referee.md) relative to the 188-page manuscript. The reviewer reported no blocking gap in the changed implications for either fixed prescription and recommended specifying the entire rough cut in the joint curvature divergence statement. [Reproduction and scope](multiscale/f97a898/README.md) includes a page comparison and the source identifiers. All reports are internal AI assessments.
 
 The [14d72e9 addendum](multiscale/f97a898/addendum-14d72e9.md) checks the clarified statement and proof of MS-R6 and their effect on the complete assembly. It reports the same limited verdict with no new blocker. Only pages 7 and 182 changed since f97a898. [Exact manuscript version](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/14d72e99971f52c16c6742ad04685b5928c8f5c4).
+
+## Identification from the marked cone
+
+[Working arguments](multiscale/marked/README.md) include an earlier standalone check. The following are internal change reviews by the same AI referee. Each report specifies the unchanged material on which it relies.
+
+| Frozen MS version | Implications examined |
+|---|---|
+| [15b38a9](multiscale/15b38a9/referee.md) | First vertex argument and full product comparison for the direct constructions. The supplied-interior extension of the new comparison still needed work. |
+| [2b1807f](multiscale/2b1807f/referee.md) | Revised UE-024, new GC-040, and the comparison for either prescribed or supplied data satisfying the individual tests. The report records why the earlier scope issue was resolved. |
+| [ed98b84](multiscale/ed98b84/referee.md) | Explicit direct and supplied hypotheses for the mass calculation, angular shift and nonidentity with (F). |
+| [a8d79da](multiscale/ed98b84/addendum-a8d79da.md) | Exact [200-page version](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/a8d79daa6deddef71c213dc21c15c21997d53c88). Page 194 specifies the quadratic error of the angular term. The reviewer found no blocking defect and retained the previous scoped assessment. |
+
+The review chain applies to the fixed characteristic problem of [Theorem MS](../research/multiscale/MS-theorem.md). It gives no human verification. [Reproduction notes](../verification/marked/README.md) describe the numerical and formal checks.
