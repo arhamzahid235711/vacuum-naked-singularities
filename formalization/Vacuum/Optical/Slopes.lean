@@ -2,6 +2,7 @@ module
 
 public import Vacuum.Optical.Jet
 public import Vacuum.Geometry.ShearEnergy
+public import Vacuum.Geometry.Launch
 public import Mathlib.Analysis.Calculus.Deriv.MeanValue
 
 /-!
@@ -43,12 +44,19 @@ namespace Ray
 variable {q : Ray} {c s : ℝ}
 
 /-- Local realization of an affinely marked cut in a vacuum chart.
-Here P is a three-dimensional parameter chart on the null sheet. -/
+Here Pars is the affine and angular parameter chart on the null sheet. -/
 def VacuumAt (q : Ray) (s : ℝ) :=
-  ∃ (M : Lorentz) (σ : (Fin 3 → ℝ) → Vec) (k : Fin 3 → ℝ)
-    (a : Fin 2 → Fin 3 → ℝ) (r : ℝ → Fin 3 → ℝ),
+  ∃ (M : Lorentz) (σ : Pars → Vec) (k : Pars)
+    (a : Fin 2 → Pars) (r : ℝ → Pars),
     M.IsVacuum ∧ (∀ᶠ t in 𝓝 s, HasDerivAt r k t) ∧
     (∀ᶠ t in 𝓝 s, M.CutAt σ k a (r t)) ∧ q.G =ᶠ[𝓝 s] M.cut σ a ∘ r
+
+theorem vacuum_of_launch {M : Lorentz} (L : Launch M) (hv : M.IsVacuum)
+    (hs : s ∈ Ioo 0 L.T) {y : Label} (hy : y ∈ L.U) {a : Fin 2 → Label}
+    (hp : 0 < (L.metric a y s).det) (hg : q.G =ᶠ[𝓝 s] L.metric a y) :
+    q.VacuumAt s :=
+  ⟨M,L.σ,radial,angular ∘ a,ray y,hv,Eventually.of_forall (ray_deriv y),
+    L.cut_near hs hy hp,hg⟩
 
 theorem VacuumAt.decrease (h : q.VacuumAt s) :
     DifferentiableAt ℝ (deriv (area ∘ q.G)) s ∧ deriv (deriv (area ∘ q.G)) s ≤ 0 := by
