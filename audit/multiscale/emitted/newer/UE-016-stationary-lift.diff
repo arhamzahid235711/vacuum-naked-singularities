@@ -1,0 +1,33 @@
+--- UE-016-stationary-lift.md
++++ UE-016-stationary-lift.md
+@@ -359,30 +358,0 @@
+-
+-## 9. Trace sizes for the GC-027 input ball
+-
+-Here \(d_{\rm ball}\) denotes the radius in that note, distinct from the exponent d above. Take K to be its fixed large integer. Given (2),(3),(6),(7) and the stated normalized ball of GC-027a, one has
+-\[
+- \begin{split}
+- \|\varphi\|_{H^{K+2}}+\|C-2\|_{H^{K+1}}+
+-           \|\eta\|_{H^{K+1}}&\le C_K(d_{\rm ball}+\epsilon),\\
+- \|B\|_{H^{K+2}}+\|\eta\|_{H^K}
+-       +\|\eta_{\rm az}\|_{H^{K+1}}&\le C_K\epsilon,\\
+- \|D\|_{H^{K+1}}+|\kappa|+\|C-2K_{g_0}\|_{H^{K-1}}
+-                      &\le C_K\epsilon^2 .
+- \end{split}
+-\]
+-Constants here may also depend on the fixed cutoff and ball shape. In the preceding notation \(g_0=e^{2\varphi}q\). At \(v=1\) the canonical frame is \(E_i=e^{-\varphi}\mathring e_i\), the shift is \(-B\), \(h_L=-2\kappa,\ h_i=-\eta(E_i),\ \tau=-C\). Also
+-\[
+-       l=(1-D/2)I-\tfrac12 S_qB,\qquad
+-                  \widehat l=-\tfrac12 S_qB
+-\]
+-in the unit round identification, by \(S_{g_0}B=e^{2\varphi}S_q B\). The angular screen connection difference uses one derivative of \(\varphi\); the L spin is determined by the skew bracket of (H5), and involves at most one derivative of E and B together. Thus \(A_K\le C_K(d_{\rm ball}+\epsilon)\), \(F_K\le C_K\epsilon\). The torsion trace itself has the additional \(H^{K+1}\) bound used separately by MS-7.
+-
+-For the corrected middle curvature the trace formula is
+-\[
+- W_2-\mathcal P=-K_{g_0}+\tfrac14(2-D)C+
+-                                i\,\operatorname{curl}_{g_0}(-\eta).
+-\]
+-Its real part is \(O(\epsilon^2)\) through \(H^{K-1}\) by the last displayed input and is \(O(d_{\rm ball}+\epsilon)\) in \(H^K\). Its imaginary part is \(O(\epsilon)\) even in \(H^K\): the invariant meridional one-form is closed, and the azimuthal part has \(H^{K+1}\) size \(O(\epsilon)\). At \(W_3\) use (G4), with \(\widehat l\) and \(D\) differentiated once, h in \(H^K\), and the connection acting trivially on the identity. At \(W_4\) use outgoing Riccati and \(L_0=\partial_v-B/v\). In the homogeneous unit normalization the derivative of \(l/v\) contributes \(-l\), its drift involves \(B\nabla l\), and its spin acts trivially on the identity, so the flat terms cancel and all remaining terms are \(O(\epsilon)\) in \(H^K\). This proves \(B_{K-1}\le C_K\epsilon,\ B_K\le C_K(d_{\rm ball}+\epsilon)\). These computations use angular differentiation of the actual **front formulas**, which are identities of the already identified low-order traces as functions. They use no order K derivatives of the exterior, and (S25) identifies the appropriate traces of the angularly regularized interior against those functions.
+-
+-Consequently (S5) gives \(E_{K-1}=O_K(\epsilon)\) and \(G_K+E_K=o_{d_{\rm ball}\to0}(1)\) when the low background bound e has that same smallness and the amplitude is taken sufficiently small after the ball radius is fixed. The independent expansion \(C\) may stay a fixed small distance from 2 in its highest norm while \(\epsilon\to0\). No uniform bound for the limiting transverse shear at \(s=0\) is used to deduce these statements.
+-
