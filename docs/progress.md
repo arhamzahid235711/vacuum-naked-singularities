@@ -111,3 +111,14 @@ The [next group](formalization-map.md#finite-order-the-actual-connection-and-ang
 ## Crossing and transport
 
 [Hosted run 52105051299](https://github.com/arhamzahid235711/vacuum-naked-singularities/actions/runs/52105051299) passed for [0b86a3f](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/0b86a3fb22864bae5b57366833d30cd1b3abdc03). The axiom audit counted 11,634 project declarations including 7,971 proofs. Lean accepted the export. Con-Ron verified 67,082 declarations and NanoDa checked 69,761. The separate Comparator stage covered the two selected statements. These checks precede the signed band enlargement, cut profile, new curl and restart results at [d40e735](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/d40e735cf09ffbd60f4d02feb1d5995b2d805adf).
+
+## Identification, comparison and angular prescriptions
+
+| Hosted run | Revision | Project declarations | Proof constants | Con-Ron verified | NanoDa checked |
+| --- | --- | ---: | ---: | ---: | ---: |
+| [52108036005](https://github.com/arhamzahid235711/vacuum-naked-singularities/actions/runs/52108036005) | [d40e735](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/d40e735cf09ffbd60f4d02feb1d5995b2d805adf) | 13,003 | 8,884 | 69,314 | 72,065 |
+| [52110483605](https://github.com/arhamzahid235711/vacuum-naked-singularities/actions/runs/52110483605) | [35af958](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/35af9580f27e8a60fa66169996efaf0a2c3442d4) | 13,925 | 9,579 | 70,325 | 73,130 |
+
+Both hosted runs passed, including Lean's kernel replay, acceptance of the export and the separate Comparator job on the original two selected statements. The independent verifiers count different sets of declarations. The [internal reviews](reviews/35af958/) tested three areas of the second revision.
+
+The next local build ran `lake build` successfully with 7,769 jobs. It includes the [full chart implication](formalization-map.md#optical-convergence-through-both-endpoints), two-cut reconstruction, marked comparison under a collar germ, mixed transport and finite label estimates. None establishes the required global family of spacetime solutions.

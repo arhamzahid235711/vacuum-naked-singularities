@@ -1,0 +1,177 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Vacuum/Fixed/Algebra.lean: OK
+Vacuum/Fixed/AngularCutoff.lean: OK
+Vacuum/Fixed/AngularMetric.lean: OK
+Vacuum/Fixed/AngularSolutions.lean: OK
+Vacuum/Fixed/Approximation.lean: OK
+Vacuum/Fixed/AxialData.lean: OK
+Vacuum/Fixed/Bands.lean: OK
+Vacuum/Fixed/CapCharts.lean: OK
+Vacuum/Fixed/CapSolutions.lean: OK
+Vacuum/Fixed/ChartAssembly.lean: OK
+Vacuum/Fixed/Closure.lean: OK
+Vacuum/Fixed/Compact.lean: OK
+Vacuum/Fixed/ConformalCurl.lean: OK
+Vacuum/Fixed/Continuity.lean: OK
+Vacuum/Fixed/Coordinates.lean: OK
+Vacuum/Fixed/CurlBilinear.lean: OK
+Vacuum/Fixed/CurlCoordinates.lean: OK
+Vacuum/Fixed/CurlCoupling.lean: OK
+Vacuum/Fixed/CurlInteraction.lean: OK
+Vacuum/Fixed/CurlRadius.lean: OK
+Vacuum/Fixed/Cut.lean: OK
+Vacuum/Fixed/CutBound.lean: OK
+Vacuum/Fixed/CutEnergy.lean: OK
+Vacuum/Fixed/CutEstimate.lean: OK
+Vacuum/Fixed/CutoffExample.lean: OK
+Vacuum/Fixed/Detection.lean: OK
+Vacuum/Fixed/Error.lean: OK
+Vacuum/Fixed/Exponential.lean: OK
+Vacuum/Fixed/FiniteProduct.lean: OK
+Vacuum/Fixed/FrequencyInteractions.lean: OK
+Vacuum/Fixed/Gaunt.lean: OK
+Vacuum/Fixed/Geometric.lean: OK
+Vacuum/Fixed/GeometricCut.lean: OK
+Vacuum/Fixed/GeometricOperators.lean: OK
+Vacuum/Fixed/GradientProduct.lean: OK
+Vacuum/Fixed/Green.lean: OK
+Vacuum/Fixed/HighSeed.lean: OK
+Vacuum/Fixed/Hodge.lean: OK
+Vacuum/Fixed/HodgeInverse.lean: OK
+Vacuum/Fixed/Inverse.lean: OK
+Vacuum/Fixed/JointJets.lean: OK
+Vacuum/Fixed/JointSeries.lean: OK
+Vacuum/Fixed/Kernel.lean: OK
+Vacuum/Fixed/Legendre.lean: OK
+Vacuum/Fixed/LinearRecord.lean: OK
+Vacuum/Fixed/Localization.lean: OK
+Vacuum/Fixed/LowContinuity.lean: OK
+Vacuum/Fixed/LowEstimate.lean: OK
+Vacuum/Fixed/LowRow.lean: OK
+Vacuum/Fixed/MarkedCurl.lean: OK
+Vacuum/Fixed/MarkedMetric.lean: OK
+Vacuum/Fixed/Meridian.lean: OK
+Vacuum/Fixed/MetricControl.lean: OK
+Vacuum/Fixed/MetricHigh.lean: OK
+Vacuum/Fixed/ModeBound.lean: OK
+Vacuum/Fixed/ModeJet.lean: OK
+Vacuum/Fixed/Model.lean: OK
+Vacuum/Fixed/Moment.lean: OK
+Vacuum/Fixed/MomentBands.lean: OK
+Vacuum/Fixed/MomentGraph.lean: OK
+Vacuum/Fixed/MovingAngles.lean: OK
+Vacuum/Fixed/NormZonal.lean: OK
+Vacuum/Fixed/Normalized.lean: OK
+Vacuum/Fixed/Pairing.lean: OK
+Vacuum/Fixed/Parity.lean: OK
+Vacuum/Fixed/Parseval.lean: OK
+Vacuum/Fixed/Perturbation.lean: OK
+Vacuum/Fixed/Physical.lean: OK
+Vacuum/Fixed/ProjectedEstimate.lean: OK
+Vacuum/Fixed/Projection.lean: OK
+Vacuum/Fixed/Quadrupole.lean: OK
+Vacuum/Fixed/Radii.lean: OK
+Vacuum/Fixed/Reconstruction.lean: OK
+Vacuum/Fixed/Relabel.lean: OK
+Vacuum/Fixed/Residual.lean: OK
+Vacuum/Fixed/Round.lean: OK
+Vacuum/Fixed/ScalarSpace.lean: OK
+Vacuum/Fixed/Schur.lean: OK
+Vacuum/Fixed/Seed.lean: OK
+Vacuum/Fixed/Series.lean: OK
+Vacuum/Fixed/SmoothData.lean: OK
+Vacuum/Fixed/Spectrum.lean: OK
+Vacuum/Fixed/Strong.lean: OK
+Vacuum/Fixed/TrialLimit.lean: OK
+Vacuum/Fixed/Twist.lean: OK
+../paper/sections/corner.tex: OK
+../paper/sections/prescriptions.tex: OK
+../docs/formalization-map.md: OK
+../docs/derivations/products.md: OK
+../docs/derivations/moments.md: OK
+../docs/derivations/marked-curls.md: OK
+Legendre
+Meridian
+Pairing
+Green
+Moment
+NormZonal
+Twist
+Parity
+ModeBound
+ModeJet
+Residual
+Spectrum
+Cut
+Parseval
+CutBound
+CutEstimate
+CutEnergy
+Detection
+Error
+Coordinates
+CurlRadius
+Hodge
+Compact
+Bands
+Round
+Projection
+CurlCoordinates
+AngularMetric
+ConformalCurl
+MarkedMetric
+Relabel
+MarkedCurl
+MomentBands
+GeometricCut
+Perturbation
+Inverse
+Strong
+Continuity
+Closure
+Radii
+TrialLimit
+LowEstimate
+Gaunt
+GradientProduct
+CurlCoupling
+FrequencyInteractions
+Series
+Kernel
+Localization
+Schur
+Reconstruction
+AxialData
+HodgeInverse
+ScalarSpace
+Approximation
+FiniteProduct
+Algebra
+JointSeries
+JointJets
+CurlInteraction
+CurlBilinear
+Exponential
+MetricHigh
+LowRow
+ProjectedEstimate
+MetricControl
+LinearRecord
+GeometricOperators
+MovingAngles
+MomentGraph
+Geometric
+Physical
+CapCharts
+SmoothData
+Seed
+Quadrupole
+HighSeed
+CutoffExample
+AngularCutoff
+Normalized
+CapSolutions
+LowContinuity
+ChartAssembly
+AngularSolutions
+Model

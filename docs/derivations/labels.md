@@ -1,0 +1,15 @@
+# Transport on the prescribed angular profiles
+
+The 14 Lean files in [the source inventory](../../verification/records/labels.sha256) (1,118 lines) extend [the product inventory](../../verification/records/products.sha256). The corresponding manuscript is paper/sections/prescriptions.tex 3613–3666 at 75bcb67. The entry point is Vacuum.Fixed.cutoff_solutions in Vacuum.Fixed.LabelSolutions.
+
+* Reparam defines an axis as the inverse height map \(F\) on the closed meridian. It preserves the meridian, is odd, continuous, differentiable in the interior, and its measured motion \(d\le1\) bounds \(\sup|F-t|\) and \(\|F^2-t^2\|_{H^k}\). Smoothness of \(F\) at the poles is unnecessary. The motion of the forward coordinate follows from a left inverse identity.
+* EvenTest through SmoothChange give a direct estimate for any globally smooth scalar even on the closed meridian. With \(W=F^2\), \(R=1-t^2\), define \(Df(t)=\tfrac12\int_0^1 f''(st)\,ds\). This is smooth and even, and \(2tDf=f'\) also at the equator. The chain identity for the meridional Laplacian is
+\[
+ \Delta(f\circ F)=(Df\circ F)\Delta W + (D^2 f\circ F) R(W')^2 .
+\]
+Only \(W\) is differentiated on the right. Uniform estimates for six classical derivatives of \(W-t^2\) follow from the spectral estimates at \(k\ge15\). In the induction from order \(m\) to \(m+2\), one controls the two factors involving \(W\) at order \(m\) by Laplace and gradient product estimates, including their differences from the identity case. Spectral integration by parts on the closed meridian recovers two derivatives. Estimates through order six suffice to start both parities. The resulting theorem Test.change gives \(\|f\circ F-f\|_{H^k}\le C_{f,k}d\), uniformly over the axis class.
+* TransportTest through TransportBudget identify the transported coefficient arrays, sum the finite-dimensional estimates with the scalar mean included, and apply the same bound to the prescribed high target, subtracting its low harmonics. The constants are independent of the trial and of \(\epsilon\), and the high perturbation is proportional to \(\epsilon\). MeasuredLabels and LabelSolutions absorb this change in the ray budgets and deduce the same Physical conclusion for both prescriptions with the iterated quantifier on \(d,\epsilon\).
+
+The inputs Measured still include the geometric trial cuts, metric estimate, joint lower-order continuity, measured label bound and ray limits. They include an exact scalar linear equivalence representing transport at order \(k\) in both directions. No quantitative smallness of that equivalence on arbitrary \(H^k\) fields occurs. Neither existence of the caps nor regularity or smallness of the measured motion has been proved here.
+
+Lean 4.37.1 accepted the 14 modules. The declaration audit checked 1,820 declarations including 1,188 proof constants, with only propext, Classical.choice and Quot.sound. Kernel replay accepted 98 modules in the local Vacuum.Fixed tree, including the unchanged CurlRadius. The logs are [the axiom inventory](../../verification/records/labels-audit.txt) and [the replay log](../../verification/records/labels-replay.txt).

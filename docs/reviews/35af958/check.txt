@@ -1,0 +1,18 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+e8f3a1d457df0ad287776ca5333ef136eb63d60d9cdfe84c98ec803a8c355fc9  AngleCut.lean
+a93fc1a3321ce879c74a9f4eaf3a971006821577a870b3fee95614963694b4e8  AngleDistinct.lean
+ec89a502929096c5814f95f1843c45f4d8a0da8423fbe7bd6ef4c00293b5d31c  AngleModel.lean
+bf5530579974bf315e30ac7e8f51e7fdcf5b17c082ea538ed974a6ee111f5e17  AngleReturn.lean
+3dd626f8a7033207b6e1de9cd34aafc775fe91cea7556a07c054388998b870fd  AngleSpectra.lean
+AngleSpectra
+AngleReturn
+AngleCut
+AngleModel
+AngleDistinct
+'Vacuum.Fixed.AngularAudit.testcase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.AngularAudit.instance_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.angular_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.Zonal.Cutoff.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.Zonal.metric_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.Zonal.metric_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.Fixed.AngularAudit.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
