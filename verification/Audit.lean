@@ -2,6 +2,7 @@ module
 
 import Lean
 import Vacuum
+import Solution
 
 /-!
 Read the kernel's axiom closure for every imported declaration originating in

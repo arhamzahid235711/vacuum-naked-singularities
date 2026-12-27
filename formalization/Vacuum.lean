@@ -154,3 +154,5 @@ public import Vacuum.Global.SlabChart
 public import Vacuum.Global.SlabExit
 public import Vacuum.Global.SlabSequence
 public import Vacuum.Global.TimelikeSteps
+public import Vacuum.Optical.Parameter
+public import Vacuum.Optical.Ray

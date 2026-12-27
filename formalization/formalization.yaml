@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# Draft for the Apache-2.0 code-only snapshot. No registration is authorized.
+# The proposed human authorship is provisional and has not been confirmed.
+version: "v0.4"
+project:
+  name: "Signed Weyl transport and a distributional vacuum junction"
+  description: >-
+    Two local theorems in four-dimensional vacuum relativity. For a classical
+    trajectory on a punctured conormal strip we derive an estimate for all
+    mixed derivatives through order n of the scaled extreme Weyl component.
+    The hypotheses include a first-jet approximation of an axial drift with
+    an expansion gap, control of the other fields in the Bianchi equation,
+    and an initial jet bound. The constant is uniform in the repair radius
+    after fixing the positive twist, the drift tolerance, the launch ratio
+    and the data bounds. Separately, for vacuum metrics converging through
+    first derivatives, pointwise subcritical power bounds about moving cuts
+    and convergence away from the limiting cut imply local strong L¹
+    convergence and the distributional Riemann identity, including the
+    absence of a curvature measure at the cut. The results do not construct
+    the geometric family or prove a global instability theorem.
+  authors:
+    - "Arham Zahid"
+  responsible_maintainers:
+    - "Arham Zahid"
+  license: "Apache-2.0"
+classification:
+  arxiv: ["gr-qc", "math.AP"]
+  msc2020: ["35Q76", "83C05"]
+sources:
+  - title: "Marked null cones and twisted self-similar vacuum singularities"
+    type: paper
+    relationship: formalizes
+    id: "https://github.com/arhamzahid235711/vacuum-naked-singularities/blob/2186b82d1f0fa2e5a157d3825d1fdd6808dead15/paper/sections/signed.tex"
+    location: "Sections on signed transport and the full transverse trace in the working draft"
+    note: >-
+      The local results and the formal proofs were developed together.
+      The cited research draft includes the broader, unverified application.
+    license: "CC-BY-4.0"
+  - title: "Naked Singularities for the Einstein Vacuum Equations. The Exterior Solution"
+    authors: ["Igor Rodnianski", "Yakov Shlapentokh-Rothman"]
+    type: paper
+    relationship: background
+    id: "https://arxiv.org/abs/1912.08478v2"
+  - title: "Naked Singularities for the Einstein Vacuum Equations. The Interior Solution"
+    authors: ["Yakov Shlapentokh-Rothman"]
+    type: paper
+    relationship: background
+    id: "https://arxiv.org/abs/2204.09891v1"
+related_formalizations: []
+status:
+  scope: >-
+    Only the two local implications selected in comparator.json. The statement
+    placeholders occur only in the isolated Challenge. The substantive Lean
+    proofs are included in the same source tree.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Codex with three concurrent AI assistants"
+      tool_setup: >-
+        Agents developed the mathematics, searched for defects, wrote and
+        revised Lean proofs in separate workspaces, and checked them with
+        Lean 4, Mathlib and independent proof checkers. The local geometric
+        equations were derived from the chart metric. The statement source
+        was assembled from the formal definitions and theorem signatures.
+      cost:
+        wall_time: "Not measured separately for these two results"
+        spend_usd: "Not tracked"
+        hardware: "Cloud Linux workspace"
+      prompting_notes: >-
+        Preserve the exact geometry and order of parameters. Derive estimates
+        from the vacuum equations. Exclude concentration using a strong
+        curvature estimate. Do not assume the intended global conclusion.
+  notes: >-
+    Draft only. Arham Zahid is the repository maintainer. His inclusion
+    in project.authors is provisional, subject to human eligibility,
+    verification and approval. It makes no claim of a personal mathematical
+    contribution. The research, proof development, exposition, internal
+    checks and Lean formalization involved extensive AI work. No signature,
+    external endorsement or registration is recorded.
+fidelity:
+  divergences: >-
+    The transport result is the estimate on each classical arc, for real
+    ambient derivatives with an explicit radial extension of the velocity.
+    Construction of the arcs, comparison of the repaired exterior and
+    derivation of the shell bounds are outside its scope. The junction result
+    takes the moving power bounds on all components and convergence of the
+    metric jet as hypotheses. It does not derive them from the first theorem
+    or assert every Hölder conclusion of the paper.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Internal proof checks only. Human review and independent review of the final statements are pending."
+alignment:
+  namespace: "Marked"
+  statements:
+    - source: "Signed extreme estimate on the classical arc"
+      lean: "Marked.Extreme.uniform_extreme_estimate"
+      module: "Solution"
+      status: "proved"
+      note: "Includes the finite launch, late damping and full mixed derivative induction."
+    - source: "Distributional conclusion of the strong junction proposition"
+      lean: "Marked.Geometry.Lorentz.vacuum_junction"
+      module: "Solution"
+      status: "proved"
+      note: "Includes the weak curvature formula on tests crossing the moving interface."
+acknowledgements: "Lean, Mathlib, Comparator and the authors of the cited background works."

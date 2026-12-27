@@ -1,6 +1,6 @@
 name = "Vacuum"
 version = "0.2.0"
-defaultTargets = ["Vacuum"]
+defaultTargets = ["Vacuum", "Solution"]
 
 [[require]]
 name = "SpernerBrouwer"
@@ -14,3 +14,11 @@ rev = "v4.37.1"
 
 [[lean_lib]]
 name = "Vacuum"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
