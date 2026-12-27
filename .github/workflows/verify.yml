@@ -1,0 +1,74 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Verify research sources
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - publication/verification-workflow
+      - publication/marked-vacuum-cones
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  paper:
+    name: Manuscript and computations
+    runs-on: ubuntu-24.04
+    container: debian:13-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
+    timeout-minutes: 45
+    env:
+      DEBIAN_FRONTEND: noninteractive
+    steps:
+      - name: Install pdfLaTeX and scientific Python
+        run: |
+          apt-get -o Acquire::Retries=2 update
+          apt-get install --no-install-recommends -y ca-certificates git make python3-numpy python3-scipy python3-sympy texlive-latex-extra texlive-fonts-recommended lmodern
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: make check-paper experiments
+
+  formalization:
+    name: ${{ matrix.check }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        check: [kernels, compare]
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install the pinned Lean release
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --show-error --location --retry 3 \
+            https://github.com/leanprover/lean4/releases/download/v4.37.1/lean-4.37.1-linux.tar.zst \
+            -o lean.tar.zst
+          echo 'dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1  lean.tar.zst' | sha256sum --check
+          tar --zstd -xf lean.tar.zst
+          rm lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.37.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Rebuild the library and replay proofs
+        if: matrix.check == 'kernels'
+        run: |
+          (cd formalization && lake exe cache get)
+          git diff --exit-code -- formalization/lake-manifest.json
+          make kernels
+          git diff --exit-code
+      - name: Compare the two selected theorem statements
+        if: matrix.check == 'compare'
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y bubblewrap
+          make compare
