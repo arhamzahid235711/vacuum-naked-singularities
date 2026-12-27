@@ -11,7 +11,7 @@ Use the MS-2a notation \(N=\partial_u,\ L=\partial_v+b\partial_\omega+a\partial_
  \mathcal T=(E,b,c,a,h_i,h_L,P_{Xij},l_{ij},l_{Li},
                \operatorname{tr} n,W_2-\mathcal P,W_3,W_4).
 \]
-The directions \(X\) are \(e_1,e_2,L\), with \(N\) unnecessary by parallelism. On each full shell the regular entries of (9) differ from the model by \(O(\epsilon)\) in \(C^{m+5}_{\rm con}\), with \(a/u,c_i/u\) and \(w^{-3/4} C_L\) bounded that way on either punctured side. The transverse shear \(\widehat n\) costs \(C\epsilon w^{-1/6}\). The trace \(\operatorname{tr}n\) minus its model value is uniformly \(O(\epsilon)\), using the traced equation as in MS-2f. We require the following lower-order consequences of (7)–(9) there:
+The directions \(X\) are \(e_1,e_2,L\), with \(N\) unnecessary by parallelism. On each full shell the regular entries of (9) differ from the model by \(O(\epsilon)\) in \(C^{m+5}_{\rm con}\), with \(a/u,c_i/u\) and \(w^{-3/4} C_L\) bounded that way on either punctured side. The transverse shear \(\widehat n\) costs \(C\epsilon w^{-1/6}\). The trace \(\operatorname{tr}n\) minus its model value is uniformly \(O(\epsilon)\), using the traced equation as in UE-002, step 1. We use the following lower-order consequences of (7)–(9) in MS-2d together with the recovered geometry.
 \[
 \begin{split}
  |D^{\le m+4}W_0|&\le C\epsilon w^{-7/6},&

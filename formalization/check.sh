@@ -8,3 +8,4 @@ else
     cd "$here"
 fi
 lake env lean "$here/Horizon.lean"
+lake env lean "$here/OpticalEnd.lean"

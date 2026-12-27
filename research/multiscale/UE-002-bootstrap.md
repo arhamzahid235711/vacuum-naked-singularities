@@ -86,7 +86,7 @@ where the fixed cutoff is one below $1/16$ and zero above $1/8$. In pair one onl
 \[
  |A|^2L+|B|^2N-2\operatorname{Re}(\bar A Bm),
 \]
-is future null or zero. Multiply by $(1-\lambda\operatorname{sgn}(s)|s|^{1/2})/v$, summing words. The cutoff and multipliers are global scalar functions. If local representatives of the correction are used, patch by nonnegative angular partitions. Uncorrected currents agree on overlapping dyads and the remaining partition derivative errors involve a correction.
+is future null or zero. Multiply by $(1-\lambda\operatorname{sgn}(s)|s|^{1/2})/v$, summing words. The cutoff and multipliers are global scalar functions. In fact GC-011f gives $P_I P=Z^I P$ with scalar vector fields. The factor $C_{\bar m}$ transforms by $e^{-2i\theta}$ and $B_m$ by $e^{2i\theta}$ for a change $m\mapsto e^{i\theta}m$, so this correction is invariant, like entry two of a lifted field. If local representatives of the correction are used, patch by nonnegative angular partitions. Uncorrected currents agree on overlapping dyads and the remaining partition derivative errors involve a correction.
 
 Here are the error estimates to use with this current.
 

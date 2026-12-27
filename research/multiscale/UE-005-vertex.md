@@ -4,7 +4,7 @@ Use the convergence of UE-004 with $k=300$. The evolution from the spacelike fac
 \[
  v^-=1,\qquad \omega^-=\Theta(\xi),\qquad \lambda=\lambda_F(\xi)-u^- ,
 \]
-where $\lambda_F$ is the affine value at the old rough cut and $\Theta$ accounts for the fixed SR angular change. In particular $\lambda_F=1+O(\varepsilon)$ with high angular derivatives in normalized units, by the regular core and affine equations below. Use the larger pre-truncation ball described in UE-004, or the interior cap construction at the end of this note.
+where $\lambda_F$ is the affine value at the old rough cut and $\Theta=\mathrm{id}$ for the original axis marking. In the relabeled version of UE-004, $\Theta$ accounts for the fixed SR angular change. In particular $\lambda_F=1+O(\varepsilon)$ with high angular derivatives in normalized units, by the regular core and affine equations below. Use the larger pre-truncation ball described in UE-004, or the interior cap construction at the end of this note.
 
 ## 1. Genuine vertices and the regular first segment
 
@@ -102,7 +102,7 @@ The determinant-normalized matrix gives the mixed shear, so its squared norm in 
 
 ## 4. The enclosed domain up to the future mixed top
 
-The following construction specifies the compact vacuum region, not just its data. Use the smooth developments in both orientations of UE-003, joined over the same regular Cauchy collar, and a common physical temporal function $\tau$ increasing to the future as in that note. It equals $-Y^{-0}$ on the past side and $Y^{+0}$ on the future side outside the initial interpolation, and the physical wave time on a smaller neighborhood of the spatial seam. Constants for ordinary derivatives in this paragraph can depend on the chosen smooth filling, although all low metric comparisons are uniform. Choose a small fixed $c>0$ inside the regular collar margin, for example with $10c<1-c_o$, then the data size sufficiently small compared with $c$. Put $V_0=1+c$ in the units of the old cone.
+The following construction specifies the compact vacuum region, not just its data. Use the smooth developments in both orientations of UE-003, joined over the same regular Cauchy collar, and a common physical temporal function $\tau$ increasing to the future as in that note. It equals $-Y^{-0}$ on the past side and $Y^{+0}$ on the future side outside the initial interpolation, and the physical wave time on a smaller neighborhood of the spatial seam. Constants for ordinary derivatives in this paragraph can depend on the chosen smooth filling, although all low metric comparisons are uniform. Choose a small fixed $c>0$ inside the regular collar margin, for example with $10c<1-c_o$, then the data size sufficiently small compared with $c$. For the continuation (F) this $c$ is exactly $c_*$ of MS-4F, chosen to satisfy all these margins. Put $V_0=1+c$ in the units of the old cone.
 
 ### Past side to the spatial cut
 

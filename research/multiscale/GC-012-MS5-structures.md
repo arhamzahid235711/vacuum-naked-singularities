@@ -48,7 +48,7 @@ The angular Cotton equation for the incoming tensor is
  \mathcal D_i T_{jk}-\mathcal D_j T_{ik}
     +\Omega(T_{ik}s_j-T_{jk}s_i)=\tfrac12 d_{Nkij} .            \tag{4}
 \]
-For instance \((\nabla_i S)_{jk}=\mathcal D_i T_{jk}-n_{ij}s_k/2-n_{ik}s_j/2\). This relation replaces division of the incoming Codazzi identity by \(\Omega\). Together with \(N\operatorname{tr}T=2\Omega |T|^2\) and (2), it recovers an extra angular derivative on \(T\) by the same round trace-free divergence argument as MS-2f. Its transverse terms \(c_iNT\) use \(c_i/u\) times \(uW_0\). The needed extra angular derivative on the right side of the second equation in (3) is therefore available. The outgoing Codazzi right side becomes
+For instance \((\nabla_i S)_{jk}=\mathcal D_i T_{jk}-n_{ij}s_k/2-n_{ik}s_j/2\). This relation replaces division of the incoming Codazzi identity by \(\Omega\). Together with \(N\operatorname{tr}T=2\Omega |T|^2\) and (2), it recovers an extra angular derivative on \(T\) by the same round trace-free divergence argument as UE-002, step 1. Its transverse terms \(c_iNT\) use \(c_i/u\) times \(uW_0\). The needed extra angular derivative on the right side of the second equation in (3) is therefore available. The outgoing Codazzi right side becomes
 \[
  \mathcal D_i l_{jk}-\mathcal D_j l_{ik}-(h_j l_{ik}-h_i l_{jk})
  =\Omega d_{kLij}+\delta_{ki}s_j-\delta_{kj}s_i.                 \tag{5}

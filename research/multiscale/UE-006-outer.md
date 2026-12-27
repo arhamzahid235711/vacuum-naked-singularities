@@ -28,13 +28,13 @@ In this gauge $D$ is proportional to the affine tangent and $\nabla_DD=2D(\log\O
 This explicitly controlled choice is stronger than the angular estimate as printed in the RSR proposition on compatible outgoing gluing data (arXiv:1912.08478v2, §8, source lines 3772–3790). That angular estimate by itself does not imply small high radial derivatives. A rapidly oscillating high-frequency radial profile can have small angular derivatives of all orders with no small $C^{80}$ radial bound. The argument here uses the freedom to make a controlled choice, or assumes a fixed reference for which those bounds have been verified. The early data and their rough cut are unchanged.
 
 
-## 2. The smooth splice in true affine marking
+## 2. Optional splice for a longer preassigned profile
 
-Choose $c_*>0$ as the constant called $c$ in UE-005 §4, decreasing it initially so that the available open regular collar of the true cones contains
+This paragraph is only for the longer variant. For (F) go directly to §3. Choose $c_*>0$ as the constant called $c$ in UE-005 §4, decreasing it initially so that the available open regular collar of the true cones and the unchanged part of the preassigned reference both contain
 \[
               2-4c_*\le\lambda\le 2+5c_*.
 \]
-The small data are chosen after this fixed interval, in particular $\varepsilon\ll c_*$. Set $V_0=1+c_*$. Write $c_j^{\rm true}$ for the normalized cone metric from the genuine null exponential map through that interval. By UE-005 this converges to the reference in $C^{86}$ there. In the sequel use
+The small data are chosen after this fixed interval, in particular $\varepsilon\ll c_*$. Set $V_0=1+c_*$. Write $c_j^{\rm true}$ for the normalized cone metric from the genuine null exponential map through that interval. By UE-005 this converges to the uncut reference germ in $C^{86}$ there. In the variant at issue here this is exactly the preassigned profile on this whole interval. In the sequel use
 \[
               A_1=2+2c_*,\qquad A_2=2+3c_* .
 \]

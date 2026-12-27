@@ -43,7 +43,7 @@ def cleanup(s):
       'A source of the local identities is the adjacent MS-2 series copied on 27 December 2026.':'',
       'as in the note':'as above',
       'Arzelà':'Arzelà',
-      ' or the interior cap construction at the end of this note':'',
+      ', or the interior cap construction at the end of this note':'',
       ' or the alternative compact-diamond argument of UE-005':'',
       'The optional issue of satisfying literally the auxiliary definition of an RSR regular four-tuple after conformal normalization is distinguished at the end.':'',
       'This is a proof of the constraint and launch step.':'',
@@ -130,7 +130,13 @@ chapter('III. Limiting comparison and the marked cone')
 include(source('UE-004',before='To identify the exterior, fix'))
 include(source('GC-013',1,1)+'\n\n'+source('GC-013',5))
 include('# GC-014. The two sides of the front\n\n'+source('GC-014',5,45))
-include('## GC-014b. Comparison on the positive annulus\n\n'+source('MS-3-comparison',25,34)+'\n\n'+source('GC-014',48,96))
+ann=source('GC-014',48,96)
+ann=ann.replace(r'Let \(G\) be the sum specified in MS-3b, including',r'Let \(G\) be the sum of')
+ann=ann.replace(r'Here is the precise lower-order comparison with (U1) established.',r'Given the common traces (U1),')
+ann=ann.replace(r'The missing \(M(\delta\operatorname{tr}n)\) may also be included explicitly.',r'Include also \(M(\delta\operatorname{tr}n)\).')
+ann=ann.replace('Given the common traces (U1), Work','Given the common traces (U1), work')
+first,rest=ann.split('\n\n',1)
+include('## GC-014b. Comparison on the positive annulus\n\n'+source('MS-3-comparison',25,29)+'\n\n'+first+'\n\nWe claim\n'+source('MS-3-comparison',31,34)+'\n\n'+rest)
 include('## GC-014c. Comparison through the regular centre\n\n'+source('GC-014',99,116))
 include(source('MS-3-comparison',63,63)+'\n\n'+source('MS-3-comparison',71,82))
 include('In parallel frames along the tube geodesics we have\n'+source('MS-3-comparison',85,89))
