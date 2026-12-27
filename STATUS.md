@@ -2,7 +2,7 @@
 
 ## Current manuscript MS
 
-The [191-page version](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/f97a8982c2f4b06cec520f8b6fd9eb58e891e61d) incorporates corrections identified in the [review of 0bca917](audit/multiscale/0bca917/referee.md). The [fixed target](research/multiscale/TARGET.md), [statement](research/multiscale/MS-theorem.md) and [dependencies](research/multiscale/DEPENDENCIES.md) supersede the short completion description of the earlier drafts. The combined proof is an AI research claim.
+The [191-page version](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/14d72e99971f52c16c6742ad04685b5928c8f5c4) incorporates corrections identified in the [review of 0bca917](audit/multiscale/0bca917/referee.md) and the clarification checked in the [addendum for 14d72e9](audit/multiscale/f97a898/addendum-14d72e9.md). The [fixed target](research/multiscale/TARGET.md), [statement](research/multiscale/MS-theorem.md) and [dependencies](research/multiscale/DEPENDENCIES.md) supersede the short completion description of the earlier drafts. The combined proof is an AI research claim.
 
 * The two prescriptions in MS-0 are distinct. The construction specifies the original projected pair in genuine vertex directions, or a fixed azimuthal component in conformal angles. Only the latter asserts the particular normalized four-tuple condition. Neither requires identifying an unspecified witness of an existential assertion in the literature.
 * The actual long continuation follows the shifted sheet through the interval of RSR §8. [Source comparison](research/multiscale/GC-029-theorem-scope.md) identifies the geometric interpretation used and the printed normalizations it excludes.

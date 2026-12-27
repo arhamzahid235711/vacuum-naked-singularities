@@ -8,3 +8,5 @@ The mathematical source commit is [f97a898](https://github.com/arhamzahid235711/
 * [Lean output](lean.log) records `make lean` with the Mathlib checkout and Lean toolchain in [formalization](../../formalization/README.md). It includes the moving-strip estimate and the scalar thresholds for the affine density. No formalization of the vacuum system or global geometry is asserted.
 
 These are reproducibility and component checks. The status of the spacetime argument is in the [review record](../../audit/README.md).
+
+The [14d72e9 readback](github-14d72e9.txt) uses the same GitHub check after the MS-R6 clarification. A clean build of the exported sources matched the archived 191 pages in text and rendered pixels. The [independent addendum](../../audit/multiscale/f97a898/addendum-14d72e9.md) gives the precise changes reviewed and its limits.

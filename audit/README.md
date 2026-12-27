@@ -50,3 +50,5 @@ The sector authors checked the new direct calculations in isolation. The checks 
 ## Revised assembly
 
 The [191-page draft at f97a898](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/f97a8982c2f4b06cec520f8b6fd9eb58e891e61d) received an [independent internal change review](multiscale/f97a898/referee.md) relative to the 188-page manuscript. The reviewer reported no blocking gap in the changed implications for either fixed prescription and recommended specifying the entire rough cut in the joint curvature divergence statement. [Reproduction and scope](multiscale/f97a898/README.md) includes a page comparison and the source identifiers. All reports are internal AI assessments.
+
+The [14d72e9 addendum](multiscale/f97a898/addendum-14d72e9.md) checks the clarified statement and proof of MS-R6 and their effect on the complete assembly. It reports the same limited verdict with no new blocker. Only pages 7 and 182 changed since f97a898. [Exact manuscript version](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/14d72e99971f52c16c6742ad04685b5928c8f5c4).
