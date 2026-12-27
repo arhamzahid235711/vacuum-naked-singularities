@@ -14,3 +14,21 @@ Additional notes cover [the regular cone comparison](referee1-GC006.md) and two 
 
 [Report on 4453d31](4453d31/referee3-4453d31.pdf) and [verification material](4453d31/README.md). This is the independent internal 45-page review of the frozen 47-page baseline. Its positive verdict is conditional on the named SR and RSR background theorems, subject to the specific source caveats and minor repairs in the report. It is not a verdict on any multiscale approximation argument, subsequent changes or generic censorship. The [new dependency list](../research/multiscale/DEPENDENCIES.md) records the separate scope of work.
 
+
+## Multiscale manuscript
+
+[The comparison recheck](multiscale/RECHECK.md) records a new question about the imported spatial maximality proof raised **after** the dated change review. A [proposed direct comparison](multiscale/1e077bc/paired.md) is available for further audit. The change review does not certify this replacement.
+
+| Reviewer and version | Report | Scope |
+|---|---|---|
+| Uniform evolution, before assembly | [Mixed estimate review](MS-2ag-review.md), [order ledger](multiscale/UE-007-audit.md), [end audit](multiscale/UE-008-end-audit.md) | Regularity, launch, estimates, comparison inputs and conformal continuation on the drafts they identify |
+| Independent specialist, before assembly | [Interim assessment](multiscale/independent-0228.md) | Objections to early versions, including the stronger reading of a rough continuation criterion |
+| Uniform evolution, first 119 pages | [UE-010](multiscale/UE-010-integrated-audit.md) | Parts I–III, role in IV, and the repaired-cone application |
+| Comparison and interface, first 119 pages | [GC-021](multiscale/GC-021-integrated-review.md) | Exterior domain, trace and impulse, positive comparison, reference and maximality checks |
+| Independent specialist, 71449ec | [Integrated verdict](multiscale/71449ec/00-verdict.md), [ten sector reports](multiscale/71449ec), [source map](multiscale/71449ec/integrated119/source-lines.tsv) | Conditional technical assessment of the whole first 119-page PDF for the selected small axial family with (F), including all-interior completeness. Excludes broader completions and stronger topologies. |
+| Independent specialist, 1e077bc | [Change review](multiscale/1e077bc/addendum-1e077bc.md), [line comparisons](multiscale/1e077bc/diffs.txt) | Checks the revision against 71449ec, including the clock, curvature weights, restart and narrowed optional hypotheses. It identifies the two whitespace differences between the initial review source and commit. |
+| Uniform evolution, 1e077bc | [Lift and corner](multiscale/UE-011-lift-corner.md), [last-cut restart](multiscale/UE-012-actual-restart.md) | Commutator weights, data at the new sphere, all-order persistence and lack of a required uniform physical width up to the conformal endpoint |
+
+The dated independent integrated verdict assumes specified external results, including a consistent reading of parts of the SR interior construction. It does not cover [the later reduction of those inputs](../research/multiscale/GC-023-interior-input.md). The two sector reviewers worked on their respective proof components. The third reviewer assessed the combined proof independently. These roles differ from three independent, blinded external reviews.
+
+The [preliminary GC-008/009 checks](../archive/workspaces/gravitational-focusing/reviewGC89/PAUSED.md) ended before a verdict. They concern a different higher-order matching question. The [archived workspace](../archive/README.md) preserves review snapshots, earlier objections, script outputs and raw report versions.
