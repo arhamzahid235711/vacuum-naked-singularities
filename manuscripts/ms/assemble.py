@@ -185,7 +185,25 @@ We use $g$ for the metric of a cut, and local letters $X,N,W$ for covariant
 second forms. This changes notation from the parallel frame in the main text.
 """+opt+appendix[appendix.index(r'\begin{theorem}'):]
 
-appendix=appendix.replace('Consequently the complete end of VC and SC belongs to this\nmaximal development.','In particular the smooth development of MS-5g embeds over its cone.')
+# Preserve the earlier paper verbatim. Here only the collar and its Cauchy
+# property are reused. PC supplies the common spacetime for the three applications.
+left, old = appendix.split('The interior Sobolev requirement allows the\n', 1)
+_, collar = old.split(r'\step{Recovering the tangential connection.}', 1)
+collar, _ = collar.split(r'\step{Passage to the maximal spacelike development.}', 1)
+appendix = left + r"""At spatial Sobolev index six the interior metric is locally $C^4$
+in the adapted charts as proved in MS-5h. We require no preservation
+of the top slice norm under a change of time coordinate.
+
+""" + r'\step{Affine equations used only in this appendix.}' + old.split(r'\step{Affine equations used only in this appendix.}',1)[1].split(r'\begin{theorem}',1)[0] + r"""\begin{lemma}[MG collar]
+Two such regular developments of the same marked data have a common
+collar containing a spacelike surface Cauchy in both interiors
+and in that collar. For a single smooth attached solution the graph
+argument needs only the regular collar and the past-endpoint condition.
+\end{lemma}
+\begin{proof}
+\step{Recovering the tangential connection.}""" + collar + r"""\end{proof}
+\input{ms/comparison}
+"""
 appendix=appendix.replace('The timelike collars can be shrunk to an embedded common collar','Shrink the timelike collars to an embedded common collar')
 (here/'regular.tex').write_text('\n'.join(l.rstrip() for l in appendix.splitlines())+'\n')
 refs = (here.parent/'references.tex').read_text()
@@ -201,6 +219,9 @@ Nonlinear interaction of impulsive gravitational waves for the vacuum Einstein e
 \bibitem{Minguzzi} E. Minguzzi.
 Causality theory for closed cone structures with applications.
 \arxiv{1709.06494v4}.
+\bibitem{Sbierski} J. Sbierski. On the existence of a maximal Cauchy
+development for the Einstein equations --- a dezornification.
+\arxiv{1309.7591v3}.
 \bibitem{Paetz} T.-T. Paetz.
 Conformally covariant systems of wave equations and their equivalence
 to Einstein's field equations. \arxiv{1306.6204v2}.

@@ -33,3 +33,9 @@ Public-source searches began before the main construction and continued as the a
 * [Szeftel](https://arxiv.org/abs/2609.40068v2), Theorem 1.4, requires a high-regularity admissible initial layer. We do not infer it from trapping. Exact Schwarzschild geometry avoids that assumption.
 
 Searches covered recent arXiv titles, abstracts and author or subject combinations, GitHub repository trees and full manuscripts where available. No exhaustive search or audit of every line of every paper is asserted.
+
+## Additional comparison inputs in the multiscale manuscript
+
+* [Sbierski, arXiv 1309.7591v3](https://arxiv.org/abs/1309.7591v3), §§3.1–3.3, Theorems 3.4, 3.6 and 3.13. The smooth common-development construction motivates [PC](../manuscripts/ms/comparison.tex). PC proves the local restart and compact first-contact argument at the regularity used here.
+* [Minguzzi, arXiv 1709.06494v4](https://arxiv.org/abs/1709.06494v4), Proposition 2.21 and Theorem 2.45 for globally hyperbolic proper cone structures. Applied only in regions already known to be globally hyperbolic.
+* The MS paper uses Chruściel's Definition 2.1 to define the mixed regularity class. See the [later question about A3 and condition (B.3)](../audit/multiscale/RECHECK.md) and separate treatment of comparison. The earlier manuscript uses the original input.

@@ -18,10 +18,9 @@ side at the vertex. The continuation across the boundary need
 not be vacuum. An embedding over the marking is a time-oriented
 isometric embedding of interiors extending to the marked identity
 on the cone, $C^1$ up to the cone in the indicated collars.
-The interior Sobolev requirement allows the
-maximal spacelike theorem to be used. At index six it gives at
-least $C^4$ regularity locally by the spatial Sobolev embeddings
-for the metric and its time derivatives.
+At spatial Sobolev index six the interior metric is locally $C^4$
+in the adapted charts as proved in MS-5h. We require no preservation
+of the top slice norm under a change of time coordinate.
 
 \step{Affine equations used only in this appendix.}
 We use $g$ for the metric of a cut, and local letters $X,N,W$ for covariant
@@ -59,12 +58,12 @@ $T'=-\theta T+2(\dv z+|z|^2-K)$. Equation \eqref{eq:z}
 uses $\phi^2\dv_g h=\dv_c h$ for trace-free covariant $h$ in
 dimension two. This identifies which torsion enters the formulas.
 
-\begin{theorem}[MG]\label{th:mg}
-For marked affine cone data admitting a development in this class
-there exists a maximal one into which every such development
-embeds over the marked cone. It is unique up to isometry.
-In particular the smooth development of MS-5g embeds over its cone.
-\end{theorem}
+\begin{lemma}[MG collar]
+Two such regular developments of the same marked data have a common
+collar containing a spacelike surface Cauchy in both interiors
+and in that collar. For a single smooth attached solution the graph
+argument needs only the regular collar and the past-endpoint condition.
+\end{lemma}
 \begin{proof}
 \step{Recovering the tangential connection.}
 Compare two developments with identical conformal metrics on
@@ -309,39 +308,5 @@ The collar $0<z<5/4$ is itself globally hyperbolic with this
 Cauchy graph by the same argument, using past monotonicity
 of $t,z$ inside. This proves all the asserted Cauchy properties.
 
-\step{Passage to the maximal spacelike development.}
-Take the maximal development $M$ of $\Sigma$ by
-\cite[Theorem 1.1, Proposition 3.2 and \S3.2]{Chrusciel}
-with $s=6>3/2+1$. Those statements give an embedding of the
-original interior over $\Sigma$, extending its local geometric
-Cauchy identification. An embedding over a common Cauchy surface
-has causally convex image. Indeed an inextendible
-curve of $M$ through an image point has a component in the image
-inextendible there, hence meeting the common Cauchy surface. All
-such components must coincide by unique crossing. Keep the original
-past of $\Sigma$ and all of its future in $M$, reattaching the
-initial boundary with its original neighborhoods. This is
-Hausdorff since any new interior point is in $I^+(\Sigma)$
-and each boundary point has an old neighborhood with interior
-in $I^-(\Sigma)$. This open interior has $\Sigma$ Cauchy and the
-required past endpoints.
-
-For any competing development choose a common graph $\Sigma'$
-by the preceding construction, strictly below $\Sigma$ in the
-original collar. It is Cauchy also in $M$, by restricting each
-inextendible curve through $\Sigma$ to the original image.
-Moreover $M$ is maximal over $\Sigma'$: in a further Cauchy
-extension over $\Sigma'$ the same restriction argument makes
-$\Sigma$ Cauchy, contradicting maximality over $\Sigma$.
-Use Proposition 3.2 of \cite{Chrusciel} with the common
-globally hyperbolic collar of $\Sigma'$ and its identification
-into $M$. The image of $\Sigma'$ is acausal there by the Cauchy
-property. This embeds the competitor into $M$, fixing the
-collar down to the marked cone. Its past of $\Sigma'$ is in this
-collar. Between the two graphs its image lies in the retained
-region by causal convexity and the Cauchy property of $\Sigma$,
-and above $\Sigma$ the entire future was retained. This proves
-the universal embedding. Applying it in both directions gives
-uniqueness, since an isometry fixing an open collar on a connected
-manifold is the identity by continuation through normal neighborhoods.
 \end{proof}
+\input{ms/comparison}
