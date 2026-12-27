@@ -36,3 +36,10 @@ The [preliminary GC-008/009 checks](../archive/workspaces/gravitational-focusing
 ## Review of the reduced SR input
 
 [Independent check of GC-023](multiscale/GC-023/independent.md) with [source hashes](multiscale/GC-023/digest) and [additional files consulted](multiscale/GC-023/digest.material). This is a conditional assessment of a reduction. It records specific concerns about the proof of the external input. It does not certify the stronger construction or the subsequent intrinsic-corner route.
+
+## Full reference and signed estimate
+
+* [Comparison and homogeneity](multiscale/PC/comparison-homogeneity.md) and [signed transport](multiscale/PC/w0.md) examine named intermediate texts, including the role of the limiting Cauchy data.
+* [Axial source check](multiscale/axial/axial-source.md) concerns the geometric prescription, source discrepancies and candidate application. [Emitted-cut assessment](multiscale/emitted/referee.md) and [revision key](multiscale/emitted/README.md) identify the fixed-point and angular estimates examined.
+* Technical checks by the sector authors cover [MS-6](multiscale/UE-015-MS6-audit.md), [the long overlap](multiscale/UE-017-long-audit.md), [orders](multiscale/UE-018-order-audit.md) and [the complete tail](multiscale/GC-032-long-end.md).
+* [Frozen 188-page assembly](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/0bca9175b3a902e4e43025f88b201e438b7eab40) submitted to the independent internal reviewer. The preceding reviews do not cover this assembly as a whole.

@@ -25,3 +25,7 @@ The independent referee's comparison question and proposed direct finite-regular
 ## Signed estimate after a73de6b
 
 The parent derived MS-6 and the stronger marked topology in (MS.6). The comparison agent prepared GC-024 and GC-025, and the evolution agent supplied UE-013. The independent referee checked the reduced interior input in the dated [GC-023 report](audit/multiscale/GC-023/independent.md). That report concerns the sources identified there. Its reproduction of short formula fragments is for mathematical criticism. Third-party source archives remain outside this repository. The [remote record](verification/github-a73de6b.txt) covers the preceding manuscript.
+
+## Full continuation and regular vertex
+
+The [integrated draft](https://github.com/arhamzahid235711/vacuum-naked-singularities/commit/0bca9175b3a902e4e43025f88b201e438b7eab40) of 27 December 2026 UTC combines MS-6, MS-7 and MS-R5 with the UE and GC arguments. The parent fixed the target, developed the emitted expansion estimate and comparisons, wrote the assembly, and compiled the manuscript. The existing three agent workspaces were reused. Singular developed the regular cap and angular estimates, global supplied the corner, fixed point, normalization and continuation arguments, and focusing checked selected arguments independently and was given the frozen whole. Intermediate versions and the exact scope of those checks are in the [review record](audit/README.md). This draft and its reports are research artifacts. The 4453d31 verdict is unchanged.
