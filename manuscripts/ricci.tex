@@ -1,0 +1,73 @@
+\step{Direct derivation on the horizon.}
+The following calculation also proves the identity without an exterior
+limit, in the coordinates of JT. On $1\le s\le2$ put
+$\nu=2\log s$ and $r=1-sw$. The background becomes the metric
+above. For every varied metric the components $g_{rr},g_{ra}$
+are zero and $g_{\nu r}=1$. In one parity set $\xi=\dd Y$ or
+$^*\dd Y$, $H=\cD\xi$. The variation has components
+\[
+ h_{\nu\nu}=f_0 Y,\qquad h_{\nu a}=b_0\xi_a,\qquad
+ h_{ab}=r^2(tYq_{ab}+kH_{ab})
+\]
+with $f_0=t=0$ in magnetic parity. All scalar coefficients here are
+functions of $(\nu,r)$. These substitutions can be made after projection
+because $\dv H=-(n-2)\xi$, $\cD\xi=H$, and the round connection
+preserves the area form. With $P_0=r(r-1)$ the $rr,ra$ and
+trace-free $ab$ equations are
+\begin{equation}\label{eq:radric}
+ \begin{split}
+ (r^2 t_r)_r&=0,\qquad (b_0)_{rr}-2b_0/r^2=(n-2)k_r+t_r,\\
+ (b_0)_r&=2r^2 k_{r\nu}+2r k_\nu+(P_0 k_r)_r.
+ \end{split}
+\end{equation}
+To verify, write $C^\lambda_{ij}=\dot\Gamma^\lambda_{ij}$
+and $\gamma=(b_0)_r/2-b_0/r$. The trace
+$C^\lambda_{\lambda i}=\partial_i(tY)$, and
+\[
+ C^r_{ra}=\gamma\xi_a,\quad C^\nu_{ra}=0,\quad
+ C^b_{ra}=(t_rY\delta_a^b+k_rH_a{}^b)/2,\quad
+ C^b_{r\nu}=(b_0)_r\xi^b/(2r^2).
+\]
+The angular variation of the connection is that of $tYq+kH$ on the
+unit sphere plus $r^{-1}b_0\xi^c q_{ab}$. The trace-free parts of
+$C^\nu_{ab},C^r_{ab}$ are respectively the multiples
+$-(r^2k)_r/2$ and $(b_0-r^2k_\nu-D_0(r^2k)_r)/2$ of $H$.
+The symmetric trace-free part of $q_{bc}C^c_{\nu a}$ is $k_\nu H/2$.
+In $\dot\Ric_{ij}=\nabla_\lambda C^\lambda_{ij}
+-\nabla_j C^\lambda_{\lambda i}$ the $rr$ coefficient is
+$-(t_{rr}+2t_r/r)$ and the $ra$ coefficient is
+\[
+ \gamma_r+\gamma/r-b_0/r^2+(b_0)_r/(2r)-((n-2)k_r+t_r)/2 .
+\]
+The intrinsic angular Ricci variation contributes $kH$ by the
+two-dimensional Ricci identity. Including this term the trace-free
+$ab$ coefficient is
+\[
+ -(r^2k_\nu)_r+(b_0)_r/2-(D_0(r^2k)_r)_r/2+k+r k_\nu+rD_0 k_r .
+\]
+This proves \eqref{eq:radric}. Formula JT gives
+$F=-(k_{rr}+2k_r/r)/2$. Writing $B_0=(b_0)_r$, differentiate
+the second equation multiplied by $r^2$ and use the first to get
+\[
+ \mathcal L=r^2(B_0)_{rr}+2r(B_0)_r-2B_0-(n-2)(r^2k_r)_r=0 .
+\]
+Substitution of the last equation of \eqref{eq:radric} makes
+$-r^3\mathcal L/2$ precisely the left side of \eqref{eq:T}.
+
+These computations are identities of finite jets. For smooth inputs
+and $\lambda>0$, including controls off the terminal zero set, one
+can realize the free data by solving the two-face characteristic
+problem forward on a thin strip. The Ricci identities hold for
+its one-sided jets along the sheet. Take any finite number of extra
+jet orders needed for the computation, then let $\lambda\downarrow0$
+in those identities before taking the first variation in smooth
+finite harmonic seeds. The jet maps used here are smooth by JT and
+the early inverse. For the latter, rotating its fixed smooth
+coefficients as in BR, with the scalar seed parameters retained,
+gives joint smooth dependence in each higher angular norm along
+this finite-dimensional family. The boosts send each fixed-order
+initial incoming curvature derivative to zero. Thus the identities
+hold also at the degenerate parameter value. Boundedness from JT
+and density extend the resulting endpoint formula to the stated
+spaces. This argument requires neither a common positive strip width
+nor differentiability of a spacetime solution map.

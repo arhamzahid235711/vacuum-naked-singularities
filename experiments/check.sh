@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+for script in verify_transport.py verify_horizon.py verify_optics.py referee1-check.py referee2_radial.py verify_fixed_scale.py
+do
+    echo "Running $script"
+    python3 "$script"
+done

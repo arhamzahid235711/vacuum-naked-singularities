@@ -1,11 +1,12 @@
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
-\usepackage{amsmath,amsthm,amssymb,mathtools,microtype,geometry,booktabs,xcolor}
+\usepackage{lmodern,amsmath,amsthm,amssymb,mathtools,microtype,geometry,booktabs,xcolor}
 \geometry{margin=1.05in}
 \usepackage[colorlinks=true,allcolors=blue!55!black]{hyperref}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\step}[1]{\par\addvspace{0.65\baselineskip}\noindent\textbf{#1}\enspace\ignorespaces}
 \newcommand{\dv}{\operatorname{div}}
 \newcommand{\tr}{\operatorname{tr}}
 \newcommand{\tf}{\operatorname{tf}}
@@ -13,32 +14,37 @@
 \newcommand{\cD}{\mathcal D}
 \newcommand{\scri}{\mathcal I^+}
 \newcommand{\Sph}{\mathbb S^2}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
 \newcommand{\R}{\mathbb R}
 \newcommand{\eps}{\varepsilon}
 \newcommand{\CK}{\mathcal K}
 \newcommand{\hh}{\widehat\otimes}
 \newcommand{\dd}{\mathrm d}
-\title{Distant vacuum pulses and completeness at a characteristic end\\[3pt]
+\title{Black-hole ends in weak neighborhoods of vacuum null cones\\[3pt]
 \large An affine Schwarzschild matching argument and its limits}
 \author{AI research working paper\\\small Internal mathematical review only}
 \date{December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study a weak topology for the exterior, two-sheet characteristic
-problem. The proposed construction changes outgoing data far out on
-the cone. Its central step is a matching argument to a Schwarzschild
-horizon, keeping the starting sphere fixed. It uses a thin layer with a
-finite change in expansion, six angular controls, and a two-moment inverse
-for the incoming fields. A backwards characteristic evolution then
-supplies an escaping initial sheet. We specify the mass cost and the
-incomplete inner boundary of this formulation. A separate spacelike
-construction illustrates why even fixing the mass need not cure losses
-of control in a local topology. Neither argument establishes a generic
-censorship result or instability of the singular dynamics at fixed
-asymptotic scales.
+We give an argument for approximation of asymptotically flat
+outgoing vacuum cone data by data with a complete future null
+infinity. It applies to the complete cones used for the twisted
+self-similar naked singularities of Rodnianski and Shlapentokh-Rothman.
+The topology controls the conformal metric and the affine mixed
+shear uniformly, the total variation along the generators, and
+specified logarithmic-time norms. The construction uses gravitational
+radiation far out, matches transverse metric jets through order
+seven to a Schwarzschild horizon, and moves a regular vertex.
+It gives a density statement in a weak space which is meagre
+in itself. We quantify why the construction fails to give
+convergence in the area-weighted quadratic norm. Instability of
+the local singular dynamics with fixed asymptotic controls and
+generic weak cosmic censorship remain open.
 \end{abstract}
+\setcounter{tocdepth}{1}
 \tableofcontents
+\input{overview}
 \section{Question and scope}
 We use signature $-+++$ and $\Ric=0$. The exterior of
 Rodnianski and Shlapentokh-Rothman (RSR) \cite{RSR} has two initial
@@ -50,13 +56,13 @@ are very different operations.
 
 The test from \cite[Definition 1.1]{RSR} used here is that for large
 affine cuts of the initial outgoing face the infimum over the cut of
-the future affine lengths of the transverse incoming normals tends to
+the future affine lengths of the incoming null normals to these cuts tends to
 infinity, with the two normals paired to $-2$. Our end will also contain
 a Schwarzschild exterior with unbounded Bondi retarded time, which gives
 the usual complete future portion of conformal null infinity.
 All these assertions concern the designated end.
 
-\paragraph{Marked data.}
+\step{Marked data.}
 Fix generator labels on a corner sphere and use them on both initial
 faces. On the outgoing face use an affine coordinate $v\in[0,\infty)$
 with fixed initial normalization. On the incoming face use a marked
@@ -76,7 +82,7 @@ This class includes the exterior faces of \cite[Lemma 10.1]{RSR}.
 Regularity at the corner is understood in a regular generator-affine
 coordinate as in \cite[Theorems 1.2--1.3 and \S18]{SR}.
 
-\paragraph{Topology.}
+\step{Topology.}
 Use $C^1_{\rm loc}$ in each generator parameter with values in
 $C^j(\Sph)$ on the cut metrics, $C^0_{\rm loc}C^j$ on the incoming
 non-affinity, and $C^j$ on the corner fields. In addition require
@@ -104,7 +110,7 @@ prescribe data at the omitted point or control the rescaled area
 density at infinity. We prove existence by constructing a region,
 without assuming censorship or inferring it from a trapped surface.
 
-\section{The outgoing hierarchy}
+\section{The outgoing hierarchy}\label{sec:hierarchy}
 Our notation translates \cite[Proposition 2.6]{Cz} to affine gauge.
 Let $L=\partial_s$ and $\underline L$ be the other null normal with
 $\langle L,\underline L\rangle=-2$. Put $X=g'/2$,
@@ -138,7 +144,7 @@ $T'=-\theta T+2(\dv z+|z|^2-K)$. Equation \eqref{eq:z}
 uses $\phi^2\dv_g h=\dv_c h$ for trace-free covariant $h$ in
 dimension two. This identifies which torsion enters the formulas.
 
-\paragraph{Function spaces.}
+\step{Function spaces.}
 For any fixed integer $m\ge 10$, the successive angular Sobolev orders
 of $(c,\phi,\phi'),z,N,A$ are $m,m-1,m-2,m-4$ respectively.
 Generator profiles below are smooth with values at those orders.
@@ -268,7 +274,7 @@ $H^m\times H^m\times H^{m-1}(T^*\Sph)$.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
-\paragraph{Profiles.}
+\step{Profiles.}
 Choose smooth $q$-symmetric trace-free endomorphisms $T_i$ supported
 on coordinate discs with $\sum_i\tr T_i^2=1$. For instance multiply
 local unit tensors by a partition with sum of squares one. Include
@@ -323,15 +329,14 @@ Dilation by $d$ multiplies the last four moments in
 \eqref{eq:profiles} by $1,d,d^2,d^2$ respectively. This proves the
 claims about the profiles.
 
-\paragraph{Zeroth choice of the controls.}
+\step{Zeroth choice of the controls.}
 Use $U(0)=\sum b_i T_i$ over both windows and $V(0)=0$.
 Write $\phi=r+a^2p+O(a^3)$. Then
 \[
  p''=-\tfrac18 r\sum (b_i')^2 \tr T_i^2,\qquad
  p(1)=-c_0,\quad p'(1)=-c_1 .
 \]
-Both constants are strictly negative after the indicated minus sign,
-and independent of angle by \eqref{eq:profiles}.
+The constants $c_0,c_1$ are positive and independent of angle by \eqref{eq:profiles}.
 The linear response of $Z$ is $-\tfrac12\int r^2\dv_q(q U')$
 which vanishes. At second order the part from
 $\phi\,\dd\phi'-\phi'\dd\phi$ integrates to
@@ -350,7 +355,7 @@ gives the second equality even when $T$ and $\nabla T$ do not
 commute. Since $\int r^2bb'=-\int r b^2$, the quadratic contributions
 sum to zero. This proves the base assertion for $Z$.
 
-\paragraph{Optical controls.}
+\step{Optical controls.}
 Multiply all $b_i$ in each window by $1+h_w(x)$, one $H^m$ scalar
 per window. This preserves the vanishing linear response.
 The columns of the derivative of $(p(1),p'(1))$ are nonzero constant
@@ -358,7 +363,7 @@ multiples of $(\langle1-r\rangle_w,1)$, averages with positive
 weights $r(b_i')^2$. The disjoint ordered windows separate these
 averages. Hence the scalar block is invertible.
 
-\paragraph{Six pairings.}
+\step{Six pairings.}
 Write $\mathfrak J$ for the oriented quarter turn on trace-free
 endomorphisms, and vary $U$ additively by $b_i k_i(r,x)\mathfrak J T_i$
 on the first window. Impose $\int r b_i k_i\,\dd r=0$.
@@ -394,7 +399,7 @@ The two coordinate rotations therefore force $Y=0$ on each positive
 weight set. These cover the sphere. Duality in dimension six now
 gives a choice of six smooth controls forming an invertible matrix.
 
-\paragraph{Remaining torsion.}
+\step{Remaining torsion.}
 On the free interval take $qV=b_*\,\cD\zeta$ with
 $\int r b_*\,\dd r=1$ and $\zeta\in H^{m+1}\cap\CK^\perp$.
 Its only response in the three outputs at order two is
@@ -443,7 +448,7 @@ limiting map leaves $\phi,Z,N,A$ fixed and replaces
 $p_*$ by $p_*-(1-a^2c_1)\phi$. The error is $O(\delta)$ in the
 hierarchy norms, also for derivatives in bounded small control balls.
 This statement compares with the map at zero width, keeping $a$
-fixed in the amplitude. The integral bound in Section 2 applies
+fixed in the amplitude. The integral bound in Section~\ref{sec:hierarchy} applies
 on the unit $t$ interval. No distributional matter model is used
 in the constructed solution.
 
@@ -509,7 +514,7 @@ give all coordinate derivatives. This proves smoothness without
 intersecting infinitely many smallness neighborhoods.
 \end{proof}
 
-\paragraph{A constant terminal cut.}
+\step{A constant terminal cut.}
 Continue along the actual horizon to a constant affine graph $s_3>3$.
 In the generator labels the affine coordinate of that sphere is
 angle dependent on the constructed sheet. On the horizon the original
@@ -680,18 +685,14 @@ principal congruence has identically zero extreme curvature.
 The optical fields are constant for $k=0$. Their first variation
 on $[0,1]$ is zero. This reduces the new diagonal blocks to
 linearized vacuum transport from a Schwarzschild cut at $s=1$
-with zero initial perturbations of incoming jets. They can equivalently
-be computed by taking the incoming face at that cut to be
-Schwarzschild to first order and varying only the outgoing conformal
-seed. The smooth linearized characteristic problem then gives the
-same ODEs by JT. A perturbed target cut contributes no first
+with zero initial perturbations of incoming jets. A perturbed target cut contributes no first
 variation of any extreme incoming jet: the tilted incoming direction
 is a null rotation of a principal direction by $O(f)$, propagated
 by a smooth geodesic flow. At every nearby point the background is
 type D, so the extreme component remains quadratic in the tilt,
 also after any fixed number of generator derivatives.
 
-\paragraph{A regular radial equation.}
+\step{A regular radial equation.}
 Use advanced Eddington--Finkelstein coordinates
 $(\nu,r)$ with $D_0=1-1/r$, metric $-D_0\dd\nu^2+2\dd\nu\,\dd r+r^2q$,
 and $s=e^{\nu/2}$ on the horizon. In an orthonormal angular frame
@@ -719,19 +720,12 @@ Multiplying (193) by $D_0$ gives
  \left(D_0(n-2-4D_0)/r^2+4\mu^2\right)b=0.
 \]
 Inserting $b=D_0 X/r^5$ and multiplying by $-r^7/D_0^2$
-gives \eqref{eq:T}. Only the local linearized identity is used,
-not a decay theorem. One may use double-null gauge on the exterior
-side away from the horizon since the first variation of the extreme
-component is unchanged by a first-order frame or gauge change
-about the principal frame (the background extreme and adjacent
-components vanish). Equivalently take the regular identity to
-the horizon from the exterior; its coefficients are rational in
-$r$ and the tensorial linearized identity continues to the interior
-in the regular frame. The transport computation is local in the
-background: the identity for the jets uses only the linearized
-Einstein equations and their derivatives there.
+gives \eqref{eq:T}. This gives a check against the exterior equation of \cite{DHR}.
+The next calculation supplies a direct justification at the horizon.
 
-\paragraph{Triangular coefficients.}
+\input{ricci}
+
+\step{Triangular coefficients.}
 Set $x=r-1$, $X_i=[x^i]X$ (Taylor coefficients only),
 $Y_i=s^{i+2}X_i$. On the horizon $\underline L=-s\partial_r$
 and remains so on each transverse affine geodesic.
@@ -758,9 +752,7 @@ minus sign. In particular $b_{ii}=(n+i^2+9i+9)/(i+1)$.
 
 Fix $1\le j\le5$ and set all seed moments through degree $j$
 to zero. By HZ and induction all lower endpoint fields vanish.
-With $C_E=-n(n-2)/2-3/2$ and $C_F=n(n-2)/2-3/2$
-\emph{adjusted as below}, it is useful to define $C$ directly as
-the multiplier of $\tfrac12(P^2-2P-6)-\cD\dd D+\tfrac32$.
+Write $C$ for the multiplier of $\tfrac12(P^2-2P-6)-\cD\dd D+\tfrac32$.
 Thus
 \[
  C_E=-\tfrac12 n(n-2)-\tfrac32,\qquad
@@ -791,7 +783,6 @@ product and the upper bounds on the finite recurrence. The electric
 factor in $I_0$ is strictly negative. The magnetic factor equals
 $(n(n-2)-3(j+2))/2$ before division by $j(j+1)$;
 at $n=6,j=5$ it is $3/2$ and it increases with $n$.
-This expression requires care: $n(n-2)$ at $n=6$ is $24$.
 Both factors are comparable in magnitude to $n^2$ for the stated
 finite range. The resulting gain is $2j+4$ angular derivatives.
 The same integration with one more vanishing moment gives zero,
@@ -806,7 +797,7 @@ no assertion of arbitrary order matching.
 
 \section{Realization of the two-sheet theorem}\label{sec:ex}
 We use the smooth characteristic theorem of Luk
-\cite[Theorems 1 and 2, \S\S2--3]{Luk}, in the two-strip form
+\cite[Theorems 1, 2 and 5]{Luk}, in the two-strip form
 \cite[Theorem 2.3]{RSR}. On two compact transverse smooth null
 segments with common positive corner metric, smooth positive
 lapse, consistent corner normal connection and clocks, and the
@@ -829,7 +820,7 @@ connection; all other constrained fields on a sheet are given by the
 transport system. In particular no arbitrary transverse tensor
 is imposed on a realized face.
 
-\paragraph{Smooth approximation.}
+\step{Smooth approximation.}
 First truncate the desired comparison on the incoming sheet to
 $0\le u\le u_0<1$. One may take a slightly larger compact interval.
 Smooth the logarithms $\log(q^{-1}c)$ of the unit-determinant
@@ -847,7 +838,7 @@ gives convergence with one parameter derivative on each compact
 interval. Strict positivity, and positive slope on the eventual
 outgoing tail, persist. For the moment work with these smooth data.
 
-\paragraph{Choice of the bridge sphere.}
+\step{Choice of the bridge sphere.}
 Write $r_{\rm ph}=\phi=\alpha(x)v+\beta(x)$ on the free end.
 Cuts of constant $r_{\rm ph}$ have metric $r_{\rm ph}^2q$ since
 adding a generator to a tangent does not change this metric.
@@ -862,7 +853,7 @@ as large as necessary. Apply NE and undo the scaling. The transverse
 jets at the distant cut need merely be finite for this fixed $R$.
 The mass of the Schwarzschild portion is $R/2$.
 
-\paragraph{A backwards strip.}
+\step{A backwards strip.}
 Denote the constructed outgoing sheet by $C_0$ and the final
 constant horizon cut by $S_3$. Prescribe on the incoming segment
 to the past of $S_3$ the round Schwarzschild radial data with
@@ -908,7 +899,7 @@ the smooth normalization agreeing at $\eta=0$ with the original
 $v$ on the unchanged portion. This is a separate marking of each
 initial sheet, not a restriction on the backwards lapse.
 
-\paragraph{Incoming continuation and the domain.}
+\step{Incoming continuation and the domain.}
 The other initial face starts at the first cut on $C_{-\eta}$.
 Follow the short incoming segment of the backwards solution to
 the original corner. Mark it with a parameter tending in length
@@ -965,7 +956,7 @@ for the exhibited future region. The argument requires neither
 a continuation through the missing point nor an assumption on
 the black hole interior.
 
-\paragraph{Completeness.}
+\step{Completeness.}
 In the Schwarzschild end with advanced coordinate $\nu$ and
 area radius $r$, radial outgoing rays satisfy
 $\dd r/\dd\nu=(1-R/r)/2$. The region between the escaping
@@ -992,7 +983,7 @@ has at least $r/(2\sup E)$ affine time before reaching half its
 starting radius. If it stays farther out, the smooth Schwarzschild
 equations give that same lower bound. This proves the affine test.
 
-\paragraph{Smallness.}
+\step{Smallness.}
 For fixed early parameter $a$, in the original marking on $C_0$
 the changed part starts where $v\gtrsim R$. Its integral mixed
 shear along each generator is $O(a)$ by BR and NE, taking the late
@@ -1019,9 +1010,9 @@ Theorem~\ref{th:ex}.
 Here we address the extra issue of a regular vertex. The preceding
 theorem by itself would allow data that cannot be obtained from one.
 The argument in this section uses the higher orders in TJ and is
-the most sensitive part of the proposed result.
+where regularity at the matching interface matters.
 
-\paragraph{Data and quantifiers.}
+\step{Data and quantifiers.}
 Use the sphere of future null directions at a point with a fixed
 unit timelike vector and orthonormal frame, and affine parameter $v$
 with vertex at zero and velocity $(1,\omega)$ in this frame.
@@ -1044,7 +1035,7 @@ $\phi/v\to b(x)>0$, $c\to c_\infty>0$, $S=O(v^{-2})$
 uniformly. Our examples satisfy these intrinsic conditions and have
 a smooth Schwarzschild ambient end.
 
-\begin{theorem}[VC, proposed weak-topology statement]\label{th:vertex}
+\begin{theorem}[VC, weak characteristic approximation]\label{th:vertex}
 Suppose the cone is smooth near the vertex in a smooth vacuum
 spacetime and its conformal data are $C^1$ in affine parameter with
 continuous angular dependence, smoothable on compact subintervals of
@@ -1118,7 +1109,7 @@ profiles were unchanged near the sphere. Luk's theorem and
 uniqueness give a strip fitting the vertex patch, and determine
 all incoming jets at any finite cut. This also supplies actual
 data on angularly varying round cuts, by taking the strip up to
-a larger parameter. Apply NE and TJ with $p=5$ at $r_{\rm ph}=R/2$,
+a larger parameter. Apply NE and TJ with $p=5$ and $m\ge20$ at $r_{\rm ph}=R/2$,
 after the preliminary layer, determining the starting $N,A$ and
 higher jets from that strip. Use the continued free data on the
 whole finite segment. The forward solution along it reproduces
@@ -1417,7 +1408,7 @@ property holds in every future extension of the constructed
 development in which the initial rays and their normalizations
 are retained.
 
-\paragraph{Application to the original vertex.}
+\step{Application to the original vertex.}
 In \cite[\S17, (601)--(605) and Lemmas 17.2--17.4]{SR}, the
 coordinates $t=u+v$, $x=(v-u)n$ on the interior cone $u=-1$
 approach $p=(-2,0)$ at the axis. The regular wave chart is a
@@ -1435,5 +1426,16 @@ the $C^1_v C^0_x$ regularity used here even if fixed-parameter
 angular derivatives deteriorate. The angular identification on
 the free end is the generator relabeling of \cite[\S8,
 Lemma 10.1]{RSR}; it is enough to have the finite regularity of
-that construction. This completes the proposed proof of VC.
+that construction. This completes the argument for VC.
 
+\input{topology}
+\input{area}
+\input{fixed}
+\input{shear}
+\input{spacelike}
+\input{maximal}
+\input{horizon}
+
+\input{comparison}
+\input{references}
+\end{document}

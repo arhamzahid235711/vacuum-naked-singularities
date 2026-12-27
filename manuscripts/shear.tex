@@ -1,0 +1,174 @@
+\section{Extra regularity along the marked generators}\label{sec:shear}
+There is a distinction between derivatives taken near the original
+rough cut and the scale-invariant constraint at the remote end.
+All the following norms on the half line use $\dd v$, with $v$
+the original affine parameter starting at the vertex. Take the
+supremum in angle \emph{after} taking the stated norm on each ray.
+
+\begin{proposition}[RG]\label{prop:rg}
+For the eventually constant inputs of VC one can additionally
+require $\|S_i-S\|_{C_v^\eta C^0_x}\to0$ for every
+$0<\eta<\gamma$ if $S\in C_v^\gamma C^0_x$ with $0<\gamma<1$.
+If $x\mapsto S(\cdot,x)$ is continuous into $W^{1,p}(0,\infty)$
+for some $1<p<2$, one can require
+\[
+ \sup_x\left(\|S_i-S\|_{W^{1,1}_v}
+         +\|S_i-S\|_{W^{1,p}_v}
+         +\|S_i-S\|_{H^{1/2+\delta}_v}\right)\longrightarrow0
+ \qquad(0\le\delta<(1-1/p)/2).
+\]
+For the Hölder conclusion on a smoothed sequence one uses the
+regularity of $S$ in the vertex marking. The original RSR bounds
+give some positive exponent for that conclusion. A sufficient
+list of original estimates for the second statement, including
+the additional curvature flux required beyond mere Hölder
+regularity, is given below.
+\end{proposition}
+\begin{proof}
+In the smoothing step one can approximate the logarithms of the
+positive forms in $C^1_v C^0_x$ and in every strictly lower
+Hölder norm for the first derivative, by first preserving the
+higher Hölder bound under convolution and then interpolating.
+In the Sobolev case one has continuity in angle into $W^{2,p}_v$
+for the logarithm on the compact interval, by $c'=2cS$, the
+chain rule and the positive lower bound on $c$. Extend at the
+constant tail by that same constant. The approximation in
+$C^0_x W^{2,p}_v$ follows by uniform translation continuity
+on the compact image of the sphere and a spatial partition of
+unity in bundle charts. Corrections to a chosen smooth constant
+end representation can be made with a fixed cutoff on a
+constant subinterval. The original smooth tip can be retained.
+The product rule gives the asserted shear convergence on the
+compact interval, including $W^{1,1}$ by Hölder's inequality.
+
+For each fixed finite train in SC the preliminary layer has
+amplitude $O(L^{-1/2})$ and length one, with constants in
+the differentiated profiles allowed to depend on the train.
+To avoid any dependence on the repetition count, for this
+argument combine the two slope and main controls by the
+construction in Section~\ref{sec:fixed} below. In that
+construction all early profiles are made in $v/R$ on a fixed
+interval in that variable. For fixed mesh and train their
+first and second derivatives in the scaled variable stay
+bounded as $R\to\infty$. Thus the shear and its first derivative
+are $O(R^{-1})$ and $O(R^{-2})$ on a set of length $O(R)$,
+and its $L^1$ norm is separately small by the variation estimate.
+In the late control the corresponding derivative scales are
+$\lambda/R$ and $(\lambda/R)^2$ on a set of length $O(R/\lambda)$,
+with the additional factor tending to zero from the late control.
+The intervening reference intervals are round.
+
+The displaced compact segments converge with two derivatives in
+the affine parameter at each fixed matching, including at the
+vertex by the integral argument in VC. On the escaping tail,
+in addition to the first radial derivative bound of VC, the
+normalized metric has second $\rho$ derivative
+$O(\|B\|_{C^1}\rho^{-3})$. To see this differentiate
+$(\rho^2 w)^{-1}$ in the exponential formula, using
+$w_\rho=O(\|B\|_{C^1}^2\rho^{-3})$ also with one angular
+derivative. The parallel transport equation on the sphere
+then gives the same second derivative bound times $r_h$ for
+$\dd_\vartheta\nu$ via orthogonality. The formulas for the cut
+metric divided by $r^2$ and its determinant normalization
+preserve these bounds by the product rule. Consequently
+$|\partial_v S|\le C\|B\|_{C^1}(E/r_h)^2\rho^{-3}$.
+Using $\dd v=r_h\dd\rho/(Ew)$ proves the needed tail bounds.
+The first derivative and uniform estimates give the Hölder
+conclusion as well.
+
+For $f=S_i-S$ on a generator and $h>0$,
+\[
+ \|f(\cdot+h)-f\|_2^2
+ \le \|f'\|_p h^{1-1/p}\,\|f'\|_1 h
+\]
+by the fundamental theorem of calculus in the supremum and
+integral norms. Use this bound up to $h=1$ and $4\|f\|_2^2$
+thereafter in the difference quotient characterization of
+$H^{1/2+\delta}$, whose kernel is $h^{-2-2\delta}$.
+The claimed range follows.
+\end{proof}
+
+\step{Reading the rough cut.}
+For precision, the first conclusion follows from
+\cite[Theorems 1.2, 1.3, 18.1 and (680)]{SR}, since translations
+of the affine origin depending on angle preserve a uniform
+one-variable Hölder bound. Near the vertex and on the remaining
+finite smooth portions one can decrease the exponent if needed.
+Here is an additional check of the Sobolev hypothesis using the
+quantitative construction. We spell it out because a small
+positive Hölder exponent alone would not justify a half derivative.
+Use $w$ temporarily for the original double-null parameter on
+the outgoing face, with $w=0$ at the rough cut. On a fixed
+outgoing face the affine derivative is a positive constant per
+ray times $\Omega^{-2}\partial_w$. The constants and their
+inverses are bounded. In the following it is enough to know that
+the cut metric and its inverse stay bounded, $\Omega^{-1}\chi$
+is bounded, and that the two one-sided estimates below hold.
+
+On the interior side \cite[Lemma 18.5, (675)]{SR} gives
+$|\partial_w(\Omega^{-1}\widehat\chi)|\le
+C|w|^{-1+\kappa/10}$ by angular Sobolev embedding, with the
+positive exponent of that lemma. By \cite[Lemma 18.4, (648)--(649)]{SR}, $\Omega^2\asymp
+|w|^{-2\kappa}$ on this side for its small positive lapse exponent.
+On the exterior side we use the following inputs from
+\cite[Lemma 5.3, Definitions 6.4, 6.6, 6.7, Theorem 6.1]{RSR}.
+Here $0<\kappa<1/4$ denotes the exterior lapse exponent
+and $0<q<1/2$ the flux exponent, with constants depending on
+the fixed face. In its original generator labels,
+\[
+ \Omega^2\asymp w^{-2\kappa},\qquad
+ \int_0^{w_0} w^{-1+2q-2\kappa}
+             \|\widetilde\alpha(w)\|_{H^2_x}^2\dd w<\infty,\qquad
+ |\Omega^{-2}\alpha|\le
+       |\widetilde\alpha|+Cw^{2\kappa}|\partial_w T_*|.
+\]
+Here $T_*$ is the rescaled leading profile of Definition 6.4
+and $\alpha$ is the outgoing extreme curvature. The last
+estimate uses just the definition of the subtracted curvature,
+with the renormalized limiting lapse positive. The two angular
+derivatives in the flux may be replaced by chart derivatives
+on a fixed face by the uniform angular bounds (5.15)--(5.18).
+One has $|\partial_w T_*|\le Cw^{-1+\kappa/10}$.
+Indeed (5.9) controls the difference from the limiting profile
+to order $w^{\kappa/10}$ in high angular regularity.
+The equation (5.6) expresses $w\partial_w T_*$ as a first-order
+angular operator on this profile plus a fixed source. Its limit
+is zero, since a nonzero limit would contradict convergence
+by integration in $\log w$. Subtracting the limit and using
+angular Sobolev embedding gives the bound. This argument uses
+no particular coefficient of the fixed source. Constant scaling
+of the face and argument of the profile only changes the bound
+by a fixed factor. We use the construction in the fixed compact
+range of $u<0$ at the outgoing face, before the far extension
+of \cite[Section 8]{RSR}.
+
+In affine normalization the mixed Weingarten matrix satisfies
+the Riccati equation along a generator, so after removing the
+trace its derivative is bounded by the squared optical norm
+plus the affine extreme curvature. Equivalently in the original
+variable, on the exterior side,
+\[
+ |\partial_w S|\le C\big(w^{-2\kappa}
+       + w^{-1+\kappa/10}+ w^{-2\kappa}|\widetilde\alpha|\big).
+\]
+The final summand lies in $L_w^2 C^0_x$ if $2q+2\kappa\le1$,
+which one can arrange by the choice of $q$ in (6.14). More
+generally it lies in $L_w^p C^0_x$ for $p>1$ sufficiently
+close to one by the weighted Cauchy--Schwarz bound and Hölder:
+the integrability condition is
+$p(1-2q-2\kappa)/(2-p)>-1$. Changing to affine measure
+multiplies the integral of the $p$th power by a factor
+comparable to $\Omega^{2(1-p)}$. This is bounded on the
+exterior side. On the interior side differentiation of the
+inverse cut metric introduces at most $C\Omega^2$, and the
+power bounds above give integrability whenever
+$p(1-\kappa/10)<1$ and $2\kappa<1$, after decreasing $p$
+towards one. All small-interval bounds are uniform in angle.
+Continuity across the junction excludes an atomic derivative.
+Using the smooth or high finite regularity off the junction
+and cutting off a uniformly short affine interval around the
+moving junction first, one obtains continuity of the family
+in $W^{1,p}$, since the affine location of the junction is
+continuous in the labels. This derives the extra conclusion
+from the displayed quantitative input estimates. The VC, SC
+and MG arguments themselves use none of these curvature bounds.

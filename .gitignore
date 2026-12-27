@@ -1,0 +1,10 @@
+/build/
+/formalization/.lake/
+**/__pycache__/
+*.pyc
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.toc
+*.synctex.gz

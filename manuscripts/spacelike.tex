@@ -1,0 +1,276 @@
+\section{An independent spacelike comparison}\label{sec:space}
+There is a different loss of control when using compact convergence
+on spacelike data. One can even require a fixed positive end mass.
+We give details because this phenomenon can obscure what a topology
+is testing. This section uses no characteristic matching.
+
+\begin{theorem}[SPC, a prescribed end]\label{th:spc}
+Let $(\Sigma,g,k)$ be complete vacuum Cauchy data of class
+$H^s_{\rm loc}\times H^{s-1}_{\rm loc}$, $s\ge 5$ an integer,
+on a connected three-manifold with a designated asymptotically
+Euclidean end in coordinates $x$. More precisely assume
+\[
+ (g(L\,\cdot)-\delta,Lk(L\,\cdot))
+ \longrightarrow 0 \quad\text{in }H^s\times H^{s-1}(A_1)
+ \quad(L\to\infty),\quad A_r=\{r<|x|<2r\}.
+\]
+Outside any prescribed compact set in that end the data can be
+changed, with the constraints preserved and the same regularity
+and topology of $\Sigma$, to contain a complete right
+Schwarzschild exterior through its bifurcation sphere and a collar
+on the other side. Its mass can be any prescribed $m>0$.
+The maximal globally hyperbolic development has a complete future
+null infinity for this end.
+\end{theorem}
+
+In particular this gives density in the relative compact Sobolev
+topology of one-ended data of ADM energy $m>0$ and vanishing
+linear momentum, including with those charges fixed exactly.
+A sequence may agree identically with the original data on each
+fixed compact set eventually. The theorem makes no assertion that
+the singular characteristic data of \cite{SR} admit a regular
+spacelike representative of this kind.
+
+\begin{proof}
+\step{The annular input.}
+We use \cite[Theorem 1.7, (1.3)--(1.8)]{MOT}. In Euclidean
+coordinates their energy flux is
+$\tfrac12\int_{S_r}(\partial_i g_{ij}-\partial_j g_{ii})\nu^j
+\,\dd S$, with the Euclidean unit normal. Average over radii
+in $A_r$ with their smooth unit-integral cutoff. The momentum,
+center and angular momentum fluxes $P,C,J$ are those of
+(1.5)--(1.7) there, in particular linear in the data deviations
+and their first derivatives. For $k=0$ and an even metric these
+three fluxes are zero by the formulas and parity. For a metric
+$(1+c/|y|+O_{C^{{s+1}}}(c^2))^4\delta$ on either of the two
+fixed annuli the energy is $16\pi c+O(c^2)$, by integrating
+$-\partial_r(1+c/r)^4$ to first order. With $s>3/2$
+and the parameter $\Gamma=2$, their result joins vacuum data on
+$A_1$ to those on $A_{32}$, agreeing on both whole annuli,
+provided the outer minus inner averaged charges satisfy
+\[
+ 0<\Delta E<\epsilon_0^2,\quad |\Delta P|<\Delta E,\quad
+ \frac{\Delta E}{\sqrt{(\Delta E)^2-|\Delta P|^2}}<2,\qquad
+ |\Delta C|+|\Delta J|<\mu_0\Delta E ,
+\]
+and the sum of squared $H^s\times H^{s-1}$ norms of the two
+deviations from $(\delta,0)$ is less than $\mu_0\Delta E$.
+Here $\epsilon_0,\mu_0>0$ depend only on the indicated fixed
+parameters. The output has the same Sobolev orders on
+$1<|y|<64$. Our normalizations below divide a pulled-back
+metric by a length squared and its second form by that length,
+which preserves the constraints.
+
+\step{A shell with two nearly Euclidean regions.}
+Take a nonzero smooth, even, trace-free and divergence-free
+Euclidean tensor $\sigma$ supported on $1<|X|<2$. For example
+put $\Pi_{ij}=\delta_{ij}\Delta-\partial_i\partial_j$ and use
+\[
+ \sigma_{ij}=
+ (\Pi_i{}^a\Pi_j{}^b-\tfrac12\Pi_{ij}\Pi^{ab})D_{ab}\psi
+\]
+for constant $D=\operatorname{diag}(1,-1,0)$ and a nonnegative
+nonzero smooth, even bump $\psi$ in the shell. Divergence vanishes
+since $\partial^i\Pi_{ij}=0$, trace since $\Pi^2=\Delta\Pi$ and
+$\tr\Pi=2\Delta$. The Fourier symbol on the third axis is
+nonzero on $D$ away from frequency zero, and $\widehat\psi$ is
+nonzero near zero. Set $f=|\sigma|^2/8$.
+For small $\epsilon,p\ge0$ solve
+\[
+ \Phi=\epsilon+p/|X|+V,\qquad
+ -\Delta V=f\Phi^{-7},\qquad V\to0\text{ at infinity},
+\]
+where $V$ is smooth on all of $\R^3$. We include uniform
+estimates even at $\epsilon=p=0$. Write
+$\mathcal N h=(4\pi|\cdot|)^{-1}*h$, $W=\mathcal N f$.
+Then $W$ has a positive minimum on the closed shell. For constants
+$0<c<C$ chosen in this order, $cW$ is a subsolution for $V$
+and $CW$ a supersolution uniformly for $0\le\epsilon,p\le1$.
+Indeed the inequalities on the shell reduce respectively to
+$c(\epsilon+p/|X|+cW)^7\le1$ and
+$C(\epsilon+p/|X|+CW)^7\ge1$.
+
+For an explicit existence argument, solve on balls of radius
+$B>4$ with boundary value $cW$ by iteration from $cW$.
+Given $V_i$ solve the linear Dirichlet equation with left side
+$(-\Delta+K)V_{i+1}$ and right side
+$f(\epsilon+p/|X|+V_i)^{-7}+KV_i$. Extend the first summand
+by zero off the shell. A fixed $K$ larger than
+$7\max f\,(\min_{\rm shell}cW)^{-8}$ makes the right side
+increasing between the barriers. The maximum principle keeps the
+iterates ordered and between them. Interior elliptic $W^{2,q}$
+estimates for any finite $q>3$ give local $C^{1,\alpha}$ compactness
+for small $\alpha>0$ by the bounded right sides. Differentiating
+the smooth nonlinearity on the shell and applying interior
+estimates gives bounds in every fixed order on smaller compacts.
+The monotone limit solves the equation, and a diagonal limit as
+$B\to\infty$ gives $V$ with the barriers. The difference of two
+solutions satisfies $(-\Delta+V_0)u=0$ with $V_0\ge0$ compactly
+supported and $u\to0$ at infinity, so uniqueness follows from the
+maximum principle. Thus $V$ is even and $V=\mathcal N(f\Phi^{-7})$
+by the harmonic difference and decay. All local bounds are uniform.
+In particular, with $r=|X|$,
+\[
+ V=b_V+O(r^2)\quad(r\to0),\qquad
+ V=a_V/r+O(r^{-3})\quad(r\to\infty),\qquad
+ 0<c_*<a_V,b_V<C_* .
+\]
+The second estimate follows by expanding the Newton kernel, with
+the dipole term zero by evenness. Both remainders have the same
+orders under any fixed number of scaled derivatives $r\partial_X$
+by the same expansion or smooth Taylor estimates. The lower
+bounds follow from $cW$. In the two joins we must use the full
+coefficients of $\Phi$. Put $a=a_V+p$ and $b=b_V+\epsilon$, so that
+$\Phi=p/r+b+O(r^2)$ near zero and
+$\Phi=\epsilon+a/r+O(r^{-3})$ at infinity.
+
+The data $(\Phi^4\delta,\Phi^{-2}\sigma)$ solve the vacuum constraints
+on $\R^3\setminus\{0\}$. Indeed the trace vanishes, the divergence
+is $\Phi^{-6}\partial^i\sigma_{ij}$ by the conformal connection
+formula, and the scalar curvature $-8\Phi^{-5}\Delta\Phi$ equals
+$\Phi^{-12}|\sigma|^2$, the squared norm of the second form.
+Now multiply these two fields by $S^2,S$ respectively.
+Use $p=t^2,\epsilon=d^2$ with $t,d>0$ small, and choose
+\[
+ S=\frac{m}{a d^2}.
+\]
+The constant $a$ is that of the unscaled solution, already
+determined by $t,d$.
+
+\step{First join.}
+Use $X=ty$ and length unit $L=S t b^2$.
+On $1<|y|<64$ the normalized shell metric is
+\[
+ \left(1+\frac{t}{b|y|}+O_{C^{s+1}}(t^2)\right)^4\delta ,
+ \qquad k=0,
+\]
+when $64t<1$. Put the given data rescaled by $x=Ly$ on
+$A_1$ and these shell data on $A_{32}$. Fix $t$ small first.
+As $d\downarrow0$, $L\to\infty$ and the given deviations and all
+their averaged charges become as small as desired, say less than
+$t^2$. Then $\Delta E=16\pi t/b+O(t^2)$, the other charge
+differences are $O(t^2)$ and the sum of squared norms is
+$O(t^2)$ with uniform constants. Thus choosing $t$ sufficiently
+small and then $d$ sufficiently small gives all the strict
+inequalities. Use the annular input and retain the original data
+on the inside.
+
+\step{Second join, with the radial direction reversed.}
+Use $X=y/(d|y|^2)$ and length unit $L_o=S a^2 d$.
+Here the pullback Euclidean metric is
+$d^{-2}|y|^{-4}\delta$ and
+$\Phi=d^2+a d|y|+O_{C^{s+1}}(d^3)$ on the fixed annulus.
+The normalized shell data become
+\[
+ \left(1+\frac{d}{a|y|}+O_{C^{s+1}}(d^2)\right)^4\delta ,
+ \qquad k=0 .
+\]
+On $A_{32}$ use these data. On $A_1$ use the exact
+time-symmetric Schwarzschild metric $(1+c_o/|y|)^4\delta$
+with $c_o=d/(2a)$. This time
+$\Delta E=8\pi d/a+O(d^2)$, the other differences vanish and
+the sum of squared norms is $O(d^2)$. All inequalities again
+hold for small $d$. The two joining regions are disjoint since
+the second is outside $r=1/(64d)$ and the first inside $64t$.
+Keep the middle shell between the joins. Continue the exact
+Schwarzschild metric to $0<|y|\le 1$, across $|y|=c_o$.
+This side contains the entire exterior $0<|y|<c_o$
+and a collar on the far side of the bifurcation sphere.
+In the physical coordinates $z=L_o c_o^2 y/|y|^2$ the outer
+mass is $2c_o L_o=m$. There is only one replacement end.
+
+Each overlap has positive width and equality of the full data.
+The radial gluing gives a cylinder with the original angular
+labels, diffeomorphic to the removed part of the original end.
+One can keep $x$ on the inside and arrange $x=z$ sufficiently
+far out: prescribe the increasing radial maps on two disjoint
+terminal collars, taking the outer radius as large as necessary,
+and interpolate with positive derivative of the prescribed
+integral. This also preserves the selected asymptotic chart.
+The retained original region, compact joining regions and complete
+Schwarzschild end give complete data.
+
+\step{Causal conclusion.}
+The maximal Cauchy development exists in the stated regularity
+by \cite[Theorem 1.1]{Chrusciel}. The open exterior portion of
+the initial slice is isometric to the entire right half of the
+time-symmetric Schwarzschild slice outside the bifurcation sphere.
+The Schwarzschild exterior is globally hyperbolic with this
+Cauchy surface: in the tortoise coordinate $r_*$, causal curves
+have $|\dd r_*/\dd t|\le1$, with bounded angular speed on
+bounded $r_*$ intervals, so no inextendible one can stop at finite
+static time. The Cauchy domain-of-dependence theorem thus gives
+the exterior in the full maximal development. To clarify this
+use for an open subset of a Cauchy surface, one may identify the
+common development near that subset, then extend by Cauchy
+uniqueness in its causal domain. A detailed version of this
+step is given below. Retarded Schwarzschild coordinates yield a
+regular conformal end for all retarded times exactly as in
+Section~\ref{sec:ex}, proving the claimed completeness.
+\end{proof}
+
+\step{Justification of the exterior inclusion.}
+For completeness one can build a Cauchy development containing the
+desired region before invoking maximality. In Kruskal coordinates
+$(T,X,\omega)$ the two-dimensional part of the Schwarzschild
+metric is a positive multiple of $-\dd T^2+\dd X^2$, the initial
+slice is $T=0$ and the right half has $X>0$. Choose
+$a<b<0$ inside the exact collar. Take the Schwarzschild piece
+$X>a+|T|$, restricted to the regular Kruskal spacetime.
+It contains the whole right exterior. Causal curves towards $T=0$
+cannot leave across this side, since $|\dd X/\dd T|\le1$.
+Nor can they hit a curvature singularity en route: the past
+singularity has $T<0$ and the future singularity is spacelike to
+the future (on $T^2-X^2=1$, the vertex of each causal cone
+points to larger $T^2-X^2$ towards increasing positive $T$).
+Equivalently on a segment with $T>|X|$, $T^2-X^2$
+increases towards increasing $T$. Thus the slice is Cauchy in
+this piece, using compact angular sections and the causal speed
+bound on every compact regular $(T,X)$ rectangle.
+
+On the rest of the initial surface take a thin two-sided
+neighborhood in any Cauchy development. On a compact band
+containing $[a,b]$ times the sphere this neighborhood can be
+identified with the Schwarzschild solution for small $|T|$
+by local geometric Cauchy uniqueness, since the data agree on a
+larger open band. In this band use $t=T$ and $X$ as the radial
+label. Elsewhere use any transverse future timelike flow starting
+at the slice, equal to $\partial_T$ in the band, and its parameter
+$t$. The induced foliation has spacelike leaves near the slice.
+Keep $|t|<d(x)$ with $d$ a sufficiently small smooth positive
+function, constant on the band. Trim on the right in the band
+by $X<b-|T|$. This smaller piece is again Cauchy over its
+initial slice. Indeed choose the graphs $t=\pm d(x)$ spacelike,
+so a causal curve towards zero cannot exit there, nor across the
+trimmed edge by the same speed inequality. To make these choices
+globally, shrink the flow neighborhood so that the displacement
+in a complete auxiliary Riemannian metric of the development is
+less than one, and the flow is embedded with spacelike slices.
+The flow is injective because timelike integral curves meet the
+Cauchy surface only once. Choose $d$ and $|\nabla d|$ below
+continuous positive thresholds ensuring these properties and
+spacelikeness, by summing a locally finite smooth partition of
+unity times sufficiently small positive constants (on compact
+supports bound each term and gradient by $2^{-i}$ times the
+threshold minima, taking a single cutoff equal to one on the
+band). A curve cannot disappear at spatial infinity in the
+thin piece before crossing the slice: viewed in the original
+development it would have to have an endpoint by the Cauchy
+property. An endpoint forces the initial flow labels into a
+compact set by the displacement bound, properness of the complete
+auxiliary metric and closedness of the original Cauchy surface.
+Then the local boundary argument applies.
+
+Identify precisely the common band
+$a+|T|<X<b-|T|$, $|T|<d$, taking $d<(b-a)/4$ there.
+This is Hausdorff since any convergent pair of identified points
+with both limits present has both strict side inequalities and
+$|T|<d$ in the limits, and hence identified limits. In each piece
+a causal curve towards the initial slice cannot cross a missing
+side of that piece. Its sign of time before crossing is consistent
+on overlaps. Thus the combined initial surface is Cauchy, with
+exactly the required data. The maximal embedding statement
+\cite[Proposition 3.2 and proof of Theorem 1.1]{Chrusciel}
+now gives the inclusion. This reasoning uses the exact collar
+across the bifurcation sphere, with no inference from a marginal
+surface alone.
