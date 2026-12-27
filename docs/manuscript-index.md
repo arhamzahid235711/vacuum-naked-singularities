@@ -38,9 +38,9 @@ Principal defines a proposition. It has no proof. In particular neither existenc
 
 **Partially formalized argument** · [Page 12](../paper/main.pdf#page=12)
 
-[`Vacuum.Repair.Newton.source_mass`](../formalization/Vacuum/Repair/Fundamental.lean), [`Vacuum.Repair.Newton.Input.localPower`](../formalization/Vacuum/Repair/Single.lean), [`Vacuum.Repair.Newton.Input.uniform`](../formalization/Vacuum/Repair/Single.lean), [`Vacuum.Repair.Newton.inverse`](../formalization/Vacuum/Repair/Schauder.lean), [`Vacuum.Repair.Potential.inverse`](../formalization/Vacuum/Repair/Schauder.lean)
+[`Vacuum.Repair.Newton.source_mass`](../formalization/Vacuum/Repair/Fundamental.lean), [`Vacuum.Repair.Newton.Input.localPower`](../formalization/Vacuum/Repair/Single.lean), [`Vacuum.Repair.Newton.Input.uniform`](../formalization/Vacuum/Repair/Single.lean), [`Vacuum.Repair.Newton.inverse`](../formalization/Vacuum/Repair/Schauder.lean), [`Vacuum.Repair.Potential.inverse`](../formalization/Vacuum/Repair/Schauder.lean), [`Vacuum.Repair.Problem.fixed`](../formalization/Vacuum/Repair/FixedPoint.lean), [`Vacuum.Repair.Problem.corrected_size`](../formalization/Vacuum/Repair/FixedPoint.lean), [`Vacuum.Repair.Problem.vacuumAt`](../formalization/Vacuum/Repair/Positive.lean)
 
-The Newton kernel now gives weighted Schauder inversion for compactly supported Cartesian sources, component by component and uniformly in the support radius. Applying this to the constraint system still needs its scalar and vector operators, nonlinear estimates, smooth repairs and the local Einstein launch.
+The nonlinear fixed point on prepared inputs gives a positive metric and Cartesian constraints where the cutoff equals one. Derive the input bounds for actual fillings, identify the geometric equations, prove smoothness, and construct the scale-uniform local vacuum developments.
 
 ## Section 5
 
@@ -48,9 +48,9 @@ The Newton kernel now gives weighted Schauder inversion for compactly supported 
 
 **Partially formalized argument** · [Page 21](../paper/main.pdf#page=21)
 
-[`Vacuum.Geometry.Spin.Spherical.Calc.commuted_shell`](../formalization/Vacuum/Geometry/CommutedShell.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.word_integral`](../formalization/Vacuum/Geometry/WordIntegral.lean), [`Vacuum.Geometry.Spin.Spherical.Round.angular_signed`](../formalization/Vacuum/Geometry/AngularSigned.lean), [`Vacuum.Geometry.Spin.Spherical.Round.tilted_upgrade`](../formalization/Vacuum/Geometry/RoundTileUpgrade.lean), [`Vacuum.Geometry.Spin.Spherical.Round.incoming_closed`](../formalization/Vacuum/Geometry/IncomingClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.geometry_sobolev`](../formalization/Vacuum/Geometry/GaugeSobolev.lean), [`Vacuum.Geometry.Spin.Spherical.Round.frame_closed`](../formalization/Vacuum/Geometry/FrameClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.weighted_recovery`](../formalization/Vacuum/Geometry/WeightedRecovery.lean)
+[`Vacuum.Geometry.Spin.Spherical.Calc.commuted_shell`](../formalization/Vacuum/Geometry/CommutedShell.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.word_integral`](../formalization/Vacuum/Geometry/WordIntegral.lean), [`Vacuum.Geometry.Spin.Spherical.Round.angular_signed`](../formalization/Vacuum/Geometry/AngularSigned.lean), [`Vacuum.Geometry.Spin.Spherical.Round.tilted_upgrade`](../formalization/Vacuum/Geometry/RoundTileUpgrade.lean), [`Vacuum.Geometry.Spin.Spherical.Round.incoming_closed`](../formalization/Vacuum/Geometry/IncomingClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.geometry_sobolev`](../formalization/Vacuum/Geometry/GaugeSobolev.lean), [`Vacuum.Geometry.Spin.Spherical.Round.frame_closed`](../formalization/Vacuum/Geometry/FrameClosed.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.weighted_recovery`](../formalization/Vacuum/Geometry/WeightedRecovery.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.annular_recovery`](../formalization/Vacuum/Geometry/AnnularRecovery.lean), [`Vacuum.Geometry.Spin.Spherical.Round.annular_current`](../formalization/Vacuum/Geometry/AnnularCurrent.lean)
 
-Pointwise annular recovery uses the high curvature volume and mixed geometry bounds. Neither of those high estimates, the required chart existence and reach, the centre transition nor the full nonlinear bootstrap is established on the repaired family.
+RecoveryNorms and the annular current follow from a regular unit chart with four high bounds. Establish those bounds by closing the evolution on the actual geometry. The centre transition, existence of the frame tubes and continuation are still required.
 
 ## Section 6
 
@@ -66,11 +66,11 @@ The scale-uniform domain, coordinate continuation and overlap are unproved in Le
 
 ### [Lemma 8.1](../paper/sections/interface.tex#L255-L268) · Regular trace list
 
-**Outstanding proof obligation** · [Page 36](../paper/main.pdf#page=36)
+**Partially formalized argument** · [Page 36](../paper/main.pdf#page=36)
 
-No mapped declaration.
+[`Vacuum.Geometry.Spin.Spherical.Calc.U1.uniform`](../formalization/Vacuum/Geometry/TraceUniform.lean), [`Vacuum.Geometry.Spin.Spherical.Calc.U1.extract`](../formalization/Vacuum/Geometry/TracePatch.lean)
 
-The regular trace list and its indicated tangential orders and compactness for the evolving sequence have no verified derivation from the shell estimates.
+The U1 trace estimates and patch extraction use high bounds and smooth charts. The other side, the complete set of tangential orders, identification and compactness of the evolving metrics still require proof.
 
 ### [Lemma 8.2](../paper/sections/interface.tex#L358-L371) · A first improvement for the extreme curvature
 
@@ -92,19 +92,19 @@ Local isometric continuation through a level does not establish the tapered doma
 
 ### [Lemma 9.2](../paper/sections/interface.tex#L850-L856) · Recovery without prescribing the transverse shear
 
-**Outstanding proof obligation** · [Page 42](../paper/main.pdf#page=42)
+**Partially formalized argument** · [Page 42](../paper/main.pdf#page=42)
 
-No mapped declaration.
+[`Vacuum.Cap.Comparison.Face.incoming_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean), [`Vacuum.Cap.Comparison.Face.outgoing_bound`](../formalization/Vacuum/Cap/PhysicalHodge.lean)
 
-The homogeneous annulus estimate comparing two different metrics in the matched marking is absent. An estimate on the connection of a single metric is insufficient.
+Two-cut differential Hodge estimates enter the required recovery. Control the Codazzi errors and transports and close the actual difference estimate.
 
 ### [Proposition 9.3](../paper/sections/interface.tex#L1109-L1115) · Uniqueness on the timelike side
 
-**Outstanding proof obligation** · [Page 44](../paper/main.pdf#page=44)
+**Partially formalized argument** · [Page 44](../paper/main.pdf#page=44)
 
-No mapped declaration.
+[`Vacuum.Cap.Comparison.annular`](../formalization/Vacuum/Cap/Annular.lean)
 
-The comparison current on the positive annulus together with flux through a shrinking tube and regular centre comparison is open.
+The signed divergence inequality on an annulus is pointwise. Integrate and absorb all difference terms, control the shrinking tube and complete the centre comparison.
 
 ## Section 10
 
@@ -406,11 +406,11 @@ The difference system and uniqueness for rectangles with the stated boundary reg
 
 ### [Theorem F.1](../paper/sections/exterior.tex#L1961-L1971) · Bounded-shear exterior
 
-**Outstanding proof obligation** · [Page 127](../paper/main.pdf#page=127)
+**Partially formalized argument** · [Page 127](../paper/main.pdf#page=127)
 
-No mapped declaration.
+[`Vacuum.Exterior.Sheet.Regime.exists_cut`](../formalization/Vacuum/Exterior/AxisODE.lean), [`Vacuum.Exterior.Sheet.Equations.unique`](../formalization/Vacuum/Exterior/AxisUnique.lean), [`Vacuum.Exterior.Sheet.Clock.solve`](../formalization/Vacuum/Exterior/AffineClock.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.regime`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.metric_equation`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.SmallProfile.focusing`](../formalization/Vacuum/Exterior/FrozenRay.lean), [`Vacuum.Exterior.Sheet.Clock.physical_reading`](../formalization/Vacuum/Exterior/RecoverAxis.lean)
 
-There is no verified quasilinear characteristic solver, passage to the bounded-shear solution or proof of uniqueness in this regularity class.
+The affine metric and Raychaudhuri equations are solved for a continuous trace-free profile satisfying an integrated smallness condition, with the optical-coordinate identities for W = 1. Construct the actual frozen profile with all angular bounds, solve the characteristic vacuum problem and prove the limiting estimates, continuation and uniqueness.
 
 ### [Remark F.2](../paper/sections/exterior.tex#L2127-L2150) · An alternative way to obtain local strips
 

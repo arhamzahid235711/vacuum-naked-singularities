@@ -45,9 +45,12 @@
       "Vacuum.Repair.Newton.Input.localPower": "Vacuum.Repair.Single",
       "Vacuum.Repair.Newton.Input.uniform": "Vacuum.Repair.Single",
       "Vacuum.Repair.Newton.inverse": "Vacuum.Repair.Schauder",
-      "Vacuum.Repair.Potential.inverse": "Vacuum.Repair.Schauder"
+      "Vacuum.Repair.Potential.inverse": "Vacuum.Repair.Schauder",
+      "Vacuum.Repair.Problem.fixed": "Vacuum.Repair.FixedPoint",
+      "Vacuum.Repair.Problem.corrected_size": "Vacuum.Repair.FixedPoint",
+      "Vacuum.Repair.Problem.vacuumAt": "Vacuum.Repair.Positive"
     },
-    "remaining": "The Newton kernel now gives weighted Schauder inversion for compactly supported Cartesian sources, component by component and uniformly in the support radius. Applying this to the constraint system still needs its scalar and vector operators, nonlinear estimates, smooth repairs and the local Einstein launch.",
+    "remaining": "The nonlinear fixed point on prepared inputs gives a positive metric and Cartesian constraints where the cutoff equals one. Derive the input bounds for actual fillings, identify the geometric equations, prove smoothness, and construct the scale-uniform local vacuum developments.",
     "status": "partial"
   },
   "evo-improvement": {
@@ -60,9 +63,11 @@
       "Vacuum.Geometry.Spin.Spherical.Round.incoming_closed": "Vacuum.Geometry.IncomingClosed",
       "Vacuum.Geometry.Spin.Spherical.Calc.geometry_sobolev": "Vacuum.Geometry.GaugeSobolev",
       "Vacuum.Geometry.Spin.Spherical.Round.frame_closed": "Vacuum.Geometry.FrameClosed",
-      "Vacuum.Geometry.Spin.Spherical.Calc.weighted_recovery": "Vacuum.Geometry.WeightedRecovery"
+      "Vacuum.Geometry.Spin.Spherical.Calc.weighted_recovery": "Vacuum.Geometry.WeightedRecovery",
+      "Vacuum.Geometry.Spin.Spherical.Calc.annular_recovery": "Vacuum.Geometry.AnnularRecovery",
+      "Vacuum.Geometry.Spin.Spherical.Round.annular_current": "Vacuum.Geometry.AnnularCurrent"
     },
-    "remaining": "Pointwise annular recovery uses the high curvature volume and mixed geometry bounds. Neither of those high estimates, the required chart existence and reach, the centre transition nor the full nonlinear bootstrap is established on the repaired family.",
+    "remaining": "RecoveryNorms and the annular current follow from a regular unit chart with four high bounds. Establish those bounds by closing the evolution on the actual geometry. The centre transition, existence of the frame tubes and continuation are still required.",
     "status": "partial"
   },
   "evo-domain": {
@@ -73,9 +78,12 @@
   },
   "lem:regular-trace-list": {
     "statement_sha256": "7b6e5f92cdf252e160f8e21bfe8def517df8a022bc1931ecf0d3ac1af7f00037",
-    "components": {},
-    "remaining": "The regular trace list and its indicated tangential orders and compactness for the evolving sequence have no verified derivation from the shell estimates.",
-    "status": "open"
+    "components": {
+      "Vacuum.Geometry.Spin.Spherical.Calc.U1.uniform": "Vacuum.Geometry.TraceUniform",
+      "Vacuum.Geometry.Spin.Spherical.Calc.U1.extract": "Vacuum.Geometry.TracePatch"
+    },
+    "remaining": "The U1 trace estimates and patch extraction use high bounds and smooth charts. The other side, the complete set of tangential orders, identification and compactness of the evolving metrics still require proof.",
+    "status": "partial"
   },
   "lem:a-first-improvement-for-the-extreme-curvature": {
     "statement_sha256": "bbb6c27c9cbf96405a0c67e7549f39eea1243f34634bd2dd391b619eae0bea87",
@@ -95,15 +103,20 @@
   },
   "lem:recovery-without-prescribing-the-transverse-shear": {
     "statement_sha256": "7a72fa5b2dd96e91f714a080881047b3a012b9e42c1a969707275ddd91755ebc",
-    "components": {},
-    "remaining": "The homogeneous annulus estimate comparing two different metrics in the matched marking is absent. An estimate on the connection of a single metric is insufficient.",
-    "status": "open"
+    "components": {
+      "Vacuum.Cap.Comparison.Face.incoming_bound": "Vacuum.Cap.PhysicalHodge",
+      "Vacuum.Cap.Comparison.Face.outgoing_bound": "Vacuum.Cap.PhysicalHodge"
+    },
+    "remaining": "Two-cut differential Hodge estimates enter the required recovery. Control the Codazzi errors and transports and close the actual difference estimate.",
+    "status": "partial"
   },
   "prop:uniqueness-on-the-timelike-side": {
     "statement_sha256": "9ee46072c0b17e1bd0422200f5191b892c0c1480bf76b42d78f1fa827099877b",
-    "components": {},
-    "remaining": "The comparison current on the positive annulus together with flux through a shrinking tube and regular centre comparison is open.",
-    "status": "open"
+    "components": {
+      "Vacuum.Cap.Comparison.annular": "Vacuum.Cap.Annular"
+    },
+    "remaining": "The signed divergence inequality on an annulus is pointwise. Integrate and absorb all difference terms, control the shrinking tube and complete the centre comparison.",
+    "status": "partial"
   },
   "rem:a-planar-vacuum-example": {
     "statement_sha256": "ed5eb44278b59822a9553fdd5c1954d76bc6e4494d3789038b9f4a07e5d52cf5",
@@ -365,9 +378,17 @@
   },
   "thm:bounded-shear-exterior": {
     "statement_sha256": "026572d0990013e8a3826eecb5ccf796db1990150353a18fa11d06fe2573ef06",
-    "components": {},
-    "remaining": "There is no verified quasilinear characteristic solver, passage to the bounded-shear solution or proof of uniqueness in this regularity class.",
-    "status": "open"
+    "components": {
+      "Vacuum.Exterior.Sheet.Regime.exists_cut": "Vacuum.Exterior.AxisODE",
+      "Vacuum.Exterior.Sheet.Equations.unique": "Vacuum.Exterior.AxisUnique",
+      "Vacuum.Exterior.Sheet.Clock.solve": "Vacuum.Exterior.AffineClock",
+      "Vacuum.Exterior.Sheet.Clock.SmallProfile.regime": "Vacuum.Exterior.FrozenRay",
+      "Vacuum.Exterior.Sheet.Clock.SmallProfile.metric_equation": "Vacuum.Exterior.FrozenRay",
+      "Vacuum.Exterior.Sheet.Clock.SmallProfile.focusing": "Vacuum.Exterior.FrozenRay",
+      "Vacuum.Exterior.Sheet.Clock.physical_reading": "Vacuum.Exterior.RecoverAxis"
+    },
+    "remaining": "The affine metric and Raychaudhuri equations are solved for a continuous trace-free profile satisfying an integrated smallness condition, with the optical-coordinate identities for W = 1. Construct the actual frozen profile with all angular bounds, solve the characteristic vacuum problem and prove the limiting estimates, continuation and uniqueness.",
+    "status": "partial"
   },
   "rem:an-alternative-way-to-obtain-local-strips": {
     "statement_sha256": "9c384dd20028ceeaef98cc87a1cf70675490dd013696a199aff7dc0682445dc6",
