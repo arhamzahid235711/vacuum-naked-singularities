@@ -2,314 +2,553 @@
 \chapterline{Appendix IV. Regular comparison}
 
 \section{Maximal developments of the regular approximants}\label{sec:maximal}
-There is a smooth local geometric uniqueness theorem at a vertex
-\cite[Theorem 13.2]{CB}. Here the metric is only known to have
-finitely many derivatives and we need a global comparison. We give
-the collar argument explicitly.
 
-\step{Class.}
-Consider connected time-oriented globally hyperbolic interiors,
-vacuum of class $\mathcal H^6_{\rm space,loc}$ in the sense of
-\cite[Definition 2.1]{Chrusciel}, with the initial cone attached
-as a closed past boundary. Require that the attached space be
-Hausdorff, second countable, that the marked exponential cone be
-embedded, and that each past-inextendible causal curve in the
-interior have a past endpoint on the cone. Near the cone require
-a $C^6$ Lorentzian metric in a $C^7$ atlas locally extendible
-with this regularity across the boundary, with the usual future
-side at the vertex. The continuation across the boundary need
-not be vacuum. An embedding over the marking is a time-oriented
-isometric embedding of interiors extending to the marked identity
-on the cone, $C^1$ up to the cone in the indicated collars.
-At spatial Sobolev index six the interior metric is locally $C^4$
-in the adapted charts as proved in MS-5h. We require no preservation
-of the top slice norm under a change of time coordinate.
+We prove the comparison assertion MG in three stages. The characteristic
+data determine a neighborhood on the future side of the initial cone.
+A spacelike graph in this neighborhood is Cauchy in every development
+under comparison. We can then use spacelike uniqueness to form a common
+extension. The last step of MG uses the all-direction completeness (NC)
+of the particular development constructed in MS-5g.
 
-\step{Affine equations used only in this appendix.}
-We use $g$ for the metric of a cut, and local letters $X,N,W$ for covariant
-second forms. This changes notation from the parallel frame in the main text.
-Our notation translates \cite[Proposition 2.6]{Cz} to affine gauge.
-Let $L=\partial_s$ and $\underline L$ be the other null normal with
-$\langle L,\underline L\rangle=-2$. Put $X=g'/2$,
-$N_{AB}=\langle\nabla_A\underline L,e_B\rangle$,
-$T=\tr_g N$, $W=N^{\tf}$, $\theta=\tr_g X$,
-$z_A=-\tfrac12\langle\nabla_A L,\underline L\rangle$,
-$A=\underline\alpha$. The prime denotes Lie differentiation in generator
-coordinates. Write $\cD z=\nabla z+(\nabla z)^t-(\dv z)g$,
-and $\hh$ for the analogous trace-free product. All cut operators
-use $g$ unless otherwise indicated. The equations are
+The smooth local characteristic uniqueness result
+\cite[Theorem 13.2]{CB} provides context for the first stage. We give
+the argument at the finite orders needed here, including the behavior
+of the comparison chart on the axis.
+
+\begin{definition}[Regular class MG]
+The interior is a connected, time-oriented, globally hyperbolic
+vacuum spacetime of class $\mathcal H^6_{\rm space,loc}$ in the sense
+of \cite[Definition 2.1]{Chrusciel}. The marked exponential cone is
+embedded and attached as a closed past boundary of a Hausdorff,
+second countable space. Every past-inextendible causal curve of
+the interior has an endpoint on this boundary.
+
+We require a $C^6$ Lorentzian metric in a $C^7$ atlas near the cone,
+locally extendible with these orders across it. At a nonvertex point
+the attached spacetime contains the one-sided neighborhood, and at
+the vertex the usual local future cone including its interior.
+The local extensions of the metric need not solve the vacuum
+equations outside the development. A comparison map is a
+time-orientation preserving isometric embedding of the interiors
+which extends as the marked identity on the cone and is $C^1$
+up to that boundary.
+\end{definition}
+
+The interior has $C^4$ metric coefficients in its adapted charts
+by MS-5h. Our spacelike argument uses this consequence of the local
+Sobolev hypothesis. It does not require the top Sobolev bound to
+persist under a change of time coordinate.
+
+\subsection{Reconstruction on the characteristic boundary}
+
+In this appendix $G$ denotes the spacetime metric, $\gamma$ the
+metric on a cut, and $q$ the round metric of initial directions.
+Write $s$ for vertex affine length and $n\in\Sph$ for the direction
+in the marked tetrad. A prime denotes differentiation in generator
+coordinates. Put
+\[
+ L=\partial_s,\qquad G(L,\underline L)=-2,\qquad
+ X=\tfrac12\gamma',\qquad
+ N_{AB}=G(\nabla_{e_A}\underline L,e_B),\qquad
+ z_A=-\tfrac12 G(\nabla_{e_A}L,\underline L),
+\]
+where $\underline L$ is the other future null normal to the cut
+and $e_A$ are its coordinate tangents. In particular $N$ here is a
+covariant two-tensor. Write $\theta=\tr_\gamma X$, $T=\tr_\gamma N$,
+$\widehat X=X^{\tf}$ and $W=N^{\tf}$. All unlabeled contractions
+and cut operators use $\gamma$.
+
+\begin{lemma}[Affine reconstruction]
+Two regular realizations with identical marked conformal cut data
+$c$ have the same $\gamma,X,N,z$. They induce the same pullback
+of the spacetime connection in the frame consisting of the two
+null normals and the coordinate tangents of the cuts. The assertion
+also holds on a nonvertex segment when the initial values of the
+constraint equations agree on its starting cut.
+\end{lemma}
+
+\begin{proof}
+Write $\gamma=\phi^2 c$, $\det_q c=1$. The affine null equations,
+in the conventions of \cite[Proposition 2.6]{Cz}, are
 \begin{align}
  \phi''&=-e\phi,\qquad e=\tfrac18\tr((c^{-1}c')^2),\qquad
  \widehat X=\tfrac12\phi^2 c', \label{eq:ray}\\
- (\phi^2z)'&=-\dv_c(\tfrac12\phi^2 c')+\phi\,\dd\phi'-\phi'\,\dd\phi,\label{eq:z}\\
- N'&=\tfrac12\theta W+(\widehat X,W)g+\tfrac12 T\widehat X+
- \nabla z+(\nabla z)^t+2z\otimes z-Kg,\label{eq:N}\\
- (A')^{\tf}&=\tfrac12\theta A-\cD B-5z\hh B-3\rho W+3\sigma{}^*W,\label{eq:A}\\
- B&=\dv W-\tfrac12\dd T+W\cdot z-\tfrac12 Tz,\quad
- \rho=-K-\tfrac14\theta T+\tfrac12(\widehat X,W),\quad
- \sigma=-\operatorname{curl}z+\tfrac12\widehat X\wedge W .\nonumber
+ (\phi^2 z)'&=-\dv_c(\tfrac12\phi^2 c')+
+                 \phi\,\dd\phi'-\phi'\,\dd\phi,\label{eq:z}\\
+ N'&=\tfrac12\theta W+(\widehat X,W)\gamma+\tfrac12T\widehat X+
+       \nabla z+(\nabla z)^t+2z\otimes z-K\gamma .\label{eq:N}
 \end{align}
-Here $K$ is Gauss curvature, $^*$ denotes the left dual and the wedge
-is $\epsilon^{ab}\widehat X_a{}^c W_{cb}$. The trace of $A'$ follows
-by differentiating $\tr_g A=0$. The curvature convention is
-$R(U,V)=[\nabla_U,\nabla_V]-\nabla_{[U,V]}$,
-$R(W,Z,U,V)=\langle W,R(U,V)Z\rangle$.
-These are the vacuum null structure and Bianchi equations. In
-particular $\theta=2\phi'/\phi$, and taking the trace of \eqref{eq:N},
-including $(g^{-1})'$, gives
-$T'=-\theta T+2(\dv z+|z|^2-K)$. Equation \eqref{eq:z}
-uses $\phi^2\dv_g h=\dv_c h$ for trace-free covariant $h$ in
-dimension two. This identifies which torsion enters the formulas.
+Here $K$ is the Gauss curvature. We recall the derivation to fix
+the torsion sign and the difference between projected and Lie
+derivatives. Along the cone,
+\[
+\begin{aligned}
+ \nabla_A L&=X_A{}^B e_B+z_A L,&
+ \nabla_A\underline L&=N_A{}^B e_B-z_A\underline L,\\
+ \nabla_L e_A&=\nabla_A L,&
+ \nabla_L\underline L&=2z^B e_B .
+\end{aligned}
+\]
+Raychaudhuri gives \eqref{eq:ray} since
+$\theta=2\phi'/\phi$. The $LA$ constraint obtained by commuting
+the first equation and contracting the curvature gives
+\[
+ z'+\theta z=-\dv_\gamma X+\dd\theta
+             =-\dv_\gamma\widehat X+\tfrac12\dd\theta .
+\]
+Now $\phi^2\dv_\gamma h=\dv_c h$ for a covariant trace-free
+two-tensor on a surface. Multiplication by $\phi^2$ gives
+\eqref{eq:z}.
+
+For \eqref{eq:N} differentiate $N_{AB}$ and symmetrize. With
+$R(U,V)=[\nabla_U,\nabla_V]-\nabla_{[U,V]}$, the result is
+\[
+ \operatorname{sym}_{AB}G(R(L,e_A)\underline L,e_B)
+ +2\nabla_{(A}z_{B)}+2z_Az_B+N_{(A}{}^C X_{B)C}.
+\]
+By $\Ric_{AB}=0$ and Gauss, the first term is a multiple
+of $\gamma$ with trace $-2K-\theta T+X:N$, as in GC-028b.
+The last term has scalar coefficient
+$\theta T/4+(\widehat X,W)/2$ and trace-free part
+$(\theta W+T\widehat X)/2$. This is \eqref{eq:N}. Taking its
+trace, including $(\gamma^{-1})'$, yields
+\[
+            T'=-\theta T+2(\dv z+|z|^2-K).
+\]
+
+\step{Vertex values.}
+Use a chart with the marked tetrad as the coordinate basis,
+Minkowski metric and zero Christoffel symbols at the vertex.
+For the null exponential map $F$ the geodesic equation gives
+\[
+ F(s,n)=s(1,n)+O(s^3),\qquad L=(1,n)+O(s^2),\qquad
+ s^{-1}\dd_n F=(0,\dd n)+O(s^2).
+\]
+Indeed, the acceleration at zero vanishes for all initial
+directions. Its derivative is bounded with three angular
+derivatives by the differentiated geodesic equation and the
+$C^5$ connection. Integrate in $s$ to obtain the expansions,
+with three angular derivatives on the first two and two on the
+last. Each additional radial derivative through order two costs
+one power of $s$. The algebraic equations for $\underline L$ in the
+normalized angular basis give $\underline L=(1,-n)+O(s^2)$ with
+two angular derivatives and the same radial losses. Consequently
+\[
+ \gamma=s^2(q+O(s^2)),\qquad N=-s q+O(s^3),\qquad z=O(s^2)
+\]
+in angular components. In particular $T=-2/s+O(s)$ and
+$|W|_\gamma=O(s)$.
+
+Equation \eqref{eq:ray} with $(\phi,\phi')(0)=(0,1)$ gives the
+same $\phi$ in both developments. Its coefficient is regular by
+the expansions. Thus $\gamma$ and $X$ agree. Equation \eqref{eq:z}
+determines $z$ since $\phi^2 z$ vanishes at zero. Denoting
+differences by a $\delta$, we obtain successively
+\[
+ (\phi^2\delta T)'=0,\qquad
+ (\delta W)'=\tfrac12\theta\,\delta W+
+                          (\widehat X,\delta W)\gamma
+             \quad\text{once }\delta T=0 .
+\]
+The first constant vanishes by the expansion of $T$.
+Differentiating the inverse metrics in $|\delta W|^2$ and using
+$(\gamma^{-1}\delta W)^2=|\delta W|^2{\rm Id}/2$ gives
+$(\phi^2|\delta W|^2)'=0$. The vertex estimate for $W$ forces
+this constant to vanish too. On a segment starting at a regular
+cut one uses the given initial values instead. These arguments
+can be localized in the angle before a variable final cut.
+
+Finally the cut connection and the two second forms determine
+the tangential and normal parts of $\nabla_A e_B$. The displayed
+connection identities and $\nabla_LL=0$ give every remaining
+coefficient of differentiation along the cone.
+\end{proof}
+
+\begin{remark}[Incoming extreme]
+For comparison with the full hierarchy of
+\cite[Proposition 2.6]{Cz}, put $A=\underline\alpha$,
+$\cD z=\nabla z+(\nabla z)^t-(\dv z)\gamma$, and use $\hh$ for
+the corresponding trace-free product. In affine gauge the next
+equation and its sources are
+\begin{align}
+ (A')^{\tf}&=\tfrac12\theta A-\cD B-5z\hh B
+                      -3\rho W+3\sigma{}^*W,\label{eq:A}\\
+ B&=\dv W-\tfrac12\dd T+W\cdot z-\tfrac12Tz,\nonumber\\
+ \rho&=-K-\tfrac14\theta T+\tfrac12(\widehat X,W),\qquad
+ \sigma=-\operatorname{curl}z+\tfrac12\widehat X\wedge W .
+ \nonumber
+\end{align}
+Here the star is the left dual,
+$\widehat X\wedge W=\epsilon^{ab}\widehat X_a{}^cW_{cb}$, and
+$\tr_\gamma A'$ follows by differentiating $\tr_\gamma A=0$.
+The comparison below does not require the solution of
+\eqref{eq:A}. Its flux omits exactly the components left
+undetermined by tangential differentiation and vacuum contraction.
+\end{remark}
+
+\subsection{Uniqueness in a neighborhood of the cone}
+
+\begin{lemma}[Local comparison]
+Identical regular marked data determine a common solid future
+neighborhood of the vertex and a common one-sided neighborhood
+of every finite segment of the cone. The isometry between
+corresponding neighborhoods is unique as a germ over the marking
+and is $C^7$ in the regular boundary atlases.
+
+On a compact nonvertex segment the conclusion still holds if
+there is a common spacetime germ at its first cut and the
+marked affine cut metrics agree farther along the segment.
+\end{lemma}
+
+\begin{proof}
+\step{Timelike coordinates.}
+On the cone define
+\[
+ E_0=\tfrac12(L+\underline L),\qquad N_r=\tfrac12(L-\underline L).
+\]
+The three spatial vectors
+\[
+        n_i N_r+s^{-1}\dd_n F(\nabla_q n_i),\qquad 1\le i\le3,
+\]
+are independent. Apply the positive inverse square root of
+their Gram matrix to obtain $E_i$. The construction uses the
+same coefficients relative to the adapted cone frames on both
+sides. At the vertex it tends to the given tetrad since
+$n_i n+\nabla_q n_i$ is the $i$th coordinate vector in
+$\mathbb R^3$.
+
+Launch unit-speed timelike geodesics with velocities $E_0$,
+using proper time $\tau$ from the cone, and parallel transport
+the tetrad on them. Use coordinates
+\[
+                    x=s n,\qquad t=s+\tau .
+\]
+Thus $E_0=\partial_t$. On the cone $\dd t=-G(E_0,\cdot)$ since
+both forms agree on $L,E_0$ and the angular tangents. In
+particular the $t$ slices are spacelike nearby. In fact the
+identity for $\dd t$ persists along the flow, since for each
+commuting spatial coordinate variation $V$ we have
+$\partial_t G(E_0,V)=G(E_0,\nabla_V E_0)=0$.
+
+\step{Regularity at $x=0$.}
+We verify that these parameters give a chart, including its
+central timelike line. Use a local extension of the metric to
+flow the timelike data on the short cone backwards to $t=0$.
+In the original chart used in the vertex expansion the position,
+velocity and frame there satisfy
+\[
+       (0,x)+O(s^3),\qquad
+       (1,0)+O(s^2),\qquad
+       E_a(0)+O(s^2)
+\]
+respectively, where $E_a(0)$ in this display denotes the vertex
+value. To obtain the scaled polar bounds through two derivatives,
+rescale the time interval of length $s$ to unit length.
+The velocity and frame equations then have coefficients
+containing $s$ times a connection of size $O(s)$. The integral
+equations and their first two derivatives with respect to
+$s\partial_s$ and angular directions preserve these bounds.
+The position equation gains a further power of $s$. Every
+Cartesian derivative is a bounded angular combination on a
+finite atlas of $\partial_s$ and $s^{-1}\partial_n$.
+Thus the position, velocity and frame on $t=0$ extend as
+$C^{1,1}$ fields, with bounded second derivatives away from
+$x=0$ and the same limits of the first derivatives in every
+direction.
+
+Forward geodesic flow from these initial values preserves this
+regularity for short time. Its Jacobian at the vertex is the
+identity in the chosen bases. Local inversion gives a $C^{1,1}$
+coordinate chart, at least $C^3$ off the central line. The
+hypersurface $t=|x|$ is the given short null cone, and its
+strict future side is $t>|x|$ by transversality and the local
+future-cone hypothesis. Only this side is used in evolution.
+Away from the vertex, flow and local inversion instead use
+ordinary regular initial data on a compact part of the null
+hypersurface. The available time interval there can depend on
+the compact part.
+
+\step{Initial frame and curvature components.}
+Write $E_a^\mu$ for the frame components in $(t,x)$ and
+\[
+   \Gamma_{iab}=G(\nabla_{E_i}E_a,E_b),\qquad
+   \Gamma_{0ab}=0 .
+\]
+On $t=s>0$, the identity $N_r=L-E_0$ determines all frame
+components from the cut geometry and the coordinate map.
+The connection components also agree there. Indeed one can
+add a multiple of $E_0$ to any differentiating vector to make
+it tangent to the cone, without changing the derivative of the
+parallel frame. The affine reconstruction lemma applies to
+that tangential derivative.
+
+Let $\delta R$ denote the difference of the curvature tensors
+in these common frame components. Commuting two tangential
+derivatives determines the curvature with one antisymmetric
+pair of the form $LA$ or $AB$, with no restriction on the
+other pair. By pair symmetry their differences vanish in
+either pair order. It remains to inspect the first pair
+$L\underline L$. Its components paired with $\underline L A$
+and $L\underline L$ are determined by
+$\Ric(\underline L,A)=0$ and $\Ric(L,\underline L)=0$,
+respectively. The sphere contractions have a tangent pair and
+the nonzero null contraction involving the desired component
+has coefficient of magnitude $1/2$. Thus among all components
+only $\delta R_{\underline L A\underline L B}$ may be nonzero
+on the cone.
+
+\step{A difference estimate.}
+We record the argument in a form that will also apply to
+spacelike initial data. In the first metric take the component
+array
+\[
+               Z=(\delta E,\delta\Gamma,\delta R)
+\]
+with Euclidean component norm. For each fixed last pair of
+frame indices view the corresponding first two slots of
+$\delta R$ as the components of a two-form $\mathcal F$ in
+the first tetrad. Then, off the central line,
+\[
+   |\nabla^a\mathcal F_{ab}|+
+   |(\dd\mathcal F)_{abc}|\le C|Z|,\qquad
+   |\partial_t\delta E|+|\partial_t\delta\Gamma|\le C|Z|.
+\]
+The bounds are uniform on the compact portions used in the
+integration. For the first inequality subtract the contracted
+Bianchi equations and the cyclic Bianchi equations in the two
+frames. Connection terms are products of frame connection
+coefficients and curvature. Replacing the differentiating
+frame on the second curvature by the first costs
+$C|\delta E|$, since the coordinate derivatives of the
+second curvature components are bounded. This last bound
+uses only first derivatives of the chart and of the transported
+vectors in the original regular chart. Taking the covariant
+derivatives of a two-form with the last pair fixed introduces
+only bounded multiples of the difference. The second
+inequality follows from
+\[
+ [\partial_t,E_i]=-\Gamma_{i0}{}^a E_a,\qquad
+ \partial_t\Gamma_{iab}
+    =G(R(E_0,E_i)E_a,E_b)-\Gamma_{i0}{}^j\Gamma_{jab}.
+\]
+
+For each $\mathcal F$ put
+\[
+ Q_{ab}=\mathcal F_{ac}\mathcal F_b{}^c
+              -\tfrac14G_{ab}\mathcal F_{cd}\mathcal F^{cd},
+ \qquad
+ \mathcal J^a=-\sum Q^a{}_b E_0^b+
+             (|\delta E|^2+|\delta\Gamma|^2)E_0^a ,
+\]
+where the sum runs over the fixed last pairs. The product rule
+expresses $\nabla^a Q_{ab}$ as a sum of contractions of
+$\mathcal F$ with its exterior derivative and its divergence.
+It follows that $|\dv_G\mathcal J|\le C|Z|^2$.
+In an orthonormal frame the density $Q(E_0,E_0)$ is half
+the sum of the squares of the electric and magnetic vectors,
+and its spatial current is their cross product up to sign.
+The current $\mathcal J$ is therefore future causal or zero.
+Its flux on each spacelike section of constant $t$ is
+comparable to $|Z|^2$ with respect to coordinate measure.
+For an orthonormal screen basis the null density is
+\[
+       Q(L,E_0)=\tfrac12\sum_A\mathcal F_{LA}^2
+              +\tfrac18\mathcal F_{L\underline L}^2
+              +\tfrac12\mathcal F_{12}^2 .
+\]
+All the terms here vanish by the curvature comparison, as do
+the frame and connection contributions on the same boundary.
+
+\step{The integration regions.}
+On the short solid cone integrate first outside $|x|<\eta$.
+The fields, the current and the metric density are bounded
+in these coordinates. The additional boundary therefore
+contributes $O(\eta^2)$, and the vertex leaves no term.
+Passing to the limit, the energy on each slice is bounded
+by a constant times the integral of the earlier slice energies.
+Gronwall gives $Z=0$.
+
+To propagate along any compact interval
+$t_0\le t\le t_1$ away from the vertex, start with an interval
+of equality at $t=t_0$. For sufficiently small $h>0$ use the
+domain
+\[
+                  0\le\tau<h\exp[-K(t-t_0)] .
+\]
+A future causal vector normalized by $\dd t=1$ satisfies
+$\dd\tau/\dd t\ge -C\tau$. Indeed its minimum $\tau$
+derivative on the initial cone is zero. The normalized
+velocity ellipsoids depend locally Lipschitz continuously
+on the metric, and all cuts under consideration are regular.
+With $K>C$ the upper defining function
+$\tau-h\exp[-K(t-t_0)]$ increases on future causal directions
+at its zero set. Flux there can only leave the domain. The
+initial width can be chosen small enough for both chart
+existence throughout the finite interval and equality at
+$t_0$. The same energy estimate thus propagates equality in
+a neighborhood of every finite segment. If starting from a
+known germ on a nonvertex cut, use that germ for the first
+slice of this argument.
+
+\step{Regularity and uniqueness of the identification.}
+The frame equality gives an isometry across the central line
+by continuity. The coordinate map in the original regular
+charts is initially $C^{1,1}$. The Christoffel transformation
+law holds away from the line and hence almost everywhere. It
+expresses every second weak derivative of that map as a
+continuous function of the map, its first derivatives and
+the two connections. Thus the map is $C^2$, and iteration
+gives $C^7$. This also applies up to the cone by one-sided
+limits.
+
+Any embedding over the marking fixes the tangential
+differential on the null hyperplane at a nonvertex point.
+The paired transverse null normal orthogonal to a cut is
+unique, so the entire Lorentz differential is fixed. Hence
+the timelike geodesics and transported frames used above are
+forced. An interior geodesic extending $C^1$ to its initial
+point satisfies the integral geodesic equation from that
+point by a limit. The same uniqueness holds at the vertex
+by continuity. This proves uniqueness of the germs.
+\end{proof}
+
+\subsection{A common Cauchy surface}
 
 \begin{lemma}[MG collar]
-Two such regular developments of the same marked data have a common
-collar containing a spacelike surface Cauchy in both interiors
-and in that collar. For a single smooth attached solution the graph
-argument needs only the regular collar and the past-endpoint condition.
+Two regular developments of the same marked data have a
+common open interior collar containing a spacelike hypersurface
+Cauchy in the collar and in each interior. For a single smooth
+solution with the stated boundary, the graph construction
+requires only its regular collar and the past-endpoint
+condition. In particular global hyperbolicity of that solution
+need not be known in advance.
 \end{lemma}
+
 \begin{proof}
-\step{Recovering the tangential connection.}
-Compare two developments with identical conformal metrics on
-the marked cone. Write $s$ for the vertex affine parameter and
-$n$ for its unit direction. The induced metric $\gamma$ agrees
-by Raychaudhuri. Thus $X$ agrees, and $z$ agrees by
-\eqref{eq:z} since $\phi^2z\to0$ at zero. The trace equation
-for $T$ gives $(\phi^2\delta T)'=0$ for the difference.
-Since $T=-2/s+O(s)$ this forces equality. The difference of
-the trace-free parts then satisfies
+The timelike comparison coordinates are now fixed near each
+finite point of the cone. We explain the shrinking needed
+on the noncompact end. In each attached space extend the
+affine label $s$ continuously from its closed boundary. This
+is possible by the extension theorem for real-valued functions
+on normal spaces, since these second countable Hausdorff
+manifolds with the cone boundary are metrizable. Shrink the
+timelike neighborhoods so both extensions differ from the
+label by less than one. Intersections can then occur only
+between label intervals at bounded distance. On each bounded
+interval compactness of the initial cone segment, its
+embeddedness and local inversion give injectivity for small
+positive times. Otherwise two distinct preimages would
+converge to the same boundary point, contradicting local
+injectivity there. Taking a continuous positive minorant of
+the resulting widths on a locally finite cover gives an
+embedded collar
 \[
- (\delta W)'=\tfrac12\theta\,\delta W+(\widehat X,\delta W)\gamma,
- \qquad(\phi^2|\delta W|^2)'=0.
+            0\le\tau<\delta(s)
 \]
-For the second identity differentiate the inverse metrics and
-use $(\gamma^{-1}\delta W)^2=|\delta W|^2\,{\rm Id}/2$.
-Since $|W|=O(s)$ at zero, the full $N$ agrees. Thus covariant
-differentiation along the cone in the frame of the two normals
-and the cut tangents agrees. Indeed the cut connection is that
-of $\gamma$, the normal parts are determined by $X,N$, and
-the remaining normal connection is $z$. Along $L$ use affine
-parallelism of $L$ and commutation with the generator-coordinate
-tangents.
+for both solutions, with no accumulation on compact sets as
+$s\to\infty$.
 
-Here and below the vertex estimates follow in coordinates with
-metric Minkowskian and zero Christoffels at the vertex. The
-exponential parametrization $F(s,n)$ is $s(1,n)+O(s^3)$, with
-$L=(1,n)+O(s^2)$, $s^{-1}d_nF=(0,dn)+O(s^2)$.
-The geodesic ODE has bounded derivatives in
-the initial direction through order three on a common interval.
-Its acceleration vanishes initially and the derivative of the
-acceleration is bounded with these angular derivatives by the
-differentiated ODE, since the connection is $C^5$.
-Integration gives these estimates with up to three angular
-derivatives and the corresponding losses of a power of $s$
-per radial derivative through order two. The equations for the
-other future normal give
-$\underline L=(1,-n)+O(s^2)$ by algebraic inversion with the
-normalized angular vectors, now with up to two angular derivatives.
-Thus $\gamma=s^2(q_0+O(s^2))$, $N=-s q_0+O(s^3)$ in angular
-coordinates, and $z=O(s^2)$, which proves the asserted limits.
-
-\step{A common timelike gauge.}
-Set $E_0=(L+\underline L)/2$, $N_r=(L-\underline L)/2$ on
-the cone. Apply the inverse positive square root of the Gram
-matrix to the three spacelike vectors
+After further shrinking there is a continuous $C(s)\ge1$ with
 \[
- n_i N_r+s^{-1}d_n F(\nabla_{q_0}n_i),\qquad i=1,2,3,
+           \left|\frac{\dd s}{\dd t}\right|\le1+C(s)\tau
 \]
-obtaining $E_i$. This is a common prescription in terms of the
-tangent metric and the two normals. Use proper time $\tau$
-along the timelike geodesics starting with velocity $E_0$ and
-parallel transport the frame. Set $x=sn$, $t=s+\tau$.
-In these coordinates $E_0=\partial_t$, and on the initial
-cone $\dd t=-g(E_0,\cdot)$, since both sides agree on $E_0$,
-$L$ and the cut tangents. The slices of $t$ are spacelike in a
-sufficiently short neighborhood.
+along future causal curves, almost everywhere. At $\tau=0$
+the radial vector at fixed $t$ is $L-E_0=N_r$, a unit vector
+orthogonal to the cut. This gives the bound at zero. Varying
+the normalized velocity ellipsoid gives the stated estimate
+by local Lipschitz continuity. Near the axis use $s=|x|$ and
+the uniform bounds of the comparison chart. Off the axis
+$\nabla_x|x|$ has Euclidean norm one. The function $s$ is
+absolutely continuous on curve segments with bounded speed,
+and $\dd s/\dd t=0$ almost everywhere on its zero set.
 
-To check the axis, flow backwards by proper time $s$ in a local
-extension first. At $t=0$ the position is $(0,x)+O(s^3)$ and
-the velocity and frame are their constant vertex values plus
-$O(s^2)$. The same scaled polar bounds with two derivatives
-follow by integrating the timelike equations over length $s$
-with connection $O(s)$, or by rescaling that interval to unit
-length and differentiating the integral equations. In the latter
-form the velocity and frame derivatives in the rescaled time
-have a factor $s$ times a connection vanishing at $s=0$.
-Every Cartesian derivative is a smooth angular combination of
-$\partial_s$ and $s^{-1}\partial_n$ on a finite polar atlas.
-Hence the position, velocity and frame at $t=0$ are $C^{1,1}$
-across $x=0$, with bounded second derivatives off it and common
-limiting first derivatives there. The geodesic flow preserves
-this regularity on a short interval. This gives a $C^{1,1}$
-chart near the tip with nonsingular Jacobian and at least $C^3$
-regularity off the axis. The same construction on any compact
-annulus is regular for short time by transversality.
-
-Write $E_a^\mu$ for the frame components, and
-$\Gamma_{iab}=g(\nabla_{E_i} E_a,E_b)$, with
-$\Gamma_{0ab}=0$. Their values agree on the cone by the
-tangential connection just proved, since one can subtract an
-$E_0$ multiple from any vector to make it tangent there.
-The frame components themselves are determined by the displayed
-coordinates at $\tau=0$, with $N_r=L-E_0$.
-For curvature, the differences vanish in the first pair of
-slots $LA,AB$ with arbitrary remaining slots, by the curvature
-formula applied to two tangential derivatives. They vanish
-also in $L\underline L$ for tangent remaining pairs by pair
-symmetry. For the remaining pairs $\underline L A$ and
-$L\underline L$, contract respectively
-$\Ric(\underline L,A)=0$ and $\Ric(L,\underline L)=0$.
-The sphere contractions involve a tangent pair after interchanging
-pairs, and the other nonzero null contraction is precisely the
-component sought with coefficient of magnitude $1/2$.
-Only the purely incoming extreme components can be missing.
-
-\step{A flux argument.}
-In the first spacetime regard the differences of curvature
-components for each fixed last two frame indices as a two-form
-$F_{ab}$ in the first two indices. Put
-$Z=(\delta E,\delta\Gamma,\delta R)$ with Euclidean component
-norms. On compact chart portions the Bianchi and contracted
-Bianchi equations imply
+\step{Selecting the graph.}
+Choose a smooth positive decreasing function $f$ such that
 \[
- |\nabla^a F_{ab}|+|(\dd F)_{abc}|\le C|Z|.
+    f<\delta/4,\qquad 4(1+C)f\le-f'\le1,\qquad
+    f(s)=f(0)-s\quad\text{near }0.
 \]
-Indeed in frame components the equations for each metric are
-the alternating derivative and contracted derivative of the
-curvature components, plus terms which are contractions of
-$\Gamma$ with $R$. The latter differ by $O(|Z|)$, as do terms
-from replacing a differentiating frame in the second solution
-by the first, since first derivatives of the second curvature
-components are bounded. Passing to the two-form covariant
-derivatives adds bounded connection terms linear in the
-difference. Likewise
+Here is one construction. Take smooth $K(0)=0$ with
+$K'\ge8(1+C)$. Let
 \[
- |\partial_t\delta E|+|\partial_t\delta\Gamma|\le C|Z|
+      f_*(s)=e^{-K(s)}\int_s^\infty a(r)\,\dd r .
 \]
-by $[\partial_t,E_i]=-\Gamma_{i0}{}^a E_a$ and the curvature
-commutator
-$\partial_t\Gamma_{iab}=g(R(E_0,E_i)E_a,E_b)
--\Gamma_{i0}{}^j\Gamma_{jab}$.
-
-For each two-form use
-$Q_{ab}=F_{ac}F_b{}^c-g_{ab}F_{cd}F^{cd}/4$.
-Its divergence is bounded by $C|Z|^2$ by the product rule
-(the derivative terms combine to a contraction of $F$ with
-$\dd F$ and $\nabla^aF_{ab}$). Sum the future currents
-$-Q^a{}_b E_0^b$ and add
-$(|\delta E|^2+|\delta\Gamma|^2)E_0^a$. The result is causal
-future or zero since in the orthonormal frame the two-form
-energy is half the sum of electric and magnetic squares and
-its spatial current is their cross product up to sign. The
-flux density across spacelike $t$ slices is comparable to
-$|Z|^2$ on compact sets, and the divergence is bounded by
-$C|Z|^2$. The incoming flux from the initial cone vanishes:
+Choose smooth $a>0$ whose upper bound on $[j,j+1]$ for each
+integer $j\ge0$ is $2^{-j-6}$ times the minimum over
+$[0,j+1]$ of $1,\delta,(1+K')^{-1}$. A locally finite
+partition of unity gives such a minorant. The resulting tail
+bounds give $f_*<\delta/8$ and $|f_*'|<1/2$, while
+$-f_*'\ge K'f_*$. To arrange the final condition add
 \[
- Q(L,E_0)=\tfrac12\sum_A F_{LA}^2+
-              \tfrac18 F_{L\underline L}^2+
-              \tfrac12 F_{12}^2
+             \int_s^\infty \psi_\eta(r)(1+f_*'(r))\,\dd r
 \]
-with $1,2$ an orthonormal screen basis. All these components
-and the transported differences are zero there.
-On a short solid cone, remove $|x|<\epsilon$ when integrating.
-All fields and the current are bounded so the added boundary
-flux is $O(\epsilon^2)$, and the vertex gives no term. The
-divergence theorem and Gronwall now give zero energy on
-each slice. On a compact interval $t_0\le t\le t_1$ away from
-zero extend this equality in a thin region
-$0\le\tau<h e^{-K(t-t_0)}$. Indeed every future causal
-direction satisfies $\dd\tau/\dd t\ge -C\tau$ by the initial
-null cone and Lipschitz dependence of the normalized causal
-ellipsoid on the metric. On the upper boundary the defining
-function $\tau-h e^{-K(t-t_0)}$ increases along all such
-directions if $K>C$, so flux there can only leave. Choose $h$
-small for initial equality and chart existence. This proves
-equality in a collar of each finite part, by the same gauge.
-The isometry extends through the axis by continuity. It has
-$C^7$ regularity in the original charts: the a.e.\ Christoffel
-transformation equation for the $C^{1,1}$ isometry specifies
-all its second derivatives by continuous expressions in its
-first derivatives and the two connections. The weak equation
-thus gives $C^2$ regularity and iteration gives $C^7$.
-The comparison so constructed is forced for any marked embedding.
-At each nonvertex boundary point the differential is fixed on the
-tangent null hyperplane. This fixes its Lorentz extension since
-the paired transverse null normal to a cut is unique. Hence it
-fixes the collar geodesics by their initial velocities, also at
-the vertex by continuity. Here an interior geodesic with a
-$C^1$ extension to its initial point satisfies the integral
-geodesic equation from that point by taking a limit.
+with $0\le\psi_\eta\le1$ smooth, one near zero and zero for
+$r\ge\eta$. This increases $-f'$ up to at most one, and the
+change in the function is at most $\eta$. The strict margins
+near zero allow a sufficiently small $\eta$.
 
-\step{A common Cauchy surface.}
-Shrink the timelike collars to an embedded common collar
-$0\le\tau<\delta(s)$ with no accumulation on compact sets as
-$s\to\infty$. Indeed extend $s$ continuously from the closed
-initial boundary in each attached space, using normality of a
-second countable metrizable manifold with the cone boundary.
-Shrink so the extensions differ from the label by less than
-one. Thus only overlapping intervals of bounded length need
-to be checked for injectivity, where compactness and the local
-inverse theorem suffice. One can choose a continuous positive
-minorant of all resulting bounds by a locally finite cover.
-In this collar, after shrinking again,
+
+\step{Transversality and smoothing.}
+Put $z=\tau/f(s)$ for this step. For $0<z\le5/4$,
 \[
- |\,\dd s/\dd t\,|\le 1+C(s)\tau
+ \frac{\dd z}{\dd t}
+   =\frac{1-(1+zf')\,\dd s/\dd t}{f}
+   \ \ge\
+   \begin{cases}
+     z(-f'/f-C),& 1+zf'\ge0,\\[2pt]
+     1/(2f),& 1+zf'<0 .
+   \end{cases}
 \]
-for future causal curves, with $C(s)\ge1$ continuous. At the
-boundary the radial spatial vector at fixed $t$ is $N_r$,
-orthogonal to the cut and unit. Varying the metric gives the
-estimate by local Lipschitz continuity, also a.e.\ through the
-axis, since $\nabla_x |x|$ has norm one off it and $s$ is
-absolutely continuous along the curves.
-
-Take a smooth $f>0$, $f<\delta/4$, with
-$4(1+C)f\le-f'\le1$ and $f(s)=f(0)-s$ near zero.
-For instance choose a smooth $K$ with $K'\ge8(1+C)$,
-$K(0)=0$, and first use
-$f_*=e^{-K(s)}\int_s^\infty a(r)\dd r$ for a smooth strictly
-positive $a$ with sufficiently small tails. To enforce
-$f_*<\delta/8$, $|f_*'|<1/2$, bound $a$ on each unit interval
-by $2^{-j-6}$ times the minimum of
-$1,\delta,1/(1+K')$ over $[0,j+1]$ for interval index $j$.
-Such smooth positive minorants exist by a partition of unity.
-Then add $\int_s^\infty \psi_\eta(1+f_*')\,\dd r$ with a
-cutoff $\psi_\eta(r)$ between zero and one, equal to one
-near zero and vanishing beyond $\eta$. The adjustment increases
-$-f'$ up to at most one, and changes $f$ by at most $\eta$,
-so small $\eta$ works by the strict margins near zero.
-
-Along a future curve put $z=\tau/f(s)$. For $0<z\le5/4$
-we have
+For the first bound use $1+zf'\le1$. For the second use
+$|1+zf'|\le1/4$ and $C\tau\le5/16$.
+On $3/4\le z\le5/4$ the defining function
+$\sigma=t-s-f(s)$ has strictly positive derivative on all
+future causal vectors normalized by $\dd t=1$, since
 \[
- \frac{\dd z}{\dd t}=\frac{1-(1+zf')\,\dd s/\dd t}{f}.
+       1-(1+f')\,\dd s/\dd t\ge -f'-C\tau>0 .
 \]
-If $1+zf'\ge0$ this is at least $z(-f'/f-C)$, and otherwise
-it is at least $1/(2f)$, since $|1+zf'|\le1/4$ then and
-$C\tau\le5/16$. Thus $z=1$ defines a strictly spacelike $C^1$
-graph even at the axis, where $t=s+f(s)$ is constant near zero.
-On $3/4\le z\le5/4$ the defining function $t-s-f(s)$
-has timelike differential since
-$1-(1+f')\,\dd s/\dd t\ge -f'-C\tau>0$ there.
-Approximate this function on
-$3/4\le z\le5/4$ in the fine $C^1$ topology in the common
-$C^7$ atlas, keeping the opposite signs on the two boundaries
-and the differential timelike and positive on $E_0$. This is
-possible by local smoothing and a partition of unity, taking
-errors and their products with the partition derivatives summably
-smaller than the local strict margins. The resulting $C^7$
-spacelike graph $\Sigma$ has induced data in
+It is $C^1$ even at the axis because $s+f(s)$ is constant
+there. In particular the graph $z=1$ is spacelike.
+
+In the common $C^7$ atlas approximate $\sigma$ in the fine
+$C^1$ topology on this band, keeping its opposite signs on the
+two faces and its differential timelike and positive on $E_0$.
+For example, smooth in charts and sum using a locally finite
+partition of unity, with the local errors and their products
+by the partition derivatives summably smaller than the
+local strict margins. The zero set is a $C^7$ spacelike graph
+$\Sigma$, with exactly one point on each of the timelike
+coordinate lines. Its induced data belong to
 $H^6_{\rm loc}\times H^5_{\rm loc}$.
 
-Every inextendible causal curve begins with $z\to0$ by the
-past endpoint condition. It must cross the graph: below it
-there is no other interior boundary of the collar, bounded $t$
-would give a limit by bounded causal speeds on compact portions,
-and unbounded $t$ is excluded by the displayed growth of $z$
-(the bound $1/(2f)$ also has a positive lower bound since $f$
-decreases). It cannot cross back since the defining function
-increases near the graph and $z$ cannot reenter across $5/4$.
-The collar $0<z<5/4$ is itself globally hyperbolic with this
-Cauchy graph by the same argument, using past monotonicity
-of $t,z$ inside. This proves all the asserted Cauchy properties.
+\step{All causal curves.}
+Each inextendible causal curve in either interior begins with
+$z\to0$ by its past endpoint on the attached cone. It must
+cross the graph. Indeed while below the graph it cannot leave
+through $z=0$ by the strict increase of $z$, nor through
+$z=5/4$ without crossing. There is no other finite interior
+edge of this collar. A bounded range of $t$ after any one
+interior point below the graph would keep this part of the
+curve in a compact portion of the collar, with bounded
+coordinate speeds. The resulting interior limit would permit
+continuation. An unbounded range of $t$ is also impossible.
+Starting from any $z>0$, the two displayed lower bounds on
+$\dd z/\dd t$ give a strictly positive constant until exit,
+using that $f$ decreases. The differential of the smoothed
+function excludes a return across the graph. Nor can the
+curve reenter the collar across $z=5/4$ in the decreasing
+direction. The exclusion of compact accumulation at unbounded
+$s$ rules out a return from the label end.
 
+In the open collar $0<z<5/4$ itself, a past-inextendible
+causal curve has $t$ bounded below by zero and $s\le t$.
+The speed bounds and monotonicity toward the past give a
+limit with $z=0$, since any other such limit would be an
+interior point. The same forward argument therefore gives
+the Cauchy property there. The existence of this Cauchy
+hypersurface implies global hyperbolicity of the open collar,
+and of the single smooth solution in the second assertion
+\cite[Theorem 2.45]{Minguzzi}.
 \end{proof}
+
 \input{sections/comparison}

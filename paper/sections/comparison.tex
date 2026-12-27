@@ -1,185 +1,305 @@
 % SPDX-License-Identifier: CC-BY-4.0
 \subsection{A finite-regularity spacelike comparison}\label{ss:pair}
-\begin{lemma}[PC]\label{lem:pc}
-Let two connected time-oriented globally hyperbolic $C^4$ vacuum
-spacetimes have an identified open globally hyperbolic neighborhood $O$
-of a spacelike hypersurface $S$. Assume $S$ is Cauchy in $O$ and in
-each spacetime, and the given identification is a time-oriented isometry.
-Then both embed over $O$ in a common globally hyperbolic vacuum spacetime
-in which $S$ is Cauchy. The two images cover it. Each side retains
-its original local regularity in its own charts.
+
+We need only local isometry invariance of the $C^4$ vacuum
+equations. In particular it is unnecessary to transfer the
+mixed norm of a Sobolev solution from one spacelike foliation
+to another. We follow the smooth comparison strategy of
+\cite[\S\S3.1--3.3]{Sbierski}, supplying the finite-order
+restart and the argument at the boundary of the common
+domain. Charts of the $C^4$ metrics have $C^5$ transitions.
+For a transition initially given as a $C^1$ isometry, MS-5h
+and the transformation equation for the connection imply the
+same regularity.
+
+\begin{lemma}[Spacelike restart]
+Suppose two $C^3$ spacelike disks in $C^4$ vacuum spacetimes
+are identified in common parameters with equal first and
+second fundamental forms, using the future unit normals.
+Near any interior point the identification extends to a
+time-oriented isometry of neighborhoods of a smaller disk
+in which that disk is Cauchy. The isometry is $C^5$.
 \end{lemma}
 
 \begin{proof}
-We give the comparison since a change of spacelike slicing need
-not preserve a chartwise mixed Sobolev bound. Compare the smooth
-construction of \cite[\S\S3.1--3.3]{Sbierski}. Throughout, the
-charts realizing $C^4$ regularity have $C^5$ transitions. This
-also follows for initially $C^1$ transitions by the isometry
-argument in MS-5h and the connection transformation law.
+Use a common tangential orthonormal frame on the disks and
+the future normal $E_0$. Take normal proper time $t$ from the
+disk, keep the spatial parameters $x$ constant along the
+normal geodesics, and parallel transport the frame. The normal
+vectors are $C^2$, the geodesic flow is $C^3$, and the
+Gaussian maps are $C^2$. In the ambient coordinates the
+transported frame is $C^2$. Consequently its components in
+Gaussian coordinates and the coefficients
+$\Gamma_{iab}=G(\nabla_{E_i}E_a,E_b)$ are $C^1$, and the
+curvature components in the transported frame are $C^2$.
 
-\step{Spacelike restart.}
-Suppose two $C^3$ spacelike disks in the two spacetimes have been
-parametrized with identical first and second fundamental forms.
-Use normal proper time $t$, identical spatial parameters $x$ on the
-two disks and parallel orthonormal frames with $E_0=\partial_t$
-and the same initial tangential frame. The normal fields are $C^2$,
-the geodesic flow is $C^3$ and the Gaussian maps are $C^2$.
-In ambient coordinates the parallel frames are $C^2$, so the
-Gaussian frame components and the scalar connection coefficients
-$\Gamma_{iab}=g(\nabla_{E_i}E_a,E_b)$ are $C^1$ and curvature
-components in the parallel frames are $C^2$.
-The frame and connection differences vanish initially by the
-two fundamental forms and parallel transport. Curvature agrees by
-Gauss, Codazzi and $\Ric_{ij}=0$, the last fixing $R_{0i0j}$.
-The flux argument above applies with these $C^1$ fields. Its
-current has positive time density comparable to $|Z|^2$ and
-divergence bounded by $C|Z|^2$, where
-$Z=(\delta E,\delta\Gamma,\delta R)$. On $|x|+c|t|<r$, take $c$
-larger than all coordinate causal speeds of either metric in the
-box. For evolution away from the disk the lateral flux is outgoing
-in each time orientation. Gronwall therefore gives equality on
-that smaller region. It has the disk as Cauchy surface by the
-strict speed bound. The resulting $C^2$ isometry is $C^5$ in
-the original charts by iterating the connection transformation law.
+At $t=0$ the data determine the frame and connection by the
+Gauss and Weingarten formulas and parallel transport. The
+tangential and one-normal curvature components agree by Gauss
+and Codazzi. The remaining $R_{0i0j}$ agree by $\Ric_{ij}=0$.
+Thus the entire difference array $Z=(\delta E,\delta\Gamma,\delta R)$
+from the local comparison lemma vanishes initially.
 
-\step{Common region.}
-An open subdevelopment with $S$ Cauchy is causally convex in
-either ambient spacetime. Indeed each component of an inextendible
-causal curve in the subset is inextendible there and meets $S$.
-There can be only one such component. In particular the part
-of the subset above $S$ is a past set relative to $I^+(S)$.
-Use the union $U\subset M_1$ of all such open subdevelopments
-containing $O$ and embedding isometrically in $M_2$ over $O$.
-The maps agree on overlaps since a timelike curve from any
-point there to $S$ stays in the overlap and isometries agreeing
-near $S$ agree along it by normal neighborhoods. The union
-has $S$ Cauchy by the same component argument.
-The resulting local isometry $\psi$ is injective. For two
-preimages of one point lift the same timelike velocity and take
-maximal timelike geodesics in $U$ starting with those velocities
-at parameter zero. Each crosses $S$. A finite endpoint as a curve
-would imply geodesic continuation since the logarithmic derivative
-of affine speed in a local time chart is bounded, as in MS-5g.
-The images agree on their common affine interval and combine
-to one geodesic. The two crossings have the same parameter
-by acausality and agree in position and velocity upstairs by
-injectivity on $S$ and local invertibility. Geodesic uniqueness
-gives the claim. Thus $U$ is a maximal common region.
-
-\step{If a boundary pair existed.}
-Suppose $b_j\in U$ converge to $p_1\in\partial U$ and
-$\psi b_j$ to $p_2\in\partial\psi U$. They are on the same side
-of $S$ by the Cauchy property and the agreement on $O$.
-Reverse time if necessary to put them above $S$.
-We use compactness of $J^-(q)\cap J^+(S)$ for an interior $q$.
-Indeed $S\cap J^-(q)$ is closed and compact by the limit curve
-argument. A sequence escaping compact sets there gives a
-past-inextendible causal limit from $q$ confined to the closed
-side $J^+(S)$, impossible at its crossing of the spacelike
-Cauchy surface. Cover this compact base by finitely many
-chronological futures of earlier events and use compact
-diamonds and closed causality.
-
-Every point $r$ of the nonempty compact set
+The difference equations and currents in that lemma apply
+without the axial excision. They require only $C^1$ frame
+components and connection coefficients and bounded first
+derivatives of the curvature. On a sufficiently small
+region
 \[
-        B=(J^-(p_1)\cap J^+(S))\setminus U
+                         |x|+c|t|<r
 \]
-is on $\partial U$ and has a corresponding boundary point.
-Indeed any $r_m\ll r$ above $S$ is in $U$, since $r_m\ll b_j$
-eventually. Along $r_m\to r$ the images lie in the compact past
-above $S$ of any fixed $q_2\gg p_2$, by causal convexity. A
-subsequential limit is on the boundary by continuity of the
-inverse. Minimize a time function of $M_1$ on $B$ to obtain a
-pair $p,p'$ with
+choose $c$ strictly above the coordinate causal speeds of
+both metrics. In either direction of evolution from the
+disk the lateral boundary has only outgoing flux, using the
+time-reversed current for negative $t$. Gronwall gives
+$Z=0$ and hence equality of the Gaussian metrics. The same
+speed bound forces every inextendible causal curve in this
+region to meet the disk, since in the direction towards $t=0$
+the allowed spatial radius grows faster than the curve can
+move. The resulting $C^2$ isometry improves to $C^5$ by
+successive differentiation of the connection transformation
+law.
+\end{proof}
+
+\begin{lemma}[PC]\label{lem:pc}
+Let $M_1,M_2$ be connected time-oriented globally hyperbolic
+$C^4$ vacuum spacetimes. Identify by a time-oriented isometry
+an open globally hyperbolic neighborhood $O$ of a spacelike
+hypersurface $S$ which is Cauchy in $O$ and in each spacetime.
+Then both spacetimes embed over $O$ in a common globally
+hyperbolic vacuum spacetime in which $S$ is Cauchy. The two
+images cover it. Each side retains its original local
+regularity in its own charts.
+\end{lemma}
+
+\begin{proof}
+\step{The common region.}
+We first record a causal observation. If $V$ is open in $M_i$
+and $S$ is Cauchy both in $V$ and in $M_i$, then $V$ is
+causally convex. Each component of an inextendible causal curve
+of $M_i$ in $V$ is inextendible there. Each such component
+must therefore meet $S$, and only one is possible. Applying
+this to an ambient extension of any causal segment proves the
+observation. In particular $V\cap I^+(S)$ is a past set
+relative to $I^+(S)$, by adjoining a timelike segment from
+$S$ to the predecessor. There is a time-reversed statement
+below $S$.
+
+Take the union $U$ in $M_1$ of all open regions containing
+$O$ which have $S$ Cauchy and which embed isometrically over
+$O$ in $M_2$. The embeddings coincide on overlaps. Indeed
+a timelike segment from a point in the overlap to $S$ stays
+in both regions by causal convexity. Equality of the maps
+propagates from $O$ along that segment by normal neighborhoods.
+An inextendible causal curve in $U$ meets $S$ by taking its
+component in any one constituent region through one of its
+points. There can be only one crossing by acausality in $M_1$.
+Thus $S$ is Cauchy in $U$.
+
+We use the following injectivity argument twice. A local
+isometry $\psi$ from such a region to $M_2$ over $O$ is
+injective. Given two preimages of one event, lift a single
+timelike velocity to them and take maximal timelike geodesics
+in the domain with those initial velocities at parameter zero.
+Each geodesic is inextendible as a causal curve. In fact at
+a proposed endpoint the logarithmic derivative of its affine
+speed in a local time coordinate is bounded, as in MS-5g.
+Over a finite range of the local time the speed thus stays
+bounded above and away from zero. The geodesic equation then
+gives a limiting tangent and continuation. The two geodesics
+must therefore cross $S$. Their images agree on the common
+affine interval and together form one geodesic. The two
+crossings have the same parameter by acausality of $S$ in
+$M_2$. The lifted positions and velocities there agree by
+the fixed identification on $O$. Geodesic uniqueness now
+identifies the initial points. Applied to the union, this
+gives a maximal common region $\psi:U\to\psi U$.
+
+\step{A corresponding boundary pair.}
+We show that there cannot be a sequence
 \[
-         (J^-(p)\cap J^+(S))\setminus U=\{p\}.
+       b_j\in U,\qquad b_j\to p_1\in\partial U,\qquad
+       \psi b_j\to p_2\in\partial(\psi U).
 \]
-For a time function one may use
-\cite[Theorem 2.45]{Minguzzi} on a compatible smooth structure.
+Such points must be on the same side of $S$, since the two
+sides agree on $U$ and $S\subset O$. Reverse time if necessary
+to put both points strictly above $S$.
 
-Take a short timelike geodesic ending at $p$ from below.
-Its image approaches $p'$. To see this, let $d'\ll p'\ll e'$
-in arbitrarily small diamonds about $p'$ above $S$.
-Both $d'$ and an intermediate point $d'\ll h'\ll p'$
-belong to $\psi U$ by its past-set property. Comparing $h'$ with
-late images of a corresponding sequence for $p,p'$ and using
-closed causality gives $\psi^{-1}h'\le p$. Hence
-$\psi^{-1}d'\ll p$ and the image geodesic is eventually after $d'$.
-Its points near the end are before $e'$ by comparison with
-that same sequence. This gives the asserted limit and the
-geodesic extends to it by the affine speed bound.
-For a late anchor $a$ on the geodesic, normal neighborhoods now give
+We use the compactness of $J^-(q)\cap J^+(S)$ for any event
+$q$ in either ambient spacetime. First, $S\cap J^-(q)$ is
+closed by closedness of the Cauchy surface and the causal
+relation. A sequence escaping compact sets there would give
+a past-inextendible causal limit from $q$ in the closed side
+$J^+(S)$. To see this, parametrize the joining curves by
+arclength of a complete auxiliary Riemannian metric. Their
+lengths tend to infinity and the limit curve theorem on
+successive bounded intervals applies
+\cite[Lemma 2.1]{Minguzzi}. The limit cannot remain in this
+closed side past its Cauchy crossing. Thus $S\cap J^-(q)$
+is compact. Cover it by finitely many chronological futures
+of earlier events. The claimed compactness follows from
+closedness and the finite union of the corresponding compact
+diamonds up to $q$.
+
+
+Consider now
 \[
-        \widehat\psi=\exp_{\psi(a)}\circ d\psi_a\circ\exp_a^{-1}
+          B=(J^-(p_1)\cap J^+(S))\setminus U.
 \]
-as a $C^3$ local diffeomorphism near $p$. It agrees with $\psi$
-there on $U$ since the radial segments from $a$ are timelike
-after shrinking the neighborhood and lie in $U$ by causal convexity.
-Thus the metric and the pullback metric agree to first order on the
-closure of $U$ in that neighborhood.
+This is compact and contains $p_1$. Every $r\in B$ is on
+$\partial U$ and has a corresponding point on $\partial(\psi U)$.
+Indeed, take $r_m\ll r$ strictly above $S$ with $r_m\to r$.
+For each $m$ one has $r_m\ll b_j$ for all sufficiently large
+$j$. It follows from the past set property that $r_m\in U$.
+Fix $q_2\gg p_2$. Since $\psi b_j\ll q_2$ eventually, causal
+convexity puts $\psi r_m$ in the compact past of $q_2$ above
+$S$. Any subsequential limit is on $\partial(\psi U)$ by
+continuity of the inverse.
 
-Choose a smaller causally convex neighborhood $W$ of $p$ in a
-convex normal chart there, with closure above $S$. For $q\gg p$
-sufficiently near $p$ on a short timelike curve,
+Minimize a time function of $M_1$ on $B$. One exists by
+\cite[Theorem 2.45]{Minguzzi}, using a compatible smooth
+structure. At the resulting pair $p,p'$ we have
 \[
-        D_q=(J^-(q)\cap J^+(S))\setminus U\subset W .
+       p\in \partial U,\qquad p'\in\partial(\psi U),\qquad
+       (J^-(p)\cap J^+(S))\setminus U=\{p\}.
 \]
-Otherwise take a limit in the compact past above $S$ of a fixed
-later point, contradicting the minimality property of $p$.
-On $D_q$ the time separation to $q$ attains a positive maximum $m$.
-Where positive in $W$, it is the norm of the inverse past
-exponential by causal convexity and Gauss' lemma, hence $C^3$
-with timelike gradient. Near a maximizer $p_*$, every point with
-time separation larger than $m$ belongs to $U$. Thus a small
-spacelike disk of level $m$ through $p_*$ lies in $\overline U$.
-It and its image under $\widehat\psi$ have equal fundamental forms.
+The last assertion follows by strict increase of the time
+function on every nontrivial future causal curve.
 
-Restart on that disk. The new isometry on a small Gaussian
-region $N\subset W$ agrees with $\psi$ on $U\cap N$ by uniqueness
-on the normal geodesics. On the past side of the disk these lie
-in $U$ up to the disk, with the common first jet there. On the
-future side for a point of $U$ the whole segment back to the
-disk lies in $U$ by the past-set property. Each inextendible
-causal curve in $U\cup N$ meets $U$, since a component in $N$
-crosses the disk and goes strictly to its past. Hence it crosses
-$S$ exactly once. The combined local isometry is injective as
-above. Since $p_*\notin U$, this contradicts maximality.
+\step{Extending the comparison to a disk.}
+Take a short future timelike geodesic ending at $p$ from
+above $S$. It lies in $U$ up to $p$. We claim that its image
+has endpoint $p'$. Indeed take a sequence giving this pair,
+and an arbitrarily small diamond $I^+(d')\cap I^-(e')$
+containing $p'$, above $S$. For $d'\ll h'\ll p'$, both
+$d'$ and $h'$ belong to $\psi U$ by comparison with late
+images of the sequence and the past set property there.
+Closedness of the causal relation and causal convexity
+give $\psi^{-1}h'\le p$. Thus $\psi^{-1}d'\ll p$, so
+the image geodesic is eventually after $d'$. Each point
+on the original geodesic is strictly before a sufficiently
+late term of the sequence. Its image is therefore before $e'$.
+Such diamonds form a neighborhood basis by strong causality,
+which proves the claim. The affine speed argument above
+extends the image geodesic to its endpoint with its tangent.
 
-\step{Common spacetime.}
-The quotient along $\psi$ is Hausdorff. Failure of separation
-would give the forbidden boundary pair by countable neighborhood
-bases. Both sheets embed openly, so it is second countable
-and carries the original locally defined metric and compatible
-$C^5$ charts. Every inextendible causal curve meets $S$ by the
-component argument in one sheet. The two signs of the position
-relative to $S$ agree on the overlap since $S$ is Cauchy there.
-They partition the complement of $S$ into two open sets.
-Every future crossing goes from the negative to the positive
-side, so there cannot be two. Thus $S$ is Cauchy in the quotient.
+Choose an anchor $a$ on the geodesic so late that the
+remaining segments and their endpoints lie in the respective
+normal neighborhoods at $a$ and $\psi a$. The formula
+\[
+          \widehat\psi
+           =\exp_{\psi a}\circ d\psi_a\circ\exp_a^{-1}
+\]
+gives a $C^3$ diffeomorphism near $p$ taking $p$ to $p'$.
+There it agrees with $\psi$ on $U$. Indeed after shrinking
+the neighborhood the radial geodesics from $a$ are timelike,
+so those to points of $U$ stay in $U$ by causal convexity.
+The two metrics $G_1$ and $\widehat\psi^*G_2$ consequently
+have equal first jets on the closure of $U$ in this neighborhood.
+
+Take a smaller causally convex open neighborhood $W$ of
+$p$, within a convex normal chart there and with closure
+above $S$. For $q\gg p$ sufficiently near $p$ on a fixed
+short timelike arc,
+\[
+      D_q=(J^-(q)\cap J^+(S))\setminus U\ \subset W .
+\]
+Otherwise points of $D_q$ outside $W$ along $q\to p$ would
+admit a limit outside $W$ by compactness of the past of a
+fixed later event above $S$. That limit would be in
+$(J^-(p)\cap J^+(S))\setminus U$, contrary to the choice
+of $p$.
+
+On $D_q$ the time separation to $q$ attains a strictly
+positive maximum $m$, since $p\ll q$. In $W$ where positive,
+that separation is the timelike norm of the inverse
+exponential based at $q$ by causal convexity and Gauss'
+lemma. It is $C^3$ there with timelike gradient. Near
+a maximizer $p_*$ all points with separation greater than
+$m$ belong to $U$. Thus a small spacelike level disk of
+separation $m$ through $p_*$ is contained in $\overline U$.
+By first jet agreement, this disk and its image under
+$\widehat\psi$ have identical first and second fundamental
+forms for the future normals.
+
+\step{A contradiction to maximality.}
+Restart on the disk by the preceding lemma, in a small
+Gaussian region $N\subset W$ containing $p_*$. The new
+isometry agrees with $\psi$ on $U\cap N$. On the past
+side the normal segments have separation strictly larger
+than $m$ up to the disk, and hence lie in $U$. Their images
+under $\psi$ have the prescribed endpoint and final normal
+by the $C^3$ comparison map $\widehat\psi$. On the future
+side the full segment from a point of $U$ back to the disk
+lies in $U$ by the past set property. In each case uniqueness
+of the normal geodesic proves agreement.
+
+Every inextendible causal curve in $U\cup N$ meets $U$.
+Indeed a component in $N$ crosses the disk and reaches its
+strict past there. A component in $U$ crosses $S$, and a
+second crossing is impossible in $M_1$. Thus $S$ is Cauchy
+in $U\cup N$. The two maps combine to an injective isometry
+by the earlier argument. Since $p_*\notin U$ this contradicts
+maximality of the common region.
+
+\step{The quotient.}
+Glue $M_1$ to $M_2$ along $\psi$. Failure of Hausdorff
+separation would give a corresponding boundary pair by
+countable neighborhood bases in the two sheets. Thus the
+quotient is Hausdorff. Its open sheets give a countable
+base, compatible $C^5$ charts, and the original metrics on
+the two images. An inextendible causal curve meets $S$
+by taking a component in either sheet it meets. The positions
+above and below $S$ in the two sheets agree on the overlap,
+since $S$ is Cauchy there. They define two open sides in the
+quotient. Every future crossing goes from the lower to the
+upper side, so there is only one. This proves the Cauchy
+property and global hyperbolicity.
 \end{proof}
 
 \subsection{Application to the marked cone}
+
 \begin{theorem}[MG]\label{th:mg}
 Each smooth development of MS-5g is universal among regular
 developments of its own marked data. In particular it is the
 unique maximal regular development up to marked isometry.
 \end{theorem}
+
 \begin{proof}
-Apply PC to a smooth solution of MS-5g and a competing regular
-development over the same data. Use the common graph and collar above.
-Both pasts of the graph are contained in that collar by causal
-convexity and the Cauchy property. Reattach the marked cone with
-its common neighborhoods. This space is Hausdorff since any new
-point lies in the chronological future of the graph and each
-boundary point has a neighborhood whose interior is below the graph.
-The common collar and the two sheets give a countable base.
-Every inextendible causal curve crosses the graph with its earlier
-part in the common collar, hence has the required past endpoint.
-The quotient is a collared extension of the smooth solution.
-MS-5h excludes a proper extension by (NC). The competing development
-therefore embeds over the marking into the smooth solution.
-Such an embedding is unique by the common timelike gauge and
-continuation from the collar through normal neighborhoods.
-This proves MG for the approximants of this paper.
+Take the smooth development and a competing regular development
+of the same data. Apply PC to the interiors using the common
+open collar and the Cauchy graph $\Sigma$ constructed above.
+
+We verify that the \emph{entire} past of $\Sigma$ in each
+sheet lies in the common collar. Through any point strictly
+below $\Sigma$ take an inextendible timelike curve crossing
+$\Sigma$ to its future. Its component in the collar containing
+that crossing is past-inextendible within the collar. As
+proved above this component has $z\to0$ with bounded $t$ and
+an endpoint on the attached cone. It cannot acquire a second
+endpoint in the interior of the same sheet, by Hausdorff
+separation in the attached topology. The point we started
+from therefore belongs to this component.
+
+Now reattach the marked cone to the quotient, using its
+common neighborhoods. Each boundary point has a neighborhood
+whose interior lies strictly below $\Sigma$. Every interior
+point is in the collar or in the open future of $\Sigma$.
+These facts and Hausdorff separation in the original collar
+give Hausdorff separation in the attached space. The collar
+and the two open sheets give a countable base. Every
+inextendible causal curve in the quotient crosses $\Sigma$,
+with its earlier part in the common collar, so it has the
+required marked past endpoint. Local regularity, including
+the prescribed Sobolev regularity in the original charts,
+is inherited from the sheets.
+
+We have constructed a collared extension of the smooth
+solution. By MS-5h and (NC) this extension cannot be proper.
+Consequently the competing development embeds over the
+marking in the smooth solution. The timelike comparison
+gauge forces any two such embeddings to agree near the
+cone, and normal neighborhoods propagate agreement throughout
+the connected interior. This proves MG for the approximants
+of this paper.
 \end{proof}
