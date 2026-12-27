@@ -1,0 +1,64 @@
+# GC-011. Past annuli of the unperturbed singular solution
+
+Status. Two-sided shell estimates at arbitrary prescribed finite order for the *reference* solution. Dependencies are GC-010, SR arXiv:2204.09891 Lemma 16.1, its self-similar identities and the compatible boundary identification. For the raw family use GC-017 §§a–d and GC-018 in place of SR §18. The conclusion deliberately separates these estimates from a comparison between different solutions. In particular it does not imply convergence of regularizations or uniqueness through a rough light cone.
+
+## GC-011a. Claim
+
+Use the notation \(r=-u_{\rm old},\ \lambda=v_{\rm old}/r,\ m_0=\Omega^2\) on each side of the past light cone, so \(\lambda>0\) in the exterior and \(\lambda<0\) in the interior. In what follows \(m_0\) means the original lapse squared, not a boundary value or the complex screen vector \(m\). Time is reversed. There is a common affine null coordinate system
+\[
+ v=r,\quad I(\tau,\lambda,\theta)=\int_0^\lambda m_0(\tau,x,\theta)\,dx,
+ \quad u=-r I,\quad w=|u|/v=|I|,\quad N=-2\nabla v=\partial_u.
+                                                               \tag{1}
+\]
+It uses the same angle labels as GC-010. These coordinates agree with the lapse-renormalized coordinates in SR §18 after the sign changes. Work on any shell \(1\le v/v_*\le2\), measured in shell units, with \(-1/3\le u/v\le1/3\). Here \(2v_*\) must be within the original exterior range through the slice \(\lambda=1\). One may reach further out on the exterior side to that slice or a fixed relative smooth collar thereof. In statements below \(O_k\) denotes bounds for all words through order \(k\) in \((v\partial_v|_{u},u\partial_u,\partial_\theta|_{u,v})\) on the two punctured halves separately, using fixed nested angular charts. The size \(e\) may be a small positive power of the original RSR parameter. All constants are independent of the shell and the distance from the front. Choose a sufficient reserve in GC-010 and SR in terms of \(k\).
+
+Choose a real screen frame \(e_i\) orthonormal on \(u=0\) and the conjugate null \(L\) tangent to the front there, then parallel along \(N\). The orientation is specified below. Set
+\[
+  L=\partial_v+b^A\partial_A+a\partial_u,\qquad
+  e_i=E_i^A\partial_A+c_i\partial_u.
+\]
+With the model flat polar frame at radius \(v-u\), the following bounds hold in shell units.
+* \(b,\ a/u,\ E-E^\circ,\ c/u\) are \(O_k(e)\). The metric volume density is within \(O(e)\) of the flat density.
+* All frame connection coefficients minus their model values are \(O_k(e)\) except for the trace-free part of \(n_{ij}=g(\nabla_{e_i}N,e_j)\) and the same coefficients with indices interchanged by metric compatibility. Its trace-free part is \(O_k(e w^{-.04})\), while its trace minus the model trace is \(O_k(e)\). The screen part of \(\nabla_L L\) is \(O_k(e w^{.90})\).
+* With the Weyl components \(W_h\) of MS-2-current.md, ordered from the singular \(R_{mNmN}\) end to the regular \(R_{\bar m L\bar m L}\) end,
+\[
+ |W_0|=O_k(e w^{-1-.04}),\qquad
+ |W_1|+|W_2|=O_k(e w^{-.04}),\qquad
+ |W_3|+|W_4|=O_k(e).                                      \tag{2}
+\]
+The last two have common tangential traces across \(u=0\) of size \(O_k(e)\). The small \(f,z\) of the tilted outer comparison in MS-2-geometry.md are given explicitly below. The trace variable \(H\) there is \(O_k(e)\) at \(u=0\).
+
+It follows that the reference solution obeys the norms (7)–(10) of MS-2-energy.md and the extra angular and trace bounds of MS-2-geometry.md. For (7), the worst \(W_0\) square has exponent \(4/3-2-.08>-1\), and for the regular components the worst weighted square has exponent \(-1/2-.08>-1\). For (8)–(9) use \(1/6>.04\) and \(.90>3/4\). For (10) take one additional conormal order in the above estimates. Each derivative of \(C_{\bar m}B_m\) costs \(O(e^2 w^{-.04})\), square integrable. The trace of \(n\) and all \(l_{ij}=g(\nabla_{e_i}L,e_j)\) have their extra angular derivative estimates by the same bounds at one higher order. A common angular orientation can be chosen by the fixed \(q\) isometry in GC-010. Trace and norm assertions at the front are understood as stated limits or weighted almost-everywhere estimates. No unweighted \(L^2\) of \(W_0\) or small supremum of the incoming shear is inferred.
+
+## GC-011b. Interior estimates in the original gauge
+
+Here all geometric quantities \(X,Y,\eta,\bar\eta,P,B,U,\mathfrak a,\mathfrak c,A,p,R,Q,F\) have the meanings of GC-010 in the original, unreflected foliation and frame. In particular \(B=rb_{\rm old}\). The discussion below separates the interior lapse from the exterior \(W\). On the interior, exact self-similarity makes the normalized fields independent of \(\tau\) at fixed \(\lambda\), and \(D=T=\lambda\partial_\lambda\) on them. Use \(-1/2\le\lambda<0\). It suffices to work first at \(r=1\).
+
+For the required finite number of original conormal and angular derivatives we use an arbitrarily small power loss in this subsection. The notation \(O_{\rm sm}(e x^{a-})\), \(x=|\lambda|\), means that one can use \(C_\delta e x^{a-\delta}\) for any *preassigned* \(\delta>0\) by taking the SR regularity parameters sufficiently large, the allowed weight \(\check p\) sufficiently small in terms of them, and then \(\epsilon\) sufficiently small. This is a finite-order choice, not simultaneous uniformity over all derivative orders or over \(\delta\). Finite sums, products and integrations of powers strictly above \(-1\) respect this convention by subdividing the loss in advance. See SR source lines 570–574 for the parameter ordering. We take enough derivatives for the subsequent finite changes of frame and coordinates.
+
+The data from SR Lemma 16.1 (source lines 5145–5164) on this substrip include the following. Angular derivatives there are rotation Lie derivatives (lines 841–844), equivalent locally to ordinary angular derivatives through the prescribed order.
+* \(g-(1+\lambda)^2 q,\ B,\ C-2/(1+\lambda),\ P,\eta\) are \(O(e)\) with angular derivatives. For \(P,\eta,C-2/(1+\lambda)\) the bounds on one \(\partial_\lambda\) derivative with additional \(T\) derivatives cost \(O_{\rm sm}(e x^{0-})\). For angular one-forms with projected rather than coordinate derivatives the comparison loss is described below.
+* The original \(\Omega\hat\chi\) has bound \(O_{\rm sm}(e x^{0-})\) after the indicated angular derivatives and weighted projected transverse derivatives. Each power of \(\Omega\nabla_4\) here is paid for by one factor \(x\). The same weak power estimate is available for \(\zeta\) and hence for \(\bar\eta=\eta-2\zeta\).
+* A fixed \(\lambda=-1/2\) slice has \(\log\Omega=O(e)\). One may use the original gauge or the angular diffeomorphism of §18.1. That diffeomorphism is independent of \(u_{\rm old},v_{\rm old}\), generated by a field small in \(H^{N_1}\), so preserves the estimates, at the cost of its small change to the reference round metric. In particular its change to the flat *increments* has the corresponding \(x\) gain.
+
+We give some details on translating these estimates, since neither the angular derivatives of the original lapse nor the original incoming torsion need stay uniformly small all the way to the front. By self-similarity,
+\[
+ (T+B)\log\Omega=-2P.
+\]
+At each fixed angular order, integration in \(\log x\) gives \(O_{\rm sm}(e x^{0-})\) bounds on angular derivatives of \(\log\Omega\) by the transport estimate with coefficient \(C_k e\). More precisely the undifferentiated log has the better bound \(Ce(1+|\log x|)\) by integration along characteristics. Hence \(m_0^{\pm1}=O_{\rm sm}(x^{0-})\), \(m_0^{\pm1}-1=O_{\rm sm}(e x^{0-})\). For higher \(T\) derivatives use this same transport equation and \(VB=-4m_0 U\zeta^\sharp\). At \(r=1\) the difference between \(\Omega\nabla_4\) and \(\partial_\lambda\) on angular covariant tensors is multiplication in each index by the shape \(\Omega\chi\). For the latter, the trace is \(m_0 C\) and its trace-free part is estimated above. Thus the change from projected to ordinary \(T\) derivatives costs multiplication by \(O_{\rm sm}(x^{1-})\). Inducting on the number of these derivatives justifies the bounds for \(T^j\) of the lapse, shears and torsions. More explicitly at the next order the change of derivatives uses only lower \(T\) derivatives of \(m_0 C,\Omega\hat\chi\), and \(T^j\log\Omega\) uses \(T^{j-1}P,T^{j-1}B\) and angular derivatives at previous orders. For \(P,\eta,C\) the weighted first-derivative statements follow by distributing the fixed small weights in Lemma 16.1, since \(T x^\sigma=\sigma x^\sigma\).
+
+Now \(H=m_0^{-1}\Omega\hat\chi\) at \(r=1\). The equations for \(g,U,B\) in GC-010b recover their normalized increments and all conormal derivatives using integrable sources. By the self-similar metric relation,
+\[
+ Y=-I+\tfrac12 U^*({\cal L}_{B} g)+\lambda m_0 X                 \tag{3}
+\]
+in the orthonormal frame. This follows also by substituting \(Dg=\lambda Vg\) in \(Dg+{\cal L}_B g=2g+2Y\), with \(Y\) there in angular covariant components. Use the angular definitions and GC-010 (9) for \(\mathfrak a,\mathfrak c\). Apply Codazzi, Gauss and the torsion curl equation (GC-010 (7)) to \(p,Q,R\), and the Sachs equations for \(VH,\mathcal D Y\) to \(A,F\). In particular \(\mathcal D Y\) here is obtained from \(T Y\) and angular differentiation of known fields. The resulting list is
+\[
+\begin{split}
+ G-G_0-(G^\circ-G^\circ_0)&=O_{\rm sm}(e x^{1-}),\qquad
+ G=U,\mathfrak a,\mathfrak c,B,\eta,Y,C,P,Q,F,\\
+ H,\bar\eta,p,R&=O_{\rm sm}(e x^{0-}),\qquad A=O_{\rm sm}(e x^{-1-}).
+\end{split}                                                      \tag{4}
+\]
+All these assertions include the stated original conormal derivatives. Flat quantities are evaluated at signed \(\lambda\). For example \(Q\) uses only \(Y,\eta,U,\mathfrak a\) and their angular derivatives, and the flat part in \(F\) cancels since \(T Y^\circ=-Y^\circ-(Y^\circ)^2\). The boundary values \(G_0\) for these fields differ from their flat values by \(O(e)\) and are the same as the corresponding exterior boundary values. Indeed the metric, shift, \(\eta,C,P\) have the geometric boundary identification verified independently in GC-017 §§a–d for the raw family, \(Y_0\) is given by (3), and \(Q_0,F_0\) are then forced by the two equations just used. Formula (4) puts no uniform bound on \(H\) at zero, even though for the fine-tuned solution it has a finite trace for each fixed parameter.
+
+

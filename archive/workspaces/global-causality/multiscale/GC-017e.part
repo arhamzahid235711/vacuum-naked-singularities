@@ -1,0 +1,55 @@
+
+## GC-017f. Optional choice satisfying the literal regular-tuple hypothesis
+
+For the raw family (1) we deliberately used its actual sphere \(g_0\). That proof obtained the geometric equations and all the estimates directly. The final auxiliary definition of a regular tuple in RSR Definition 4.5 additionally fixes an exact coexact part of \(B\) in uniformized angular coordinates. It does not follow just from the expansion (4). Here is a separate route to that auxiliary condition if one takes **also** SR Propositions 18.1 and 18.2, lines 6101–05 and 6178–84, as external theorems in their stated form. This route avoids assuming extra normalization in their output. It is not needed for §§a–e.
+
+Use as divergence-free prescribed field \(z=\epsilon B_*\) in SR Proposition 18.1, choosing \(a\) in §a with transition supported in \([5\gamma/4,7\gamma/4]\) and its reflection. Keep \(\gamma\) fixed and choose the amplitude as before, so that the hypothesis at SR line 5990 holds. This invokes the proposition for a specified divergence-free field. The upper integration limit in SR's subsequent displayed definition of “fine-tuned” at line 6188 is printed as \(0\), which would give only a rigid rotation. Here the upper limit is \(\theta\), exactly the seed in RSR Definition 4.4 and the later display in SR Lemma 18.3. A rigid rotation alone gives no first-order twist.
+
+By SR Proposition 18.2, taking arbitrarily small \(\hat\epsilon\) for this exactly invariant input, the resulting seeds are axisymmetric. SR Theorem 9.1(4) then gives a rotational isometry in the original marking. The conformal compatibility assertion gives, after a small angle-only diffeomorphism,
+\[
+        g_0=e^{2\varphi}q,\qquad
+        B=\epsilon B_*+\nabla_q F,\quad \int F\,dA_q=0 .            \tag{25}
+\]
+The second follows from equality of round curls by Hodge on the sphere. The smallness of the diffeomorphism and the raw estimates give \(\varphi,B=O_\gamma(\epsilon)\) at high finite order. Equations (3) and (7) are geometric. As in §b they imply \(P_0,D,\operatorname{div}_q B=O_\gamma(\epsilon^2)\) and hence \(F=O_\gamma(\epsilon^2)\). Also \(K_0-1=O_\gamma(\epsilon^2)\). For the last assertion, (7) gives
+\[
+ \eta_0=\tfrac14\operatorname{div}_q S_q B+O_\gamma(\epsilon^2),
+ \qquad
+ \operatorname{div}_{g_0}\eta_0
+      =\tfrac14(\Delta_q+2)\operatorname{div}_q B+O_\gamma(\epsilon^2)
+      =O_\gamma(\epsilon^2).
+\]
+Use \(C_0-2=O_\gamma(\epsilon^2)\) from SR Theorem 9.1(1) in the second equation of (7). Each step costs only finitely many angular orders. In particular \((\Delta_q+2)\varphi=O_\gamma(\epsilon^2)\) by the formula for conformal Gauss curvature. Only its \(\ell=1\) part may still be of order \(\epsilon\).
+
+We check that the raw rotational symmetry is still axial in the chart (25). Let \(X\) denote its transferred infinitesimal generator. It is Killing for \(g_0\), so is round conformal Killing and can be written \(X=J_c+\nabla_q\ell_d\), where \(J_c=c\times n,\ \ell_d=d\cdot n\) on the round unit sphere with position vector \(n\). Let \(e\) be the axial unit vector, \(J_e=\partial_\phi\), and \(c=c_\parallel e+c_\perp\) with \(c_\perp\perp e\). Since the original symmetry preserved the full data, \([X,B]=0\). Taking the round curl and using that a round Killing field commuted with a gradient gives a gradient shows
+\[
+ \left\|\operatorname{curl}_q[J_{c_\perp}+\nabla_q\ell_d,\,
+                         \beta J_e]\right\|_\infty
+                  \le C_\gamma\epsilon |d|.                      \tag{26}
+\]
+The linear map on the left is injective in \((c_\perp,d)\). In a polar cap \(\beta\) is a nonzero constant, and \([\nabla_q\ell_d,J_e]\) is a gradient, so the vanishing of the curl there forces \(c_\perp=0\) by the curl formula for a rotation. On the band \(a=1\), the axial component satisfies \([\nabla_q\cos\theta,\beta J_e]=-J_e\), with nonzero axisymmetric curl away from the equator. For \(d\perp e\) put \(\ell_d=\sin\theta\,m(\phi)\), where \(m''=-m\). A direct calculation gives
+\[
+ \operatorname{curl}_q[\nabla_q\ell_d,\beta J_e]
+  =\frac{(\sin^2\theta\cos\theta\,\beta')'+\sin\theta\,\beta'}
+          {\sin\theta}\,m(\phi)
+  =\frac{2\cos^2\theta}{\sin\theta}\,m(\phi)
+\]
+on that band, up to the overall orientation of curl. Distinct azimuthal modes separate these two tests. This proves injectivity, hence the left side of (26) bounds \(c_\gamma(|c_\perp|+|d|)\) for a positive fixed \(c_\gamma\) by finite-dimensional compactness. For small \(\epsilon\), \(X=c_\parallel J_e\). This is a nonzero rotation. Both \(\varphi,F\) are therefore exactly axisymmetric. For \(F\) use its zero mean in (25).
+
+The remaining axial \(\ell=1\) conformal freedom is harmless. Let \(M_t(\theta,\phi)=(\Theta_t(\theta),\phi)\) be the Möbius boost defined by
+\[
+ \log\tan(\Theta_t/2)=\log\tan(\theta/2)+t.
+\]
+It is smooth at the poles, with \(M_t^*q=(\sin\Theta_t/\sin\theta)^2q\). The new conformal logarithm is \(\widetilde\varphi=\varphi\circ M_t+\log(\sin\Theta_t/\sin\theta)\). Its derivative in the \(t\) direction at \(t=0\) is \(\cos\theta+O_\gamma(\epsilon)\). The scalar implicit function theorem or the mean value bound gives \(t=O_\gamma(\epsilon)\) making its projection on \(\cos\theta\) zero. No other \(\ell=1\) modes occur. The new Gauss curvature still differs from one by \(O_\gamma(\epsilon^2)\), so the conformal curvature equation and elliptic inversion on the complement of \(\ell=1\) give \(\widetilde\varphi=O_\gamma(\epsilon^2)\) to the desired high order.
+
+Under this boost the meridional component of \(B\) remains an axial gradient of size \(O_\gamma(\epsilon^2)\). The azimuthal part becomes exactly
+\[
+ \epsilon\,\beta(\Theta_t(\theta))\partial_\phi
+  =\epsilon\left(t+\int_{\pi/2}^\theta
+                      \frac{a(\Theta_t(x))}{\sin x}\,dx\right)\partial_\phi .
+\]
+Here we used \(\Theta_t'=\sin\Theta_t/\sin\theta\) and that \(a=1\) on a neighborhood of \(\pi/2\). The new profile \(a\circ\Theta_t\) still equals zero and one on all required ranges by the strict initial margins, and has the stated derivative bounds. The offset is \(O_\gamma(\epsilon)\) for the fixed cutoff parameter. If constants are required uniformly in \(\gamma\), this particular offset estimate is only asserted for the chosen fixed \(\gamma\). The remaining divergence-free error of RSR Definition 4.4 is exactly zero. Thus \(W_0=1,\kappa=2P_0\) and the boosted \(g_0,B\) obey the regular-tuple conditions of RSR Definition 4.5 at the chosen fixed parameters, including arbitrary finite azimuthal smallness. To check the remaining hierarchy take \(N_1,N_2\) in SR sufficiently above the target \(N_0\) of RSR, then take \(\epsilon\) sufficiently small that the constants depending on the fixed \(\gamma\) fit the indicated \(\epsilon^{2-\delta}\) bound and \(\epsilon^{\delta/500}\gamma^{-200}\ll1\). Nothing here invokes the incompatible \(-1/2\) and doubled-divergence terms of the later RSR data displays.
+
+The direct shear argument of §§b–d also applies in this optional case. Before the boost (25) has the exact axial form with \(c_\epsilon=0\) and an \(O_\gamma(\epsilon^2)\) meridional term. Thus (4)–(6), (12) and all subsequent estimates apply there. A fixed smooth angular change preserves the resulting estimates up to the finite order reserve. In the vertex marking one undoes the fixed sphere diffeomorphism on both sides. The marked direction sphere in §e remains the original one.
+
+**Status distinction.** This last §f uses the *conclusions* of the two external compatibility propositions. It is not a proof of their iteration from scratch. In particular, extracting a convergent subsequence of an iterative sequence alone does not justify replacing the preceding iterate by the same limit. The construction in §§a–e does not need that additional input or any such inference. It produces exact SR self-similar interiors with the twist and mass of (8)–(9), the geometric RSR frozen profile, and compatible near exteriors with the indicated free data. A claim applying to every instance of an abstract RSR/SR existence theorem would need further specification of its construction.
+

@@ -1,0 +1,51 @@
+## GC-014b. Audit of the annular estimate (U2)–(U3)
+
+Here is the precise lower-order comparison with (U1) established. Work in common positive-side coordinates on \(1\le v\le 2,\ 0<w=u/v\le1/5\) after rescaling. Use \(S=L^2_{v,u,\omega}\) and \(M=L^2_v L^\infty_u L^2_\omega\) with the \(u\) supremum taken after the spherical norm. Write \(\delta\) for the component difference in the marked frames, and let \(D_A\) be the square root of the integral in (U2). The comparison uses the individual lower-order bounds (1) of GC-013 through two derivatives plus the regular coefficient and angular bounds there. Let \(G\) be the sum specified in MS-3b, including \(M(\delta(c/u),\delta(a/u)), M(w^{-3/4}\delta l_L), M(w^{1/6}\delta n)\), the \(M\) differences of the other bounded frame and connection entries, \(S(\partial_\theta\delta n,\partial_\theta\delta l)\), \(M(\partial_\theta\delta\operatorname{tr}n,\partial_\theta\delta\widehat l)\). The missing \(M(\delta\operatorname{tr}n)\) may also be included explicitly. Every term is finite by the inherited individual bounds. Here \(\widehat l\) denotes the symmetric trace-free part only.
+
+In the estimates below \(C\) is independent of the shell, \(d=1/6,\ p=2/3\) and \(K=C(D_A+\epsilon G)\). The letter \(K\) denotes an upper bound up to fixed factors. We use repeatedly
+\[
+ \left\|\int_0^u H\,ds\right\|_M\le
+ \|H\|_{L^2_vL^1_uL^2_\omega},\qquad
+ \|A B\|_S\le M(A)\,\|B\|_{L^\infty_v L^2_u L^\infty_\omega}.
+\]
+The latter inequality is why the mixed \(W_0\) estimate is stated separately. Bounded-coefficient scalar or finite-dimensional Gronwall along \(N\) costs only a fixed constant.
+
+1. Put \(n_*=-(v-u)^{-1}I\). The trace difference satisfies
+\[
+ N\delta\operatorname{tr} n
+ =2(v-u)^{-1}\delta\operatorname{tr}n
+       -((n_1-n_*)+(n_2-n_*)):\delta n.
+\]
+An angular derivative of the last term has \(L^2_vL^1_uL^2_\omega\) norm at most \(C\epsilon G\). For a derivative on \(\delta n\) use \(w^{-d}\in L^2_u\), and for a derivative on a coefficient use \(w^{-2d}\in L^1_u\). Starting from the equal trace and gradient gives \(M(\delta\operatorname{tr}n,\partial_\theta\delta\operatorname{tr}n)\le C\epsilon G\). From \(Nh_i\) in (G2), the curvature difference is of index one. The \(n\) times \(h\) term has a flat linear part times \(\delta h\), and the remainder costs \(C\epsilon G\) since \(h^\circ=0\). Equation (G3) for \(h_L\) similarly uses index two and \(h^2\). Consequently \(M(\delta h_i,\delta h_L)\le K\). The equations \(Nc_i=-h_i-n_{ij}c_j,\ Na=-h_L+2 h_i c_i\) then give \(M(\delta(c/u),\delta(a/u))\le K\): for instance \(c_2\delta n=O(\epsilon u)\delta n\) has \(M\) norm at most \(C\epsilon G\). The factor \(u^{-1}\) after integration just averages the source. One may integrate the flat linear \(c\) term with its bounded integrating factor before that division.
+
+2. Contract incoming (G4) and rewrite its angular left side with the unit-round connection in the abstract frame. The unperturbed angular coefficient is \((v-u)^{-1}\). The divergence of the trace-free part on the round sphere is bounded in \(S\) by \(K\). Indeed the trace gradient has just been controlled, and the connection commutator with the identity vanishes. The perturbations of the principal angular operator cost \(C\epsilon S(\partial_\theta\delta n)\). A coefficient difference multiplying an angular derivative of \(n_2-n_*\) costs \(C\epsilon G\) by \(w^{-d}\in L^2_u\). The flat coefficient in \(hn\) multiplies only \(\delta h\), already bounded, and the remaining terms have the small factor. In the term \(c_i N n\) use \(Nn=-n^2-R_{\cdot N\cdot N}\). The contributions of the extreme curvature satisfy
+\[
+ \|c_1\delta W_0\|_S\le C\epsilon D_A,\qquad
+ \|(\delta c/u) uW_{0,2}\|_S\le C\epsilon M(\delta(c/u)).
+\]
+The flat scalar \(n_*^2\) multiplies \(\delta c\), also improved. The rest uses at most two factors \(w^{-d}\) in \(S\) since \(4d<1\). Round ellipticity for the trace-free tensor \(U\) follows from
+\(2\|\operatorname{div}_q U\|_2^2=\|\nabla^q U\|_2^2+2\|U\|_2^2\).
+This yields \(S(\delta n,\partial_\theta\delta n)\le K\). Now \(S(w^p N\delta n)\le K\) by the transport equation. On each sphere label and \(v\), integrate backwards or forwards from a starting value averaged over \(1/8<w<1/6\) on the **positive** side. Cauchy–Schwarz on the primitive gives the loss \(w^{1/2-p}=w^{-d}\), so \(M(w^d\delta n)\le K\). No incoming shear trace has been used.
+
+3. The remaining equations (G2) for \(E,b,P_{Xij},l_{ij}\) have linear terms in \(\delta n\), frame and connection differences, and curvature differences of indices one and two. The frame and connection coefficients with nonzero flat background multiply \(\delta n\) only after step 2 gave its \(S\) norm. Off-diagonal \(n_{Li}=-2h_i\) is regular. Subtracting and integrating from (U1) gives \(M\) bounds \(K\) by the same finite-interval Gronwall estimate. For \(l_{Li}\), its source is index three and \(-n_{Lj}l_{ji}\). Here
+\[
+ u^{-3/4}\int_0^u |H|\,ds\le C\|s^{-1/4}H\|_{L^2_s(0,u)}
+\]
+gives \(M(w^{-3/4}\delta l_L)\le K\), using the already improved regular \(h,l\) on product terms. For the symmetric trace-free part (G3) has no curvature term. Its angular derivative after flat subtraction is a bounded linear combination of \(\partial_\theta\delta\widehat n,\partial_\theta\delta\widehat l\) and products costing \(C\epsilon G\) in \(L^2_vL^1_uL^2_\omega\). Thus \(M(\partial_\theta\delta\widehat l)\le K\).
+
+4. The outgoing equation (G4) now controls the gradient of the two remaining scalar components of \(l\). Write \(l=\widehat l+(\theta/2)I+\xi\epsilon_{\mathbb S^2}\). At flat principal order the two scalar gradients occur as \(\nabla^q\delta(\theta/2)\pm{}^*\nabla^q\delta\xi\). Their \(L^2\) cross integral is zero on the sphere by integration by parts. The derivative of the symmetric trace-free part has already been bounded. The angular principal perturbations cost \(C\epsilon G\), including the difference in frame acting on an angular derivative of the other deviation. For \(c_i Nl\) use the curvature of index two and \(n l\) in (G2), with \(\delta c,\delta n,\delta l\) already estimated. Connection differences in this equation have the \(M\) bound just obtained, and the right side has curvature of index three. Therefore \(S(\partial_\theta\delta l)\le K\). This finishes \(G\le C(D_A+\epsilon G)\) and proves (U3) after absorption.
+
+### Algebraic errors and the limiting front
+
+Use the principal operators of metric one. The terms from subtracting a derivative in metric two are differences of \(b,a/u,E,c/u\) times conormal derivatives of curvature in metric two. They are \(O(\epsilon D_A)\) in \(S\), with weight \(w^p\) in pair zero, by (U3), the mixed estimate above and (1) of GC-013. There is no discrepancy in \(N\). Terms of type \(\Gamma_-\) in the first rows multiply \(W_{h+2}\), and in the second rows they multiply \(W_{h+1}\). In rows above zero these indices are at least two, so multiplication of \(\delta W\) by \(\epsilon w^{-d}\) is covered by the \(w^{-1/4}\) norm. Multiplication of \(w^d\delta\Gamma_-\) by a second-solution field of size \(\epsilon w^{-d}\) costs \(\|w^{-2d}\|_2<\infty\). A term \(C_L W_0\) in pair one costs either \(M(w^{-3/4}\delta C_L)\|w^{3/4}W_{0,2}\|_{L^\infty_v L^2_u L^\infty_\omega}\) or \(C\epsilon\|w^{3/4}\delta W_0\|_S\), both admissible.
+
+For the exceptional second equation of pair one use \(\delta(W_2-\mathcal P)\) in that pair only. The needed estimates are
+\[
+ \|w^{-1/4}\delta\mathcal P\|_S+
+ \|\partial_\theta\delta\mathcal P\|_S+
+ \|uN\delta\mathcal P\|_S \le C\epsilon D_A .
+\]
+For the first use \(1/2+2d<1\). For the second, the derivative of \(C_{\bar m}\) differentiates just the symmetric trace-free outgoing shape. The factor with \(\partial_\theta\delta\widehat l\) uses its \(M\) bound against \(\epsilon w^{-d}\), and \(\partial_\theta\delta n\) is bounded in \(S\). In the third use (2)–(3) of MS-2a. The \(u\delta W_0\) product is controlled in \(S\) and \(u W_{0,2}\) uses the mixed bound. Every other product has at most two singular shape factors and a small multiplier after subtraction. The terms differentiating \(\mathcal P_2\) by a difference of \(m\) operators also meet the bound, since their unweighted transverse derivative is multiplied by \(u\).
+
+These estimates give the full \(S\) source bound \(C\epsilon D_A\) of MS-3b, with weight \(w^p\) in pair zero. The current error after pairing with difference fields is \(C\epsilon D_A^2\). In the purely algebraic current terms, divergences of \(L,N,m\) involve only bounded coefficients (in particular only the trace of \(n\)), and coefficient differences from flat are small. Derivatives of the singular multiplier act on the second fields with \(w^{-1/2}\), and on \(L,m\) acquire \(a,c=O(\epsilon w)\), so the corrected and uncorrected second fields can be interchanged in those algebraic terms with this same error by Cauchy–Schwarz. The unperturbed sign calculation then gives a negative fixed multiple of (U2). At the limiting front, (U1) and the positive power margins of GC-013 give zero transverse flux of the difference current. With only the weaker pointwise assumption and the mixed bound, on a fixed finite interval of scales there is a common sequence of cut levels \(\eta\downarrow0\) with \(\eta\int w^{4/3}|\delta W_0|^2|_{w=\eta}\,dv\,d\omega\to0\) by integrability. This alternative suffices for the integrated inequality. Thus (U2)–(U3) require no assertion of continuity of the uncorrected component \(W_2\).
+

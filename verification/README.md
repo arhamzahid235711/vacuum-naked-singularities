@@ -1,0 +1,38 @@
+# Reproduction and integrity checks
+
+The [tool versions](1e077bc/versions.txt) identify the manuscript and verification snapshot. A separate checkout fetched both branches and tags from GitHub after the initial push. A clean export of that checkout ran `make -j3 verify` with Lean 4.19.0 on PATH and MATHLIB_DIR set to a local checkout of Mathlib v4.19.0 with compiled dependencies. Both manuscripts built. The regenerated manuscript body and the two extracted layout texts matched the uploaded versions byte for byte. The PDF can acquire different build timestamps or document IDs. The log includes ordinary first-pass unresolved references. The [last MS pass](1e077bc/local/multiscale.log) and [last earlier-paper pass](1e077bc/local/bridge.log) record the resolved state.
+
+* [Clean build](1e077bc/clean-build.log), [Lean output](1e077bc/local/lean-ms.log), [experiment log](1e077bc/local/verification.txt), [plane wave and frame checks](1e077bc/local/verify_ms.log), [PDF text hashes](1e077bc/paper-text.sha256).
+* [Three baseline audit scripts and reference output](../audit/4453d31) were run separately. Their outputs in this directory matched. The [higher matching calculations](../research/global-causality/higher) and [preliminary adversarial calculations](../archive/workspaces/gravitational-focusing/reviewGC89) are exploratory. All four latter outputs agreed with their recorded logs. The independent review of the higher-order programme was interrupted for the multiscale assignment.
+* [Teukolsky recurrence scratch calculation](../archive/workspaces/sources/teuk.py) and [output](1e077bc/teuk.txt) are preserved separately. No argument relies on these results by themselves.
+
+Check integrity before rebuilding. Use a complete checkout with the checkpoint tags.
+
+```sh
+git fsck --full
+python3 verification/manifest.py
+sha256sum --check --quiet verification/files.sha256
+python3 archive/check.py
+(cd audit/multiscale/71449ec && sha256sum --check reports.sha256)
+```
+
+With the dependencies described in [the main README](../README.md), run
+
+```sh
+make verify
+for file in audit/4453d31/check_*.py research/global-causality/higher/*.py \
+    archive/workspaces/gravitational-focusing/reviewGC89/verify_*.py \
+    archive/workspaces/sources/teuk.py
+do
+    python3 "$file" || exit 1
+done
+for paper in bridge multiscale
+do
+    pdftotext -layout "manuscripts/$paper.pdf" "build/$paper.txt"
+done
+(cd build && sha256sum --check ../verification/1e077bc/paper-text.sha256)
+```
+
+The last comparison applies to the papers at `1e077bc` and requires compatible Poppler and TeX versions. For a later revised paper use its own recorded hashes. For historical script workspaces see [the archive](../archive/README.md). The arithmetic and convergence checks provide no independent proof of spacetime existence, identification or completeness.
+
+To update the integrity list as a maintainer, stage the intended files and run `python3 verification/manifest.py --record`, then stage `verification/files.sha256`. The manifest covers indexed bytes, with a separate command to check worktree bytes. This avoids including untracked files or incidental changes to PDFs.

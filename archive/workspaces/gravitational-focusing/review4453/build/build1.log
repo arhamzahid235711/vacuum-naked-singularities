@@ -1,0 +1,599 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./bridge.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file bridge.aux.
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+No file bridge.toc.
+(./overview.tex
+
+LaTeX Warning: Citation `SR' on page 1 undefined on input line 14.
+
+
+LaTeX Warning: Reference `eq:star' on page 1 undefined on input line 24.
+
+
+LaTeX Warning: Reference `prop:ar' on page 1 undefined on input line 25.
+
+
+LaTeX Warning: Reference `sec:maximal' on page 1 undefined on input line 26.
+
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/s
+hare/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm
+-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
+
+LaTeX Warning: Reference `sec:ex' on page 2 undefined on input line 45.
+
+
+LaTeX Warning: Reference `sec:full' on page 2 undefined on input line 45.
+
+
+LaTeX Warning: Citation `SR' on page 2 undefined on input line 49.
+
+
+LaTeX Warning: Citation `RSR' on page 2 undefined on input line 50.
+
+
+LaTeX Warning: Reference `prop:slope' on page 2 undefined on input line 61.
+
+
+LaTeX Warning: Reference `sec:space' on page 2 undefined on input line 73.
+
+
+LaTeX Warning: Reference `sec:literature' on page 2 undefined on input line 75.
+
+
+)
+
+LaTeX Warning: Citation `RSR' on page 2 undefined on input line 50.
+
+
+LaTeX Warning: Citation `SR' on page 2 undefined on input line 52.
+
+
+LaTeX Warning: Citation `RSR' on page 2 undefined on input line 57.
+
+
+LaTeX Warning: Citation `RSR' on page 2 undefined on input line 81.
+
+
+LaTeX Warning: Citation `SR' on page 2 undefined on input line 83.
+
+
+[2]
+
+LaTeX Warning: Citation `Cz' on page 3 undefined on input line 114.
+
+
+LaTeX Warning: Reference `eq:N' on page 3 undefined on input line 141.
+
+
+LaTeX Warning: Reference `eq:z' on page 3 undefined on input line 143.
+
+
+LaTeX Warning: Reference `eq:ray' on page 3 undefined on input line 155.
+
+
+LaTeX Warning: Reference `eq:z' on page 3 undefined on input line 156.
+
+
+LaTeX Warning: Reference `eq:N' on page 3 undefined on input line 156.
+
+
+[3]
+
+LaTeX Warning: Reference `eq:N' on page 4 undefined on input line 168.
+
+
+LaTeX Warning: Reference `eq:graph' on page 4 undefined on input line 189.
+
+
+LaTeX Warning: Reference `eq:N' on page 4 undefined on input line 206.
+
+
+LaTeX Warning: Reference `eq:A' on page 4 undefined on input line 214.
+
+
+LaTeX Warning: Reference `eq:block' on page 4 undefined on input line 236.
+
+
+[4]
+
+LaTeX Warning: Reference `eq:Ainv' on page 5 undefined on input line 243.
+
+
+LaTeX Warning: Citation `Cz' on page 5 undefined on input line 255.
+
+
+LaTeX Warning: Reference `eq:z' on page 5 undefined on input line 301.
+
+
+LaTeX Warning: Reference `eq:A' on page 5 undefined on input line 301.
+
+
+[5]
+
+LaTeX Warning: Reference `eq:profiles' on page 6 undefined on input line 329.
+
+
+LaTeX Warning: Reference `eq:profiles' on page 6 undefined on input line 339.
+
+
+LaTeX Warning: Reference `eq:profiles' on page 6 undefined on input line 344.
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/ueuf.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-euf.cfg)
+
+LaTeX Warning: Reference `eq:z' on page 6 undefined on input line 372.
+
+
+[6]
+
+LaTeX Warning: Reference `eq:pair' on page 7 undefined on input line 395.
+
+
+LaTeX Warning: Reference `lem:hz' on page 7 undefined on input line 408.
+
+
+LaTeX Warning: Reference `sec:hierarchy' on page 7 undefined on input line 451.
+
+
+
+[7]
+
+LaTeX Warning: Reference `lem:hz' on page 8 undefined on input line 457.
+
+(/usr/share/texmf/tex/latex/lm/ts1lmr.fd)
+
+LaTeX Warning: Reference `lem:op' on page 8 undefined on input line 472.
+
+
+LaTeX Warning: Reference `lem:hz' on page 8 undefined on input line 473.
+
+
+LaTeX Warning: Reference `lem:hz' on page 8 undefined on input line 484.
+
+
+LaTeX Warning: Reference `eq:ray' on page 8 undefined on input line 494.
+
+
+[8{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}]
+
+LaTeX Warning: Citation `Cz' on page 9 undefined on input line 537.
+
+
+LaTeX Warning: Reference `prop:br' on page 9 undefined on input line 541.
+
+
+[9]
+
+LaTeX Warning: Reference `eq:A' on page 10 undefined on input line 605.
+
+
+LaTeX Warning: Reference `eq:N' on page 10 undefined on input line 657.
+
+
+LaTeX Warning: Reference `sec:ex' on page 10 undefined on input line 668.
+
+
+[10]
+
+LaTeX Warning: Citation `DHR' on page 11 undefined on input line 708.
+
+
+LaTeX Warning: Reference `eq:T' on page 11 undefined on input line 723.
+
+
+LaTeX Warning: Citation `DHR' on page 11 undefined on input line 723.
+
+(./ricci.tex
+[11]
+
+LaTeX Warning: Reference `eq:radric' on page 12 undefined on input line 48.
+
+
+LaTeX Warning: Reference `eq:radric' on page 12 undefined on input line 54.
+
+
+LaTeX Warning: Reference `eq:T' on page 12 undefined on input line 55.
+
+)
+
+LaTeX Warning: Reference `eq:T' on page 12 undefined on input line 736.
+
+
+[12]
+
+LaTeX Warning: Citation `Luk' on page 13 undefined on input line 800.
+
+
+LaTeX Warning: Citation `RSR' on page 13 undefined on input line 801.
+
+
+[13]
+
+LaTeX Warning: Reference `eq:z' on page 14 undefined on input line 848.
+
+
+[14]
+[15]
+
+LaTeX Warning: Reference `th:ex' on page 16 undefined on input line 1007.
+
+
+LaTeX Warning: Reference `eq:ray' on page 16 undefined on input line 1028.
+
+
+LaTeX Warning: Citation `SR' on page 16 undefined on input line 1051.
+
+
+[16]
+[17]
+
+LaTeX Warning: Citation `KU' on page 18 undefined on input line 1147.
+
+
+LaTeX Warning: Citation `Cz' on page 18 undefined on input line 1148.
+
+
+LaTeX Warning: Citation `HKM' on page 18 undefined on input line 1180.
+
+
+[18]
+[19]
+
+LaTeX Warning: Reference `sec:ex' on page 20 undefined on input line 1370.
+
+
+[20]
+
+LaTeX Warning: Reference `sec:ex' on page 21 undefined on input line 1404.
+
+
+LaTeX Warning: Citation `SR' on page 21 undefined on input line 1412.
+
+
+LaTeX Warning: Citation `SR' on page 21 undefined on input line 1421.
+
+
+LaTeX Warning: Citation `RSR' on page 21 undefined on input line 1428.
+
+(./topology.tex
+[21]
+
+LaTeX Warning: Reference `sec:full' on page 22 undefined on input line 15.
+
+
+LaTeX Warning: Reference `th:vertex' on page 22 undefined on input line 49.
+
+
+[22]
+
+LaTeX Warning: Reference `eq:z' on page 23 undefined on input line 116.
+
+
+[23]
+
+LaTeX Warning: Reference `sec:full' on page 24 undefined on input line 202.
+
+
+LaTeX Warning: Reference `eq:star' on page 24 undefined on input line 240.
+
+
+[24]) (./area.tex
+
+LaTeX Warning: Reference `eq:area2' on page 25 undefined on input line 33.
+
+
+[25]
+
+LaTeX Warning: Reference `sec:full' on page 26 undefined on input line 92.
+
+) (./fixed.tex
+
+LaTeX Warning: Citation `CR' on page 26 undefined on input line 7.
+
+
+LaTeX Warning: Citation `LR' on page 26 undefined on input line 8.
+
+
+[26]
+
+LaTeX Warning: Reference `eq:star' on page 27 undefined on input line 17.
+
+
+LaTeX Warning: Reference `eq:z' on page 27 undefined on input line 37.
+
+
+LaTeX Warning: Reference `eq:z' on page 27 undefined on input line 60.
+
+
+LaTeX Warning: Reference `eq:loop' on page 27 undefined on input line 83.
+
+
+[27]
+
+LaTeX Warning: Reference `eq:loop' on page 28 undefined on input line 110.
+
+
+LaTeX Warning: Reference `eq:ray' on page 28 undefined on input line 124.
+
+
+LaTeX Warning: Reference `eq:z' on page 28 undefined on input line 126.
+
+
+LaTeX Warning: Reference `eq:loop' on page 28 undefined on input line 147.
+
+
+[28]
+
+LaTeX Warning: Reference `eq:primitive' on page 29 undefined on input line 193.
+
+
+
+[29]) (./shear.tex
+[30]
+
+LaTeX Warning: Reference `sec:fixed' on page 31 undefined on input line 49.
+
+
+LaTeX Warning: Citation `SR' on page 31 undefined on input line 93.
+
+
+LaTeX Warning: Citation `SR' on page 31 undefined on input line 108.
+
+
+LaTeX Warning: Citation `SR' on page 31 undefined on input line 111.
+
+
+LaTeX Warning: Citation `RSR' on page 31 undefined on input line 114.
+
+
+[31]
+
+LaTeX Warning: Citation `RSR' on page 32 undefined on input line 143.
+
+) (./spacelike.tex
+[32]
+
+LaTeX Warning: Citation `SR' on page 33 undefined on input line 31.
+
+
+LaTeX Warning: Citation `MOT' on page 33 undefined on input line 36.
+
+
+[33]
+[34]
+
+LaTeX Warning: Citation `Chrusciel' on page 35 undefined on input line 195.
+
+
+LaTeX Warning: Reference `sec:ex' on page 35 undefined on input line 209.
+
+
+[35]
+
+LaTeX Warning: Citation `Chrusciel' on page 36 undefined on input line 273.
+
+) (./maximal.tex
+
+LaTeX Warning: Citation `CB' on page 36 undefined on input line 3.
+
+
+LaTeX Warning: Citation `Chrusciel' on page 36 undefined on input line 10.
+
+
+LaTeX Warning: Reference `eq:z' on page 36 undefined on input line 43.
+
+
+[36]
+[37]
+[38]
+
+LaTeX Warning: Citation `Chrusciel' on page 39 undefined on input line 272.
+
+
+LaTeX Warning: Citation `Chrusciel' on page 39 undefined on input line 291.
+
+) (./horizon.tex
+[39]
+
+LaTeX Warning: Reference `sec:cap' on page 40 undefined on input line 65.
+
+
+[40]
+
+LaTeX Warning: Reference `sec:full' on page 41 undefined on input line 111.
+
+(./past.tex
+[41])
+
+LaTeX Warning: Citation `Penrose' on page 42 undefined on input line 172.
+
+
+[42]) (./comparison.tex
+
+LaTeX Warning: Citation `RSR' on page 43 undefined on input line 4.
+
+
+LaTeX Warning: Citation `SR' on page 43 undefined on input line 4.
+
+
+LaTeX Warning: Reference `th:main' on page 43 undefined on input line 6.
+
+
+LaTeX Warning: Citation `Twist' on page 43 undefined on input line 7.
+
+
+LaTeX Warning: Citation `Review' on page 43 undefined on input line 8.
+
+
+LaTeX Warning: Citation `Chr' on page 43 undefined on input line 19.
+
+
+LaTeX Warning: Citation `Zheng' on page 43 undefined on input line 23.
+
+
+LaTeX Warning: Citation `AW' on page 43 undefined on input line 27.
+
+
+LaTeX Warning: Citation `LiLi' on page 43 undefined on input line 33.
+
+
+LaTeX Warning: Citation `LLZ' on page 43 undefined on input line 33.
+
+
+LaTeX Warning: Citation `ChrBH' on page 43 undefined on input line 36.
+
+
+LaTeX Warning: Citation `KLR' on page 43 undefined on input line 40.
+
+
+LaTeX Warning: Citation `AL' on page 43 undefined on input line 42.
+
+
+LaTeX Warning: Citation `Zhou' on page 43 undefined on input line 48.
+
+
+LaTeX Warning: Citation `ACR' on page 43 undefined on input line 65.
+
+
+LaTeX Warning: Citation `CR' on page 43 undefined on input line 65.
+
+
+LaTeX Warning: Citation `Sansom' on page 43 undefined on input line 67.
+
+
+LaTeX Warning: Citation `CCG' on page 43 undefined on input line 67.
+
+
+LaTeX Warning: Citation `CCG' on page 43 undefined on input line 67.
+
+
+LaTeX Warning: Citation `KU' on page 43 undefined on input line 69.
+
+
+LaTeX Warning: Citation `Cz' on page 43 undefined on input line 73.
+
+
+LaTeX Warning: Citation `Lee' on page 43 undefined on input line 80.
+
+
+[43]
+
+LaTeX Warning: Citation `Sz' on page 44 undefined on input line 83.
+
+) (./references.tex
+[44]
+Underfull \hbox (badness 1946) in paragraph at lines 33--36
+[]\T1/lmr/m/n/10.95 (+20) S. Cz-imek and I. Rod-ni-an-ski. Obstruction-free glu
+-ing for the Ein-stein equa-tions.
+
+[45])
+[46] (./bridge.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `bridge.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/euler/eufm10.pfb></usr/share/texmf/fonts/type1/
+public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.pfb></usr/s
+hare/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/publi
+c/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share/t
+exmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lm
+r10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fon
+ts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb><
+/usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/p
+ublic/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/sh
+are/texmf/fonts/type1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/public/
+lm/lmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols
+/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/
+msbm10.pfb>
+Output written on bridge.pdf (46 pages, 575296 bytes).
+Transcript written on bridge.log.

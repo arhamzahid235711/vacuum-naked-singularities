@@ -1,0 +1,45 @@
+# GC-013. Characteristic interface, compactness and absence of a vacuum defect
+
+**Scope.** This note verifies the interface and limiting assumptions of MS-3 for a sequence obeying the uniform MS-2 estimates and for the geometric RSR reference solution. MS-2 existence, its bootstrap and the physical selection of the sequence are separate inputs. Exact equality of smooth regularizations with RSR is nowhere assumed. Equality of punctured spatial data, and subsequently the common exterior and timelike identifications, are used for subsequential limits only. Comparisons in the timelike part are checked independently in GC-014.
+
+## GC-013a. Spaces and estimates
+
+Use shell units, \(1\le v\le2,\ w=|u|/v\), with slightly extended \(v\) range whenever taking derivatives. On overlapping regular angular patches let \(D\) range over \(u\partial_u,\ v\partial_v|_u,\ \partial_\omega\), including patch and bundle corrections with fixed smooth coefficients. Let \(C^j_{\rm tan}\) denote supremum norms in \((v,\omega)\) through order \(j\) on a compact cylinder, at fixed \(u\), and write \(C^j_{\rm con}\) for all conormal derivatives through order \(j\). Statements in the original coordinates on a fixed compact interval of positive scales follow by a finite cover. Fix \(m\ge 4\) and take MS-2 order \(k\ge \max(60,2m+20)\) and enough derivatives in the initial small patch and the classical collar. Such a reserve is convenient, with no assertion that it is minimal.
+
+Use the MS-2a notation \(N=\partial_u,\ L=\partial_v+b\partial_\omega+a\partial_u,\ e_i=E_i\partial_\omega+c_i\partial_u\) with the parallel frame, spin coefficients, and \(\mathcal P=C_{\bar m}B_m\). We use a calligraphic letter to avoid collision with the screen connection \(P_{Xij}\). Take the orientation of the screen from the original spatial face as in (G7). Put
+\[
+ \mathcal T=(E,b,c,a,h_i,h_L,P_{Xij},l_{ij},l_{Li},
+               \operatorname{tr} n,W_2-\mathcal P,W_3,W_4).
+\]
+The directions \(X\) are \(e_1,e_2,L\), with \(N\) unnecessary by parallelism. On each full shell the regular entries of (9) differ from the model by \(O(\epsilon)\) in \(C^{m+5}_{\rm con}\), with \(a/u,c_i/u\) and \(w^{-3/4} C_L\) bounded that way on either punctured side. The transverse shear \(\widehat n\) costs \(C\epsilon w^{-1/6}\). The trace \(\operatorname{tr}n\) minus its model value is uniformly \(O(\epsilon)\), using the traced equation as in MS-2f. We require the following lower-order consequences of (7)–(9) there:
+\[
+\begin{split}
+ |D^{\le m+4}W_0|&\le C\epsilon w^{-7/6},&
+ \|w^{2/3} D^{\le m+4}W_0\|_{L^\infty_v L^2_u L^\infty_\omega}&\le C\epsilon,\\
+ |D^{\le m+4}(W_1,W_2,W_3,W_4)|&\le C\epsilon w^{-1/6}.
+\end{split}                                                      \tag{1}
+\]
+The mixed bound on \(W_0\) is independent of the pointwise bound, whose squared endpoint is logarithmically divergent. It follows from the shell integral and ordinary Sobolev in the three tangential variables at fixed \(u/v\), with a dyadic Sobolev estimate in \(u\partial_u\) giving the displayed pointwise bound. The other bounds are (8) and MS-2g. They are stated initially at the weaker power for all four regular curvature components. The zero-order size is denoted by \(\epsilon\) here and can be any sufficiently small fixed upper bound after rescaling, including a small positive power of the RSR parameter. Derivative constants and the allowed smallness can depend on \(k\).
+
+In particular for the regular entries of \(\mathcal T\), and with the corrected \(W_2-\mathcal P\) in place of \(W_2\), the equations imply
+\[
+ |D^{\le m+2}N\mathcal T|\le C(1+\epsilon w^{-1/3}).              \tag{2}
+\]
+To verify (2), the frame coefficients use \(N X^\mu=-h_X\delta^\mu_u-n_{Xi}e_i^\mu\). Only \(N\widehat n\) would involve the unpaired extreme and it has been left out. The trace uses \(N\operatorname{tr}n=-|n|^2\). All the remaining connection entries use curvature of index at least one and a product of at most two connections, by (G2). In the second Bianchi row at \(h=1\), substitute \(-C_{\bar m} W_0=N\mathcal P-(N C_{\bar m})B_m+\operatorname{tr}n\,\mathcal P\) and \(N C_{\bar m}\) from (3) of MS-2a. The remaining terms are conormal differentiations of \(W_1\), connection times regular curvature, and products with at most two singular factors. For example \(N C_{\bar m}\) has an \(n l\) term, with \(l\) bounded and only \(n\) singular. In the second rows at \(h=2,3\) the same count uses derivatives of \(W_2,W_3\), with no \(W_0\). Differentiation by \(D\) preserves these powers. For \(N D^I\mathcal T\) the same estimate follows from \([N,u\partial_u]=N\).
+
+Consequences are as follows.
+
+1. On either side \(\mathcal T\) has a trace in \(C_{\rm tan}^{m+2}\) and is bounded in \(C^{0,2/3}_u C_{\rm tan}^{m+2}\), including the endpoint, by integration of (2). At points with \(w\) fixed away from zero the entries are uniformly small after model subtraction. Derivatives containing \(u\partial_u\) have zero trace, since they contain \(u\) times terms in (2). Integrating the equation from the outer region also gives \(W_2-\mathcal P,W_3,W_4=O(\epsilon)\) through these orders, since their sources have no constant term.
+2. For each smooth approximant the two traces coincide. For limits taken separately on the two punctured sides, compare \(\mathcal T\) at \(u=+\delta\) and \(-\delta\) at fixed tangential arguments. The cost is \(C\delta^{2/3}\) uniformly. Take the subsequence limit there, then \(\delta\downarrow0\). This proves a common trace including tangential derivatives. The same argument yields convergence on the full closed interval in \(C^{0,\beta}_u C^{m+1}_{\rm tan}\) for any \(\beta<2/3\). For the RSR solution the common traces follow separately from GC-011, including its intrinsic identity (12). No claim of this kind for the transverse shear is required or made at this step.
+3. The frame coefficients \((E,b,c,a)\) have the better bound \(C^{0,5/6}_u C^{m+2}_{\rm tan}\) directly from their \(N\) equations. In particular \(c_i(0)=a(0)=0\). The identities \(N c_i=-h_i-n_{ij}c_j,\ Na=-h_L-n_{Li}c_i\) and \(n_{Li}=-2h_i\) give common traces of \(c_i/u,a/u\), respectively \(-h_i|_0,-h_L|_0\), by integration and division by \(u\). The terms \(c_j n_{ij}\) vanish at least as \(|u|^{5/6}\). These claims also hold for the tangential derivatives.
+
+For the compactness extraction here it suffices that the approximants are defined on all fixed positive compact scale intervals for sufficiently small core scale, with uniform conormal control as above, the \(H^{k+1}\) bounds for \(f,z\), and the regular cap controls of MS-2. Off \(u=0\) and in the regular compact sets these give ordinary finite-order compactness by Sobolev and Arzelà–Ascoli. The \(f,z\) estimates on the three-dimensional cylinders give classical compactness at lower order. In the timelike charts take transitions on strictly smaller overlaps and differentiate their geodesic and frame ODEs, with a finite reserve of the regular curvature derivatives, or use
+\[
+ \partial_{ij}\Phi^\alpha
+ =(\partial_c\Phi^\alpha)\Gamma_{ij}^c
+   -\widetilde\Gamma^\alpha_{\beta\gamma}
+        (\partial_i\Phi^\beta)(\partial_j\Phi^\gamma)
+\]
+for transitions between two already controlled regular charts. Uniform inverse bounds exclude collapse on these smaller overlaps. The comparison only needs \(C^3\) metric control there with a first derivative of curvature, hence one extra regular order for compactness suffices. Coordinate closeness and the fixed overlapping parameter domains in MS-2 permit a countable exhaustion and diagonal subsequence. If \(f,z\) move the outer face, take convergence there in the unshifted coordinates and first use smaller common cylinders near the front. This argument assumes the uniform estimates and the existence of the approximant charts. No hyperbolic estimate for singular data is implicit in the compactness step.
+
+

@@ -1,0 +1,45 @@
+SEARCH stability Minkowski borderline decay Search | arXiv e-print repository
+arXiv:2611.36865 Global stability of Minkowski spacetime with borderline decay
+arXiv:2611.34283 Sharp decay and regularity thresholds for Minkowski stability in spherical symmetry
+arXiv:2606.08716 Forward Construction of Vacuum Initial Data with Borderline Decay
+arXiv:2605.26506 The Stability of Minkowski Spacetime
+arXiv:2602.01557 Vacuum initial data with minimal decay and borderline decay
+arXiv:2405.00735 Exterior stability of Minkowski spacetime with borderline decay
+arXiv:0904.0620 An Extension of the Stability Theorem of the Minkowski Space in General Relativity
+SEARCH Einstein equations critical Besov Search | arXiv e-print repository
+SEARCH Minkowski stability bounded L2 curvature Search | arXiv e-print repository
+arXiv:2608.26816 On the existence of maximal foliations in general relativity
+SEARCH scale invariant Einstein equations global stability Search | arXiv e-print repository
+arXiv:2606.28008 (Non-)Linear waves on asymptotically flat spacetimes. II: trapping, bound states, nonlinear applications
+arXiv:2509.16728 Dynamics of Interacting Murnaghan-Equation-of-State Fluids with Global Monopole and Nonlinear Power-Yang-Mills Hair in Critical-Dimension AdS Black Holes
+arXiv:1507.01143 The global nonlinear stability of Minkowski space for self-gravitating massive fields. The wave-Klein-Gordon model
+SEARCH vacuum Einstein global regularity small data Search | arXiv e-print repository
+arXiv:gr-qc/0409028 Global characteristic problem for Einstein vacuum equations with small initial data: (I) The initial data constraints
+SEARCH global characteristic existence Einstein vacuum null cone Search | arXiv e-print repository
+arXiv:1610.06025 The maximal existence region of the analytic solutions for a class of characteristic Einstein vacuum equations
+arXiv:1502.06257 Local existence in retarded time under a weak decay on complete null cones
+arXiv:1403.3558 Characteristic initial data and smoothness of Scri. I. Framework and results
+arXiv:1103.3538 Local and Global Analytic Solutions for a Class of Characteristic Problems of the Einstein Vacuum Equations in the "Double Null Foliation Gauge"
+SEARCH small characteristic data Einstein vacuum stability Search | arXiv e-print repository
+arXiv:1602.02611 The global nonlinear stability of Minkowski space for the massless Einstein--Vlasov system
+arXiv:1502.06257 Local existence in retarded time under a weak decay on complete null cones
+SEARCH outgoing initial cone stability Minkowski Search | arXiv e-print repository
+arXiv:2303.12758 Kerr stability in external regions
+arXiv:2211.15230 Stability of Minkowski spacetime in exterior regions
+arXiv:2109.03270 Global stability of Minkowski space for the Einstein-Maxwell-Klein-Gordon system in generalized wave coordinates
+SEARCH Minkowski stability weak asymptotic flatness Search | arXiv e-print repository
+arXiv:2609.08158 Two global stability theorems for small-data $3D$ compressible Euler solutions: Unique maximal globally hyperbolic developments with gradient-blowup & smooth global existence in the entire spacetime
+arXiv:2608.10610 Asymptotic stability of the degree-one vortex in the abelian Yang-Mills-Higgs model
+arXiv:1911.10652 The Einstein-Klein-Gordon coupled system: global stability of the Minkowski solution
+arXiv:1612.04359 Future-complete null hypersurfaces, interior gluings, and the Trautman-Bondi mass
+SEARCH stability of Minkowski spacetime Shen Search | arXiv e-print repository
+arXiv:2611.36865 Global stability of Minkowski spacetime with borderline decay
+arXiv:2611.34283 Sharp decay and regularity thresholds for Minkowski stability in spherical symmetry
+arXiv:2605.26506 The Stability of Minkowski Spacetime
+arXiv:2602.01557 Vacuum initial data with minimal decay and borderline decay
+arXiv:2405.00735 Exterior stability of Minkowski spacetime with borderline decay
+arXiv:2403.11133 Angular Momentum Memory Effect
+arXiv:2310.07483 Global stability of Minkowski spacetime with minimal decay
+arXiv:2303.12758 Kerr stability in external regions
+arXiv:2211.15230 Stability of Minkowski spacetime in exterior regions
+SEARCH large data stability Minkowski Klainerman Nicolò Search | arXiv e-print repository

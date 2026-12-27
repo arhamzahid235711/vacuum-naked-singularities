@@ -1,0 +1,115 @@
+# GC-017. Explicit compatible twisted cones from the SR interior theorem
+
+**Scope and status.** This is a construction of a nonempty family of *geometric* twisted self-similar reference interiors, their matched bounded-ratio vacuum exteriors and their regular outgoing extensions as characteristic data. It proves the background input for local comparison and the transverse front regularity directly. It includes a finite-order frozen shear argument for this family, independent of both the RSR frozen transport theorem and the SR §18 matching argument. The seed is prescribed in the original SR axis marking. The optional issue of satisfying literally the auxiliary definition of an RSR regular four-tuple after conformal normalization is distinguished at the end. A statement about the maximal development of the complete cone, its far exterior, or its future null infinity needs further arguments.
+
+Sources here are the checked arXiv files for Shlapentokh-Rothman, arXiv:2204.09891 (SR) and Rodnianski–Shlapentokh-Rothman, arXiv:1912.08478v2 (RSR). Line numbers refer to sr/sr.tex and rsr/rsr.tex in this directory. Conventions and prior estimates refer to GC-010, GC-011, GC-015 and GC-016. All statements are at any preassigned sufficiently large **finite** order, after increasing the seed order and decreasing the smallness threshold. The coefficient observations concern only the arXiv texts.
+
+## GC-017a. External input and raw seeds
+
+Use SR Theorem 9.1 and its construction, Lemma 16.1, Theorem 16.1 and Proposition 17.1. These give the self-similar vacuum interior in its original double-null chart for admissible seeds, its weighted conormal estimates, and the improved regular-axis estimates used in GC-015. In particular:
+
+* In \(u=-1,\ -1<v<0\), use \(g=\gamma\) for the cut metric, \(b\) for the shift, \(P=\Omega\underline\omega\), \(C=\Omega^{-1}\operatorname{tr}\chi\) and \(H=\Omega^{-1}\widehat\chi\) in **coordinate angular indices**. The normalization below uses \(u=-1\) unless specified. A subscript \(0\) denotes \(v=0\) from the interior. The initial controls on \(g,b,P,C,\eta\) and their increments are those of GC-011b from SR Lemma 16.1, without using SR §18. Only the rough negative powers with arbitrarily small fixed loss are used there. The constancy of \(P_0\) is part of the SR *construction*, not a formal consequence of self-similarity. In fact SR Proposition 15.1 uses Proposition 13.2, hence item 7 of Proposition 13.1 and the lapse equation of Proposition 10.1. In the defining system, lines 3344–55, the nonspherical part is \((1+v)^{-2}\mathfrak X_{\ge1}/2\) with zero boundary value. The rest is spherically symmetric. See also lines 3025, 4414, 4670, 5109 and 6264.
+* The boundary data needed for the curl of \(b_0\) are exactly those of SR Theorem 9.1(3), lines 3308–10, in the modes \(2\le\ell\le\ell_0\) and \(\ell>\ell_0\). We will not need a prescription for \(\ell=1\). This avoids the discrepancy between that display and lines 2972–80, 4412. The estimate \(C_0-2=O(\epsilon_{\rm SR}^2\|T\|^2)\) is in Theorem 9.1(1), lines 3250–52. It will be used only for an optional conformal normalization. The small \(O(\epsilon_{\rm SR}\|T\|)\) bound suffices for the shear argument and nonflatness.
+* The symmetry assertion used below is precisely SR Theorem 9.1(4), lines 3312–18. If \(X\) is round Killing and annihilates both seeds, the left side of its hypothesis is zero. The conclusion holds for each positive \(\hat\epsilon<\epsilon_{\rm SR}\) with the stated uniform constants. Letting \(\hat\epsilon\downarrow0\) gives invariance of the produced fields, including \(g,b\), under \(X\). This also follows by retaining the symmetry in the rotation-equivariant iteration. The quantitative argument below uses only the resulting axisymmetry of \(g_0,b_0\).
+* For this raw family use GC-018 in place of the rough characteristic theorem in GC-016. The only characteristic existence input needed is the smooth theorem of Luk checked there. No results about the characteristic problem through the central vertex are needed to make this near-region vacuum solution.
+
+Fix the needed derivative hierarchy first. Choose a sufficiently small fixed \(\gamma>0\). Choose a smooth axisymmetric \(a(\theta)\) in \([0,1]\), symmetric across \(\pi/2\), nondecreasing on the northern hemisphere, zero on \([0,\gamma]\), and one on \([2\gamma,\pi/2]\), with derivatives \(O_j(\gamma^{-j})\). One can take the integral of a fixed nonnegative smooth unit-integral bump on \((1,2)\) evaluated at \(\theta/\gamma\), and reflect. In the round polar chart let
+\[
+ q=d\theta^2+\sin^2\theta\,d\phi^2,\quad
+ \beta(\theta)=\int_{\pi/2}^{\theta}\frac{a(x)}{\sin x}\,dx,\qquad
+ B_*=\beta(\theta)\partial_\phi,\qquad
+ S_g B=\mathcal L_B g-(\operatorname{div}_g B)g.
+\]
+The fields are smooth, including the poles, because \(\beta\) is constant near either pole. The field \(B_*\) is divergence free. Its projection onto the rotations is zero by axisymmetry and oddness of \(\beta\) across the equator. In particular \(\operatorname{curl}_q B_*\) has zero \(\ell=1\) component. By direct differentiation
+\[
+                  |S_qB_*|_q^2=2a^2 .
+\]
+Use the following two **fixed** SR seeds:
+\[
+ T_{\rm low}=d_\gamma\Pi_{2\le\ell\le\ell_0}\operatorname{curl}_q B_*,
+ \qquad
+ T_{\rm high}=d_\gamma\Pi_{\ell>\ell_0}\operatorname{curl}_q
+                         \operatorname{div}_q S_q B_* .              \tag{1}
+\]
+The curl of a vector uses its metric dual. Choose \(0<d_\gamma\le1\) small enough that their joint \(H^{N_1-3}(q)\) norm is at most one. These are admissible in SR (264), lines 2972–74. Use the amplitude
+\(\epsilon=d_\gamma\epsilon_{\rm SR}\). Constants may now depend on \(\gamma\), the fixed seeds and all the chosen derivative orders. In particular the smallness thresholds can be met by decreasing \(\epsilon_{\rm SR}\) after the other choices.
+
+The field \(X=\partial_\phi\) satisfies the symmetry assertion. We keep the original directions, in particular the round sphere at the regular vertex. Write \(B=b_0\), \(\kappa=2P_0\) with the sign and coefficient verified below, and \(D=\operatorname{div}_{g_0}B\) in this section only. The smallness and regularity asserted for \(g_0-q,B,\eta_0,C_0-2,P_0\) follow from the external bounds and the integrable \(v\)-derivative estimates of GC-011b. That argument up to (4) on the **interior side only** needs no exterior and no profile limit theorem. In particular the derivative bounds used in the next sections apply up to a sufficiently large preassigned finite order.
+
+## GC-017b. Boundary geometry, the twist and a nonflat regular cell
+
+At \(u=-1\), self-similarity gives
+\[
+ Y=\Omega\underline\chi=-g+\tfrac12\mathcal L_b g +v\Omega\chi,\qquad
+ \mu=\operatorname{tr}Y=-2+\operatorname{div}_g b+v\Omega\operatorname{tr}\chi .
+                                                               \tag{2}
+\]
+The last terms vanish at the boundary, with conormal derivatives, by the weak power bounds. Thus \(\widehat Y_0=S_{g_0}B/2,\ \mu_0=-2+D\). Taking the trace of incoming Raychaudhuri at \(v=0\), or using GC-010 (5) with homogeneity, gives
+\[
+ D-BD=D^2/2+|S_{g_0}B|^2/4-8P_0+4P_0D .                       \tag{3}
+\]
+The angular volume here is \(dA_0\) of \(g_0\). Since \(\int D=0\), integration by parts yields
+\[
+ 8P_0\,{\rm Area}_0=\int\left(|S_{g_0}B|^2/4-D^2/2\right)\,dA_0.
+\]
+It follows first that \(P_0=O(\epsilon^2)\), then from (3) that \(D=O(\epsilon^2)\), with angular derivatives by starting one order higher. Consequently \(\operatorname{div}_q B=O(\epsilon^2)\).
+
+Project the SR curl prescriptions onto round modes. Replacing the metric by \(q\) incurs \(O(\epsilon^2)\) errors with a fixed angular derivative loss, since these differential operators are linear in \(B\) for fixed metric and \(g_0-q,B=O(\epsilon)\). On the round sphere
+\[
+ \operatorname{div}_q S_q B=(\Delta_q+1)B^\flat,\qquad
+ \operatorname{curl}_q\operatorname{div}_q S_q B
+                           =(\Delta_q+2)\operatorname{curl}_q B .
+\]
+The first Laplacian is rough, with nonpositive spectrum. The second formula follows by commuting a curl, or by testing exact and coexact vector harmonics. Since \(\Delta_q+2\) is invertible on \(\ell\ge2\), the two curl prescriptions and the divergence estimate give by the round Hodge inverse
+\[
+ B=\epsilon\big(B_*+c_\epsilon\partial_\phi\big)+O_\gamma(\epsilon^2),
+ \qquad |c_\epsilon|\le C_\gamma.                              \tag{4}
+\]
+The undetermined rotational direction is axial by invariance. Its coefficient is zero to leading order if the \(\ell=1\) condition of the iteration is used. It plays no role below. All such estimates hold, for example, in \(C^k(q)\) for any prescribed \(k\) by choosing sufficiently many angular orders initially.
+
+Write \(A=\int_0^\pi a^2\sin\theta\,d\theta=2-O(\gamma^2)\). The preceding integral identity and (3) now give
+\[
+ \kappa=2P_0=\epsilon^2 A/16+O_\gamma(\epsilon^3)>0,\qquad
+ D=\tfrac12\epsilon^2(a^2-A/2)+O_\gamma(\epsilon^3).              \tag{5}
+\]
+Indeed \(BD=O_\gamma(\epsilon^3)\). In the angular gauge with \(W_0=1\) equation (3) is exactly the RSR \(\kappa\)-constraint. The normalization \(\kappa=2P_0\) also follows from
+\( (v\partial_v+b)\log\Omega=-2P\), since the constant forcing is solved by \(-2P_0\log|v|\). In particular the isolated prescription \(\kappa=P_0/2\) in SR line 6276 cannot be used.
+
+By angular invariance write \(B=f(\theta)\partial_\theta+h(\theta)\partial_\phi\). The two scalar functions are regular up to the endpoints, \(f\) vanishes there and \(h\) is an even radial function at either pole in regular polar distance. For finitely differentiable fields these statements are used only with a derivative reserve. To check them, use polar Cartesian coordinates \((x,y)=\theta(\cos\phi,\sin\phi)\) near the north pole. On the \(x\) axis the two components are odd in \(x\) by rotation by \(\pi\). Their restrictions give \(f(\theta)\) and \(\theta h(\theta)\), so division costs at most one derivative by integration. The south pole is identical up to orientation. Since \(f=O(\epsilon^2)\) by (4) and \(dA_0/dA_q\) is axisymmetric and \(1+O(\epsilon)\), \(\operatorname{div}_q B=D+O_\gamma(\epsilon^3)\). Hence
+\[
+ \begin{split}
+ f(\theta)&=\epsilon^2 H_a(\theta)+O_\gamma(\epsilon^3),\\
+ H_a(\theta)&=\frac{1}{2\sin\theta}\left[
+     \int_0^\theta a(t)^2\sin t\,dt-\frac A2(1-\cos\theta)\right].
+ \end{split}                                                     \tag{6}
+\]
+Integrate \((\sin\theta f)'=\sin\theta\,\operatorname{div}_q B\) from the nearer pole, so the error estimate holds uniformly with derivatives. The weighted average of \(a^2\) on \([0,\theta]\) is strictly less than its average on \([0,\pi/2]\) for \(0<\theta<\pi/2\), by the specified monotonicity. Thus \(H_a<0\) there and by reflection it is positive in the southern half. At both poles \(H_a'=-A/8\). On a fixed neighborhood of the equator \(H_a=-(1-A/2)\cot\theta/2\), with derivative \(O(\gamma^2)\) and a simple zero. All three facts persist for \(f/\epsilon^2\), allowing the middle zero to move slightly. These properties, not the exact angular gauge, will give all the damping needed below.
+
+The two other regular corner equations are
+\[
+ (2-D)\eta_0-\mathcal L_B\eta_0
+    =\operatorname{div}_{g_0}\widehat Y_0-\tfrac12\,d_\theta D,\qquad
+ B C_0+(-1+D-4P_0)C_0=-2K_0+2\operatorname{div}_{g_0}\eta_0+2|\eta_0|^2.
+                                                                  \tag{7}
+\]
+For the first use the incoming coordinate torsion equation with \(\bar\eta=2d_\theta\log\Omega-\eta\) and the lapse relation, or SR lines 2721–26. The term involving \(d_\theta P_0\) vanishes since \(P_0\) is constant. For the second use incoming expansion transport with Gauss as in GC-010, or SR lines 2924–31. The integrable increment bounds for \(C,\eta\) remove the \(v\partial_v\) terms, and \(v\Omega^2|H|^2\to0\). This proves (7) independently of the eventual matching.
+
+In the normalized physical screen write \(Y_0=-{\rm Id}+Z\), where \(Z=\tfrac12 S_q B+O_\gamma(\epsilon^2)\) after the fixed \(q\) identification. The incoming derivative \(\mathcal D Y\) of GC-010 at \(v=0\) is \(O_\gamma(\epsilon^2)\). Indeed it annihilates the identity, the \(v\partial_v\) derivative of the increment tends to zero, and both the drift and the incoming spin are \(O(\epsilon)\). Thus incoming Sachs gives
+\[
+ F_0=r^2\Omega^2\underline\alpha\big|_0
+   =-\mathcal D Y|_0-Y_0-Y_0^2-4P_0Y_0
+   =\tfrac12 S_qB+O_\gamma(\epsilon^2).                        \tag{8}
+\]
+In particular \( |F_0|=\epsilon/\sqrt{2}+O_\gamma(\epsilon^2)\) on the bulk angular band \(a=1\). By GC-011b (4), \(F-F_0=O_\gamma(\epsilon |v|^{.90})\) at \(r=1\). Fix one sufficiently small negative \(v_c\) in the ordinary interior and then decrease \(\epsilon\). A compact subcell about \(u=-1,v=v_c\) in an open angular band with \(a=1\) thus has nonzero curvature. Its homothetic copies consist of regular points at every smaller scale. This is a tensor statement independent of any possible cancellation in scalar curvature invariants.
+
+Finally the Hawking mass ratio is strictly positive of order \(\epsilon^2\). To see it without an asymptotic expansion of \(H_0\), integrate the second equation of (7) and use Gauss–Bonnet to get
+\((1+4P_0)\int C_0\,dA_0=8\pi-2\int|\eta_0|^2\,dA_0\).
+The negative of the renormalized curvature is \(-\check\rho=K_0+C_0\mu_0/4\) in the unit normalization. Thus
+\[
+ \int(-\check\rho)\,dA_0
+  =\frac{16\pi P_0+\int|\eta_0|^2\,dA_0}{1+4P_0}
+       +\tfrac14\int(C_0-2)D\,dA_0
+  \asymp_\gamma\epsilon^2 .                                     \tag{9}
+\]
+The last term is \(O_\gamma(\epsilon^3)\). The ratio of Hawking mass to area radius is this integral divided by \(8\pi\). Homogeneity makes the ratio independent of scale.
+

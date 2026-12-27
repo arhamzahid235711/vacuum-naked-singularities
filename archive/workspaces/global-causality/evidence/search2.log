@@ -1,0 +1,118 @@
+"arxiv" "gr-qc" daily in:readme pushed:>=2026-12-18 21
+  odakin/arxiv-digest arXiv daily digest: AI-powered paper recommendations for researchers 2026-11-01T03:58:36Z
+  jyangch/arxiv-lens Bring daily arXiv preprints into focus with bilingual (中 / EN) structured digests, cross-day search, trend rollups, and personalized discovery for any cate 2026-12-16T13:50:16Z
+  so-okada/toXiv toXiv gives arXiv daily new submissions by toots, abstracts by replies, cross-lists by boosts, and replacements by toots and boosts. We use python3 scripts 2026-12-01T19:59:40Z
+  yuanchen19940503/pbh-arxiv-daily daily pbh arxiv papers 2026-11-11T09:05:33Z
+  yuanchen19940503/gw-arxiv-daily daily gw arxiv papers 2026-11-11T09:10:25Z
+  yuanchen19940503/my-daily-arxiv  2026-11-12T09:46:50Z
+  rhm137/arxiv-gr-qc-daily show me arxiv daily 2026-11-12T05:24:29Z
+  dradice/arxiv-sort Custom sorting of arXiv entries using Claude code 2026-12-23T15:55:41Z
+  Immtal/gw-daily arXiv 引力波最新公告，每日 08:00 自动更新，附中文摘要 2026-12-03T16:29:41Z
+  liuk-08/arxiv-daily  2026-11-18T10:49:23Z
+  so-okada/bXiv bXiv delivers arXiv daily new submissions, abstracts, cross-lists, and replacements by bluesky posts, repliles, and reposts. We use python3 scripts with at 2026-09-16T07:22:01Z
+  astrovariable/flux  2026-11-12T09:21:32Z
+  Krishanu643/Heavy-Ion-Hub Daily heavy-ion physics preprint aggregator (arXiv + INSPIRE-HEP) with Theory <-> Experiment linking and a Start Here guide 2026-12-11T06:28:06Z
+  DanielAja/quantum-atlas The newest quantum physics research in plain words, with an interactive demo for every paper and a map of how ideas connect. Updated daily from arXiv. 2026-11-16T12:51:39Z
+  manns01/arXivly-atlas Personal arXiv daily digest with a clustered paper atlas 2026-11-12T07:02:00Z
+  afesmaeili/J.C. Astroparticle Journal Club 2026-11-12T13:44:35Z
+  shotaro-yamasaki/frb-arxiv-daily  2026-11-24T09:04:49Z
+  adithyarao3103/arxiv  2026-11-11T17:49:11Z
+  LiXin-tf/holography-arxiv-digest 每日筛选、翻译并推送理论物理全息研究 arXiv 新论文 2026-11-11T08:07:31Z
+  YYINUS/M31WebTool  2026-11-17T04:40:06Z
+  sohma-kbysh/arxiv-quantph-bot A Discord bot that obtains latest quantum information research papers of arxiv and sends notifications in translated arbitrary language / discordで量子情報の最新のa 2026-11-25T09:40:11Z
+arxiv metadata by month pushed:>=2026-10-01 0
+arxiv metadata corpus pushed:>=2026-11-15 2
+  shivamnegi92/voice-agent-eval-corpus 140-artifact metadata corpus (136 primary works) for real-time voice-agent evaluation; TRG v2 reporting standard and optional matched-episode analysis prot 2026-11-16T18:50:16Z
+  progML/superconductivity-literature-pipeline Research code for arXiv superconductivity corpus construction, domain-aware material and critical-temperature extraction, and metadata-aware retrieval-augm 2026-11-05T12:56:45Z
+"characteristic gluing" in:readme 6
+  junwoolee352/rn-characteristic-gluing  2026-09-09T15:44:58Z
+  rainisto/glue-gl04a-fw050-esphome  2026-12-17T20:22:10Z
+  bochencs/pc90160-extremal-rn-smooth-gluing-obstruction All-orders nonexistence proof and Lean 4 / exact symbolic verification for smooth characteristic gluing of a Minkowski light cone to an extremal Reissner-N 2026-12-17T06:38:54Z
+  ChristianGaser/CAT-Surface Cortex Analysis Tools for Surface 2026-11-03T23:15:49Z
+  ashwinjha/cost-analytics-platform Production-oriented Spark data platform with canonical cost datasets, backfills, and ownership semantics 2026-02-18T16:36:45Z
+  dmaidon/Woodworkers-Friend  2026-02-03T21:56:11Z
+"characteristic gluing" "Kehle" in:readme 1
+  bochencs/pc90160-extremal-rn-smooth-gluing-obstruction All-orders nonexistence proof and Lean 4 / exact symbolic verification for smooth characteristic gluing of a Minkowski light cone to an extremal Reissner-N 2026-12-17T06:38:54Z
+"Kehle" "Kerr" in:readme 2
+  rasidi3112/event-horizon-js Interactive visualization framework for relativistic astrophysics & quantum chaos: real-time ray-traced 3D black hole (WebGL), Kerr geometry, Hawking therm 2026-12-26T16:12:42Z
+  limalewat11/dbTitleBook77 dbTitleBook77 - Book Title List 2023-06-19T02:45:19Z
+"vacuum" "Schwarzschild" "gluing" in:readme 40
+  manjunath5496/List-of-contributors-to-general-relativity "A mathematician says that an electromagnetic wave travels from Andromeda to your eye and that it also extends from Andromeda to your eye."― Bill Gaede 2022-02-26T12:44:29Z
+  SVVenugopalRao/List-of-contributors-to-general-relativity "A mathematician says that an electromagnetic wave travels from Andromeda to your eye and that it also extends from Andromeda to your eye."― Bill Gaede 2026-01-26T15:07:34Z
+  lioristhmus/lioristhmus  2026-11-23T08:28:35Z
+  com-junkawasaki/physics-model Lean 4 formalization of a relational resonance physics model 2026-07-13T02:29:23Z
+  JimGalasyn/null-worldtube Null Worldtube Theory: torus electron model, atomic physics simulations 2026-08-01T23:47:32Z
+  g3173028019-beep/ai-automated-quantum-gravity-research AI-led research in quantum gravity, quantum information and mathematical physics. 2026-10-29T12:09:02Z
+  BrandonMYates/grlab Lean 4: coordinate-level pseudo-Riemannian curvature and machine-checked exact solutions of the Einstein field equations 2026-08-27T10:59:18Z
+  alex3robertson-psycdalex/The-Answer-to-Penrose-and-Antimatter Analytic Continuation Through the Singularity 2026-01-17T01:58:26Z
+  cosmosgeek0/Penrose Machine-checked supporting estimates for the spacetime Penrose argument, with pinned Lean and mathlib versions. 2026-12-11T15:02:09Z
+  lemoinep/BlackHoleSimulationExploration BlackHoleSimulationExploration is a 3D simulation project that visualizes black hole behavior, gravitational effects, and accretion-driven cosmic phenomena 2026-08-03T08:14:42Z
+  sprajs/quantum-gravity Independent calculations, reproducible tests and a research handbook for quantum gravity on a null cone 2026-11-26T14:40:43Z
+  PhantasticUniverse/solve-quantum-gravity Open, machine-gated Two-Layer verification hub and claim dependency ledger for frontier quantum gravity proposals (Campaign 001: arXiv:2611.34924v1) 2026-12-22T13:55:39Z
+  ericrenone/EMERGENT-RELATIVITY Einstein's Equation as the Thermodynamic Equation of State of the Conditional Independence Boundary: Gravity from Entanglement, Curvature from Fisher Infor 2026-04-11T13:38:17Z
+  AA6845/csg-kp CSG-KP: A Conformal-Anomaly Resolution of the Cosmological Constant Problem 2026-05-24T23:54:48Z
+  scottdhughes/einstein-lean Fifteen of Einstein's relativity papers (1905–1918), equation by equation in Lean 4, with the errors in the originals recorded; plus selected later results 2026-12-25T05:20:53Z
+  Matesax/CTMT A protocol-explicit geometry of observability built from observational quotients, Fisher-Rao distinguishability, spectral projectors, admissible sectors, a 2026-11-12T07:43:12Z
+  rhovision-org/quantum-logical-framework quantum genesis constructive possibilist quantum logical synthesis 2026-12-04T05:14:28Z
+  Juan-creator-tech/QEG-Lean Lean 4 formalization of the generation principle and its consequences (Quantum-Elastic Geometry) 2026-12-15T18:05:25Z
+  TonyXTYan/physlib_QuantumOptics Lean 4 checks of quantum-optics results (SPDC mode overlap) built on the Physlib fork 2026-12-25T13:17:55Z
+  cluesurf/vibe A discrete possible universe Ω 2026-12-22T01:34:06Z
+  DavidWise01/elderfu  2026-11-05T22:03:33Z
+  TolgaHakani/cyclic-cosmology-series Cyclic cosmology with ghost-free log-periodic dark energy: Zenodo paper series (TR+EN papers and code) 2026-12-12T10:49:54Z
+  sayantanr/markdown  2026-09-26T10:19:16Z
+  mishafyi/unified_fabric_theory An honest, self-auditing physics program — space as a relational elastic 'fabric'; every claim built as code, tested against real data, and graded DERIVED  2026-07-01T02:58:13Z
+  polyidoit/Arxiv-Quantum updating research papers on quantum information and quantum computation  | the original version is based on code by Vincentqyw 2026-11-12T06:18:57Z
+"Kerr stability" in:readme 9
+  richardsondx/lean-kerr-stability Full nonlinear Kerr stability statement in Lean, plus one small proved step. The stability proof stays open. 2026-11-29T06:01:47Z
+  richardsondx/physics-in-lean A program to build the Lean libraries physics needs, with every definition checked by Lean. 2026-12-09T09:20:04Z
+  richardsondx/lean-kerr-metric Map of what Lean needs to build the Kerr metric in Lorentzian signature. Map only, Tier 0, proves nothing. 2026-11-29T06:00:12Z
+  richardsondx/lean-kerr-wave-decay Linear wave decay on Kerr and Schwarzschild black holes in Lean. Energy estimates, Morawetz, redshift, and trapping for the wave equation. The linear core  2026-11-29T01:24:02Z
+  richardsondx/mathematical-verification Lean 4 verification of hard math and physics targets, checked with GPT-6.2 Astra 2026-11-25T22:26:10Z
+  bochencs/pc5846-kerr-polyhomogeneity-gauge-obstruction Fractional axial quadrupole obstruction to Kerr-face order-3 joint polyhomogeneity in the Theorem 13.1 wave-map gauge (PC-5846) 2026-12-17T22:25:26Z
+  richardsondx/lean-geometry-pde Geometry and PDE tools aimed at Mathlib. Pseudo-Riemannian metrics and curvature for any signature, Sobolev spaces on Euclidean domains, and energy estimat 2026-12-02T07:16:58Z
+  richardsondx/lean-kerr-uniqueness Kerr black hole uniqueness in Lean: Kerr family algebra, horizon area formula, uniqueness statements. Part of Physics in Lean. 2026-12-02T08:12:22Z
+  evand/open-math-problems A tier list of open problems in mathematics — with Wikipedia links, Lean formalizations, and prediction markets 2026-12-09T20:33:18Z
+"Trapping the vacuum" in:readme 2
+  OctopusTide/vacuum-naked-singularities Paper: a class of Rodnianski-Shlapentokh-Rothman vacuum naked singularities is unstable; trapped surfaces form under small perturbations 2026-11-13T23:12:14Z
+  Videowiz92/BerryBuryPelago-Mod Berry Bury Berry Archipelago: BepInEx mod (game client) 2026-12-16T21:46:32Z
+"naked singularity" "instability" in:readme 11
+  OctopusTide/vacuum-naked-singularities Paper: a class of Rodnianski-Shlapentokh-Rothman vacuum naked singularities is unstable; trapped surfaces form under small perturbations 2026-11-13T23:12:14Z
+  pintukhankhan/singularity-observatory  2026-08-14T19:35:32Z
+  manjunath5496/Gary-Gibbons-Publications "Everyday life is like programming, I guess. If you love something you can put beauty into it."― Donald Knuth 2020-08-25T08:37:11Z
+  SVVenugopalRao/Gary-Gibbons-Publications "Everyday life is like programming, I guess. If you love something you can put beauty into it."― Donald Knuth 2026-01-26T14:51:27Z
+  ahmedkerouat/black-hole-papers automated list of black hole papers using arxiv api. 2026-10-23T03:34:58Z
+  estrelacadente00005-lsu/Father-Box  2026-10-19T20:55:53Z
+  zenith-seal/zenith-seal Experimental Contingency Architecture // NeuralSeal Challenger Series 2026-10-27T02:13:20Z
+  Geppetto-s-Puppet/Modern-Physics  2026-12-13T16:46:57Z
+  Azhorsq/my-hole my-hole 2022-04-12T15:24:51Z
+  preciousadeniyi/cdg_theory  2025-10-16T14:36:02Z
+  Faridcosmology/Beyond-Geometric-Illusion-Newton-Einstein-Hawking-and-the-Dawn-of-TQTU-Completion-of-Physics-TQTU  2026-09-10T22:41:50Z
+"arxiv" "math.AP" in:readme pushed:>=2026-12-01 19
+  TimRoith/Mathematics-Of-Transformers-Papers This repo collects papers on the math of transformers 2026-08-31T22:07:15Z
+  so-okada/toXiv toXiv gives arXiv daily new submissions by toots, abstracts by replies, cross-lists by boosts, and replacements by toots and boosts. We use python3 scripts 2026-12-01T19:59:40Z
+  K4rl-M4rx/arXiv-daily arXiv math.AP 每日精选 — fluid/PDE preprints daily digest 2026-12-26T09:56:06Z
+  hungvinhtran/Unpublished-papers Some papers that I wrote over the years 2026-12-23T16:48:14Z
+  JiangZhexin/arxiv-daily-wechat  2026-11-11T08:46:34Z
+  Way-Wind/arxiv-daily-push-v2 每日数学论文中文速览、微信推送与 GitHub Pages 2026-11-12T19:06:15Z
+  luosw07/Lean-BME Lean 4 formalization of the spatially homogeneous Boltzmann equation with mass exchange. Luo and Liu. arXiv 2607.20684 2026-12-21T14:57:11Z
+  luosw07/Lean-BME-NoGelation Lean 4 formalization of no gelation and global existence for regularly varying mass-exchange rates. Luo and Liu. arXiv 2607.25112 2026-12-21T14:58:19Z
+  Zihao-Liu-Leo/frontiermath-hy4-errors-276 276 unsolved/incorrect cases of HY4 (Hy-dev1016-R2) on FrontierMath-1K research math evaluation, with full statements, responses, judge assessments, and sa 2026-12-09T02:41:29Z
+  luosw07/Lean-BEC Lean 4 formalization of Bose-Einstein condensation without an initial low-energy concentration assumption. Luo and Liu. arXiv 2609.01436 2026-12-21T14:59:07Z
+  719564314/mqx.github.io  2026-12-23T13:50:29Z
+  matthieucadiot/ChaosNSE.jl Computer-assited proof of an homoclinic tangle in the Navier-Stokes equations 2026-12-20T05:35:34Z
+  1stproof/oss-problem-solving Paper decomposition, open-weight problem solving and judge (research preview) 2026-12-08T16:37:20Z
+  so-okada/bXiv bXiv delivers arXiv daily new submissions, abstracts, cross-lists, and replacements by bluesky posts, repliles, and reposts. We use python3 scripts with at 2026-09-16T07:22:01Z
+  sergioconti/rigidity Formalization of Korn's and Friesecke-James-Müller rigidity estimates 2026-11-29T15:03:27Z
+  so-okada/aoiHAL aoiHAL delivers new submissions of preprints/working papers on HAL (Hyper Articles en Ligne) as Bluesky posts.  2026-09-26T04:45:42Z
+  elmoppinho/ArxivSwipe Handle research on arxiv, foreign and domestic  2026-12-01T19:30:09Z
+  eugenzor/halenko_nosql_2  2026-12-12T20:17:22Z
+  ymm74379/distributed-rate-limiter-algorithms Design Distributed Rate Limiter: Which Algorithm Wins, How to Keep Redis Atomic, and What to Do When It Fails (With the Memory Math and Capacity Formulas) 2026-12-02T05:48:35Z
+"gr-qc" papers pushed:>=2026-12-01 1
+  lukehutch/gr-qc Papers on General Relativity, Quantum Mechanics, Cosmology, and Particle Theory 2026-12-25T00:58:02Z
+"Kerr" "Dafermos" "vacuum" in:readme 6
+  richardsondx/physics-in-lean A program to build the Lean libraries physics needs, with every definition checked by Lean. 2026-12-09T09:20:04Z
+  richardsondx/lean-kerr-metric Map of what Lean needs to build the Kerr metric in Lorentzian signature. Map only, Tier 0, proves nothing. 2026-11-29T06:00:12Z
+  anttiluode/Causal-Censorship-in-the-Clockfield- A Degenerate Null Surface Theorem (Opus 4.6)  2026-04-08T17:05:12Z
+  mengqilu26-ops/relativity-theorems-lean Lean 4 formalizations of thirteen theorems about black holes, gravitational collapse and relativistic matter: 6 proved, 3 from stated hypotheses, 4 in part 2026-12-25T14:31:17Z
+  bochencs/pc5850-extremal-kerr-nonaxisymmetric-wave-decay  2026-12-19T07:28:16Z
+  sindoussss/timeline-research TimeLine: a self-checking AI research laboratory for the physics of time travel 2026-11-27T16:08:46Z

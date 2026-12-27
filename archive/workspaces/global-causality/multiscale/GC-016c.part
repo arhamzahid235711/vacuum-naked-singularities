@@ -1,0 +1,53 @@
+
+## GC-016e. An estimate on shrinking regular wedges
+
+There is a small domain issue when using the regular-region estimate GC-010g for continuation. A long cylinder in \(\xi\) need not be known near the first hypothetical failure. The following argument uses only the characteristic past of each endpoint. Call a region lower closed if it contains the entire rectangle from \((-1,0)\) to each of its points, spheres understood.
+
+Fix \(L>1\) and restrict to \(v\le a_0,\lambda\le L\). On the singular strip \(\lambda\le a_0\), the triangle in GC-010d is just the lower characteristic rectangle of its endpoint. Every integral in the proof of (19)–(25) is taken either in this rectangle or one of its subrectangles. In particular the same estimates hold for a solution on any lower closed region. To make the bootstrap precise first restrict to a compact lower rectangle where the qualitative estimates of GC-016d are available. The weighted bootstrap ratios extend continuously with zero value at the incoming edge by the finite-cutoff statements. The initial estimates start the bootstrap on the outgoing edge. Use sublevels of \(\tau+\lambda\), for which \(D(\tau+\lambda)>0,\ V(\tau+\lambda)>0\), and the strict improvements at every endpoint to close. No constant depends on this auxiliary rectangle.
+
+On the regular strip use the variables of GC-010g and the symmetric system there. For an endpoint \((\lambda_*,\xi_*)\), let
+\[
+ a_0\le\lambda\le\lambda_*, \qquad
+ \xi_*\le\xi\le\xi_*+\log(\lambda_*/\lambda).                  \tag{3}
+\]
+The left edge is \(v=v_*\), and the right edge is \(u=u_*\). This wedge with its entire initial base is contained in the given lower rectangle. In particular all initial one-sided derivatives through any required finite order are controlled on the base by GC-010 (25). We can do the calculation first with strict inequalities at any artificial upper boundary and take limits.
+
+Let \(J'\ge10\) be the energy order, chosen at least three higher than the required pointwise order. Denote the differences from the exact flat unknowns by \(Z\). After adding the four rows and the geometric transports the matrix of \(\partial_\lambda\) is \(M_0=M_V+\lambda M_D\), that of \(\partial_\xi\) is \(-M_V/\lambda\). Here \(M_V,M_D\) are nonnegative diagonal blocks of the \(V,D\) equations respectively, including their symmetrizing weights. Their nonzero entries are uniformly bounded above and below while the metric and lapse remain close to the reference flat solution in this fixed regular strip. Their sum is positive on all unknowns. The angular symbols are symmetric and first order in the fixed round connection. The coefficients depend smoothly only on the unknowns, \(\lambda\) and fixed data, not their derivatives. In particular the angular derivative of \(\log W\) in curvature sources is replaced by the torsion sum.
+
+Commute with **all** derivatives in \(\partial_\lambda,\partial_\xi,\nabla^q\) of total order at most \(J'\). Bootstrap pointwise smallness of the differences through order \(j_0=\lfloor J'/2\rfloor+1\), for instance less than a fixed sufficiently small constant. On the slices of (3) use
+\[
+ E(\lambda)=\sum_{|I|\le J'}\int
+ \langle M_0\partial^I Z,\partial^I Z\rangle\,d\xi\,d\operatorname{vol}_q .
+\]
+In each commutator on the right, all derivatives have order at most \(J'\), their sum is at most \(J'+1\), and all except at most one have order \(\le j_0\). When a derivative falls on an explicit coefficient or the flat solution the same estimate holds with smooth bounded factors. Thus the sum of squared source norms is at most \(C(E+\kappa^2)\), by putting the highest factor in \(L^2\) and all others in the bootstrap pointwise norm. For the residual at zero difference use smooth dependence on \(\kappa\) on a fixed interval bounded away from zero and bounded length of all slices. The derivatives of the matrices in the energy identity are bounded by the bootstrap. This avoids any spatial Sobolev estimate on an interval whose length tends to zero.
+
+Integrating up to \(\lambda'\le\lambda_*\), the two side flux matrices relative to \(d\lambda\,d\operatorname{vol}_q\) are
+\[
+ -(-M_V/\lambda)=M_V/\lambda \quad\text{on the left},\qquad
+ M_0/\lambda-M_V/\lambda=M_D \quad\text{on the right}.
+\]
+With their nonnegative fluxes \({\cal F}_V,{\cal F}_D\) summed over all the derivatives, the result is
+\[
+ E(\lambda')+{\cal F}_V+{\cal F}_D
+ \le C e^2 + C\int_{a_0}^{\lambda'}(E(\lambda)+\kappa^2)\,d\lambda
+ \le C' e^2 .                                                    \tag{4}
+\]
+The last bound is Gronwall on a bounded interval with \(\kappa\lesssim e\). Every unknown has an edge controlling it. Along that edge the tangential derivative is \(\partial_\lambda\) on the left and \(\partial_\lambda-\lambda^{-1}\partial_\xi\) on the right. For each \(|I|\le J'-3\) integrate that tangential derivative of \(\partial^I Z\) from the initial base to the tip in angular \(H^2(q)\). Its integral norm is bounded by \(C e\) using (4), Cauchy–Schwarz and the two additional angular derivatives in the flux. The value on the initial base is already \(O(e)\). Angular embedding gives a uniform pointwise \(O(e)\) estimate at the tip. This proves the strict improvement since \(j_0\le J'-3\). Apply the argument first on compact lower rectangles with sublevels of \(\lambda\) on the regular strip. The full past wedge of each point lies in the corresponding sublevel, so continuity closes the bootstrap. This proves the desired bounds without needing a fixed-width enlargement near a hypothetical first boundary.
+
+## GC-016f. Continuation on all bounded-ratio rectangles
+
+In invoking the RSR blow-up criterion we use its standard local-regularity interpretation. The solution in its failure alternative has the local angular regularity of the theorem on compact lower subrectangles. This is exactly the use of the same criterion in RSR §§5–6. One may instead assume a compatible reference already constructed on the region of interest and use only the a priori estimates above.
+
+Apply the theorem in \((u,\widehat v)\) to the closed rectangle from the corner to any endpoint \(u_*<0,\ 0<v_*\le a_0,\ v_*/(-u_*)\le L\), choosing the full lengths for \(r_1,r_2\) in its statement. Both alternatives concern lower closed regions. In the failure alternative every point of the half-open union has a compact lower rectangle inside the union on which the preceding arguments apply, with one-sided limits on any retained initial or terminal face. We have obtained bounds in arbitrary fixed angular order needed for the criterion, uniformly for all these subrectangles. In physical orthonormal components the relevant transformed quantities are
+\[
+ \widehat\chi=r^{\kappa-1}WX,\qquad
+ \widehat{\underline\chi}=r^{-1-\kappa}W^{-1}Y,\qquad
+ \widehat{\underline\omega}=r^{-1-\kappa}W^{-1}P,\qquad
+ \widehat\omega=-(2r^\kappa W)^{-1}v^{2\kappa}\partial_v\log W.
+\]
+Changing to the coordinate angular components costs only uniformly bounded factors on this *fixed* rectangle. The metric determinants are bounded below by positivity of the normalized metrics and \(r\ge -u_*>0\). The angular lapse gradient and \(\zeta\) are bounded. For \(\lambda\to0\), the bound on \(X\) at fixed seed uses the finite limit of \(H_*\) and (16) of GC-010, not the smallness estimate with a negative power of \(\lambda\). The transformed \(\widehat\omega\) is controlled directly on a compact collar of \(v=0\) present in the failure alternative. Away from that collar the conormal estimates suffice. Alternatively differentiate \(D_B\log W=\kappa-2P\) at fixed \(u\) with \(\partial_{\widehat v}\), which commutes with \(D=r\partial_u|_v\). The source terms involve \(\partial_{\widehat v}P,\partial_{\widehat v}B\) and one angular derivative of \(\log W\). Equations GC-010 (5),(7) bound those terms using \(v^{2\kappa}\Omega^2=r^{2\kappa}W^2\), bounded \(X\) at fixed seed and the regular angular variables. The initial value vanishes by prescription. Incoming angular transport on the compact interval suffices.
+
+Thus every term of the asserted divergent continuation norm is bounded, contradicting the failure alternative. Rectangles patch on overlaps by uniqueness in the transformed gauge. A direct proof in exactly the required high-angular class is in GC-001. Its bounds for the torsions and both nonaffinities hold as established above, and the coordinate metric has a continuous representative there. This proves existence and the uniform scaled estimates through \(\lambda=1\) and in a fixed relative neighborhood, after restricting to \(v<a_0\).
+
+This continuation statement concerns only the region meeting \(t=0\) and its characteristic past on the exterior side. It avoids assuming that a corrected numerical forcing automatically gives every conclusion of a separate global theorem. The RSR far exterior and the determination that a given full reference belongs to the desired naked-singularity class remain separate inputs. The quantitative constants do not include the compact-rectangle constants used for the contradiction.
+

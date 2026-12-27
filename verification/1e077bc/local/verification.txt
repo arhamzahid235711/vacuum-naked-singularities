@@ -1,0 +1,84 @@
+mkdir -p build
+mkdir -p build
+sh experiments/check.sh
+cd manuscripts && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build bridge.tex
+python3 manuscripts/ms/assemble.py
+Running verify_transport.py
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 11 Dec. 2024. Version 4.86.
+Latexmk: Nothing to do for 'bridge.tex'.
+Latexmk: All targets (/workspace/cosmic-censorship/build/bridge.pdf) are up-to-date
+
+cp build/bridge.pdf manuscripts/bridge.pdf
+sh formalization/check.sh
+cd manuscripts && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build multiscale.tex
+Rc files read:
+  /etc/LatexMk
+Latexmk: This is Latexmk, John Collins, 11 Dec. 2024. Version 4.86.
+Latexmk: Nothing to do for 'multiscale.tex'.
+Latexmk: All targets (/workspace/cosmic-censorship/build/multiscale.pdf) are up-to-date
+
+cp build/multiscale.pdf manuscripts/multiscale.pdf
+j=1 |Y_j(2)/I_0| = n + 9
+j=2 |Y_j(2)/I_0| = (n**2 + 30*n + 204)/2
+j=3 |Y_j(2)/I_0| = (n**3 + 67*n**2 + 1377*n + 8535)/12
+j=4 |Y_j(2)/I_0| = (n**4 + 124*n**3 + 5364*n**2 + 94752*n + 567324)/144
+j=5 |Y_j(2)/I_0| = (n**5 + 205*n**4 + 15768*n**3 + 563436*n**2 + 9240759*n + 54773271)/2880
+j=6 |Y_j(2)/I_0| = (n**6 + 314*n**5 + 38788*n**4 + 2394648*n**3 + 77204448*n**2 + 1218004992*n + 7233398784)/86400
+Both radial identities and 36 independent polynomial endpoint tests passed.
+'Vacuum.terminal_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.spectral_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.solve_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.late_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Running verify_horizon.py
+All horizon algebra checks passed (symbols, exact cut, vacuum algebra, 32 endpoint examples).
+Running verify_optics.py
+Passed moment, normal-coordinate torsion, control and gauge checks.
+Running referee1-check.py
+DHR radial conversion OK
+Radial Ricci elimination OK
+HZ determinant OK
+TJ coefficients through j=6 OK
+j 1 at n=6, scalar map to Y_j(2) from moment j+1: E -495/4 F 225/4
+j 2 at n=6, scalar map to Y_j(2) from moment j+1: E 630 F -210
+j 3 at n=6, scalar map to Y_j(2) from moment j+1: E -84175/32 F 19425/32
+j 4 at n=6, scalar map to Y_j(2) from moment j+1: E 158319/16 F -22617/16
+j 5 at n=6, scalar map to Y_j(2) from moment j+1: E -8945391/256 F 2981797/1280
+j 6 at n=6, scalar map to Y_j(2) from moment j+1: E 354976/3 F 0
+Running referee2_radial.py
+0
+0
+0
+Running verify_fixed_scale.py
+'Vacuum.OpticalEnd.infinite_affine_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.OpticalEnd.optical_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.OpticalEnd.optical_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.OpticalEnd.exclude_puncture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vacuum.OpticalEnd.zero_null_ODE' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact torsion change and optical determinant passed. Integral C = 40/1001
+groups cells max error max control-derivative error
+     2     8 1.52652e-02 1.23111e-02
+     2    32 3.77632e-03 3.05141e-03
+     2   128 9.41680e-04 7.61348e-04
+     2   512 2.35271e-04 1.90245e-04
+     8     8 1.03530e-02 8.27891e-03
+     8    32 2.56149e-03 2.06531e-03
+     8   128 6.38784e-04 5.16176e-04
+     8   512 1.59598e-04 1.29036e-04
+    20     8 9.25285e-03 7.35165e-03
+    20    32 2.29462e-03 1.84713e-03
+    20   128 5.72586e-04 4.62495e-04
+    20   512 1.43081e-04 1.15670e-04
+Cell convergence and control derivative checks passed.
+Running verify_multiscale.py
+Weyl blocks, trace and cyclic identities, Gauss, normal curl and Sachs correction passed
+Optical Cotton projections, conformal curvature transport and (S4) passed
+Physical (G6) and compactified (6) derivative cancellations passed
+Flat conformal current cancellation and causal row identity passed
+GC-019    layer half-width     change in B_m    weighted norm squared     W0 integral
+                0.06250000        0.3000673367           0.0049110997      -0.300000
+                0.00781250        0.3000010519           0.0024555498      -0.300000
+                0.00097656        0.3000000164           0.0012277749      -0.300000
+                0.00012207        0.3000000003           0.0006138875      -0.300000
+                0.00001526        0.3000000000           0.0003069437      -0.300000

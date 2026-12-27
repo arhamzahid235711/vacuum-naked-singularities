@@ -1,0 +1,96 @@
+## GC-010c. Leaders, finite-strip justification and consistency identities
+
+Work first in \(0<\lambda\le a_0\). Fix a large angular index \(M\ge 8\) leaving a reserve of angular derivatives for the estimates of initial data and the finite-strip justification. All norms in this section are the fixed \(H^M(q)\), or at a few extra derivatives where indicated. Constants in the following bounds are independent of \(a_0\le1\) and of \(d\), unless marked otherwise. A smaller upper bound on \(\kappa\) than \(10^{-5}\) is harmless.
+
+Write \(\mathcal D_0=D+\nabla^q_{B_0}+\mathfrak c_0\). Along the boundary, in normalized frames, put
+\[
+ X_*=C_0 I/2+H_*,\quad A_*=-W_0^{-2}\lambda^{2\kappa}V H_*,
+\]
+and define \(p_*,Q_0,R_*\) by (7), replacing \(X\) by \(X_*\) and all other geometric inputs by their subscript-zero values. Set
+\[
+ F_0=-\mathcal D_0Y_0-Y_0-Y_0^2-4P_0Y_0 .
+\]
+This is trace-free by the boundary Raychaudhuri equation. It is the incoming boundary value of \(F\) by the incoming shear equation. One may pass to the boundary in weak \(\tau\)-derivatives at fixed \(v\) to identify it. The analogous argument for \(P,Y,\eta,C\) gives exactly (2) and the geometric values above. As \(H_*\) tends to its limit, the limit solves the stationary form of (3), since the logarithmic derivative has a limit by (3) and hence that derivative tends to zero. The actual \(H\) tends to the same limit along the boundary by the first equation in (6) and uniqueness from the corner. All these stationary identities are at fixed angle in the indicated frames.
+
+The following principal cancellations are exact:
+\[
+\begin{split}
+ \mathcal D_0 A_*+(2+\mu_0/2-8P_0)A_*&=0,\\
+ Vp_*&=\Omega_*^2\big(\operatorname{div}_0 A_*+
+                  (2\nabla_0\log W_0+\eta_0)\cdot A_*\big),\\
+ VR_*&=\Omega_*^2(-\widehat Y_0\cdot A_*,\widehat Y_0\wedge A_*)/2,
+ \qquad\Omega_*^2=\lambda^{-2\kappa}W_0^2 .
+\end{split}                                                       \tag{11}
+\]
+Indeed the frozen shear equation in the parallel frame is
+\(\mathcal D_0 H_*+(1+\mu_0/2-4P_0)H_*=\text{source in (3)}\).
+Differentiate in \(\lambda\), using \([V,\mathcal D_0]=V\) and \(D_{B_0}\log(\lambda^{2\kappa}W_0^{-2})=4P_0\). The other two follow from the angular formulas defining the leaders.
+
+For each \(Z\) in
+\[
+ \{B,P,\mathfrak c,Y,F\}
+\]
+define \(Z_1(\lambda)\) by integrating from \(0\) to \(\lambda\) its exact \(V\) right side in (5), (8), (6), (10), respectively, with \(\Omega_*, X_*,p_*,R_*\) in place of the corresponding variables and subscript-zero values for all other variables. In particular in \(VF\) use \(Q_0,F_0\). These are explicit fixed functions independent of \(\tau\). For the order estimates below, (4) gives
+\[
+ |H_*|+|\lambda A_*|+|p_*|+|R_*|\lesssim d\lambda^{-.001},
+ \quad |Q_0|+|F_0|\lesssim d,\quad
+ |Y_1|\lesssim\lambda^{.99},\quad
+ |B_1|+|P_1|+|\mathfrak c_1|+|F_1|\lesssim d\lambda^{.99}.
+                                                               \tag{12}
+\]
+Here and until the end of the angular argument vertical bars denote the stated Sobolev norm. These estimates hold at the extra orders needed for differentiating leaders and with any fixed number of \(T\) derivatives. The central gain will be to subtract \(F_1\) before estimating the incoming Sachs equation for \(Y-Y_0-Y_1\). There is then room for an energy giving a decay exponent *strictly greater than one* on the \(D\)-characteristics.
+
+### Initial bounds
+
+Let
+\[
+ (f_0',f_1',f_2',f_3',f_4')=(A-A_*,p-p_*,R-R_*,Q-Q_0,F-F_0-F_1).
+\]
+At \(u=-1\) one has
+\[
+\begin{split}
+ |f'_0|&\lesssim d\lambda^{-.04},\\
+ |f'_1|+|f'_2|+|f'_3|&\lesssim d\lambda^{.94},
+ \qquad |f'_4|\lesssim d\lambda^{1.9},\\
+ |Z-Z_0-Z_1|&\lesssim\lambda^{1.9}\qquad (Z=B,P,\mathfrak c,Y,F).
+\end{split}                                                        \tag{13}
+\]
+Also \(|X-X_*|\lesssim\lambda^{.97}\) and the differences of \(U,\mathfrak a,B,Y,P,\mathfrak c,\eta,\bar\eta\) from their subscript-zero values are \(O(\lambda^{.97})\). All these estimates hold at a fixed number of extra angular orders. Here are details to see the uniform constants, especially that no factor like \(\epsilon^{-N_1}\) enters.
+
+* In coordinates the RSR outgoing shear is \((H_*)_{C(A}(g_0^{-1})^{CD}g_{B)D}\) on \(r=1\). After the frame change it is a smooth linear function of \(H_*\) with coefficients depending on \(U,U_0\), equal to the given \(H_*\) at \(U=U_0\). Use \(VU\) and \(VC=-\Omega_*^2(C^2/2+|H|^2)\) first. On a bounded neighborhood of the corner coefficients their right sides cost at most \(C\lambda^{-.004}\) in the stated high norms. Integrating closes this neighborhood for small \(a_0\). In particular \(U-U_0,C-C_0=O(\lambda^{.99})\) and \(H-H_*=O(d\lambda^{.98})\). Apply \(T\) to the smooth linear expression for \(H-H_*\) to get the same bound, using \(TU=O(\lambda^{.99})\). Substitution in \(A=-\Omega^{-2}VH-CH\) gives the bound on \(f'_0\). Higher \(T\) derivatives follow by differentiating the \(U,C\) equations in succession. The same \(T^j(H-H_*)\) bound holds for each such order by (4).
+* The angular frame connection comes directly from \(g,U\) at one extra derivative. In \(V\eta\) use \(p\) from (7) and \(\bar\eta=2\nabla\log W_0-\eta\). This is an ordinary equation with integrable coefficients and angular derivatives only of known functions. It yields \(\eta-\eta_0=O(d\lambda^{.97})\) and the estimate on \(f'_1\). Use (7) for \(R\) in (6) to find \(Y\), again without derivatives of unknown functions. Then obtain \(Q\) by (7), \(B,P,\mathfrak c\) by (5), (8), and \(F\) by (10). These operations use finitely many extra derivatives. Each integrand after removing its leading value costs \(O(\lambda^{.93})\) or better because each remaining term contains a difference already estimated. In the \(F\) equation integrate the bounded linear coefficient of \(F-F_0\) first, then subtract \(F_1\).
+* For the small factor \(d\) in the curvature bounds, compare the preceding initial equations to the flat initial profile \(U=(1+\lambda)^{-1}I,\ X=(1+\lambda)^{-1}I,\ Y=-(1+\lambda)^{-1}I,\ \Omega=1\) with all torsions, \(B,P,\mathfrak a,\mathfrak c\) and curvatures zero. Differences of the increments of \(U,C,Y\) from their flat increments are \(O(d\lambda^{.97})\) by the same integrals. Indeed \(|\lambda^{-2\kappa}-1|\lesssim d\lambda^{-.001}\), the high-angular coefficients have bounded derivatives on the neighborhoods just used, and all nonconstant profiles are \(O(d\lambda^{-.001})\). Each curvature remainder in (7) vanishes for flat data. Subtracting the flat increments in each difference of products, or using the fundamental theorem of calculus on those products, gives (13) at the indicated slightly weaker exponents. The \(F\) equation has only terms vanishing when curvature vanishes. This gives its extra \(d\) as well.
+
+### Two consistency estimates in the incoming equations
+
+The leading fields in (11) were defined by angular identities and outgoing equations. To justify their use in *incoming* transport, the following procedure avoids assuming any formal expansion of the solution. Denote the right sides for \(D R,D Q,D Y\) in (5), (10), moving \(B,\mathfrak c\) terms to the right, by \({\cal G}_R,{\cal G}_Q,{\cal G}_Y\). Write \(*\) for substitution of the leaders \(X_*,p_*,R_*\) and all other subscript-zero values. Then
+\[
+ |D R_*-{\cal G}_R(*)|\lesssim d^{1/4}\lambda^{.60},
+ \qquad D Q_0-{\cal G}_Q(*)=0.                               \tag{14}
+\]
+Furthermore, denoting by \(+\) the substitution of \(Z_0+Z_1\) for \(Z=B,P,\mathfrak c,Y,F\),
+\[
+ |D(Y_0+Y_1)-{\cal G}_Y(+)|\lesssim\lambda^{1.85}.
+                                                               \tag{15}
+\]
+The expressions on the left depend on \(\lambda,\theta\) alone because \(D\) on any leader is \(T\). Hence it suffices to evaluate them at \(\tau=0\) for all \(\lambda\).
+
+At that initial hypersurface (5), (6), (9), (13) give
+\[
+ |D W|+|D U|+|D Y|+|D\bar\eta|+|D(X-X_*)|\lesssim\lambda^{.92}.
+\]
+Indeed the order-zero terms cancel by the stationary incoming equations and (3). For \(C\) this uses the cancellation \(2R_{*,1}-H_*\cdot\widehat Y_0=-2K_0-C_0\mu_0/2\). The same bounds with an arbitrarily small loss, say exponent \(.90\), hold for \(D\mathfrak a,Dg,D K_g,D\eta\) by the angular definitions, \(\eta=2\nabla\log W-\bar\eta\) and extra regularity on the initial hypersurface. Differentiate (7) there to get \(|D(R-R_*)|+|D(Q-Q_0)|\lesssim\lambda^{.87}\). Replacing the true coefficients in \({\cal G}_{R,Q}\) by the leaders makes an error \(O(\lambda^{.87})\) for the same reason. The \(Q\) defect is independent of \(\lambda\), hence zero. The \(R\) defect is also bounded by \(C d\lambda^{-.01}\) directly from (12). Interpolating proves (14).
+
+For (15), \(VY_1\) is exactly the frozen right side of the \(VY\) equation. Use \([V,D]=V\) and differentiate that expression and the full one by \(D\). All differences in the preceding paragraph, including \(D(R-R_*)\), cost \(O(\lambda^{.87})\). Differentiation of \(\lambda^{-2\kappa}\) only multiplies it by a constant. Thus
+\[
+ |V D(Y-Y_0-Y_1)|=|(D+1)V(Y-Y_0-Y_1)|\lesssim\lambda^{.85}
+\]
+on the initial hypersurface. The \(D\) difference vanishes in the limit there. Integrate in \(\lambda\) and then substitute the actual \(DY\) equation and (13). This proves (15). No derivative transverse to the initial hypersurface was guessed from initial values. All \(D\)-derivatives in this argument came from equations valid on the \(v>0\) side.
+
+### Finiteness for cutoff arguments
+
+Here constants may depend on any compact bound \(\tau\le L\), the fixed seed and its rough local bounds. One needs a small strip at \(v=0\) on such compact sets to have finite weighted norms before the uniform estimates. By the local bounds, (7) with extra angular derivatives and (5)–(8), \(X,Y,\eta,\bar\eta,U,W,B,\mathfrak a,\mathfrak c,P,p,R,Q,F\) are bounded in the needed angular norms there. In more detail, the angular metric is controlled by its transport from the boundary and the high bounds on \(X\), the two curvature identities and Codazzi bound \(p,R,Q\), and the \(VF\) equation with finite boundary limit bounds \(F\). If starting just with the local fluxes in RSR Proposition 5.4, the rough angular torsion is also bounded. Substitute (7) in the coordinate \(V\eta\) equation, eliminate \(\bar\eta\) by \(W\), and integrate the resulting linear equation from its trace, or from a regular positive \(\lambda\) cut. The coefficient is \(O_L(\lambda^{-2\kappa})\). The unscaled choice of \(\epsilon\)-dependent constant is allowed here.
+
+The outgoing equations for \(Y,U,\mathfrak a,P,\eta,B,\mathfrak c,F,Q\) then yield \(O_L(\lambda^{1-2\kappa})\) increments from the boundary. For \(W\), integrate the \(D_B\) equation along fixed \(v\) over the bounded time interval with these increments. Recover \(\bar\eta\) by angular differentiation. The \(A-A_*\) equation using (11) now has bounded transport coefficients and forcing \(O_L(\lambda^{-.03})\) with enough angular derivatives to spare, because all coefficients multiplying \(A_*\) have the indicated increments. Integrating along fixed \(v\) gives \(f'_0=O_L(\lambda^{-.04})\). Integrating \(VX\) after subtracting \(VH_*\), with the incoming traces matched, gives \(X-X_*=O_L(\lambda^{.94})\). Apply (7) and then \(VF\) to get \(f'_1,f'_2,f'_3=O_L(\lambda^{.90})\), \(f'_4=O_L(\lambda^{1.86})\). The same method gives \(Y-Y_0-Y_1=O_L(\lambda^{1.86})\). These exponents suffice for the weighted cutoff limits and the continuity argument below. All finite-strip derivations allow losing several angular derivatives from the qualitative rough bounds. The uniform argument at order \(M\) will not lose a derivative.
+
+

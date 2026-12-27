@@ -1,0 +1,62 @@
+## GC-011c. Affine gauge and cancellation of the lapse
+
+On the exterior side GC-010 (25) gives the analogous bounds, with a \(.50\) gain on the increments in the first line of (4) and exponent \(-.02\) on \(H,p,R\). For the \(C\) increment use \(VC=-m_0(C^2/2+|H|^2)\) and integrate the commuted equations, using (26) of GC-010 for pure \(D\) derivatives. It gains \(\lambda^{.94}\) after subtraction of the flat increment. On this side \(\bar\eta\) is uniformly small. The leading \(A\) has size \(O_k(e\lambda^{-1-.001})\) and its residual is better. The original exterior estimate of \(m_0=\lambda^{-2\kappa}W^2\) gives \(I\asymp\lambda m_0\). Hereafter the interval separated from zero is regular by GC-010g or the regular part of the SR lemma, so we only need these singular-end estimates.
+
+In (1), for \(x=|\lambda|\), one has on both sides
+\[
+ c_\delta x^{1+\delta}\le |I|\le C_\delta x^{1-\delta},\qquad
+ I-\lambda=O_{\rm sm}(e x^{1-}).                             \tag{5}
+\]
+The second statement includes the original conormal derivatives, with a loss as small as needed by the parameter choices. Use the integral formula for \(I\), with \(m_0-1\) in the difference. In particular the new strip \(|u|/v\le1/3\) is covered within \(|\lambda|<1/2\) for small data. The conormal differential operators in the new chart are
+\[
+ \begin{split}
+ u\partial_u &=\frac{I}{\lambda m_0}T,\\
+ \partial_A|_{u,v}&=\partial_A-\frac{\partial_A I}{\lambda m_0}T,\\
+ v\partial_v|_u&=-\partial_\tau|_\lambda+
+       \frac{\partial_\tau I-I}{\lambda m_0}T.
+ \end{split}                                                  \tag{6}
+\]
+On the exterior the three displayed coefficients and all their original conormal derivatives are bounded, since \(W,W^{-1}\) and their conormal derivatives are bounded and \(\kappa\) is small. On the interior these coefficients are \(O_{\rm sm}(x^{0-})\) by (5) and (4). After any fixed \(k\) derivatives this loses at most another arbitrarily small power, by choosing the original losses small depending on \(k\). On a field constant in \(\lambda,\tau\) the new angular derivatives are just the original ones and \(v\partial_v|_u,u\partial_u\) give zero. Therefore all the bounds on *increments* in (4) retain positive powers, and the leading angular functions themselves remain uniformly bounded. For example an \(O_{\rm sm}(e x^{1-})\) remainder gives \(O_k(e w^{.95})\), and an \(O_{\rm sm}(e x^{-1-})\) bound gives \(O_k(e w^{-1-.04})\). It is unnecessary here to replace the irregular lapse by its limit or to assume its angular derivatives are uniformly bounded.
+
+Write the original physical frame from GC-010b as \(E_i^d=r^{-1}U_i\), where \(U_i=U(\mathring e_i)\) for a local round orthonormal frame \(\mathring e_i\). Put
+\[
+ N=-\Omega^{-1}e_4,\qquad L^d=-\Omega e_3,\qquad
+ t_i(\tau,\lambda,\theta)=\int_0^\lambda m_0(\tau,x,\theta)\bar\eta_i(\tau,x,\theta)\,dx.
+\]
+Then
+\[
+ e_i=E_i^d+t_i N,\qquad L=L^d+2t_i E_i^d+|t|^2N.               \tag{7}
+\]
+This frame is parallel along \(N\). In fact \(N=-2\nabla r=-m_0^{-1}\partial_{v_{\rm old}}\) is affine, \(\nabla_N E_i^d=(\bar\eta_i/r)N,\ Nt_i=-\bar\eta_i/r\), and \(L\) follows by the null pair identities. Its unrotated frame is tangent to the original cuts. At \(u=0\), \(t_i\) and the angular derivatives of \(I\) tend to zero, so \(e_i\) is tangent to the new cuts as well and \(L\) generates the front. The frame of the two half-strips agrees there by the common angular and null normalization. The \(C^1\) glued metric gives uniqueness of parallel transport for the continuous connection along each affine generator. On either side \(t_i=O_k(e w^{.95})\), and it is \(O_k(e w)\) on the exterior.
+
+The coefficients of (7) are explicitly
+\[
+ E_i^A=U_i^A/r,\qquad b^A=(-B^A+2t_i U_i^A)/r,\qquad
+ c_i=t_i-U_i I,\qquad a=D_B I-I-2t_i U_i I+|t|^2,               \tag{8}
+\]
+where \(U_i I\) uses the old angular derivative at the endpoint \((\tau,\lambda)\). For \(E_i,b\) this gives the desired conclusion at once by (4)–(6) and the corresponding exterior estimates. For the other two it is important to use exact cancellations. A bound \(O(e w^{1-\delta})\) by itself would lose a factor \(w^{-\delta}\) in \(c_i/u\) or \(a/u\).
+
+The identity \(\eta_i+\bar\eta_i=U_i\log m_0\) and the lapse equation \(D_B m_0=-4P m_0\) imply
+\[
+\begin{split}
+ c_i&=-\int_0^\lambda m_0(x)\eta_i(x)\,dx
+      +\int_0^\lambda m_0(x)(U_i(x)-U_i(\lambda))\log m_0(x)\,dx,\\
+ D_B I-I&=\int_0^\lambda m_0(x)
+       \big[-4P(x)+(B(\lambda)-B(x))\log m_0(x)\big]\,dx .
+\end{split}                                                     \tag{9}
+\]
+The vector differences act by angular differentiation, and integrals are oriented also on the negative side. To get the second identity use \(D\int_0^\lambda h=\int_0^\lambda(D+1)h\). In the first integral for \(c_i\) pull out \(\eta_{0,i}\) as the main term. In the second line pull out \(P_0\). Then every remaining term includes an increment, with at least an \(x^{.50}\) gain on the exterior and \(x^{1-}\) on the interior, including endpoint terms with \(|\lambda|\) replacing \(|x|\). The \(U_i\) increment also includes the ordinary flat \(O(x)\) increment. All angular derivatives of \(\log m_0\) are small at the cost of arbitrarily weak powers. The two quadratic terms in \(a\) are \(O_k(e^2 w^{1.90})\). Thus (5)–(6) give
+\[
+ c_i=-\eta_{0,i} I+O_k(e w^{1.40}),\qquad
+ a=-4P_0 I+O_k(e w^{1.40}).
+\]
+Since \(u=-rI\), this proves the coefficient bounds. The volume assertion also follows by the frame determinant \(E_i^A\), or by changing variables in the old volume density using \(\partial_{v_{\rm old}}u=-m_0\).
+
+For the boundary comparison fix \(y=-v\) on the face \(\lambda=1\), \(Ny=1\), and choose the initially tangent screen orientation to be \(E_i^d|_{\lambda=1}\). Then
+\[
+ y=u+f,\qquad f(v,\theta)=v\big(I(\tau,1,\theta)-1\big),\qquad
+ z_i(v,\theta)=t_i(\tau,1,\theta).
+\]
+Indeed the screen parallel from that face is \(E_i^d+(t_i(\lambda)-t_i(1))N\). Integral bounds above and the regular collar of GC-010 therefore give \(f/v,z_i=O_k(e)\) in \((v\partial_v,\partial_\theta)\) at all required orders.
+
+

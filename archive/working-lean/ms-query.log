@@ -1,0 +1,40 @@
+antitoneOn_of_hasDerivWithinAt_nonpos {D : Set ℝ} (hD : Convex ℝ D) {f f' : ℝ → ℝ} (hf : ContinuousOn f D)
+  (hf' : ∀ x ∈ interior D, HasDerivWithinAt f (f' x) (interior D) x) (hf'₀ : ∀ x ∈ interior D, f' x ≤ 0) :
+  AntitoneOn f D
+antitoneOn_of_deriv_nonpos {D : Set ℝ} (hD : Convex ℝ D) {f : ℝ → ℝ} (hf : ContinuousOn f D)
+  (hf' : DifferentiableOn ℝ f (interior D)) (hf'_nonpos : ∀ x ∈ interior D, deriv f x ≤ 0) : AntitoneOn f D
+monotoneOn_of_deriv_nonneg {D : Set ℝ} (hD : Convex ℝ D) {f : ℝ → ℝ} (hf : ContinuousOn f D)
+  (hf' : DifferentiableOn ℝ f (interior D)) (hf'_nonneg : ∀ x ∈ interior D, 0 ≤ deriv f x) : MonotoneOn f D
+convex_Icc.{u_1, u_4} {𝕜 : Type u_1} {β : Type u_4} [Semiring 𝕜] [PartialOrder 𝕜] [AddCommMonoid β] [PartialOrder β]
+  [IsOrderedAddMonoid β] [Module 𝕜 β] [OrderedSMul 𝕜 β] (r s : β) : Convex 𝕜 (Icc r s)
+interior_Icc.{u_1} {α : Type u_1} [TopologicalSpace α] [LinearOrder α] [OrderTopology α] [DenselyOrdered α]
+  [NoMinOrder α] [NoMaxOrder α] {a b : α} : interior (Icc a b) = Ioo a b
+HasDerivAt.exp {f : ℝ → ℝ} {f' x : ℝ} (hf : HasDerivAt f f' x) :
+  HasDerivAt (fun x => Real.exp (f x)) (Real.exp (f x) * f') x
+Real.exp_pos (x : ℝ) : 0 < Real.exp x
+Real.exp_ne_zero (x : ℝ) : Real.exp x ≠ 0
+sub_nonneg.mpr : ?m.156 ≤ ?m.155 → 0 ≤ ?m.155 - ?m.156
+/workspace/ms-query.lean:19:7: error: unknown identifier 'norm_le_iff'
+sq_eq_zero_iff.{u_1} {M₀ : Type u_1} [MonoidWithZero M₀] {a : M₀} [NoZeroDivisors M₀] : a ^ 2 = 0 ↔ a = 0
+HasDerivAt.mul.{u, u_3} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {x : 𝕜} {𝔸 : Type u_3} [NormedRing 𝔸]
+  [NormedAlgebra 𝕜 𝔸] {c d : 𝕜 → 𝔸} {c' d' : 𝔸} (hc : HasDerivAt c c' x) (hd : HasDerivAt d d' x) :
+  HasDerivAt (fun y => c y * d y) (c' * d x + c x * d') x
+HasDerivAt.const_mul.{u, u_3} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {x : 𝕜} {𝔸 : Type u_3} [NormedRing 𝔸]
+  [NormedAlgebra 𝕜 𝔸] {d : 𝕜 → 𝔸} {d' : 𝔸} (c : 𝔸) (hd : HasDerivAt d d' x) : HasDerivAt (fun y => c * d y) (c * d') x
+Set.mem_Icc.{u_1} {α : Type u_1} [Preorder α] {a b x : α} : x ∈ Icc a b ↔ a ≤ x ∧ x ≤ b
+Real.hasDerivAt_rpow_const {x p : ℝ} (h : x ≠ 0 ∨ 1 ≤ p) : HasDerivAt (fun x => x ^ p) (p * x ^ (p - 1)) x
+/workspace/ms-query.lean:25:7: error: unknown constant 'Real.hasDerivAt_rpow_const_of_ne_zero'
+HasDerivAt.rpow_const {f : ℝ → ℝ} {f' x p : ℝ} (hf : HasDerivAt f f' x) (hx : f x ≠ 0 ∨ 1 ≤ p) :
+  HasDerivAt (fun y => f y ^ p) (f' * p * f x ^ (p - 1)) x
+Real.rpow_add_one {x : ℝ} (hx : x ≠ 0) (y : ℝ) : x ^ (y + 1) = x ^ y * x
+Real.rpow_sub_one {x : ℝ} (hx : x ≠ 0) (y : ℝ) : x ^ (y - 1) = x ^ y / x
+Real.rpow_sub {x : ℝ} (hx : 0 < x) (y z : ℝ) : x ^ (y - z) = x ^ y / x ^ z
+Real.rpow_neg {x : ℝ} (hx : 0 ≤ x) (y : ℝ) : x ^ (-y) = (x ^ y)⁻¹
+/workspace/ms-query.lean:31:7: error: unknown constant 'Real.tendsto_rpow_nhdsGT_zero_of_pos'
+HasDerivAt.deriv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F]
+  {f : 𝕜 → F} {f' : F} {x : 𝕜} (h : HasDerivAt f f' x) : deriv f x = f'
+le_of_mul_le_mul_right.{u_1} {α : Type u_1} [Mul α] [Zero α] [Preorder α] {a b c : α} [MulPosReflectLE α]
+  (bc : b * a ≤ c * a) (a0 : 0 < a) : b ≤ c
+mul_self_nonneg.{u} {R : Type u} [Semiring R] [LinearOrder R] [IsRightCancelAdd R] [ZeroLEOneClass R] [ExistsAddOfLE R]
+  [PosMulMono R] [AddLeftStrictMono R] (a : R) : 0 ≤ a * a
+Real.rpow_mul_natCast {x : ℝ} (hx : 0 ≤ x) (y : ℝ) (n : ℕ) : x ^ (y * ↑n) = (x ^ y) ^ n

@@ -1,0 +1,6 @@
+ell = 2 m = 8 endpoint vanishing order = 5
+Uncorrected chi_m(2) 14305914345011170234533923326245555987/7899089570763447107999286976
+Corrected chi_m(2) -433163495812124348925272364021347745/638258691884570710083976
+L_m 110889854927903833324869725189465022720/79782336485571338760497
+All first moments, unweighted torsion, retained equations and projected residual checked.
+Independent unit omitted-moment perturbation has zero effect through order m.

@@ -1,0 +1,3 @@
+from gh import *
+for i,q in enumerate(['"arxiv" "gr-qc" daily in:readme pushed:>=2026-12-18','arxiv metadata by month pushed:>=2026-10-01','arxiv metadata corpus pushed:>=2026-11-15','"characteristic gluing" in:readme','"characteristic gluing" "Kehle" in:readme','"Kehle" "Kerr" in:readme','"vacuum" "Schwarzschild" "gluing" in:readme','"Kerr stability" in:readme','"Trapping the vacuum" in:readme','"naked singularity" "instability" in:readme','"arxiv" "math.AP" in:readme pushed:>=2026-12-01','"gr-qc" papers pushed:>=2026-12-01','"Kerr" "Dafermos" "vacuum" in:readme']):
+ search(q,'search2q'+str(i),n=25)

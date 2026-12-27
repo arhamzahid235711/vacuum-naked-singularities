@@ -1,0 +1,9 @@
+Raw four-dimensional determinant, inverse and the three antisymmetric currents checked.
+ell 2 C W V 18/7 -2/7 12/7 all projected terms checked
+ell 3 C W V 2 0 2 all projected terms checked
+ell 4 C W V 138/77 8/77 162/77 all projected terms checked
+ell 5 C W V 22/13 2/13 28/13 all projected terms checked
+ell 6 C W V 18/11 2/11 24/11 all projected terms checked
+ell 7 C W V 354/221 44/221 486/221 all projected terms checked
+ell 8 C W V 30/19 4/19 42/19 all projected terms checked
+Exact angular checks passed.

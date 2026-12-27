@@ -1,0 +1,1786 @@
+  Distant vacuum pulses and completeness at a characteristic end
+                  An affine Schwarzschild matching argument and its limits
+
+                                     AI research working paper
+                                   Internal mathematical review only
+
+                                            December 2026
+
+
+                                                Abstract
+         We study a weak topology for the exterior, two-sheet characteristic problem. The proposed
+     construction changes outgoing data far out on the cone. Its central step is a matching argument
+     to a Schwarzschild horizon, keeping the starting sphere fixed. It uses a thin layer with a finite
+     change in expansion, six angular controls, and a two-moment inverse for the incoming fields. A
+     backwards characteristic evolution then supplies an escaping initial sheet. We specify the mass
+     cost and the incomplete inner boundary of this formulation. A separate spacelike construction
+     illustrates why even fixing the mass need not cure losses of control in a local topology. Neither
+     argument establishes a generic censorship result or instability of the singular dynamics at fixed
+     asymptotic scales.
+
+
+Contents
+1 Question and scope                                                                                     2
+
+2 The outgoing hierarchy                                                                                  3
+
+3 A transversal inverse on a round horizon                                                                3
+
+4 An early control with no rotational symmetry                                                            4
+
+5 Nonlinear matching                                                                                      6
+
+6 Removing the smallness condition on incoming fields                                                     8
+
+7 Additional transverse orders                                                                            9
+
+8 Realization of the two-sheet theorem                                                                   13
+
+9 A complete initial cone                                                                        15
+  9.1 Normalization of the outgoing slope . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+  9.2 Building the sheet through the horizon . . . . . . . . . . . . . . . . . . . . . . . . . 17
+  9.3 A local Cauchy cap . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+  9.4 Displacing the vertex and reaching infinity . . . . . . . . . . . . . . . . . . . . . . . 18
+  9.5 Which region is a development? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+
+10 Density, scale and category                                                                           21
+
+                                                    1
+11 An independent spacelike comparison                                                              25
+
+12 Maximal developments of the regular approximants                                                 28
+
+
+1    Question and scope
+We use signature − + ++ and Ric = 0. The exterior of Rodnianski and Shlapentokh-Rothman
+(RSR) [15] has two initial faces meeting in a sphere. Its incoming face runs into the missing
+point. Shlapentokh-Rothman’s completion [17] instead has an outgoing cone with a regular vertex.
+Restricting a solution to the exterior and extending perturbed exterior data back to that vertex
+are very different operations.
+    The test from [15, Definition 1.1] used here is that for large affine cuts of the initial outgoing
+face the infimum over the cut of the future affine lengths of the incoming null normals to these cuts
+tends to infinity, with the two normals paired to −2. Our end will also contain a Schwarzschild
+exterior with unbounded Bondi retarded time, which gives the usual complete future portion of
+conformal null infinity. All these assertions concern the designated end.
+
+Marked data. Fix generator labels on a corner sphere and use them on both initial faces. On the
+outgoing face use an affine coordinate v ∈ [0, ∞) with fixed initial normalization. On the incoming
+face use a marked parameter u ∈ [0, 1) and specify its non-affinity, with initial generator paired to
+−2 against the outgoing one. The free fields are the corner metric, the two expansions and normal
+connection, the incoming clock, and the two conformal metrics. Use a fixed round q to represent
+the latter by metrics c with det c = det q. Write g = ϕ2 c for the metric of a cut. Raychaudhuri
+determines ϕ given the corner data and clocks. Require ϕ > 0 at every included point. Allow
+incoming faces ending at an open boundary, without imposing any extendibility condition there.
+On the outgoing end assume that c = q eventually in the chosen labels and ϕ = a(x)v + b(x) there,
+a > 0. One can transport labels by a fixed diffeomorphism to make the limiting round metric the
+reference. This class includes the exterior faces of [15, Lemma 10.1]. Regularity at the corner is
+understood in a regular generator-affine coordinate as in [17, Theorems 1.2–1.3 and §18].
+
+Topology. Use Cloc
+                 1 in each generator parameter with values in C j (S2 ) on the cut metrics, C 0 C j
+                                                                                             loc
+on the incoming non-affinity, and C j on the corner fields. In addition require convergence of the
+outgoing conformal metric uniformly in C 0 and of S = 12 c−1 ∂v c in L∞v C ∩ Cx Lv . Here S is the
+                                                                          j     0 1
+
+affine mixed shear. There is no area weight. The marking fixes the boost freedom. Common
+smooth changes of angular labels on the compact sphere preserve convergence. No invariance
+under a sequence of unbounded boosts is intended.
+
+Theorem 1 (EX, two initial faces). Let j ≥ 2. For data as above of local class C 1 C j+12 on the
+faces, with C 0 C j+12 incoming clock rate and C j+12 corner fields, there are arbitrarily close smooth
+admissible pairs admitting vacuum future developments with a complete designated end. They can
+have an exactly Schwarzschild region of arbitrarily large mass. In particular this gives density
+in this class including the RSR exterior for sufficiently high angular regularity. The conclusion
+persists in extensions containing the exhibited end.
+
+   Smoothness here is on the half-open faces. The theorem does not prescribe data at the omitted
+point or control the rescaled area density at infinity. We prove existence by constructing a region,
+without assuming censorship or inferring it from a trapped surface.
+
+
+
+                                                  2
+2       The outgoing hierarchy
+Our notation translates [7, Proposition 2.6] to affine gauge. Let L = ∂s and L be the other null
+normal with ⟨L, L⟩ = −2. Put X = g ′ /2, NAB = ⟨∇A L, eB ⟩, T = trg N , W = N tf , θ = trg X,
+zA = − 12 ⟨∇A L, L⟩, A = α. The prime denotes Lie differentiation in generator coordinates. Write
+Dz = ∇z + (∇z)t − (div z)g, and ⊗ b for the analogous trace-free product. All cut operators use g
+unless otherwise indicated. The equations are
+
+        ϕ′′ = −eϕ,    e = 18 tr((c−1 c′ )2 ),    b = 1 ϕ2 c′ ,
+                                                 X   2                                               (1)
+ (ϕ z) = − divc ( 21 ϕ2 c′ ) + ϕ dϕ′ − ϕ′ dϕ,
+    2    ′
+                                                                                                     (2)
+    N ′ = 21 θW + (X, b W )g + 1 T X
+                                  2
+                                      b + ∇z + (∇z)t + 2z ⊗ z − Kg,                                  (3)
+ (A′ )tf = 12 θA − DB − 5z ⊗B  b − 3ρW + 3σ ∗ W,                                                     (4)
+      B = div W − 12 dT + W · z − 12 T z, ρ = −K − 41 θT + 12 (X,b W ),        σ = − curl z + 21 X
+                                                                                                 b ∧ W.
+
+Here K is Gauss curvature, ∗ denotes the left dual and the wedge is ϵab X   b a c Wcb . The trace of A′
+follows by differentiating trg A = 0. The curvature convention is R(U, V ) = [∇U , ∇V ] − ∇[U,V ] ,
+R(W, Z, U, V ) = ⟨W, R(U, V )Z⟩. These are the vacuum null structure and Bianchi equations. In
+particular θ = 2ϕ′ /ϕ, and taking the trace of (3), including (g −1 )′ , gives T ′ = −θT + 2(div z +
+|z|2 − K). Equation (2) uses ϕ2 divg h = divc h for trace-free covariant h in dimension two. This
+identifies which torsion enters the formulas.
+
+Function spaces. For any fixed integer m ≥ 10, the successive angular Sobolev orders of
+(c, ϕ, ϕ′ ), z, N, A are m, m − 1, m − 2, m − 4 respectively. Generator profiles below are smooth with
+values at those orders. On bounded intervals with a positive lower metric bound this defines a
+smooth map of controls into terminal fields at those orders. Indeed H p (S2 ) is a multiplication
+algebra for p > 1, differentiation costs one order, and the covariant derivative uses the inverse
+and one first derivative of g. After solving (1), (2) is a quadrature, (3) is linear in N , and the
+last equation is linear in A with known source. For a linear system YR′ = P Y + Q in any of these
+algebras the iterated integral of n coefficients has norm at most (C ∥P ∥)n /n!. The expansion
+and its parameter derivatives converge locally uniformly by this bound, or its multilinear version
+with finitely many marked factors. This argument also applies on rescaled pulse intervals below.
+
+
+3       A transversal inverse on a round horizon
+Take Schwarzschild with 2M = 1. Normalize an affine parameter s on the future horizon to vanish
+at the bifurcation sphere. The radius is one, z = 0, N = −sq, A = 0. Indeed the bifurcation sphere
+is totally geodesic by the two horizon symmetries and (3) gives N ′ = −q. Write s = 2 + f (x) for
+an affine graph on this horizon. Its data for the same L are
+
+                 g = q,   X = 0,      z = 0,    N = −(2 + f )q + 2∇2q f,   A = O((df )2 ).           (5)
+
+The last expression denotes a smooth algebraic function of df vanishing to second order. Indeed
+the graph frame is ei + fi L, L + 2∇f + |∇f |2 L, and L. Substitution uses ∇i L = ∇L L = 0 and
+∇L ei = 0 on the round horizon. In the curvature contraction every term linear in df contains
+a background component with exactly one or three angular indices, hence vanishes by spherical
+symmetry.
+
+
+                                                      3
+Lemma 2 (HZ). On 1 ≤ s ≤ 2 let c = q exp(q −1 k) with k trace-free, supported in the open
+interval. Solve the optics and torsion backwards from (ϕ, ϕ′ , z) = (1, 0, 0) and N, A forwards from
+(−q, 0) at 1 (identifying the trace-free Rbundles by scaling). At zero the derivative of the final (N, A)
+minus (5) in the two moments H = k ds, J = (2 − s)k ds and f is an isomorphism from H m
+                                                     R
+
+in the three inputs to H m−2 × H m−4 in symmetric and trace-free tensors respectively.
+Proof. Choose two scalar bumps of integral one and distinct centroids. Inverting their two by two
+moment matrix gives a boundedRs
+                                  smooth-in-time right inverse for (H, J). Use q for contractions
+in the variation. Let I(s) = 1 k, P = D div, D = div div. The optical variation vanishes since e
+is quadratic, and ż = − div k/2. The curvature variation is K̇ = Dk/2 by the scalar curvature
+variation formula. Thus, writing t = Ṫ , h = Ẇ , the trace and trace-free equations give
+
+                                t = −2DI,       h = − 12 (1 + P )I + 2s k.
+
+For the second identity subtract (T g/2)′ in (3). The term −k from −Kg cancels and the remaining
+derivative is −P k/2 + sk ′ /2. The two instantaneous terms in Ḃ also cancel, giving
+
+                                     Ḃ = − 12 div(1 + P )I + dDI.
+
+Since ρ = −1 and W = A = 0 initially and throughout the background, (4) gives Ȧ′ = −DḂ + 3h.
+After subtracting the graph variation the endpoint map is
+
+                      h∗ = − 12 (1 + P )H − Ddf,  t∗ = −2DH − 2(∆ − 1)f,                             (6)
+                     A∗ = 3H + { 2 (P − 2P − 6) − DdD}J.
+                                 1   2
+                                                                                                     (7)
+
+In particular the background incoming expansion contributes to the second moment even though
+the outgoing expansion vanishes.
+    For ∆Y = −nY , n = ℓ(ℓ + 1), use E = DdY and F = D∗ dY , ℓ ≥ 2. Commuting derivatives
+with Ricq = q gives div D = ∆rough + 1 on covectors. Thus P = −(n − 2) on either type,
+DE = n(n − 2)Y and DF = 0. These modes span the trace-free tensors: the Hodge decomposition
+gives the one-form modes and the cokernel of D consists of divergence-free trace-free tensors,
+which in a conformal chart are real parts of holomorphic quadratic differentials. In stereographic
+coordinates the entire coefficient is O(|z|−4 ) at infinity, hence zero. The ℓ = 1 one-forms span the
+six conformal Killing fields K. Integration by parts gives ∥E∥2 = ∥F ∥2 = 2n(n − 2)∥Y ∥2 . On the
+electric part of (6) the matrix on coefficients of (H, f ) is
+                                                 !
+                           (n − 3)/2   −1
+                                              ,          det = −n(n − 2) − 3.
+                          −2n(n − 2) 2(n + 1)
+
+The magnetic multiplier is (n − 3)/2, and at ℓ = 0, 1 the scalar multiplier is 2(n + 1). The
+multipliers of J in (7) are −(n(n − 2) + 6)/2 and (n(n − 2) − 6)/2 respectively. They never vanish.
+In unit tensor bases the first matrix has entries O(n) and inverse O(n−1 ) by the determinant
+formula. The last inverse is O(n−2 ). These bounds give exactly the claimed Sobolev gains by the
+spectral norm equivalence for elliptic operators on the round sphere (the rough Laplacians on the
+tensor harmonics differ from the scalar eigenvalues by fixed curvature shifts).
+
+
+4    An early control with no rotational symmetry
+The hierarchy and use of phase variations here are inspired by [7, §§3,7–9]. We need all six
+conformal Killing pairings and use an affine, small-amplitude construction. Everything in this
+
+                                                     4
+section takes place on a flat outgoing cone with ϕ = r, ϕ′ = 1, N = −rq, z = A = 0, starting at
+r = 1/2. Use r as the affine coordinate even after changing the data. Set Z = ϕ2 z.
+Lemma 3 (OP). There are compactly supported trace-free endomorphism profiles on (1/2, 1),
+and a family of conformal metrics c = q exp(aU (y) + a2 V (y)), smooth in a real a and Banach
+parameters y near zero, with these properties.
+   1. At r = 1 the first variations in a of ϕ, ϕ′ , Z vanish for all y. At y = 0 the first variations of
+      N, A also vanish.
+   2. The coefficients of a2 in (ϕ, ϕ′ , Z) at 1 are (−c0 , −c1 , 0) at y = 0, with c0 , c1 > 0. Their
+      derivative in y there is an isomorphism onto H m × H m × H m−1 (T ∗ S2 ).
+Proof. Profiles. Choose smooth q-symmetric trace-free endomorphisms Ti supported on coordi-
+nate discs with i tr Ti2 = 1. For instance multiply local unit tensors by a partition with sum of
+                   P
+
+squares one. Include on each disc three copies with equal norms, with the two extra copies rotated
+in the trace-free
+             √      tensor plane by the two local coordinates. This is done by dividing the original
+weight by 3. The point of these copies will be seen in the phase calculation.
+    We use two separated windows in (1/2, 1), followed by a free interval. In each window choose
+profiles bi (r), disjoint even between different i, so that within that window
+                           Z              Z                                       Z
+                               rbi = 0,       rj (b′i )2       (j = 1, 2, 3),         rb2i                (8)
+
+have the same respective values for all i (integrals use dr). Also require the terminal linear response
+in Z, N, A to bi T to vanish for every smooth T . Here is a construction that includes the latter
+finite list of moment conditions.
+     Use t = log r and normalize the linearized unknowns as (z, N/r, A) in angular covariant
+components. The normalization for A follows from its two transverse and two angular slots. In
+(2)–(4), at flat data, δϕ = δϕ′ = 0 and the system in t has constant coefficients in time. The
+diagonal blocks are scalar matrices on the trace and trace-free parts: −2 for z, 0 for the trace-free
+part of N/r, −1 for its trace and 1 for A. Indeed the homogeneous equations for N are N ′ = W/r,
+and for A with lower variations zero A′ = A/r. All off-diagonal entries are time-independent
+angular operators, strictly lower triangular in the three levels, since raising an angular index costs
+r−2 and the normalized sphere metric is q. The forcing is a linear combination of b and ∂t b with
+fixed angular operators applied to T . Thus each terminal component is a sum of fixed angular
+tensors times integrals of b against tp eλt , by Rvariation of constants and integration by parts, with
+p ≤ 3 and λ ∈ {2, 0, 1, −1}. This includes rb dr. A nonzero compact bump in an arbitrarily
+small log interval annihilating those moments exists by finite codimension, and all its translates
+still annihilate them.
+     Take three distinct log centers per window and a small perturbation of that triple for each i,
+making all centers distinct. Let d be the exponential of a center. The three points (d, d2 ) form a
+nondegenerate triangle. The perturbed triangles share an interior point by continuity. Choose
+positive barycentric weights for that point in each triple. Sum the three translated copies of
+the same narrow bump with coefficients the square roots of those weights. The supports can be
+made disjoint after choosing the centers. Dilation by d multiplies the last four moments in (8) by
+1, d, d2 , d2 respectively. This proves the claims about the profiles.
+
+Zeroth choice of the controls. Use U (0) =                       bi Ti over both windows and V (0) = 0. Write
+                                                           P
+
+ϕ = r + a2 p + O(a3 ). Then
+                      p′′ = − 18 r   (b′i )2 tr Ti2 ,          p(1) = −c0 ,     p′ (1) = −c1 .
+                                     X
+
+
+                                                           5
+The constants   c0 , c1 are positive and independent of angle by (8). The linear response of Z
+is − 2 r Rdivq (qU ′ ) which vanishes. At second order the part from ϕ dϕ′ − ϕ′ dϕ integrates to
+     1R 2
+
+d[p(1) − 2 p]; the integral uses only the first three energy moments in (8), hence is constant. For
+one pulse c = q exp(abT ), contraction with the connection difference gives
+
+         (divc c′ )j = ab′ (divq (qT ))j − 12 ab′ tr(T c−1 ∇qj c) = ab′ (divq (qT ))j − 14 a2 bb′ ∂j tr T 2 .
+
+Indeed the connection trace vanishes by the determinant condition, and the two crossed terms
+cancel by symmetry.  Cyclicity of trace gives the second equality even when T and ∇T do not
+commute. Since r2 bb′ = − rb2 , the quadratic contributions sum to zero. This proves the base
+                 R         R
+
+assertion for Z.
+
+Optical controls. Multiply all bi in each window by 1 + hw (x), one H m scalar per window. This
+preserves the vanishing linear response. The columns of the derivative of (p(1), p′ (1)) are nonzero
+constant multiples of (⟨1 − r⟩w , 1), averages with positive weights r(b′i )2 . The disjoint ordered
+windows separate these averages. Hence the scalar block is invertible.
+
+Six pairings. Write J for the oriented quarter turn on     trace-free endomorphisms, and vary U
+additively by bi ki (r, x)JTi on the first window. Impose rbi ki dr = 0. These directions have zero
+                                                         R
+
+optical response at quadratic order by orthogonality. For a conformal Killing field Y integrate (2)
+against Y using the fixed volume form of q. The divergence term yields
+                                               Z
+                                           1
+                                                     ϕ2 tr c−1 c′ c−1 LY c dµq .
+                                                                            
+                                           4
+                                               S2
+
+Since LY q is pure trace and tr(c−1 c′ ) = 0, the quadratic coefficient of the trace is tr(U ′ LY U ) with
+U an endomorphism. The Lie derivative commutes with J because the flow is conformal. The
+derivative of the pairing at y = 0 is consequently
+                                       XZ
+                                   1
+                                   4               r2 b2i ∂r ki tr((JTi )LY Ti ) dr dµq .                       (9)
+                                       i
+
+There Ris no first-orderR variation of the quadratic optical contribution. Choose ki = ℓi (r)ψi (x)
+where rbi ℓi = 0 and r2 b2i ℓ′i = 1. The two functionals are independent, for proportionality would
+give (rbi )′ constant on every component where bi ̸= 0, incompatible with vanishing at both ends.
+The functions ℓi can be supported inside the corresponding disjoint pulse neighborhoods.
+    If Y annihilates (9) for all smooth ψi , the coefficients vanish pointwise. Replacing a tensor
+by its rotation through angle α adds (Y α) tr Ti2 to that coefficient. The two coordinate rotations
+therefore force Y = 0 on each positive weight set. These cover the sphere. Duality in dimension
+six now gives a choice of six smooth controls forming an invertible matrix.
+
+Remaining torsion. On the free interval take qV = b∗ Dζ with rb∗ dr = 1 and ζ ∈ H m+1 ∩ K⊥ .
+                                                                                     R
+
+Its only response in the three outputs at order two is divq Dζ by integration by parts. This is an
+isomorphism onto H m−1 ∩ K⊥ by the one-form spectrum in Lemma 2. The three control groups
+in the displayed order form a triangular system with bounded inverses on the diagonal, proving
+the lemma.
+
+
+5    Nonlinear matching
+Proposition 4 (BR). Start at r = 1/2 with c = q, ϕ = 1/2, ϕ′ = 1, zero outgoing shear on
+an initial collar, and (z, N, A) sufficiently close to (0, −q/2, 0) in the hierarchy norms. For each
+
+                                                                6
+sufficiently small fixed a > 0, with the closeness threshold depending on a, one can continue the
+data through a finite affine interval to the data of a Schwarzschild horizon of unit radius, matching
+N, A as well as the optics and torsion. The starting cut is fixed. The conformal deformation has
+size O(a) in C 0 and total variation O(a) on each generator. Smooth starting data give smooth
+profiles.
+
+Proof. Use the early control to r∗ = 1 + a2 c0 , extending by the free round profile. Insert a layer of
+length δ 2 with δ = a4 . In t = (r − r∗ )/δ 2 ∈ [0, 1] use the seed
+                                                                             !
+                                 c = q exp δ(1 − a c1 )             di (t)Ti .
+                                                                X
+                                                    2     1/2
+
+                                                                i
+
+Use one copy of the partition of squared norms from the early construction and disjoint smooth
+bumps compact in (0, 1) with (di ) = 8. Thus the integral of e in r is exactly 1 − a2 c1 for each
+                               R ′ 2
+
+angle. Write p∗ = ϕ′ in the layer. The equations in t are
+
+                        ∂t ϕ = δ 2 p∗ ,   ∂t p∗ = − 18 (1 − a2 c1 )ϕ        (d′i )2 tr Ti2 .
+                                                                       X
+
+                                                                        i
+
+The other equations also extend smoothly to δ = 0: every occurrence of c′ or X  b in them is linear,
+with a factor δ cancelled by dr = δ dt. In particular the term ρW has only one X.
+                −1                     2                                              b The trace
+correction to A′ is of the same type. Consequently the limiting map leaves ϕ, Z, N, A fixed and
+replaces p∗ by p∗ − (1 − a2 c1 )ϕ. The error is O(δ) in the hierarchy norms, also for derivatives in
+bounded small control balls. This statement compares with the map at zero width, keeping a fixed
+in the amplitude. The integral bound in Section 2 applies on the unit t interval. No distributional
+matter model is used in the constructed solution.
+    Next identify the end of this layer with s = 1, continuing the affine parameter by translation.
+On [1, 2] use k = a kH,J from Lemma 2 and graph displacement af . There are two residuals:
+
+   • the difference of the forward (ϕ, ϕ′ , Z) at s = 1 and the backward values from s = 2, divided
+     by a2 ;
+
+   • the difference of (N, A) at 2 and the graph target, divided by a, obtained by propagating
+     the actual forward fields all the way.
+
+At 2 use the q trace and trace-free part for N ; the trace-free bundle of A is the same since c = q
+there. Off the zero set of the first residual this choice is just a fixed identification. At flat starting
+data these residuals are smooth through a = 0 by Taylor’s formula with integral remainder. Indeed
+the first residual before division vanishes through order one for all controls by Lemma 3 and the
+backwards optical variation in Lemma 2; the undivided second residual vanishes at zero. At a = 0,
+y = H = J = f = 0 the divided residuals both vanish. For the first this follows from the extension
+by a2 c0 and the choice of jump 1 − a2 c1 . For the second it uses the cancellation of the early first
+variation of N, A, and N = −q at the limiting entrance to the late interval.
+    At this point the upper left derivative is the early derivative followed by (x, p, z) 7→ (x, p − x, z).
+The upper right derivative vanishes because backwards optics and torsion start quadratically in
+the late controls. The lower right derivative is precisely Lemma 2: the linearized optical and
+torsion values at s = 1 are fixed, and a compact late variation gives zero first-order change there
+also when computed backwards. The lower left entry is bounded by the hierarchy. The Banach
+implicit function theorem gives controls tending to zero as a → 0, and the derivative remains
+invertible there by continuity. Now hold a > 0 fixed and use the same theorem with the starting
+
+                                                    7
+fields as parameters. This order of limits avoids any uniform assertion about the radius of the
+second inverse. Positivity of ϕ throughout follows from continuity on the three fixed or rescaled
+intervals. The final ϕ′ = 0 and (1) imply ϕ′ ≥ 0 earlier. From the exponential seed formulas the
+L1 norm of c′ in angular H m is O(a) + O(δ) + O(a), after shrinking the input neighborhood. All
+endpoint equalities hold on collars by uniqueness of the hierarchy where the conformal seed is
+round. In the last collar the horizon foliation is the family of affine graphs s + af .
+    Here is a regularity detail for the implicit solutions. For smooth inputs rotate simultaneously
+every fixed angular coefficient (including phase test functions and tensors), the starting fields, and
+the equations by SO(3). Dependence on those coefficients is smooth at fixed a, by the finite products,
+ODEs and bounded operators above. The subspace K⊥ is rotation invariant. Local uniqueness
+identifies the rotated solution with the solution for rotated coefficients, leaving the six scalar
+coefficients unchanged. Its orbit map is smooth into the original Sobolev spaces. Differentiation
+in distributions now puts every product of rotation derivatives of the unknowns in those spaces.
+The three rotation fields span each tangent plane, so local smooth linear combinations give all
+coordinate derivatives. This proves smoothness without intersecting infinitely many smallness
+neighborhoods.
+
+A constant terminal cut. Continue along the actual horizon to a constant affine graph s3 > 3.
+In the generator labels the affine coordinate of that sphere is angle dependent on the constructed
+sheet. On the horizon the original affine generator and the Schwarzschild affine generator are
+identical by construction. Thus a constant Schwarzschild cut has z = 0 and N = −s3 q. A
+double-null parameter need not be affine on the whole sheet. To end at a constant coordinate
+value one may interpolate the angle-dependent translation by a smooth cutoff on a sufficiently
+long round collar with positive parameter derivative, using the original affine parameter before
+it and the Schwarzschild parameter after it. Its non-affinity is the logarithmic derivative of the
+speed. This changes no geometric data. The same freedom applies when re-foliating an expanding
+initial collar.
+
+
+6    Removing the smallness condition on incoming fields
+There is a scaling pitfall. On a shear-free round expanding end g = r2 q, Z is constant in r. But
+W ′ = W/r in the absence of torsion, and the homogeneous part of A′ = A/r + · · · need not be
+small after rescaling. We therefore use a long affine interval, a variant of the damping procedure
+of [7, §8].
+
+Lemma 5 (NE). For fixed sufficiently small a > 0 and sufficiently small starting z as in
+Proposition 4, the same matching is possible for arbitrary finite smooth starting N, A. The late
+conformal deformation may be as small as desired in any one fixed finite norm for which the early
+solution is smooth.
+
+Proof. Use only the intrinsic part of the early construction through the layer, without the late
+seed. With a fixed the early map is locally invertible onto a neighborhood of (1, 0, 0) in (ϕ, ϕ′ , Z).
+Indeed divide its deviations from this target by a2 and apply the upper left inverse in the proof of
+BR at a = 0, zin = 0, then deform in zin at fixed a. No incoming field enters this map. Keep this
+local inverse.
+    At the exit, change from the old affine coordinate r to s = λ(r−rexit ), λ > 0. The new generator
+is λ−1 L and its partner λL. Starting at s = 0 take a round conformal seed to 1, followed by
+k = kH,J on [1, 2]. Compute the optics and torsion backwards from (1, 0, 0) at 2 to obtain (b, p, Z0 )
+
+                                                  8
+at 0. Feed (b, λp, Z0 ) into the early inverse, and use the resulting incoming fields (λNexit , λ2 Aexit )
+as initial conditions in the new coordinate. This prescription is smooth even at λ = 0, as a map
+into starting fields. The change of parameter is a constant boost, so the torsion is unchanged. In
+the original coordinate the combined seed is smooth at the join since both profiles are constant
+there.
+    At λ = 0, k = 0 the incoming solution is N = −sq, A = 0. At first order in k the backward
+optics and torsion at 1 are unchanged, hence so are the incoming data at 1. The full incoming
+residual therefore has the derivative HZ, with graph variable f . The implicit function theorem
+gives solutions for all sufficiently small λ > 0, tending to zero in the control spaces. Rotational
+regularity follows as in BR. The threshold may depend on every starting field. In particular no
+uniform bound on the incoming radiation at distant cuts is needed.
+
+
+7    Additional transverse orders
+We give the higher-order argument separately so that the two-face construction can be checked
+without it. The additional orders are used when passing through an ordinary vertex. We record
+the coordinate argument for the transport of jets.
+
+Lemma 6 (JT, jet transport). In the affine construction one can carry, beyond N, A, the
+three additional trace-free incoming curvature derivatives of orders 1, 2, 3, with angular orders
+m − 6, m − 8, m − 10 for m ≥ 18. More generally this works through order p if m ≥ 2p + 10. They
+transform under the constant change in NE with factors λ2+j at order j. Matching through order
+p gives matching metric jets through p + 2 in a common chart along the outgoing sheet.
+
+Proof. Start null geodesics with tangent L from all cuts, use their affine parameter w, and transport
+(s, x) along them. On a sufficiently small collar the metric is
+
+                            −4 ds dw + F ds2 + 2Ba ds dxa + Gab dxa dxb .
+
+Here Ba is a metric component, separate from the curvature one-form in (4). The components
+with one w slot are constant by the geodesic equation and commuting coordinates. At w = 0,
+G = g, Gw = 2N , F = B = Fw = 0, Bw = 4z (the sign follows from 2⟨∇a L, ∂w ⟩ = −∂w Ba ).
+The inverse has g sw = −1/2, g ss = g sa = 0, g ww = (|B|2G − F )/4, g wa = B a /2, g ab = Gab . The
+incoming data of order j are the jth derivatives of Rawbw in an orthonormal screen frame parallel
+modulo ∂w along these generators. The screen connection uses G−1 Gw /2. Thus these tensors are
+represented intrinsically on the initial cut. Since
+
+                               Rawbw = − 12 Gab,ww + 14 (Gw G−1 Gw )ab ,
+
+they give the trace-free parts of ∂w
+                                   j+2 G up to lower jets. The trace is determined by Ric
+                                                                                         ww = 0. A
+constant rescaling of the incoming velocity gives the stated powers.
+   For clarity write Gi = ∂w i G| and likewise for B, F . The second-derivative part of 2 Ric is
+                                 0                                                           ij
+
+                               g αβ (∂αi gjβ + ∂αj giβ − ∂ij gαβ − ∂αβ gij ).
+
+All omitted terms are contractions of two first derivatives with inverse metrics, as follows by
+differentiating Christoffel symbols. Differentiating Ricwa , Ricws i−1 times at zero gives successively
+−Bi+1 /4, −Fi+1 /4 as the leading pure transverse terms. The rest uses jets through i, their first
+angular derivatives and ∂s Gi (from the trace term in Ricws ), or lower mixed derivatives. In
+
+                                                     9
+particular no ∂s Bi is needed in Ricwa : the two inverse entries with index s require a constant
+w component or ∂w    2 B. In Ric
+                                 ws the two terms involving ∂s ∂w F vanish since g = 0. The same
+                                                                                      ss
+
+count follows for the first derivative products since ∂s of a metric coefficient there has at most
+i − 1 transverse derivatives.
+     The ith derivative of Ricab next has 12 ∂s Gi+1 as its only new evolution derivative. The potential
+Gi+2 term vanishes since g ww = 0 at zero. Terms with Gi+1 are linear for i ≥ 1, since g ww has a
+double zero, g wa a simple zero and the quadratic first derivative products can contain at most
+one jet of order i + 1. The shift terms use at most one angular derivative of Bi+1 . There are at
+most two angular derivatives of jets through i. The Bi+1 , Fi+1 already computed do not involve
+Gi+1 . These observations give a linear ODE for Gi+1 with known coefficients and source. At the
+first step ∂s G1 is already given by (3). Inductively Gi , ∂s Gi have order m − 2i, Bi+1 , Fi+1 have at
+least m − 2i − 1, as do their first s derivatives for smooth generator profiles by differentiating the
+earlier equations in s. No uniform bound on those derivatives as a pulse narrows is asserted. All
+maps here are smooth for fixed positive early width. This is sufficient because the higher jets are
+first used at fixed a in NE. The formulas are necessary in a vacuum realization; conversely they
+give its actual jets by uniqueness of the triangular equations when starting with realized sphere
+data. Such realizations on a short side of the sheet use the two intersecting smooth null faces as in
+Section 8. Agreement at one end therefore propagates in either direction. Mixed derivatives follow
+by differentiation along the sheet.
+Lemma 7 (TJ, additional moment inverse). One may require matching through p = 3 additional
+incoming curvature derivatives in NE. The same argument works for p = 4, 5.
+Proof. Take the late seed linear in its moments 12 si k(s) ds, 0 ≤ i ≤ p + 1. A positive bump times
+                                                  R
+
+the monomials has a positive definite Gram matrix since a polynomial vanishing on an interval
+is zero. At λ = 0 the full initial incoming jets at s = 0 vanish, which agrees with Schwarzschild
+at the bifurcation sphere: the second fundamental form there vanishes and the ingoing principal
+congruence has identically zero extreme curvature. The optical fields are constant for k = 0. Their
+first variation on [0, 1] is zero. This reduces the new diagonal blocks to linearized vacuum transport
+from a Schwarzschild cut at s = 1 with zero initial perturbations of incoming jets. A perturbed
+target cut contributes no first variation of any extreme incoming jet: the tilted incoming direction
+is a null rotation of a principal direction by O(f ), propagated by a smooth geodesic flow. At every
+nearby point the background is type D, so the extreme component remains quadratic in the tilt,
+also after any fixed number of generator derivatives.
+
+A regular radial equation. Use advanced Eddington–Finkelstein coordinates (ν, r) with D0 =
+1 − 1/r, metric −D0 dν 2 + 2dν dr + r2 q, and s = eν/2 on the horizon. In an orthonormal angular
+frame parallel on the radial rays let F denote one tensor harmonic coefficient of the first variation
+of Rarbr , with the two angular slots evaluated in that frame. For X = r5 F the spin −2 Teukolsky
+equation is
+                     2r2 Xrν + r(r − 1)Xrr + (7 − 4r)Xr + (6 − n − 15/r)X = 0.                   (10)
+Here are details of the conversion from [9, Eq. (193), Proposition 7.4.1]. In their double-null
+coordinates the two √ scalar derivatives on parallel components are U = −D0 ∂r , V = 2∂ν + D0 ∂r
+before division by D  √0 . Their incoming extreme     component is b = D0 F .√Indeed the normalized
+incoming vector
+            √    is −   D   ∂
+                           0 r . Write µ = 1/(2r 2 ). The expansions are ±2 D /r, the connection
+                                                                                 0
+scalars ±µ/ D0 , ρ = −1/r3 , and the rough angular eigenvalue is (4 − n)/r2 by commuting the
+round covariant derivatives on E, F of HZ. Multiplying (193) by D0 gives
+                                                                                     
+         U V b + (2µ − 5D0 /r)V b + (D0 /r + 2µ)U b + D0 (n − 2 − 4D0 )/r2 + 4µ2 b = 0.
+
+                                                  10
+Inserting b = D0 X/r5 and multiplying by −r7 /D02 gives (10). This gives a check against the
+exterior equation of [9]. The next calculation supplies a direct justification at the horizon.
+
+Direct derivation on the horizon. The following calculation also proves the identity without
+an exterior limit, in the coordinates of JT. On 1 ≤ s ≤ 2 put ν = 2 log s and r = 1 − sw. The
+background becomes the metric above. For every varied metric the components grr , gra are zero
+and gνr = 1. In one parity set ξ = dY or ∗ dY , H = Dξ. The variation has components
+
+                      hνν = f0 Y,            hνa = b0 ξa ,     hab = r2 (tY qab + kHab )
+
+with f0 = t = 0 in magnetic parity. All scalar coefficients here are functions of (ν, r). These
+substitutions can be made after projection because div H = −(n − 2)ξ, Dξ = H, and the round
+connection preserves the area form. With P0 = r(r − 1) the rr, ra and trace-free ab equations are
+
+                            (r2 tr )r = 0,       (b0 )rr − 2b0 /r2 = (n − 2)kr + tr ,
+                                                                                                          (11)
+                              (b0 )r = 2r2 krν + 2rkν + (P0 kr )r .
+
+To verify, write Cij
+                  λ = Γ̇λ and γ = (b ) /2 − b /r. The trace C λ = ∂ (tY ), and
+                        ij          0 r      0               λi    i
+
+              r
+             Cra = γξa ,      ν
+                             Cra = 0,         b
+                                             Cra = (tr Y δab + kr Ha b )/2,    b
+                                                                              Crν = (b0 )r ξ b /(2r2 ).
+
+The angular variation of the connection is that of tY q +kH on the unit sphere plus r−1 b0 ξ c qab . The
+trace-free parts of Cab
+                     ν , C r are respectively the multiples −(r 2 k) /2 and (b − r 2 k − D (r 2 k) )/2 of
+                          ab                                        r         0       ν   0       r
+H. The symmetric trace-free part of qbc Cνa                   ˙ ij = ∇λ C λ − ∇j C λ the rr coefficient
+                                             c is k H/2. In Ric
+                                                   ν                       ij        λi
+is −(trr + 2tr /r) and the ra coefficient is
+
+                           γr + γ/r − b0 /r2 + (b0 )r /(2r) − ((n − 2)kr + tr )/2.
+
+The intrinsic angular Ricci variation contributes kH by the two-dimensional Ricci identity. Includ-
+ing this term the trace-free ab coefficient is
+
+                      −(r2 kν )r + (b0 )r /2 − (D0 (r2 k)r )r /2 + k + rkν + rD0 kr .
+
+This proves (11). Formula JT gives F = −(krr + 2kr /r)/2. Writing B0 = (b0 )r , differentiate the
+second equation multiplied by r2 and use the first to get
+
+                        L = r2 (B0 )rr + 2r(B0 )r − 2B0 − (n − 2)(r2 kr )r = 0.
+
+Substitution of the last equation of (11) makes −r3 L/2 precisely the left side of (10).
+    These computations are identities of finite jets. For smooth inputs and λ > 0, including controls
+off the terminal zero set, one can realize the free data by solving the two-face characteristic problem
+forward on a thin strip. The Ricci identities hold for its one-sided jets along the sheet. Take any
+finite number of extra jet orders needed for the computation, then let λ ↓ 0 in those identities before
+taking the first variation in smooth finite harmonic seeds. The jet maps used here are smooth
+by JT and the early inverse. For the latter, rotating its fixed smooth coefficients as in BR, with
+the scalar seed parameters retained, gives joint smooth dependence in each higher angular norm
+along this finite-dimensional family. The boosts send each fixed-order initial incoming curvature
+derivative to zero. Thus the identities hold also at the degenerate parameter value. Boundedness
+from JT and density extend the resulting endpoint formula to the stated spaces. This argument
+requires neither a common positive strip width nor differentiability of a spacetime solution map.
+
+                                                         11
+Triangular coefficients. Set x = r − 1, Xi = [xi ]X (Taylor coefficients only), Yi = si+2 Xi . On
+the horizon L = −s∂r and remains so on each transverse affine geodesic. Hence Y0 = Ȧ and Yi is
+the order i curvature variation times (−1)i /i! plus lower orders with smooth scalar coefficients.
+The parallel angular frame introduces no first-order correction because the extreme component
+vanishes in the background. Dividing (10) by r2 gives
+                       i
+                ′
+                   =                                                                                                     (12)
+                       X
+              Yi+1           bik si−k Yk ,
+                       k=0
+                           1         x         3 − 4x        6−n           15
+                                                                                                           
+                bik = −       [xi ]     ∂x2 +          ∂x +           −                                           xk .
+                          i+1       1+x       (1 + x)2      (1 + x) 2   (1 + x)3
+
+In fact the coefficient of Xi+1 before the change of unknown is (i + 1)(i + 3) and 2∂ν = s∂s . For
+n ≥ 6 the signs of bik are (−1)i−k . To see this, in each of the first two terms the required power
+after extracting the differentiated monomial and the leading x in the second derivative term is
+i − k + 1. Both series have alternating coefficients starting positive. The potential terms have sign
+−(−1)i−k before the overall minus sign. In particular bii = (n + i2 + 9i + 9)/(i + 1).
+    Fix 1 ≤ j ≤ 5 and set all seed moments through degree j to zero. By HZ and induction all
+lower endpoint fields vanish. Write C for the multiplier of 12 (P 2 − 2P − 6) − DdD + 32 . Thus
+
+                          CE = − 12 n(n − 2) − 23 ,                  CF = 21 n(n − 2) − 32 .
+
+The formula prior to integrating in HZ gives
+                                                   Z s                         Z s
+                                Y0 (s) = C               (s − t)k(t) dt + 23         tk(t) dt.
+                                                    1                           1
+
+Here k denotes its harmonic coefficient. Therefore
+                                                             C − 32 (j + 1)
+                                Z 2                                              Z 2
+                        I0 :=          s   j−1
+                                                 Y0 (s) ds =                             tj+1 k(t) dt.
+                                   1                           j(j + 1)              1
+                     R 2 j−1−i
+For i < j put Ii =    1 s      Yi (s) ds. Using the zero boundary terms gives
+                              Pi                                                              j−1
+                                 k=0 bik Ik
+                  Ii+1 = −                          (0 ≤ i < j − 1),            Yj (2) =
+                                                                                              X
+                                                                                                    bj−1,k Ik .
+                               j−1−i                                                          k=0
+
+The multiplier from I0 to Ii has sign (−1)i , so no cancellation occurs in the last sum. Its absolute
+multiplier from I0 to Yj (2) is comparable to nj by the diagonal product and the upper bounds
+on the finite recurrence. The electric factor in I0 is strictly negative. The magnetic factor equals
+(n(n − 2) − 3(j + 2))/2 before division by j(j + 1); at n = 6, j = 5 it is 3/2 and it increases with n.
+Both factors are comparable in magnitude to n2 for the stated finite range. The resulting gain
+is 2j + 4 angular derivatives. The same integration with one more vanishing moment gives zero,
+proving triangularity. Boundedness of the other blocks follows from JT and the graph formulas
+(the graph velocity uses only first derivatives of f ). Successive inversion together with HZ gives
+the required bounded inverse. The implicit function argument in NE now applies with the extra
+variables and equations. At j = 6 the magnetic multiplier for ℓ = 2 vanishes. This proof makes no
+assertion of arbitrary order matching.
+
+
+
+
+                                                                12
+8    Realization of the two-sheet theorem
+We use the smooth characteristic theorem of Luk [13, Theorems 1 and 2, §§2–3], in the two-strip
+form [15, Theorem 2.3]. On two compact transverse smooth null segments with common positive
+corner metric, smooth positive lapse, consistent corner normal connection and clocks, and the
+Raychaudhuri constraints, there is a smooth vacuum solution on a strip along each face, unique in
+the prescribed double-null gauge. Here all applications are on finite, nondegenerate segments. The
+metric and inverse bounds, length, Ricci coefficients and curvature norms entering Luk’s theorem
+are finite for each use by smoothness, the cut ODEs and compactness. One may use an arbitrarily
+short transverse segment. Reversing time gives the backwards version. No uniform lower bound
+on the widths is used. Affine parameters and Lie-transported labels prescribe the free data in this
+theorem: relative to an affine generator, a speed h in a coordinate t gives non-affinity ∂t log h, so
+one prescribes Ω2 proportional to h with the corner normalization. The angular shift on a face
+can instead be set by transporting its labels. Determinant factors solve the scalar Raychaudhuri
+equations. The corner torsion fixes the initial normal connection; all other constrained fields on a
+sheet are given by the transport system. In particular no arbitrary transverse tensor is imposed
+on a realized face.
+
+Smooth approximation. First truncate the desired comparison on the incoming sheet to
+0 ≤ u ≤ u0 < 1. One may take a slightly larger compact interval. Smooth the logarithms log(q −1 c)
+of the unit-determinant representatives there and on the compact outgoing noneventual part
+using charts, a partition of unity and convolution with extension at endpoints. Use trace-free
+symmetric projection, preserve a common smoothed corner value by a correction supported near
+zero, and keep the outgoing tail exactly q. This converges in C 1 C j by uniform continuity of the
+derivatives, including in the integral shear norm because the support is in a fixed interval. Smooth
+the clocks and corner fields as well. For the area factors the equations are ϕ′′ = κϕ′ − eϕ with κ
+the non-affinity. Subtracting the first-order systems in C j and using Gronwall gives convergence
+with one parameter derivative on each compact interval. Strict positivity, and positive slope on
+the eventual outgoing tail, persist. For the moment work with these smooth data.
+
+Choice of the bridge sphere. Write rph = ϕ = α(x)v + β(x) on the free end. Cuts of constant
+rph have metric rph2 q since adding a generator to a tangent does not change this metric. The
+
+generator ∂rph is affine. The new normal fields are computed on the first such cut from a local
+realization, or equivalently by null rotation and boost there. Equation (2) gives z = Z∗ /rph   2
+
+thereafter. Scale lengths by R−1 and put r = rph /R. On r = 1/2 the starting torsion is 4Z∗ /R2
+and the optical data are exactly those of BR. Fix a small first, then take R as large as necessary.
+Apply NE and undo the scaling. The transverse jets at the distant cut need merely be finite for
+this fixed R. The mass of the Schwarzschild portion is R/2.
+
+A backwards strip. Denote the constructed outgoing sheet by C0 and the final constant horizon
+cut by S3 . Prescribe on the incoming segment to the past of S3 the round Schwarzschild radial data
+with constant affine speed across angles. The starting sphere data there are the geometric data of
+the matched constant cut. The smooth characteristic theorem gives a backwards strip along the
+whole compact C0 to its original corner. On the last round collar this solution is Schwarzschild
+by uniqueness, since the two faces and corner there are Schwarzschild. Continue the exterior to
+the future of the ingoing cut in Schwarzschild. Equivalently, use its Kruskal coordinates there
+and the common open collar for the identification. The original outgoing sheet is reproduced by
+construction. The normal connection and incoming fields along it are reproduced as well, since
+
+
+                                                 13
+they solve the same reversible transport equations from the matched end.
+    In more detail, use an outgoing coordinate along C0 equal near the last cut to the constant-cut
+Schwarzschild affine coordinate. Prescribe the outgoing lapse there so that the incoming coordinate
+at the last cut is the round radial one. This fixes the normalization of the optical function defining
+C0 ; it does not fix the marking subsequently used to compare initial data. One can take the affine
+tangent which equals ∂rph on the expanding round part and is parallel transported from there,
+with constant rescaling if needed. On the leading part it differs from the original marked generator
+by an angle-dependent but generator-constant positive factor. An outgoing coordinate increasing
+between the original corner and the final constant sphere exists by interpolating speeds along
+the generators. For example prescribe positive speeds near the two ends with integrated lengths
+less than the available lengths, and add a positive interior bump with coefficient determined by
+the remaining length. Take the coordinate on the transverse incoming segment to be zero on
+C0 and negative to its past. On a sufficiently short such segment the outgoing past sheets C−η ,
+η > 0, are radial in the final collar. In particular they escape to infinity, with exactly round
+conformal tail after labeling by their final angles. They tend smoothly to C0 on every fixed compact
+portion through the collar as η ↓ 0. Transport the labels back to the first cut, and mark their
+affine parameters starting at zero there, with the smooth normalization agreeing at η = 0 with
+the original v on the unchanged portion. This is a separate marking of each initial sheet, not a
+restriction on the backwards lapse.
+
+Incoming continuation and the domain. The other initial face starts at the first cut on C−η .
+Follow the short incoming segment of the backwards solution to the original corner. Mark it with
+a parameter tending in length to zero, using the paired initial normalization and a smooth clock
+with prescribed limiting non-affinity. This is possible by solving the scalar speed ODE, choosing
+the duration along each generator to hit the old corner. The duration is O(η) smoothly in angle
+but need not be constant. At the original cut, in the limiting labels and paired normalization the
+incoming second form agrees with that prescribed by the smoothed data, by the transport just
+proved. Thus this short segment, continued smoothly a little beyond its endpoint, is C 1 C j close to
+the marked incoming data there. For example extend the backwards solution slightly past the first
+cut in the longitudinal direction by extending the smooth free data before solving, and extend the
+short incoming trace at its other endpoint by a smooth extension of its conformal logarithm and
+clock. For fixed bridge this latter extension can be chosen once in a common coordinate across
+the old corner. On an interval of length O(η) past the corner interpolate the derivatives of the
+conformal logarithms and the clock rates by a smooth cutoff to those of the smoothed target at
+the same marked parameter. Use a cutoff in the marked parameter after the maximum duration.
+Integrating from the new corner introduces only an o(1) error on the comparison interval. The
+extension in the common coordinate and the smooth dependence of parameter changes ensure
+the same convergence for angular derivatives. One can use the target clock from the start. Solve
+Raychaudhuri with the actual new corner expansion. By the same ODE estimate the resulting
+metric stays positive on the slightly longer comparison interval. To obtain data on [0, 1), compose
+after u0 with a smooth increasing clock into this longer interval: integrate a smooth strictly positive
+speed equal to one through u0 and of sufficiently small remaining integral. This last operation is
+why no inner endpoint condition is claimed.
+    Use the backwards solution on the open strip up to, but excluding, C0 , including the complete
+exterior described above. Add a short future strip along the incoming face from the smooth
+characteristic theorem. One can take it along the entire compressed face by first using its finite
+extension in the uncompressed clock. On overlaps, forward uniqueness from the two new faces
+
+
+                                                  14
+identifies the solutions: cover a compact common rectangle by small rectangles of local uniqueness
+and proceed from the lower left. Gauge changes of the markings can be undone before this
+comparison. In double-null coordinates this union can be restricted to a past set of rectangles, with
+the extended radial end parametrized by its increasing advanced coordinate. A past causal curve
+from an interior point stays in a compact rectangle up to the initial faces: both null coordinates
+are nonincreasing and angular speed is bounded by a constant times the sum of their absolute
+speeds there by the metric inequality. It has an endpoint unless it meets the data. This proves the
+domain-of-dependence assertion for the exhibited future region. The argument requires neither a
+continuation through the missing point nor an assumption on the black hole interior.
+
+Completeness. In the Schwarzschild end with advanced coordinate ν and area radius r, radial
+outgoing rays satisfy dr/dν = (1 − R/r)/2. The region between the escaping sheet and the horizon
+contains all retarded times ν−2r∗ (r) above the value on that sheet at large r, where r∗′ = 1/(1−R/r).
+With y = 1/r the conformal metric in retarded coordinates is −y 2 (1 − Ry)du2B + 2duB dy + q.
+Thus its generators at y = 0 are future complete. For the affine test note that a marked cut on
+the radial sheet has r = b(x) + d(x)v,   d > 0. In the static orthonormal frame write L = ℓ(e0 + n)
+with unit spatial n, where ℓ = d/ 1 − R/r. A cut tangent has form τ (e0 + n) + w, w ⊥ n spatial
+                                   p
+
+and τ = z0 · w, |z0 | ≤ C, since |∇q r| = O(r). The normal paired to −2 is
+
+                              ℓ−1 (1 + |z0 |2 )e0 + (|z0 |2 − 1)n + 2z0 .
+                                                                       
+
+
+Its conserved Killing energy is bounded on all large cuts for each fixed example. The radial geodesic
+equation gives |ṙ| ≤ E outside the horizon. The ray remains to the future of the escaping sheet
+and ν is nondecreasing, so it has at least r/(2 sup E) affine time before reaching half its starting
+radius. If it stays farther out, the smooth Schwarzschild equations give that same lower bound.
+This proves the affine test.
+
+Smallness. For fixed early parameter a, in the original marking on C0 the changed part starts
+where v ≳ R. Its integral mixed shear along each generator is O(a) by BR and NE, taking the
+late controls sufficiently small. The same bound controls the uniform conformal displacement.
+On the early part ∂v contributes α/R and a fixed-v angular derivative of (αv + β)/R costs O(1)
+on the support. On the late part the variable is s = λ((αv + β)/R − rexit ), so its fixed-v angular
+derivatives are again bounded for bounded s. Thus the L∞     v C shear is at most Ca /R there. One
+                                                                  j
+
+uses m > j + 4, shrinking λ at fixed R so that the late profiles are bounded in these norms, and
+keeping the early inverse in its fixed ball. Derivatives of the fixed radial bumps through j + 1 are
+allowed in Ca . In the long round intervals the mixed shear vanishes. The passage to C−η changes
+the norms by o(1) at fixed construction, by smooth dependence on the compact segment and
+zero shear on the exact tail. Sending the smoothing errors to zero and the incoming comparison
+interval to [0, 1), then choosing a small, R large, λ small and finally η small for each accuracy
+proves Theorem 1.
+
+
+9    A complete initial cone
+Here we address the extra issue of a regular vertex. The preceding theorem by itself would allow
+data that cannot be obtained from one. The argument in this section uses the higher orders in TJ
+and is the most sensitive part of the proposed result.
+
+Data and quantifiers. Use the sphere of future null directions at a point with a fixed unit
+timelike vector and orthonormal frame, and affine parameter v with vertex at zero and velocity
+
+                                                  15
+(1, ω) in this frame. Write g(v) = ϕ2 c as before, using the round direction metric q0 . Then ϕ(0) = 0,
+ϕ′ (0) = 1, c(0) = q0 and c′ (0) = 0. The topology T on the conformal data is given by
+                                                        Z ∞
+              ∥c1 − c2 ∥Cv,x
+                         0   + ∥S1 − S2 ∥Cv,x
+                                          0   + sup             |S1 − S2 |q0 dv,       S = 21 c−1 c′ .
+                                                   x        0
+
+It also implies local Cv1 Cx0 convergence of g by (1).The clock and initial labels are geometric
+markings, and common spatial rotations are isometries of this distance. All norms here are
+unweighted. Require an embedded regular vertex germ from a vacuum metric, positive ϕ on v > 0,
+and a complete outgoing end. For the ambient asymptotic class allow a regular conformal boundary
+near the end in spacetime or, intrinsically, ϕ/v → b(x) > 0, c → c∞ > 0, S = O(v −2 ) uniformly.
+Our examples satisfy these intrinsic conditions and have a smooth Schwarzschild ambient end.
+Theorem 8 (VC, proposed weak-topology statement). Suppose the cone is smooth near the vertex
+in a smooth vacuum spacetime and its conformal data are C 1 in affine parameter with continuous
+angular dependence, smoothable on compact subintervals of (0, ∞) in Cv1 Cx0 . Assume the conformal
+class is eventually constant along each ray beyond a common cut, represented there by a smooth
+round metric after a fixed angular relabeling, and the outgoing area slope there is continuous and
+strictly positive. Then for every ϵ > 0 there are constraint-satisfying complete cone data within ϵ
+in T with a classical vacuum future development having complete future null infinity at this end.
+The metric of the development can be taken at least C 4 . The same conclusion holds for the cones
+of [17, Theorem 1.3] with the finite-regularity angular identifications described below.
+    The proof will in fact produce data in the closure of regular compact-tail data in the stated
+topology. It is an existential theorem about a development from the given cone; every extension
+retaining that region has the same lower bound for the affine test. There is no presumption of
+uniqueness for arbitrary distributional extensions of the original solution.
+
+9.1    Normalization of the outgoing slope
+Smooth the conformal input with the same procedure as before, keeping a neighborhood of the
+vertex unchanged and interpolating in the logarithm to the same constant terminal representative. If
+the terminal representative has only finite regularity, approximate it by a smooth one. For example
+the limiting round metric in generator labels is a pullback by a finite-regularity diffeomorphism,
+which can be approximated in C 1 by smooth diffeomorphisms (smooth in charts followed by nearest
+point projection, using openness of invertibility and degree one). The representative is normalized
+by its determinant. Equivalently uniformize a smooth positive representative on S2 . These changes
+converge in T because the derivatives are supported on a fixed compact segment. Raychaudhuri
+preserves convergence on compact sets and positive terminal slope. The angular relabeling to a
+round end for a fixed smooth approximation has bounded distortion; all later tolerances can be
+reduced by the corresponding fixed factor.
+    Work now in angular labels in which c = q at the end and use its volume form in the
+decomposition. Write ϕ = α(x)v + β(x). We want an affine field from the vertex that is a constant
+multiple of the final horizon field. Fix 0 < α0 < min α. In L ≤ v ≤ L + 1 use a layer
+                                                                                   !
+                                           −1/2
+                             c = q exp L                        di (v − L)Ti (x)
+                                                         X
+                                                  h(x)
+                                                            i
+
+with the disjoint normalized profiles from BR. With b = ϕ/L and p = ϕ′ the equations on this
+interval are b′ = p/L, p′ = −h2 b i (d′i )2 tr Ti2 /8. At L−1 = 0 the final slope is α(1 − h2 ). The
+                                 P
+
+
+                                                       16
+choice h = (1 − α0 /α)1/2 has derivative of the endpoint map −2αh bounded away from zero.
+Pointwise implicit inversion with compact parameter sphere gives a smooth hL with all fixed
+derivatives bounded and final slope exactly α0 . Positivity follows also from concavity and the
+positive end slope. This changes T by O(L−1/2 ). Thereafter rph = α0 v + βL (x) with a constant
+slope. This preliminary layer is separate from the main matching.
+
+9.2   Building the sheet through the horizon
+The smoothed vertex data can be realized to the future of any finite part of the cone in a possibly
+very thin neighborhood. Start at a small sphere in the unchanged smooth vertex patch. Give the
+incoming characteristic segment there its actual data, and the outgoing segment the prescribed
+conformal data with its area factor from the vertex. The expansion agrees because the profiles
+were unchanged near the sphere. Luk’s theorem and uniqueness give a strip fitting the vertex
+patch, and determine all incoming jets at any finite cut. This also supplies actual data on angularly
+varying round cuts, by taking the strip up to a larger parameter. Apply NE and TJ with p = 5
+and m ≥ 20 at rph = R/2, after the preliminary layer, determining the starting N, A and higher
+jets from that strip. Use the continued free data on the whole finite segment. The forward solution
+along it reproduces the matched jets by JT. In using different cuts of the same sheet one may
+retain a single affine generator and translate the affine origin by a function of direction. Jets in
+either foliation are computed from the same local metric. The change to constant Schwarzschild
+cuts after the graph can be made inside a common round collar: the normalized jet identities in
+the graph foliation imply equality in any common adapted coordinates to the same order.
+    Construct the backwards strip as before, now continuing back to a small regular sphere around
+the vertex. It agrees with the future-side solution through seven derivatives on the common
+outgoing sheet by JT, since all incoming jets agree at the terminal cut. Use Gaussian null
+coordinates on both sides to make this identification. More explicitly, start the backwards strip
+on a constant Schwarzschild cut to the future of the graph collar. On that collar it is exactly
+Schwarzschild by characteristic uniqueness. Thus one can compare on a cut in the original graph
+foliation inside the collar and propagate all jets to the past. Take the original smooth metric
+on the interior side near the vertex. The resulting glued metric near a small annulus about the
+cone is piecewise smooth and C 7 . Its exterior side includes a neighborhood to the past of the
+outgoing sheet and the Schwarzschild portion. The common sheet has retained the original vertex
+normalization up to the constant factors α0 , R and the constant boost of NE. In particular the
+affine tangent from the vertex is A0 ∂ν at the last constant horizon cut for a constant A0 > 0.
+
+9.3   A local Cauchy cap
+We include the domain argument for moving the vertex; merely moving a sphere on an incoming
+cone would not give a new vertex. This is a version of the cutoff method of [11, §4] and [7,
+Appendix B] with extra matched derivatives.
+    Take normal coordinates (t, x) for the smooth vertex metric gb about p = (0, 0) with the chosen
+frame. Use r = |x| only in this paragraph and the next two. At small time T > 0 the old cone
+is r = t. Choose T with the cylinder |t| ≤ 2T, r ≤ 10T in the smooth patch. The matching
+coordinates on the annulus allow the old coordinates to be extended smoothly from the interior
+to the exterior as coordinate functions (extend the one-sided functions in a Gaussian null chart,
+preserving the nonsingular Jacobian locally by continuity). The matched exterior metric minus
+gb is (r − t)8 times a one-sided smooth function there, by Taylor expansion. At t = T take the
+glued metric and its first time derivative inside r ≤ T + d, and for r ≥ T + 2d use gb instead,
+
+                                                 17
+cutting off the differences by a fixed smooth function of (r − T )/d. The positive number d is small
+compared to the fixed annulus. Keep all metric values and spatial-spatial velocities and determine
+the four remaining velocities by imposing generalized wave gauge with source Γµ (gb ). The linear
+map from these velocities to the lowered contracted Christoffels is invertible on a spacelike slice:
+in adapted orthonormal coordinates its diagonal entries are −1/2, −1, −1, −1. This keeps the
+induced metric and second fundamental form because only spatial derivatives of lapse and shift
+enter the latter. The differences of the Cauchy data from the background in H 8 × H 7 are O(d1/2 ).
+Indeed derivatives of order i ≤ 8 of the metric difference are bounded by Cd8−i on a set of volume
+O(d), and velocities satisfy Cd7−i . No surface delta occurs at the interface by matching. The
+gauge equations preserve these bounds by smooth algebraic substitution.
+    Use local well-posedness and continuous dependence for the quasilinear reduced wave system
+[10] about gb , with the difference data extended by zero. One can extend the smooth coefficients of
+the difference equation beyond this cylinder with the zero solution retained, keeping the principal
+background close to Minkowski. On the fixed smaller slab [−T, T ] the solutions converge to gb
+in Ct Hx8 for the difference with velocities in Ct Hx7 . Here the Sobolev index is above 3/2 + 1, the
+coefficients are smooth for Lorentzian metrics near gb , the slices are uniformly spacelike, and
+the smooth background exists on the full slab, so finitely many local existence intervals give the
+asserted common time. Time derivatives through order six are controlled with one spatial order
+lost per differentiation by solving for ∂t2 and differentiating the equation. Sobolev embedding gives
+a C 6 metric. On the domain of dependence of the open ball r < T + d the vacuum constraints
+hold, including across the seam. The gauge difference vanishes on the slice, its normal derivative
+vanishes by the four constraint equations (the normal-spatial and normal-normal projections of
+the reduced Einstein equation give these four derivatives), and the contracted Bianchi identity
+yields its homogeneous vector wave equation. It is therefore zero in this domain. No constraints
+are claimed for the cutoff annulus.
+    For precision, the reduced solution agrees with gb on 0 ≤ r ≤ t ≤ T by finite propagation for
+the difference equation with background principal part, putting the contracted second derivatives
+of the new solution in the bounded zeroth order coefficients. In the background the maximum
+radial future speed at r = t is one by the Gauss lemma. The new metric agrees there and is
+uniformly C 1 close. Maximizing radial speed over the causal ellipsoid with ṫ = 1 is smooth in the
+metric and unit radial direction, hence ṙ ≤ 1 + C|r − t| for r ≥ t ≥ 0 in the patch. A uniform
+speed bound suffices for t < 0. Gronwall applied to (r − t)+ shows that the vacuum region contains
+0 ≤ t ≤ T, r < t + cd and −cd ≤ t ≤ 0, r < cd for a sufficiently small fixed c > 0. All such curves
+remain within the coordinate cylinder by the uniform speed bound. Near the rim t = T, r = T use
+local geometric Cauchy uniqueness to identify with the given glued solution. One may solve the
+wave coordinate equations for that solution with identical coordinate values and normal derivatives
+on the common ball, so the reduced data agree there. This gives an open overlap, also after a
+slight continuation past T near the rim. The comparison needs no estimates uniform in the earlier
+matching parameters.
+
+9.4   Displacing the vertex and reaching infinity
+Keep the cap fixed. Let pτ = (−τ, 0), with frames obtained by parallel transport along this short
+timelike curve. For sufficiently small τ > 0 follow the null exponential cone Cτ from pτ . Through
+the rim it depends at least C 4 on initial conditions by the geodesic ODE and the C 6 metric. There
+are no conjugate points or intersections on the compact part up to the rim: use a common convex
+normal neighborhood at the tip and openness of embeddings on the remaining compact annulus
+
+
+                                                 18
+(with overlapping slightly enlarged intervals; the time coordinate separates disjoint near-tip and
+far-annulus pieces). For τ = 0 the radial curves are those of the background since the metrics
+agree on and inside its cone. Their variations J obey ⟨L, J⟩ = 1 because the derivative along
+each geodesic is ⟨L, ∇J L⟩ = 0 and the value at the vertex is one. Adding an angular variation
+or a multiple of L does not change it. Thus the displaced cut lies strictly on the exterior side at
+the rim. On the remaining compact strip one may continue the family by smooth dependence
+using a one-sided smooth extension of its coefficients. The same identity puts it on the exterior
+side uniformly for small τ , so this uses only the actual solution. Transversality to incoming cuts
+and diffeomorphic projection onto the angular labels persist by compactness. In particular the
+sheets through the rim foliate the intervening region: the derivative in τ is transverse, and at fixed
+incoming parameter and angles it points strictly outwards. The construction takes τ small after
+fixing the strip, which can be arbitrarily thin.
+    Take the last constant cut in the Schwarzschild overlap, ν = ν0 . At this cut write rτ =
+rh + τ /A0 + oC 2 (τ ), rh = 2M . Indeed L = A0 ∂ν on the reference cut and ⟨L, J⟩ = A0 ∂τ rτ = 1 at
+zero. This first variation is why we adjusted the slope before matching. A positive angle-dependent
+coefficient would not alone exclude capture by the photon sphere.
+    Here are the ray estimates, with ϑ denoting the starting angle on the perturbed cut, r0 = rτ (ϑ),
+D0 = 1 − rh /r and c∗ = Lν > 0 there. Nullity and orthogonality give
+                                                                                                      c∗ ∇r0
+Lr = 12 c∗ (D0 − |∇r0 |2 /r02 ),   Lang = −c∗ r0−2 ∇r0 ,      E = 21 c∗ (D0 + |∇r0 |2 /r02 ),   B=−          .
+                                                                                                       Erh
+Here D0 is evaluated at r0 and E is the Killing energy. It follows that E ≍ τ and ∥B∥C 1 = o(1) at
+this fixed scale. Put ρ = r/rh , ρ0 = r0 /rh and w = (1 − (1 − ρ−1 )|B|2 /ρ2 )1/2 . Conservation of E
+and parallel transport of r2 Lang on the round sphere give
+                                                                                     dy
+                                                                               Z ρ             
+             ∂v r = Ew,      ∂r ν = (1 + w)/(D0 w),       ω(ρ, ϑ) = expqϑ    B     2
+                                                                                            .
+                                                                               ρ0 y w(y, ϑ)
+
+The positive sign continues since maxρ≥1 (1 − ρ−1 )/ρ2 = 4/27 and w stays above 1/2. The angular
+map at fixed radius is uniformly C 1 close to the identity by differentiating the integral (allow a
+signed integral down to ρ = 1). It is a diffeomorphism by degree one. At fixed radius orthogonality
+gives E dϑ ν = r2 q(Lang , dϑ ω). In particular |dϑ ν| ≤ Crh ∥B∥∞ . At fixed ν the resulting change
+to dϑ ω is O(∥B∥2∞ ) since |∂r ω| ≤ C|B|/(rh ρ2 ) and ∂r ν ≥ 1. Thus the cone is also an embedded
+graph r = r(ν, ω) and reaches infinite affine parameter.
+     At fixed r its metric is r2 ω ∗ q − D0 (dϑ ν)2 . The derivative of ω with respect to ρ is O(∥B∥C 1 ρ−2 )
+in C 1 by the exponential formula. Differentiating the orthogonality formula using parallel transport
+gives the same bound times rh for ∂ρ dϑ ν. Consequently its determinant-normalized representa-
+tive differs from q by O(∥B∥C 1 ) and has ρ derivative O(∥B∥C 1 ρ−2 ) uniformly. At fixed affine
+parameter one evaluates this same representative along each generator, because adding multiples
+of the generator to tangents affects neither the metric nor its determinant. Hence the shear is
+O(∥B∥C 1 E/(rh ρ2 )) pointwise and has affine integral O(∥B∥C 1 ) on each generator. For fixed τ one
+has r/v → E > 0 and the limiting rescaled angular metric is positive. Returning to vertex labels
+involves the pullback by the map to the starting cut, converging in C 1 to the original fixed angular
+identification. This affects the conformal comparison by o(1) and the mixed shear bounds by a
+bounded factor. On compact segments through the cut there is C 1R convergence of the conformal
+fields under the exponential map. At the tip use ∂ω exppτ (vL) = v 01 ∂v ∂ω exppτ (tvL) dt, with the
+derivative taken in the argument parameter, to divide the induced metric by v 2 before normalizing.
+Across the last cut one may compare on a common collar within the Schwarzschild patch, where the
+
+                                                     19
+reference shear is zero. Together with the approximation, preliminary layer and BR–NE bounds
+this proves smallness in T .
+
+9.5   Which region is a development?
+Keep in the cap the future side of Cτ up to the slice t = T . Above that slice keep only the part on
+the exterior side of C0 and to the future of Cτ . Use the strip between the two sheets out to ν0 ,
+then the Schwarzschild region
+                                   ν ≥ ν0 ,     rh < r ≤ r(ν, ω).
+At t = T itself retain only the exterior side rloc > T of the old cone, where rloc is the normal
+coordinate radius. These are restrictions of open overlaps, with the initial boundary included.
+At the first overlap one uses the spacelike t = T cut only near the rim where the cap and strip
+are isometric. On the strip the incoming coordinate increases along the outgoing rays, so one
+can truncate below this cut using a spacelike graph in the overlap, keeping the side reaching the
+terminal segment. The identified spaces are Hausdorff: one can split at the indicated common
+slices, using a single collar chart at each identified point, with neither a double copy of the slice
+nor two copies of any missing endpoint. No part of the old cone above the rim is needed.
+     For more detail on the causal checks, in the finite strip the outgoing null defining function
+of C0 is nonincreasing towards the past. Past curves starting strictly outside cannot meet C0 .
+At the bottom the retained portion meets the cap inside the open overlap. In the Schwarzschild
+region the retarded Kruskal coordinate is also nonincreasing to the past, excluding approach to
+the horizon from a fixed exterior point. The graph of Cτ is a one-way null boundary. Indeed,
+2∂ν r = D0 (r)+|∇r|2 /r2 and 2ṙ ≤ D0 (r)−r2 |ω̇|2 for causal curves with ν as parameter. Completing
+the square gives a local Gronwall inequality for (r − r)+ ; segments with constant ν only decrease
+r towards the future. The same one-sided property on the finite strip follows from the foliation
+by null cuts. Thus a past curve from an interior point either meets the initial cone or passes to
+the preceding piece. To see there is no other escape, bound the incoming coordinate above by
+its initial value along the past curve, use the compact sphere and the strict separation from the
+missing old sheet, and use the double-null angular speed estimate of Section 8. In the cap the time
+coordinate and bounded causal speeds give an endpoint on the initial cone, possibly its vertex. In
+particular there is no unprescribed past boundary.
+     The interior is globally hyperbolic. Each piece has local time coordinates and the interfaces
+are ordered and crossed in just one direction (the final interface is an ingoing null level, with
+its generators contained in it). Strong causality follows in the open pieces and in the overlap
+collars by the same monotonicity: near a null interface use the two optical coordinates and their
+angular speed bound, and near a spacelike interface use t. For a diamond between two interior
+points its past bound as above keeps it in a compact part including possibly the initial cone. It
+cannot accumulate on that cone. Otherwise limit causal curves from the first point would reach it,
+contrary to achronality and the local null barrier from the strict interior. Here one may take the
+limits piece by piece: on each compact double-null portion parameterize by the sum of the two
+coordinates, and in the cap by t, with bounded spatial speeds. Subsequence limits are causal by
+closed convexity of the cones and continuity of the metric, and constant pieces can be deleted.
+The same argument closes the diamond there. This proves global hyperbolicity and identifies the
+cone as the characteristic past boundary. In particular an interior singular boundary, if added in
+some extension, played no role in the proof.
+     Finally ∂r (ν − 2r∗ ) = (1/w − 1)/D0 = O(ρ−2 ) uniformly at large radius, so the cone reaches a
+bounded cut of Schwarzschild null infinity. All sufficiently late retarded times are included. For
+
+                                                 20
+the affine test one has |dϑ r|v = O(r) by differentiating E(v − v0 ) = rh ρρ0 w−1 dy at fixed v and
+                                                                                       R
+
+fixed example. The time components of cut tangents in a static frame are also O(r) by the above
+bound for dϑ ν at fixed r. The cut metric is comparable to r2 q. Thus the normal computation
+in Section 8 again gives a uniform upper bound on incoming Killing energies and affine lengths
+tending uniformly to infinity. In particular this property holds in every future extension of the
+constructed development in which the initial rays and their normalizations are retained.
+
+Application to the original vertex. In [17, §17, (601)–(605) and Lemmas 17.2–17.4], the
+coordinates t = u + v, x = (v − u)n on the interior cone u = −1 approach p = (−2, 0) at the axis.
+The regular wave chart is a C 1 local diffeomorphism there and the metric is smooth in that chart.
+The affine generator Ω−2 ∂v tends in Cartesian coordinates to (1, n) as Ω → 1. Its image in the
+wave chart therefore gives the usual normalized family of null directions, and geodesic uniqueness
+extends each ray through p. Across the singular incoming sheet, the regular coordinate of [17, §18,
+(680)] is affine along each outgoing generator, up to choice of origin, and the data are C 1,s in that
+coordinate with high angular regularity. A change of affine origin depending continuously on angle
+retains the Cv1 Cx0 regularity used here even if fixed-parameter angular derivatives deteriorate. The
+angular identification on the free end is the generator relabeling of [15, §8, Lemma 10.1]; it is
+enough to have the finite regularity of that construction. This completes the proposed proof of
+VC.
+
+
+10     Density, scale and category
+Let X be the class of marked conformal data on the vertex cone, Cv1 Cx0 on compact intervals with
+c(0) = q0 , c′ (0) = 0, positive determinant-normalized representative, and positive Raychaudhuri
+solution on v > 0. Require ϕ/v → b(x) > 0, c → c∞ > 0 uniformly and S = O(v −2 ) uniformly.
+We may additionally require an actual vacuum vertex germ or restrict to realizable data, provided
+the constructions below belong to the class. No existence theory for every member of the larger
+free-data space is used.
+    Here is a stronger topology T∗ on this space. Write t = log v, U (t, x) = vS(v, x). In addition to
+the distance of Section 9 require convergence in the following norms of differences, for 2 < q < ∞
+and 0 < α < 1:
+
+                         ∥U ∥L1t Cx0 ,         ∥U ∥L2,q C 0 ,   sup ∥U (·, x)∥Ḃ 0 (R) ,
+                                                                                                  (13)
+                                                      t   x      x               2,q
+
+                              ·
+                         [c(e , ·)]Ctα Cx0 .
+
+The Lorentz expression applies to the pointwise supremum in angle, using ∥u∥q2,q = 0∞ (y 1/2 u∗ (y))q dy/y
+                                                                                           R
+
+with u∗ the decreasing rearrangement of |u|. This is equivalent     to a norm by replacing u∗ by its
+                                                                 R 1 −1/2
+integral average on (0, y): Minkowski gives an upperRy ∗
+                                                         factor 0 a       da = 2, and the averaged
+expression is subadditive by the characterization of 0 u as a supremum over sets of measure y. For
+the Besov expression take smooth dyadic Fourier projections Pj supported where 2j−1 ≤ |ξ| ≤ 2j+1
+from a partition of unity on R \ {0}, and the ℓq norm of ∥Pj U ∥2 . Tensor components are in a fixed
+orthonormal frame at each angle. These expressions are finite since U is bounded and integrable in
+Cx0 , with the Besov assertion following from Plancherel and bounded frequency overlap. They are
+invariant under translation in t. Countably many q decreasing to 2 and α increasing to 1 suffice by
+the ℓq inclusion, the uniform norm of c and supy y 1/2 u∗ (y) ≲q ∥u∥2,q from integration on [y/2, y].
+These observations also apply to estimates below.
+
+
+
+                                                           21
+Theorem 9 (SC, strengthened approximation). The complete-end data of Theorem 8 are dense
+in X in T∗ . In particular the approximations can be chosen with vS converging in Lp (dv/v; Cx0 )
+for every 1 ≤ p < 2.
+
+Proof. Reduction to smooth, constant tails. For ϕ as above concavity gives 1 ≥ ϕ′ ≥ b and
+ϕ ≤ v, since the limit of the derivative equals the limit of the secant slope. The latter is uniform
+with min b > 0. Put K = log(q0−1 c). Both c and its inverse are uniformly bounded, so K ′ = O(v −2 )
+at infinity. Replace K after L by K(L) + χ(v/L)(K(v) − K(L)), with χ = 1 through 1 and χ = 0
+past 2. The change in c tends uniformly to zero, and the change in U tends to zero in L1 ∩ L∞ in
+Cx0 . Such bounds imply convergence of the Lorentz norms by u∗ (y) ≤ min(∥u∥∞ , ∥u∥1 /y), and of
+the Besov norms by Plancherel. The t derivative of the conformal difference also tends uniformly
+to zero by   the product rule, giving all the stated Hölder bounds. On [L, 2L] the loss of slope is at
+         R 2L −3
+most C L v dv until the first possible zero, so the new slope stays positive.
+     One can also make the data exactly flat near the vertex by cutting K to zero through v = η
+with transition to K by 2η. Since K ′ = o(1) there this changes S by o(1) and changes U by o(1) in
+L1 ∩ L∞ as before. Smooth the remaining finite interval and the constant terminal value, keeping
+the vertex flat. Positivity at fixed truncation follows by continuity of the compact-interval ODE
+through the positive terminal slope and the initial derivative one. The same norm estimates apply
+to smoothing errors. By smooth uniformization of the two-sphere, after a change of angular labels
+and determinant normalization the end representative is round. More explicitly c∞ = e2u Φ∗ q for
+a smooth diffeomorphism Φ. The normalization cancels e2u and changes ϕ by a fixed positive
+factor. These operations have bounded comparison constants at fixed approximation, since S is
+transformed by conjugation independent of v. It remains to prove stronger smallness in VC for
+each such fixed input.
+
+A pulse train. We describe a modification of either thin layer, keeping the integrated squared
+speed of each tensor pulse unchanged. Divide a unit interval into disjoint subintervals of lengths
+ℓi = 4−i , 1 ≤ i ≤ N . Inside the ith subinterval put K0 consecutive copiespof the original vector
+of profiles (dj ), compressing each to length ℓi /K0 and multiplying by ℓi /N /K0 . Take zero
+elsewhere. The profiles are smooth for all finite integers N, K0 . For each tensor the ith group has
+energy   8/N . The L1 norm of the derivatives is bounded independently of N, K0 , by summing
+C ℓi /N . At any time only one tensor is used.
+  p
+
+    In the preliminary layer let D = L−1 , and in the main layer let D = δ 2 = a8 . These are relative
+affine durations,
+              √ up to fixed factors. In both layers the amplitude multiplier outside the unit profiles
+is at most C D. The bounded coefficients in angle, including hL , can be chosen independently of
+N, K0 in any specified finite angular norm. Indeed, in the preliminary layer the rescaled system
+for (b, p) has coefficients of uniformly bounded integral, and relative to L−1 = 0 the only changed
+equation is b′ = p/L together with the O(L−1 ) initial error. Variation of constants gives O(L−1 )
+changes including any fixed number of derivatives in the scalar amplitude and angular parameters,
+by differentiating the integral equation. Thus the same pointwise inverse works with uniform
+bounds. For the main layer the corresponding equations for (ϕ, p∗ ) give the same estimate with
+L−1 replaced by D. √    In (2) the integrated terms involving c′ and its angular derivatives at fixed
+rescaled time are O( D) by the uniform variation bound. Terms with no c′ are O(D). The same
+estimates hold for the first derivatives in the early controls by these same integral equations. In
+particular the divided√ early   map used in NE differs in C 1 on a fixed small ball from its limiting
+map by O(a) + O( D/a ) = O(a) at round initial torsion zero, uniformly in the train. The
+                             2
+
+implicit inversion is uniform here: on a small ball multiply the residual by the inverse limiting
+derivative at zero and subtract from the identity. Its derivative has norm less than 1/2, and its
+
+                                                 22
+value at zero can be made less than half the radius. The contraction theorem applies. At every
+fixed choice of train and a the subsequent choices of starting torsion and λ can be as small as
+necessary. Higher incoming jets need only be finite at these fixed choices.
+    In log time set hi = Dℓi . On each group, the change of variable from rescaled profile time
+to t has speed comparable to D on the unit interval, with bounds independent of the train. In
+the preliminary layer this follows from v = L + u, 0 ≤ u ≤ 1. In the main layer it follows from
+v = (Rr − βL )/α0 . We take R so large that ∥βL ∥∞ /R ≪ hN after choosing the train, and so the
+t-support of each group even after union over angles has length at most Chi . On a given ray its
+logarithmic shape Pi = log(q −1 c), extended by zero off the group, satisfies
+                             √
+                               hi                     C                    CK0
+                   |Pi | ≤ C √ ,         |∂t Pi | ≤ √      ,  |∂t2 Pi | ≤ √ 3/2 .
+                            K0 N                      N hi                 N hi
+
+The shear  Ui = ∂t Pi /2 exactly, by disjointness of the tensor pulses. The integrated supremum of U
+is O( D/N ). For the Lorentz bound remove groups with index     √ larger than i, whose total support
+     p
+
+length is at most Chi+1 , and bound the remainder by C/ N hi by the geometric series. Thus
+integrating the rearrangement on successive intervals with endpoints Chi , using the maximum on
+the last interval down to zero, gives
+
+                                       ∥U ∥L2,q C 0 ≤ Cq N 1/q−1/2 .
+                                             t   x
+
+
+The√unweighted shear tends uniformly to zero by taking L large after choosing N (the bound is
+C/ LN ℓN ) and taking R large after choosing the main layer.
+   For the Besov bound, Plancherel applied to the primitive and to the derivative gives, on each
+generator,
+                                         C
+                        ∥Pjfreq Ui ∥2 ≤ √ min(2j hi /K0 , K0 /(2j hi )).
+                                         N
+Here Pjfreq denotes the Fourier projection, distinguished from the profile. The numbers log2 (K0 /hi )
+have spacing two. Rounding down and convolving√the sequence of their indicators with C2−|j|
+bounds the ℓq sum by Cq N 1/q−1/2 after division by N . For any fixed α < 1 the Hölder seminorm
+of the full layer displacement is at most
+                                          √    !1−α 
+                                                        1
+                                                            α
+                                            h1
+                                   C       √          √
+                                         K0 N          N hN
+
+by the uniform and first derivative bounds. Choose K0 large after the durations are fixed. The
+                                                                                         1−p/2
+derivative bounds and supports also give convergence for 1 ≤ p < 2 by summing Cp N −p/2 hi     .
+
+The rest of the cone. The early windows have size O(a) in L1t ∩ L∞   t for U and O(a) in uniform
+and Lipschitz norms for the conformal displacement, since r and ∂t r stay bounded on a bounded
+log interval. The same estimates with arbitrarily small bounds hold on the late support by NE and
+TJ: s = λ((α0 v + βL )/R − rexit ) runs between 1 and 2 with 0 < c ≤ ∂t s ≤ C. All other reference
+intervals are round. With the matching fixed, the displacement of the vertex gives convergence up
+to the last cut, including in L1t ∩ L∞
+                                     t for the scaled shear, by compact affine C convergence and
+                                                                                 1
+
+the factor v. On the Schwarzschild tail E is comparable to τ uniformly in angle and v0 at the last
+cut is bounded with the matching fixed. Thus
+                                                              τv
+                                   sup |U (t, x)| ≤ o(1)
+                                     x                     (1 + τ v)2
+
+                                                     23
+by the radial integral in Section 9, absorbing the fixed radius into the comparison constant. This
+bound is small in both norms. One may split at a common affine cut beyond the last variable cut
+using the Schwarzschild overlap. For Hölder convergence of the conformal difference use uniform
+smallness and the same small derivative bound off the two pulse trains. At the joins the endpoint
+values agree by continuity, and the finite pieces can be combined by the triangle inequality.
+    Given a finite list of exponents and accuracies, choose N large for the two groups of Lorentz
+and Besov bounds. Next take L large, then the preliminary repetition count, then a small, then
+the main repetition count, then R large, λ small and τ small. This proves the assertion by a
+diagonal sequence.
+
+Proposition 10 (SL, endpoint and category). In either topology T , T∗ the space X is of first
+category in itself. But if one adds convergence of U in supx L2t , the asymptotic slope b depends
+continuously on the data in the uniform norm. The approximations of SC can be chosen with
+b → 0 uniformly. Such a sequence cannot approximate any point of X with the additional quadratic
+control.
+
+Proof. On each ray write e = tr S 2 /2 ≥ 0. If Ui → U in supx L2t , then
+                        Z ∞
+                  sup         v|ei − e| dv ≤ C sup ∥Ui − U ∥2 sup(∥Ui ∥2 + ∥U ∥2 ) → 0
+                   x    0                         x               x
+
+by the trace identity and Cauchy–Schwarz. The same calculation bounds supx vei . Subtract the
+                                                                                     R
+
+two Raychaudhuri integral equations, use ϕ ≤ v and |ϕi − ϕ|(v) ≤ v supw≤v |ϕ′i − ϕ′ |(w) and apply
+Gronwall. This gives uniform convergence of derivatives on the entire half line, hence of b. Either
+endpoint q = 2 in (13) implies that additional control, for the Besov expression by Plancherel and
+finite overlap. In contrast, at the last cut in VC the affine derivative of the area factor tends to
+zero at fixed construction as τ → 0, because the reference sheet there is nonexpanding. The area
+factor in vertex labels differs by a positive label-dependent constant along each ray, which stays
+bounded at fixed construction. Concavity therefore makes the final b uniformly arbitrarily small.
+We can impose this after all other choices in SC. For an input with shear supported before V , one
+even has on every generator
+                              Z ∞
+                                    v|Si − S|2q0 dv ≥ 2(ϕ′i (V ) − bi ) −→ 2b > 0,
+                               V
+
+where tr(Si2 ) ≤ |Si |2q0 and ϕi ≤ v. In particular the rescaled cut metrics at infinity also fail to
+converge to those of the given cone.
+   Finally set Fj = {c ∈ X : ϕ′ (v, x) ≥ 1/j for all v, x}. These are closed by finite-interval ODE
+continuity. Their union is X by concavity and the uniform positive limit. Each has empty interior
+by SC and the preceding choice of slope. This proves the category assertion.
+
+    In particular every subset and its complement are meagre in these spaces, so a residual assertion
+there carries no genericity content. The same proof holds relative to the subset admitting a classical
+vacuum vertex and a vacuum realization of the full data in a one-sided neighborhood, if one
+restricts to that subset. This argument establishes density and gives no open-dense conclusion.
+The endpoint obstruction concerns this construction. It does not give stability in the stronger
+topology.
+
+
+
+
+                                                       24
+11     An independent spacelike comparison
+There is a different loss of control when using compact convergence on spacelike data. One can
+even require a fixed positive end mass. We give details because this phenomenon can obscure what
+a topology is testing. This section uses no characteristic matching.
+
+Theorem 11 (SPC, a prescribed end). Let (Σ, g, k) be complete vacuum Cauchy data of class
+  s × H s−1 , s ≥ 5 an integer, on a connected three-manifold with a designated asymptotically
+Hloc     loc
+Euclidean end in coordinates x. More precisely assume
+
+        (g(L ·) − δ, Lk(L ·)) −→ 0    in H s × H s−1 (A1 )   (L → ∞),     Ar = {r < |x| < 2r}.
+
+Outside any prescribed compact set in that end the data can be changed, with the constraints
+preserved and the same regularity and topology of Σ, to contain a complete right Schwarzschild
+exterior through its bifurcation sphere and a collar on the other side. Its mass can be any prescribed
+m > 0. The maximal globally hyperbolic development has a complete future null infinity for this
+end.
+
+   In particular this gives density in the relative compact Sobolev topology of one-ended data of
+ADM energy m > 0 and vanishing linear momentum, including with those charges fixed exactly.
+A sequence may agree identically with the original data on each fixed compact set eventually. The
+theorem makes no assertion that the singular characteristic data of [17] admit a regular spacelike
+representative of this kind.
+
+Proof. The annularR input. We use [14, Theorem 1.7, (1.3)–(1.8)]. In Euclidean coordinates
+their energy flux is 12 Sr (∂i gij − ∂j gii )ν j dS, with the Euclidean unit normal. Average over radii in
+Ar with their smooth unit-integral cutoff. The momentum, center and angular momentum fluxes
+P, C, J are those of (1.5)–(1.7) there, in particular linear in the data deviations and their first
+derivatives. For k = 0 and an even metric these three fluxes are zero by the formulas and parity.
+For a metric (1 + c/|y| + OC s+1 (c2 ))4 δ on either of the two fixed annuli the energy is 16πc + O(c2 ),
+by integrating −∂r (1 + c/r)4 to first order. With s > 3/2 and the parameter Γ = 2, their result
+joins vacuum data on A1 to those on A32 , agreeing on both whole annuli, provided the outer minus
+inner averaged charges satisfy
+
+                                                ∆E
+        0 < ∆E < ϵ20 ,    |∆P | < ∆E,                       < 2,        |∆C| + |∆J| < µ0 ∆E,
+                                             (∆E)2 − |∆P |2
+                                          p
+
+
+and the sum of squared H s × H s−1 norms of the two deviations from (δ, 0) is less than µ0 ∆E.
+Here ϵ0 , µ0 > 0 depend only on the indicated fixed parameters. The output has the same Sobolev
+orders on 1 < |y| < 64. Our normalizations below divide a pulled-back metric by a length squared
+and its second form by that length, which preserves the constraints.
+
+A shell with two nearly Euclidean regions. Take a nonzero smooth, even, trace-free and
+divergence-free Euclidean tensor σ supported on 1 < |X| < 2. For example put Πij = δij ∆ − ∂i ∂j
+and use
+                                 σij = (Πi a Πj b − 21 Πij Πab )Dab ψ
+for constant D = diag(1, −1, 0) and a nonnegative nonzero smooth, even bump ψ in the shell.
+Divergence vanishes since ∂ i Πij = 0, trace since Π2 = ∆Π and tr Π = 2∆. The Fourier symbol
+
+
+
+                                                   25
+on the third axis is nonzero on D away from frequency zero, and ψb is nonzero near zero. Set
+f = |σ|2 /8. For small ϵ, p ≥ 0 solve
+
+                  Φ = ϵ + p/|X| + V,        −∆V = f Φ−7 ,        V → 0 at infinity,
+
+where V is smooth on all of R3 . We include uniform estimates even at ϵ = p = 0. Write
+N h = (4π| · |)−1 ∗ h, W = N f . Then W has a positive minimum on the closed shell. For constants
+0 < c < C chosen in this order, cW is a subsolution for V and CW a supersolution uniformly for
+0 ≤ ϵ, p ≤ 1. Indeed the inequalities on the shell reduce respectively to c(ϵ + p/|X| + cW )7 ≤ 1
+and C(ϵ + p/|X| + CW )7 ≥ 1.
+    For an explicit existence argument, solve on balls of radius B > 4 with boundary value cW by
+iteration from cW . Given Vi solve the linear Dirichlet equation with left side (−∆ + K)Vi+1 and
+right side f (ϵ + p/|X| + Vi )−7 + KVi . Extend the first summand by zero off the shell. A fixed
+K larger than 7 max f (minshell cW )−8 makes the right side increasing between the barriers. The
+maximum principle keeps the iterates ordered and between them. Interior elliptic W 2,q estimates
+for any finite q > 3 give local C 1,α compactness for small α > 0 by the bounded right sides.
+Differentiating the smooth nonlinearity on the shell and applying interior estimates gives bounds
+in every fixed order on smaller compacts. The monotone limit solves the equation, and a diagonal
+limit as B → ∞ gives V with the barriers. The difference of two solutions satisfies (−∆ + V0 )u = 0
+with V0 ≥ 0 compactly supported and u → 0 at infinity, so uniqueness follows from the maximum
+principle. Thus V is even and V = N (f Φ−7 ) by the harmonic difference and decay. All local
+bounds are uniform. In particular, with r = |X|,
+
+   V = bV + O(r2 )    (r → 0),       V = aV /r + O(r−3 )      (r → ∞),     0 < c∗ < aV , bV < C∗ .
+
+The second estimate follows by expanding the Newton kernel, with the dipole term zero by evenness.
+Both remainders have the same orders under any fixed number of scaled derivatives r∂X by the
+same expansion or smooth Taylor estimates. The lower bounds follow from cW . In the two joins
+we must use the full coefficients of Φ. Put a = aV + p and b = bV + ϵ, so that Φ = p/r + b + O(r2 )
+near zero and Φ = ϵ + a/r + O(r−3 ) at infinity.
+   The data (Φ4 δ, Φ−2 σ) solve the vacuum constraints on R3 \ {0}. Indeed the trace vanishes, the
+divergence is Φ−6 ∂ i σij by the conformal connection formula, and the scalar curvature −8Φ−5 ∆Φ
+equals Φ−12 |σ|2 , the squared norm of the second form. Now multiply these two fields by S 2 , S
+respectively. Use p = t2 , ϵ = d2 with t, d > 0 small, and choose
+                                                    m
+                                              S=       .
+                                                   ad2
+The constant a is that of the unscaled solution, already determined by t, d.
+
+First join. Use X = ty and length unit L = Stb2 . On 1 < |y| < 64 the normalized shell metric is
+                                                         4
+                                       t
+                                                      
+                                  1+      + OC s+1 (t2 ) δ,      k = 0,
+                                     b|y|
+when 64t < 1. Put the given data rescaled by x = Ly on A1 and these shell data on A32 . Fix t
+small first. As d ↓ 0, L → ∞ and the given deviations and all their averaged charges become as
+small as desired, say less than t2 . Then ∆E = 16πt/b + O(t2 ), the other charge differences are
+O(t2 ) and the sum of squared norms is O(t2 ) with uniform constants. Thus choosing t sufficiently
+small and then d sufficiently small gives all the strict inequalities. Use the annular input and
+retain the original data on the inside.
+
+                                                  26
+Second join, with the radial direction reversed. Use X = y/(d|y|2 ) and length unit
+Lo = Sa2 d. Here the pullback Euclidean metric is d−2 |y|−4 δ and Φ = d2 + ad|y| + OC s+1 (d3 ) on
+the fixed annulus. The normalized shell data become
+                                                       4
+                                    d
+                                                     
+                                1+      + OC s+1 (d2 ) δ,       k = 0.
+                                   a|y|
+
+On A32 use these data. On A1 use the exact time-symmetric Schwarzschild metric (1 + co /|y|)4 δ
+with co = d/(2a). This time ∆E = 8πd/a + O(d2 ), the other differences vanish and the sum of
+squared norms is O(d2 ). All inequalities again hold for small d. The two joining regions are disjoint
+since the second is outside r = 1/(64d) and the first inside 64t. Keep the middle shell between the
+joins. Continue the exact Schwarzschild metric to 0 < |y| ≤ 1, across |y| = co . This side contains
+the entire exterior 0 < |y| < co and a collar on the far side of the bifurcation sphere. In the
+physical coordinates z = Lo c2o y/|y|2 the outer mass is 2co Lo = m. There is only one replacement
+end.
+    Each overlap has positive width and equality of the full data. The radial gluing gives a cylinder
+with the original angular labels, diffeomorphic to the removed part of the original end. One can
+keep x on the inside and arrange x = z sufficiently far out: prescribe the increasing radial maps
+on two disjoint terminal collars, taking the outer radius as large as necessary, and interpolate
+with positive derivative of the prescribed integral. This also preserves the selected asymptotic
+chart. The retained original region, compact joining regions and complete Schwarzschild end give
+complete data.
+
+Causal conclusion. The maximal Cauchy development exists in the stated regularity by [6,
+Theorem 1.1]. The open exterior portion of the initial slice is isometric to the entire right half of
+the time-symmetric Schwarzschild slice outside the bifurcation sphere. The Schwarzschild exterior
+is globally hyperbolic with this Cauchy surface: in the tortoise coordinate r∗ , causal curves have
+|dr∗ /dt| ≤ 1, with bounded angular speed on bounded r∗ intervals, so no inextendible one can
+stop at finite static time. The Cauchy domain-of-dependence theorem thus gives the exterior in
+the full maximal development. To clarify this use for an open subset of a Cauchy surface, one
+may identify the common development near that subset, then extend by Cauchy uniqueness in its
+causal domain. A detailed version of this step is given below. Retarded Schwarzschild coordinates
+yield a regular conformal end for all retarded times exactly as in Section 8, proving the claimed
+completeness.
+
+Justification of the exterior inclusion. For completeness one can build a Cauchy development
+containing the desired region before invoking maximality. In Kruskal coordinates (T, X, ω) the
+two-dimensional part of the Schwarzschild metric is a positive multiple of −dT 2 + dX 2 , the initial
+slice is T = 0 and the right half has X > 0. Choose a < b < 0 inside the exact collar. Take the
+Schwarzschild piece X > a + |T |, restricted to the regular Kruskal spacetime. It contains the
+whole right exterior. Causal curves towards T = 0 cannot leave across this side, since |dX/dT | ≤ 1.
+Nor can they hit a curvature singularity en route: the past singularity has T < 0 and the future
+singularity is spacelike to the future (on T 2 − X 2 = 1, the vertex of each causal cone points to
+larger T 2 − X 2 towards increasing positive T ). Equivalently on a segment with T > |X|, T 2 − X 2
+increases towards increasing T . Thus the slice is Cauchy in this piece, using compact angular
+sections and the causal speed bound on every compact regular (T, X) rectangle.
+    On the rest of the initial surface take a thin two-sided neighborhood in any Cauchy development.
+On a compact band containing [a, b] times the sphere this neighborhood can be identified with
+the Schwarzschild solution for small |T | by local geometric Cauchy uniqueness, since the data
+
+                                                 27
+agree on a larger open band. In this band use t = T and X as the radial label. Elsewhere use any
+transverse future timelike flow starting at the slice, equal to ∂T in the band, and its parameter t.
+The induced foliation has spacelike leaves near the slice. Keep |t| < d(x) with d a sufficiently small
+smooth positive function, constant on the band. Trim on the right in the band by X < b − |T |.
+This smaller piece is again Cauchy over its initial slice. Indeed choose the graphs t = ±d(x)
+spacelike, so a causal curve towards zero cannot exit there, nor across the trimmed edge by the
+same speed inequality. To make these choices globally, shrink the flow neighborhood so that the
+displacement in a complete auxiliary Riemannian metric of the development is less than one, and
+the flow is embedded with spacelike slices. The flow is injective because timelike integral curves
+meet the Cauchy surface only once. Choose d and |∇d| below continuous positive thresholds
+ensuring these properties and spacelikeness, by summing a locally finite smooth partition of unity
+times sufficiently small positive constants (on compact supports bound each term and gradient by
+2−i times the threshold minima, taking a single cutoff equal to one on the band). A curve cannot
+disappear at spatial infinity in the thin piece before crossing the slice: viewed in the original
+development it would have to have an endpoint by the Cauchy property. An endpoint forces
+the initial flow labels into a compact set by the displacement bound, properness of the complete
+auxiliary metric and closedness of the original Cauchy surface. Then the local boundary argument
+applies.
+    Identify precisely the common band a + |T | < X < b − |T |, |T | < d, taking d < (b − a)/4 there.
+This is Hausdorff since any convergent pair of identified points with both limits present has both
+strict side inequalities and |T | < d in the limits, and hence identified limits. In each piece a causal
+curve towards the initial slice cannot cross a missing side of that piece. Its sign of time before
+crossing is consistent on overlaps. Thus the combined initial surface is Cauchy, with exactly the
+required data. The maximal embedding statement [6, Proposition 3.2 and proof of Theorem 1.1]
+now gives the inclusion. This reasoning uses the exact collar across the bifurcation sphere, with no
+inference from a marginal surface alone.
+
+
+12     Maximal developments of the regular approximants
+There is a smooth local geometric uniqueness theorem at a vertex [3, Theorem 13.2]. Here the
+metric is only known to have finitely many derivatives and we need a global comparison. We give
+the collar argument explicitly.
+
+Class. Consider connected time-oriented globally hyperbolic interiors, vacuum of class Hspace,loc
+                                                                                                6
+
+in the sense of [6, Definition 2.1], with the initial cone attached as a closed past boundary. Require
+that the attached space be Hausdorff, second countable, that the marked exponential cone be
+embedded, and that each past-inextendible causal curve in the interior have a past endpoint on
+the cone. Near the cone require a C 6 Lorentzian metric in a C 7 atlas locally extendible with this
+regularity across the boundary, with the usual future side at the vertex. The continuation across
+the boundary need not be vacuum. The interior Sobolev requirement allows the maximal spacelike
+theorem to be used. At index six it gives at least C 4 regularity locally by the spatial Sobolev
+embeddings for the metric and its time derivatives. The construction of VC lies in this class. The
+finite cap solution is C 6 , the interior transition is a local isometry, and in the annular region the
+two metrics agree through seven derivatives in the common coordinates. Local extendibility at the
+new cone follows from the actual neighborhoods used to construct it. A fixed displaced cone has
+no accumulation on a compact set towards infinite parameter by the Schwarzschild end estimates.
+
+
+
+                                                  28
+Theorem 12 (MG). For marked affine cone data admitting a development in this class there
+exists a maximal one into which every such development embeds over the marked cone. It is unique
+up to isometry. Consequently the complete end of VC and SC belongs to this maximal development.
+
+Proof. Recovering the tangential connection. Compare two developments with identical
+conformal metrics on the marked cone. Write s for the vertex affine parameter and n for its
+unit direction. The induced metric γ agrees by Raychaudhuri. Thus X agrees, and z agrees by
+(2) since ϕ2 z → 0 at zero. The trace equation for T gives (ϕ2 δT )′ = 0 for the difference. Since
+T = −2/s + O(s) this forces equality. The difference of the trace-free parts then satisfies
+
+                         (δW )′ = 12 θ δW + (X,
+                                             b δW )γ,       (ϕ2 |δW |2 )′ = 0.
+
+For the second identity differentiate the inverse metrics and use (γ −1 δW )2 = |δW |2 Id/2. Since
+|W | = O(s) at zero, the full N agrees. Thus covariant differentiation along the cone in the frame
+of the two normals and the cut tangents agrees. Indeed the cut connection is that of γ, the normal
+parts are determined by X, N , and the remaining normal connection is z. Along L use affine
+parallelism of L and commutation with the generator-coordinate tangents.
+    Here and below the vertex estimates follow in coordinates with metric Minkowskian and
+zero Christoffels at the vertex. The exponential parametrization F (s, n) is s(1, n) + O(s3 ), with
+L = (1, n) + O(s2 ), s−1 dn F = (0, dn) + O(s2 ). The geodesic ODE has bounded derivatives in the
+initial direction through order three on a common interval. Its acceleration vanishes initially and
+the derivative of the acceleration is bounded with these angular derivatives by the differentiated
+ODE, since the connection is C 5 . Integration gives these estimates with up to three angular
+derivatives and the corresponding losses of a power of s per radial derivative through order two.
+The equations for the other future normal give L = (1, −n) + O(s2 ) by algebraic inversion with
+the normalized angular vectors, now with up to two angular derivatives. Thus γ = s2 (q0 + O(s2 )),
+N = −sq0 + O(s3 ) in angular coordinates, and z = O(s2 ), which proves the asserted limits.
+
+A common timelike gauge. Set E0 = (L + L)/2, Nr = (L − L)/2 on the cone. Apply the
+inverse positive square root of the Gram matrix to the three spacelike vectors
+
+                              ni Nr + s−1 dn F (∇q0 ni ),   i = 1, 2, 3,
+
+obtaining Ei . This is a common prescription in terms of the tangent metric and the two normals.
+Use proper time τ along the timelike geodesics starting with velocity E0 and parallel transport the
+frame. Set x = sn, t = s + τ . In these coordinates E0 = ∂t , and on the initial cone dt = −g(E0 , ·),
+since both sides agree on E0 , L and the cut tangents. The slices of t are spacelike in a sufficiently
+short neighborhood.
+    To check the axis, flow backwards by proper time s in a local extension first. At t = 0 the
+position is (0, x) + O(s3 ) and the velocity and frame are their constant vertex values plus O(s2 ).
+The same scaled polar bounds with two derivatives follow by integrating the timelike equations
+over length s with connection O(s), or by rescaling that interval to unit length and differentiating
+the integral equations. In the latter form the velocity and frame derivatives in the rescaled time
+have a factor s times a connection vanishing at s = 0. Every Cartesian derivative is a smooth
+angular combination of ∂s and s−1 ∂n on a finite polar atlas. Hence the position, velocity and
+frame at t = 0 are C 1,1 across x = 0, with bounded second derivatives off it and common limiting
+first derivatives there. The geodesic flow preserves this regularity on a short interval. This gives
+a C 1,1 chart near the tip with nonsingular Jacobian and at least C 3 regularity off the axis. The
+same construction on any compact annulus is regular for short time by transversality.
+
+                                                  29
+   Write Eaµ for the frame components, and Γiab = g(∇Ei Ea , Eb ), with Γ0ab = 0. Their values
+agree on the cone by the tangential connection just proved, since one can subtract an E0 multiple
+from any vector to make it tangent there. The frame components themselves are determined by
+the displayed coordinates at τ = 0, with Nr = L − E0 . For curvature, the differences vanish in
+the first pair of slots LA, AB with arbitrary remaining slots, by the curvature formula applied to
+two tangential derivatives. They vanish also in LL for tangent remaining pairs by pair symmetry.
+For the remaining pairs LA and LL, contract respectively Ric(L, A) = 0 and Ric(L, L) = 0. The
+sphere contractions involve a tangent pair after interchanging pairs, and the other nonzero null
+contraction is precisely the component sought with coefficient of magnitude 1/2. Only the purely
+incoming extreme components can be missing.
+
+A flux argument. In the first spacetime regard the differences of curvature components for each
+fixed last two frame indices as a two-form Fab in the first two indices. Put Z = (δE, δΓ, δR) with
+Euclidean component norms. On compact chart portions the Bianchi and contracted Bianchi
+equations imply
+                                    |∇a Fab | + |(dF )abc | ≤ C|Z|.
+Indeed in frame components the equations for each metric are the alternating derivative and
+contracted derivative of the curvature components, plus terms which are contractions of Γ with R.
+The latter differ by O(|Z|), as do terms from replacing a differentiating frame in the second solution
+by the first, since first derivatives of the second curvature components are bounded. Passing to the
+two-form covariant derivatives adds bounded connection terms linear in the difference. Likewise
+
+                                       |∂t δE| + |∂t δΓ| ≤ C|Z|
+
+by [∂t , Ei ] = −Γi0 a Ea and the curvature commutator ∂t Γiab = g(R(E0 , Ei )Ea , Eb ) − Γi0 j Γjab .
+    For each two-form use Qab = Fac Fb c − gab Fcd F cd /4. Its divergence is bounded by C|Z|2 by the
+product rule (the derivative terms combine to a contraction of F with dF and ∇a Fab ). Sum the
+future currents −Qa b E0b and add (|δE|2 + |δΓ|2 )E0a . The result is causal future or zero since in
+the orthonormal frame the two-form energy is half the sum of electric and magnetic squares and
+its spatial current is their cross product up to sign. The flux density across spacelike t slices is
+comparable to |Z|2 on compact sets, and the divergence is bounded by C|Z|2 . The incoming flux
+from the initial cone vanishes:
+
+                               Q(L, E0 ) = 12           + 18 FLL + 12 F12
+                                                X
+                                                     2        2        2
+                                                    FLA
+                                                A
+
+with 1, 2 an orthonormal screen basis. All these components and the transported differences are
+zero there. On a short solid cone, remove |x| < ϵ when integrating. All fields and the current
+are bounded so the added boundary flux is O(ϵ2 ), and the vertex gives no term. The divergence
+theorem and Gronwall now give zero energy on each slice. On a compact interval t0 ≤ t ≤ t1 away
+from zero extend this equality in a thin region 0 ≤ τ < he−K(t−t0 ) . Indeed every future causal
+direction satisfies dτ /dt ≥ −Cτ by the initial null cone and Lipschitz dependence of the normalized
+causal ellipsoid on the metric. On the upper boundary the defining function τ − he−K(t−t0 )
+increases along all such directions if K > C, so flux there can only leave. Choose h small for initial
+equality and chart existence. This proves equality in a collar of each finite part, by the same
+gauge. The isometry extends through the axis by continuity. It has C 7 regularity in the original
+charts: the a.e. Christoffel transformation equation for the C 1,1 isometry specifies all its second
+derivatives by continuous expressions in its first derivatives and the two connections. The weak
+equation thus gives C 2 regularity and iteration gives C 7 .
+
+                                                    30
+A common Cauchy surface. The timelike collars can be shrunk to an embedded common collar
+0 ≤ τ < δ(s) with no accumulation on compact sets as s → ∞. Indeed extend s continuously
+from the closed initial boundary in each attached space, using normality of a second countable
+metrizable manifold with the cone boundary. Shrink so the extensions differ from the label by less
+than one. Thus only overlapping intervals of bounded length need to be checked for injectivity,
+where compactness and the local inverse theorem suffice. One can choose a continuous positive
+minorant of all resulting bounds by a locally finite cover. In this collar, after shrinking again,
+
+                                           | ds/dt | ≤ 1 + C(s)τ
+
+for future causal curves, with C(s) ≥ 1 continuous. At the boundary the radial spatial vector
+at fixed t is Nr , orthogonal to the cut and unit. Varying the metric gives the estimate by local
+Lipschitz continuity, also a.e. through the axis, since ∇x |x| has norm one off it and s is absolutely
+continuous along the curves.
+    Take a smooth f > 0, f < δ/4, with 4(1 + C)f ≤ −f ′ ≤ 1 and f (s) = f (0) − s nearR zero. For
+instance choose a smooth K with K ′ ≥ 8(1 + C), K(0) = 0, and first use f∗ = e−K(s) s∞ a(r)dr
+for a smooth strictly positive a with sufficiently small tails. To enforce f∗ < δ/8, |f∗′ | < 1/2, bound
+a on each unit interval by 2−j−6 times the minimum of 1, δ, 1/(1 + K ′ ) over [0, jR+ 1] for interval
+index j. Such smooth positive minorants exist by a partition of unity. Then add s∞ ψη (1 + f∗′ ) dr
+with a cutoff ψη (r) between zero and one, equal to one near zero and vanishing beyond η. The
+adjustment increases −f ′ up to at most one, and changes f by at most η, so small η works by the
+strict margins near zero.
+    Along a future curve put z = τ /f (s). For 0 < z ≤ 5/4 we have
+
+                                        dz   1 − (1 + zf ′ ) ds/dt
+                                           =                       .
+                                        dt            f
+
+If 1 + zf ′ ≥ 0 this is at least z(−f ′ /f − C), and otherwise it is at least 1/(2f ), since |1 + zf ′ | ≤ 1/4
+then and Cτ ≤ 5/16. Thus z = 1 defines a strictly spacelike C 1 graph even at the axis, where
+t = s + f (s) is constant near zero. Approximate its defining function t − s − f (s) on 3/4 ≤ z ≤ 5/4
+in the fine C 1 topology in the common C 7 atlas, keeping the opposite signs on the two boundaries
+and the differential timelike and positive on E0 . This is possible by local smoothing and a partition
+of unity, taking errors and their products with the partition derivatives summably smaller than
+the local strict margins. The resulting C 7 spacelike graph Σ has induced data in Hloc         6 × H5 .
+                                                                                                        loc
+     Every inextendible causal curve begins with z → 0 by the past endpoint condition. It must
+cross the graph: below it there is no other interior boundary of the collar, bounded t would give a
+limit by bounded causal speeds on compact portions, and unbounded t is excluded by the displayed
+growth of z (the bound 1/(2f ) also has a positive lower bound since f decreases). It cannot cross
+back since the defining function increases near the graph and z cannot reenter across 5/4. The
+collar 0 < z < 5/4 is itself globally hyperbolic with this Cauchy graph by the same argument,
+using past monotonicity of t, z inside. This proves all the asserted Cauchy properties.
+
+Passage to the maximal spacelike development. Take the maximal development M of Σ
+by [6, Theorem 1.1, Proposition 3.2 and §3.2] with s = 6 > 3/2 + 1. Those statements give an
+embedding of the original interior over Σ, extending its local geometric Cauchy identification. An
+embedding over a common Cauchy surface has causally convex image. Indeed an inextendible
+curve of M through an image point has a component in the image inextendible there, hence
+meeting the common Cauchy surface. All such components must coincide by unique crossing.
+
+
+                                                     31
+Keep the original past of Σ and all of its future in M , reattaching the initial boundary. This open
+interior has Σ Cauchy and the required past endpoints.
+    For any competing development choose a common graph Σ′ by the preceding construction,
+strictly below Σ in the original collar. It is Cauchy also in M , by restricting each inextendible
+curve through Σ to the original image. Moreover M is maximal over Σ′ : in a further Cauchy
+extension over Σ′ the same restriction argument makes Σ Cauchy, contradicting maximality over Σ.
+Use Proposition 3.2 of [6] with the common globally hyperbolic collar of Σ′ and its identification
+into M . The image of Σ′ is acausal there by the Cauchy property. This embeds the competitor
+into M , fixing the collar down to the marked cone. Its past of Σ′ is in this collar. Between the
+two graphs its image lies in the retained region by causal convexity and the Cauchy property of Σ,
+and above Σ the entire future was retained. This proves the universal embedding. Applying it in
+both directions gives uniqueness, since an isometry fixing an open collar on a connected manifold
+is the identity by continuation through normal neighborhoods.
+
+
+References
+ [1] X. An and J. Luk. Trapped surfaces in vacuum arising dynamically from mild incoming
+     radiation. arXiv:1409.6270v2.
+
+ [2] X. An and S. Wu. Naked singularities beyond spherical symmetry. Instability of κ-self-similar
+     solutions via an iteration scheme. arXiv:2609.04723v1.
+
+ [3] Y. Choquet-Bruhat, P. T. Chruściel and J. M. Martín-García. The Cauchy problem on a
+     characteristic cone for the Einstein equations in arbitrary dimensions. arXiv:1006.4467v1.
+
+ [4] D. Christodoulou. The instability of naked singularities in the gravitational collapse of a
+     scalar field. Ann. of Math. 149 (1999), 183–217. arXiv:math/9901147v1.
+
+ [5] D. Christodoulou. The formation of black holes in general relativity. arXiv:0805.3880v1.
+
+ [6] P. T. Chruściel. On maximal globally hyperbolic vacuum space-times. arXiv:1112.5779v2.
+
+ [7] S. Czimek. Characteristic gluing to extremal Kerr horizons and the third law of black hole
+     thermodynamics in vacuum. arXiv:2610.35836v1.
+
+ [8] S. Czimek and I. Rodnianski. Obstruction-free gluing for the Einstein equations.
+     arXiv:2210.09663v1.
+
+ [9] M. Dafermos, G. Holzegel and I. Rodnianski. The linear stability of the Schwarzschild solution
+     to gravitational perturbations. arXiv:1601.06467v1.
+
+[10] T. J. R. Hughes, T. Kato and J. E. Marsden. Well-posed quasi-linear second-order hyperbolic
+     systems with applications to nonlinear elastodynamics and general relativity. Arch. Rational
+     Mech. Anal. 63 (1977), 273–294.
+
+[11] C. Kehle and R. Unger. Event horizon gluing and black hole formation in vacuum. The very
+     slowly rotating case. arXiv:2304.08455v1.
+
+[12] S. Klainerman, J. Luk and I. Rodnianski. A fully anisotropic mechanism for formation of
+     trapped surfaces in vacuum. arXiv:1302.5951v2.
+
+
+                                                32
+[13] J. Luk. On the local existence for the characteristic initial value problem in general relativity.
+     arXiv:1107.0898v1.
+
+[14] Y. Mao, S.-J. Oh and Z. Tao. Initial data gluing in the asymptotically flat regime via solution
+     operators with prescribed support properties. arXiv:2308.13031v1.
+
+[15] I. Rodnianski and Y. Shlapentokh-Rothman. Naked singularities for the Einstein vacuum
+     equations. The exterior solution. arXiv:1912.08478v2.
+
+[16] R. Sansom. The C 3 -null gluing problem. Linear and nonlinear analysis. arXiv:2408.10859v1.
+
+[17] Y. Shlapentokh-Rothman. Naked singularities for the Einstein vacuum equations. The interior
+     solution. arXiv:2204.09891v1.
+
+[18] Y. Shlapentokh-Rothman. Twisted self-similarity and the Einstein vacuum equations.
+     arXiv:2205.11715v2.
+
+[19] Y. Shlapentokh-Rothman. Weak cosmic censorship, trapped surfaces, and naked sin-
+     gularities for the Einstein vacuum equations. C. R. Mécanique 353 (2025), 379–410.
+     doi:10.5802/crmeca.284.
+
+[20] J. Szeftel. Kerr stability in the full subextremal range. arXiv:2609.40068v2.
+
+[21] W. Zheng. Nonlinear stability of continuously self-similar naked singularities for the Einstein-
+     scalar field equations I. Main results. arXiv:2605.16235v1.
+
+[22] Y. Zhou. Trapping the vacuum naked singularity. Instability of a class of Rodnianski–
+     Shlapentokh-Rothman solutions under anisotropic outgoing perturbations. AI-assisted
+     manuscript, repository snapshot 638225c.
+
+
+
+
+                                                  33
+

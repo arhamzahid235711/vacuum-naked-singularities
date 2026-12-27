@@ -1,0 +1,82 @@
+## GC-010e. Closing the angular estimates
+
+Two elementary consequences of (19) will be used repeatedly. On any fixed \(\tau\), for \(0\le i\le3\),
+\[
+ \int_0^\lambda x^{-2\kappa}a_i(\tau,x)\,dx
+ \le C e\,\lambda^{(1+\alpha_i)/2-\kappa}.                    \tag{20}
+\]
+On any \(D\)-characteristic ending at \((\tau_*,\lambda_*)\), for \(\beta+.01<\alpha_i/2\),
+\[
+ \int_0^{\tau_*}\exp(\beta(\tau_*-t))\,a_{i+1}(t,\Lambda(t))\,dt
+ \le C_\beta e\,\lambda_*^{\alpha_i/2}.                       \tag{21}
+\]
+These follow by Cauchy's inequality and the powers of \(\Lambda(t)\). They hold for the full sphere norms. Angular transport by \(B\) on a characteristic costs at most \(\exp(C_M\sup |B|\,|\Delta\tau|)\) in those norms by integration by parts and the usual commutator product estimate. The same estimate holds with a matrix term bounded in \(H^M\) after adding its bound to the exponent.
+
+First integrate (5), (8) in \(\lambda\). For \(X-X_*\) one integrates \(-mX^2-m f'_0-(m-\Omega_*^2) A_*\), with zero difference at the incoming trace. The integrand except for \(f'_0\) is bounded by \(C\lambda^{-.06}\), and (20) gives
+\[
+ |X-X_*|\le C\lambda^{.94}+C e\lambda^{.65-\kappa}.
+\]
+The \(U,B\) equations therefore have increments \(O(\lambda^{.98})\). The equations for \(\eta,\mathfrak a\) have increments bounded by \(C\lambda^{.97}+Ce\lambda^{.90-\kappa}\), using \(p=p_*+f'_1\) in (20). For \(P,\mathfrak c\) the curvature input is \(R\), giving increments \(O(\lambda^{.98})\). More precisely,
+\[
+ |P-P_0-P_1|+|\mathfrak c-\mathfrak c_0-\mathfrak c_1|+
+ |B-B_0-B_1|\le C\lambda^{1.20}.                              \tag{22}
+\]
+For this refinement subtract the frozen integrands. Each algebraic coefficient error gains at least \(\lambda^{.67}\) from (16) in these three equations, including \(\mathfrak a(VB)\). The \(f'_2\) integral gains \(\lambda^{1.25-\kappa}\) by (20).
+
+Next,
+\[
+ D_B\log(W/W_0)=-2(P-P_0)-(B-B_0)\log W_0
+\]
+with \(B-B_0\) acting as a vector field. Its data vanish at \(\tau=0\). Angular transport with growth exponent at most \(.02\) gives \(O(\lambda^{.98})\). In the \(\bar\eta-\bar\eta_0\) equation the coefficient on this difference is \(-I-Y\) plus small drift and rotation terms. The remaining sources have norm bounded by \(a_3+C\lambda^{.83}\), using (16) and stationarity. Thus (21) with \(i=2,\ \beta=.02\) and (13) give a bound \(C\lambda^{.83}+Ce\lambda^{.75}\).
+
+Finally use (15) and subtract the incoming equation for \(Y_0+Y_1\). The linearization in \(Y\) of \(-Y-Y^2-4PY\) at \((-I,0)\) is the identity, with the positive sign. Under (16) the top-order growth exponent is bounded by \(1.02\) by smallness of \(a_0,d\) and the angular transport estimate. All terms independent of \(Y-Y_0-Y_1\) are bounded by \(a_4+C\lambda^{1.20}\) by (15), (22). In the drift difference \(B-B_0-B_1\) the differentiated field is the known \(Y_0+Y_1\). By (13), (21) with \(i=3,\ \beta=1.02\), and \(\alpha_3/2=1.125\),
+\[
+ |Y-Y_0-Y_1|\le C\lambda^{1.20}+Ce\lambda^{1.125}.
+\]
+This is why the first-order subtraction of both \(F\) and \(Y\) is useful. A direct estimate of \(Y-Y_0\) by the same incoming equation would meet the growing rate one with a source of only first order.
+
+All bounds improve (16), with a strict margin after choosing the upper strip width small. Continuity on each finite \(\tau\) interval is legitimate by the strict-start estimates and the finite-strip bounds, which control the \(\lambda\downarrow0\) endpoints uniformly on that interval. Hence (19) and (16) hold on the full singular strip.
+
+### Smallness relative to the full flat fields
+
+Write \(G^\circ\) for a flat field in the chosen frame, e.g.
+\[
+ U^\circ=X^\circ=(1+\lambda)^{-1}I,\quad Y^\circ=-(1+\lambda)^{-1}I,\quad
+ W^\circ=1,\quad B^\circ=\mathfrak a^\circ=\mathfrak c^\circ=P^\circ=0.
+\]
+The finite-\(\lambda\) flat corrections in (16) need not be small in \(d\). We explain why \emph{the differences from the full flat fields} are small.
+
+First consider the regular curvature components. Integrating the \(V\) column of (10) for the residuals in \(H^{M-1}\), the derivative terms are estimated by (20), including the derivative of \(f'_3\) in \(V f'_4\). The nonderivative terms are given by (17), (18). For example the smallest power in \(Vp\) after integration is \(1-.39=.61\), and (20) on \(f'_0\) gives the larger power \(.65-\kappa\). The \(V R\) equation also has a term containing \(f'_0\). The \(VQ\) equation has \(f'_1\) and \(\nabla f'_2\), gaining \(.90-\kappa\) and \(1.25-\kappa\), respectively. In \(VF\) the diagonal coefficient is integrable, so ordinary integration with an integrating factor suffices. We obtain, writing subscripts for reduced angular orders,
+\[
+ |f'_1|_{M-1}+|f'_2|_{M-1}\lesssim e\lambda^{.58},\qquad
+ |f'_3|_{M-1}+|f'_4|_{M-1}\lesssim e\lambda^{.84}.
+\]
+In \(DA\) the diagonal damping is at least \(.95\), including the small drift and coefficient commutators at order \(M-2\). Estimate the angular derivative of \(f'_1\) by the preceding bound, and use (13), (18) on the incoming characteristic. This yields
+\[
+ |A-A_*|_{M-2}\lesssim e\lambda^{-.10}.                      \tag{23}
+\]
+In particular the total \(p,R,Q,F\) are \(O(e\lambda^{-.002})\) and \(A_*\) is the only nonintegrable leading field in the \(V\) direction.
+
+For completeness a convenient way to compare the remaining variables to the flat solution avoids any backwards growth issue for \(Y\). In the lower-order estimates we have spare angular derivatives. Use the \(VY\) equation (6), rather than the incoming one. More explicitly \(X-X^\circ-H_*\) has initial trace \((C_0-2)I/2\), and its \(V\) source is
+\[
+ -m(X^2-(X^\circ)^2)-(m-1)(X^\circ)^2-m f'_0-(m-\Omega_*^2)A_* .
+\]
+The factor \(W-W_0\) in the last term makes it \(O(d\lambda^{-.05})\). To control \(m-1\) and both torsions at the same time, work first at order \(M-2\) with the group
+\[
+ \eta-\eta_0,\quad\bar\eta-\bar\eta_0,\quad
+ P-P_0,\quad B-B_0,\quad \mathfrak c-\mathfrak c_0,\quad W-W_0 .
+\]
+Except for the incoming \(\bar\eta\) equation, all \(V\) sources for the first five fields are bounded by \(C\lambda^{-.02}\) times the sum of \(e\) and the group norms. This uses bounded \(U,\mathfrak a\), the weak power bound on \(X\), and \(\mathfrak a(VB)\) in (8). The \(D_B\) source for \(\log(W/W_0)\) uses \(P-P_0,B-B_0\) as above. In the incoming equation for \(\bar\eta-\bar\eta_0\) the source is bounded by
+\[
+ C\left(e\lambda^{.84}+|\eta-\eta_0|_{M-2}
+       +d(\lambda^{.99}+|\mathfrak c-\mathfrak c_0|_{M-2}+|B-B_0|_{M-2})\right),
+\]
+using (16). Let \(L\) be the supremum of the group norms divided by \(\lambda^{.60}\) on a finite interval. The outgoing integrals are at most \(C(e+a_0^{.60}L)\lambda^{.98}\). Substituting these bounds into the two incoming equations, with their initial bounds and growth at most \(.02\), gives \(L\le C e+C a_0^{.60}L\) after increasing \(C\) independently of \(a_0,d\). Thus \(L\lesssim e\). In particular \(|m-1|_{M-2}\lesssim e\lambda^{-.002}\). Integrate the displayed \(X\) equation using (23), Gronwall with integrable coefficients and (4). Then integrate \(VU,V\mathfrak a\) and finally \(VY\) at order \(M-3\), paying one angular derivative on \(\bar\eta\). This proves
+\[
+ |X-X^\circ|_{M-3}\lesssim e\lambda^{-.01},\qquad
+ |G-G^\circ|_{M-3}\lesssim e
+ \quad\text{for }G=U,Y,\eta,\bar\eta,\mathfrak a,\mathfrak c,P,B,W. \tag{24}
+\]
+The same integrations give \(O(e\lambda^{.55})\) for the differences of the increments of these latter fields from their flat increments. For \(X-X^\circ-H_*\) the gain on the increment after subtracting the corner value is \(O(e\lambda^{.80})\). These are lower-order statements only.
+
+

@@ -1,0 +1,167 @@
+ti:"characteristic gluing" evidence/aq0.xml
+2612.41294v1 A Sharp Threshold for Extremal Characteristic Gluing Junwoo Lee
+2610.35836v1 Characteristic gluing to extremal Kerr horizons and the third law of black hole thermodynamics in vacuum Stefan Czimek
+2609.22518v1 Flexible numerical characteristic gluing to extremal Reissner-Nordström black holes Junwoo Lee
+2407.03903v2 Characteristic Gluing with $Λ$: III. High-differentiability nonlinear gluing Piotr T. Chruściel, Wan Cong, Finnian Gray
+2401.04442v2 Characteristic Gluing with $Λ$: II. Linearised equations in higher dimensions Wan Cong, Piotr T. Chruściel, Finnian Gray
+2212.10052v3 Characteristic Gluing with $Λ$ 1. Linearised Einstein equations on four-dimensional spacetimes Piotr T. Chruściel, Wan Cong
+2107.02456v1 Characteristic gluing to the Kerr family and application to spacelike gluing Stefanos Aretakis, Stefan Czimek, Igor Rodnianski
+2107.02449v1 The characteristic gluing problem for the Einstein vacuum equations. Linear and non-linear analysis Stefanos Aretakis, Stefan Czimek, Igor Rodnianski
+2107.02441v1 The characteristic gluing problem for the Einstein equations and applications Stefanos Aretakis, Stefan Czimek, Igor Rodnianski
+1310.1365v1 The characteristic gluing problem and conservation laws for the wave equation on null hypersurfaces Stefanos Aretakis
+ti:"null gluing" evidence/aq1.xml
+2408.10859v1 The $C^3$-null gluing problem: linear and nonlinear analysis Robert Sansom
+ti:"event horizon gluing" evidence/aq2.xml
+2304.08455v1 Event horizon gluing and black hole formation in vacuum: the very slowly rotating case Christoph Kehle, Ryan Unger
+all:"vacuum naked singularities" evidence/aq3.xml
+ti:"naked singularities" AND (cat:math.AP OR cat:gr-qc) evidence/aq4.xml
+2610.24000v1 Dressing a naked singularity with zero-point length Kimet Jusufi, Francisco S. N. Lobo
+2610.00640v1 Naked Singularities and Black Hole Thermodynamics from Shadows and Photon Rings in the Quantum Oppenheimer-Snyder Model Jose Miguel Ladino, Anuar Idrissov, Carlos E. Romero-Figueroa, Hernando Quevedo
+2609.33168v1 A construction of charged naked singularities for the Einstein--Maxwell-charged scalar field equations in 3+1 dimensions Weihao Zheng
+2609.23357v1 Instability of naked singularities of perfect fluid under $C^{1,α}$ gravitational perturbations Junbin Li, Tingting Li, Xi-Ping Zhu
+2609.20626v1 On the Extended Kerr-Newman-Bertotti-Robinson Spacetime: Two Black Holes and a Naked Singularity in Bertotti-Robinson Universe Yu-Sen Zhou, Wen-Tao Fu, Li-Ming Cao, Rong-Gen Cai
+2609.15107v1 Interior gravitational perturbations to naked singularities of a scalar field Junbin Li, Tingting Li
+2609.04723v1 Naked Singularities beyond Spherical Symmetry: Instability of $κ$-Self-Similar Solutions via an Iteration Scheme Xinliang An, Shengrong Wu
+2608.11456v2 Investigation of Circular Photon Orbits in Naked Singularity Spacetimes from a Geometric Method Qing-Rong Xie, Chen-Kai Qiao
+2607.07134v1 Naked Singularities beyond Spherical Symmetry: Singular Inner Cauchy Horizons for the Einstein-Scalar Field System Xinliang An, Shengrong Wu
+2606.27877v1 Comparing accretion disk profiles of Bogush-Galt'sov naked singularity and Kerr black hole R. Kh. Karimov, R. N. Izmailov, A. A. Potapov, K. K. Nandi
+2606.17135v2 Quantum fate of the Choptuik naked singularity Chih-Hung Wu
+2605.29974v1 Light rings and optical appearances of naked singularities, solitons, and black holes in beyond Horndeski gravity Hyat Huang, Jutta Kunz, Rashmi Uniyal, Xiao Qian Wang
+2605.29049v1 Shadows of naked singularities and superspinars related to the revisited Kerr-de Sitter spacetimes Daniel Charbulák, Zdeněk Stuchlík
+2605.16235v1 Nonlinear stability of continuously self-similar naked singularities for the Einstein-scalar field equations I: main results Weihao Zheng
+2605.16095v1 Nonlinear stability of continuously self-similar naked singularities for the Einstein-scalar field equations II: linearized stability Jaydeep Singh, Weihao Zheng
+2605.10587v1 Astrons: Reissner-Nordström Primordial Naked Singularities Claudio Corianò, Paul H. Frampton, Leonardo Torcellini
+2604.17269v1 Quasinormal modes of the generalized JMN naked singularity using exact WKB analysis Aryansh Saxena, Suresh C. Jaryal, K. K. Sharma
+2603.20676v2 Generalized JMN Naked Singularity Models Jay Verma Trivedi, Pankaj S. Joshi
+2603.20282v1 Degeneracy in Accretion Disk Spectra from Naked Singularities and Kerr Black Holes: Application to the AGN MCG-06-30-15 Vishva Patel, Sayantan Bhattacharya, Sudip Bhattacharyya, Pankaj S. Joshi
+2603.10727v1 Energy extraction-driven instability and horizon formation in Kerr-Newman naked singularities and their limiting cases Vishva Patel
+2602.18972v5 Inertial Frame Dragging as a Probe to Differentiate Kerr-Newman Naked Singularities from Black Holes Arindam Kumar Chatterjee, Parthapratim Pradhan
+2512.03896v1 Shadow geometry of Kerr MOG naked singularity and analysis of accretion disk luminosity Saira Yasmin, Mubasher Jamil
+2512.00890v3 Asymptotic charges of a quadrupolar naked singularity Edgar Gasperin, Mariem Magdy
+2511.21499v1 The relativistic tidal tensor: general solutions for stationary axisymmetric spacetimes and the Hills mass of naked singularities Wenkang Xin, Andrew Mummery
+2511.20756v1 High-Order Photon Rings around Kerr Naked Singularities Hina Suzuki, Yosuke Mizuno, Akhil Uniyal, Indu Kalpa Dihingia, Tintin Nguyen, Chi-kwan Chan
+2511.01478v2 The images of Brans-Dicke-Kerr type naked singularities Fen Long, Weike Deng, Xin Qin, Songbai Chen, Jiliang Jing
+2510.10043v1 Accretion onto Reissner-Nordström naked singularities Tomasz Krajewski, Włodek Kluźniak
+2509.26108v3 Tidal disruption of a neutron star near naked singularity Ashok B. Joshi, Pankaj S. Joshi, Sudip Bhattacharyya
+2509.24114v2 Scattering of massive particles from black holes and naked singularities Angelos Karakonstantakis, Włodek Kluźniak, Maciek Wielgus
+2509.03587v3 Quantum Critical Collapse Abhors a Naked Singularity Marija Tomašević, Chih-Hung Wu
+2508.07655v1 Interior instability of naked singularities of a scalar field Junbin Li
+2508.01820v2 The space-time structure of an untouchable naked singularity in superstrings theory Leonel Bixano, Tonatiuh Matos
+2507.09677v1 Penrose hypothesis and instability of naked singularities in static spherically symmetric systems with scalar fields A. V. Tugay, V. I. Zhdanov, Yu. V. Taistra
+2506.22761v1 Spontaneous genesis of naked singularities through quantum-gravitational processes: conclusive evidence for violation of cosmic censorship Yang Huang, Hongsheng Zhang
+2506.18080v1 Two-sided NED black-hole, naked-singularity, and soliton solutions Mustapha Azreg-Aïnou
+2505.23204v2 Shadows of naked singularity in Brans-Dicke gravity Prajwal Hassan Puttasiddappa, Davi C Rodrigues, David F Mota
+2505.20766v1 Scalar perturbations to naked singularities of perfect fluid Junbin Li, Xi-Ping Zhu
+2505.20360v1 Spontaneous ghostification: how a dying black hole comes back as a naked singularity Alfio Bonanno, Samuele Silveravalle
+2505.13214v1 Observational Signatures of Janis-Newman-Winicour Strongly Naked Singularity Zeqian Zhang
+2505.06443v1 Spin precession frequencies of a test gyroscope around a naked singularity and quasi-periodic oscillations Tehreem Zahra, Mubasher Jamil, Mustapha Azreg-Aïnou
+2504.01653v2 Quasinormal Modes and Stability Analysis of the JMN-1 Naked Singularity Akshat Pathrikar, Parth Bambhaniya, Pankaj S. Joshi, Elisabete M. de Gouveia Dal Pino
+2504.00355v3 Strong gravitational lensing by a Reissner-Nordström naked singularity with a marginally unstable photon sphere Tadashi Sasaki
+2503.18028v1 Accretion disk luminosity around rotating naked singularities Yergali Kurmanov, Kuantay Boshkayev, Talgar Konysbayev, Marco Muccino, Orlando Luongo, Ainur Urazalina, Anar Dalelkhankyzy, Farida Belissarova, Madina Alimkulova
+2503.13532v1 Distinguishing Between Dark Matter-Black Hole Systems and Naked Singularities via Quasi-Periodic Oscillations Zheng Ma, Meirong Tang, Zhaoyi Xu
+2502.10133v2 Test fields and naked singularities: is the second law the cosmic censor? Si-Jiang Yang, Zheng-Quan Cui, Shao-Wen Wei, Yu-Xiao Liu
+2502.03082v1 Periodic orbits of neutral test particles in Reissner-Nordström naked singularities Zoe C S Chan, Yen-Kheng Lim
+2501.14695v2 On Formation of Primordial Naked Singularities  Koushiki, Pankaj S. Joshi, Sudip Bhattacharyya
+2501.05306v2 Shedding Light on Naked Singularities Franco Fiorini, Santiago Hernandez, Juan Manuel Paez
+2412.09540v1 Discretely self-similar exterior-naked singularities for the Einstein-scalar field system Serban Cicortas, Christoph Kehle
+2412.00976v1 Black holes and naked singularities in four dimensional (A)dS Chamseddine gravity B. Cvetković, D. Simić
+2410.13406v1 Distinguishability of a naked singularity from a black hole in dynamics and radiative signatures Indu K. Dihingia, Akhil Uniyal, Yosuke Mizuno
+2409.18520v2 Removing naked singularities in static axially symmetric spacetimes by patching with the flat spacetimes Daiki Saito, Daisuke Yoshida
+2409.09802v2 Photon Ring Dimming as a Signature of Photon-Axion Conversion in Janis-Newman-Winicour Naked Singularity Ayush Hazarika, Premachand Mahapatra, Subhadip Sau
+2408.08359v1 Outflows from naked singularities, infall through the black hole horizon: hydrodynamic simulations of accretion in the Reissner-Nordström space-time Włodek Kluźniak, Tomasz Krajewski
+2408.03016v1 Can a naked singularity be formed during the gravitational collapse of a Janis-Newman-Winicour solution? Xiao Yan Chew, Il Gyeong Choi, Hyuk Jung Kim, Dong-han Yeom
+2407.14184v3 From the Janis-Newman-Winicour naked singularities to Einstein-Maxwell phantom wormholes Changjun Gao, Jianhui Qiu
+2407.11535v1 Tidal Disruption of Stars by Supermassive Black Holes and Naked Singularities with Scalar Hair Eduardo Andre, Alexander Tsirulev
+2406.05181v2 Cosmic Censorship in Sgr A* and M87*: Observationally Excluding Naked Singularities Avery E. Broderick, Kiana Salehi
+2405.08758v2 Low Mass Naked Singularities from Dark Core Collapse Chandrachur Chakraborty, Sudip Bhattacharyya, Pankaj S. Joshi
+2404.16254v2 Standing wave in perturbed anti-de Sitter spacetimes with a naked singularity Kai Lin, Wei-Liang Qian
+2404.02940v6 Tipler Naked Singularities in $N$ Dimensions Kharanshu N. Solanki, Karim Mosani, Omkar Deshpande, Pankaj S. Joshi
+2402.07512v1 Naked singularities and black hole Killing horizons Daniela Pugliese, Hernando Quevedo
+2402.02069v2 Particle motion and tidal force in a non-vacuum-charged naked singularity Divyesh P. Viththani, Ashok B. Joshi, Tapobroto Bhanja, Pankaj S. Joshi
+2402.00062v1 High regularity waves on self-similar naked singularity interiors: decay and the role of blue-shift Jaydeep Singh
+2401.14092v1 Observing naked singularities by the present and next-generation Event Horizon Telescope Valentin Deliyski, Galin Gyulchev, Petya Nedkova, Stoytcho Yazadjiev
+2401.14431v3 Primordial naked singularities Pankaj S. Joshi, Sudip Bhattacharyya
+2401.10771v2 Study of Orbital Dynamics in Singular and Regular Naked Singularity Space-times Avisikta Ghosh
+2401.10565v1 Reflecting on naked singularities: iron line fitting as a probe of the cosmic censorship conjecture Andrew Mummery, Adam Ingram
+2401.08462v3 Near- and sub-solar-mass naked singularities and black holes from transmutation of white dwarfs Chandrachur Chakraborty, Sudip Bhattacharyya
+2401.02003v1 Naked Singularity Censoring with Anisotropic Apparent Horizon Xinliang An
+2312.01827v2 Equilibrium tori orbiting Reissner-Nordström naked singularities Ruchi Mishra, Włodek Kluźniak
+2311.08930v3 Dynamical Photon Spheres in Charged Black Holes and Naked Singularities Yaghoub Heydarzade, Vitalii Vertogradov
+2311.06653v1 The $\textit{q}$-metric naked singularity: A viable explanation for the nature of the central object in the Milky Way F. D. Lora-Clavijo, G. D. Prada-Méndez, L. M. Becerra, E. A. Becerra-Vergara
+2309.04157v2 Observations of Orbiting Hot Spots around Naked Singularities Yiqian Chen, Peng Wang, Haitang Yang
+2309.00905v2 Gravitational Lensing by Transparent Janis-Newman-Winicour Naked Singularities Deyou Chen, Yiqian Chen, Peng Wang, Tianshu Wu, Houwen Wu
+2308.09174v1 Synchrotron emitting Komissarov torus around naked singularities German D. Prada-Méndez, F. D. Lora-Clavijo, J. M. Velásquez-Cadavid
+2307.16748v5 The ring-shaped shadow of rotating naked singularity with a complete photon sphere Mingzhi Wang, Guanghai Guo, Pengfei Yan, Songbai Chen, Jiliang Jing
+2307.08292v3 Probing naked singularities in the charged and uncharged $γ$-metrics with quantum wave packets Ozay Gurtug, Mustafa Halilsoy, Mert Mangut
+2307.04295v2 Quasi-normal modes of naked singularities in presence of non-linear scalar fields O. S. Stashko, O. V. Savchuk, V. I. Zhdanov
+2305.17411v1 Gravitational Lensing by Born-Infeld Naked Singularities Yiqian Chen, Peng Wang, Houwen Wu, Haitang Yang
+all:"twisted self-similar" evidence/aq5.xml
+2205.11715v2 Twisted Self-Similarity and the Einstein Vacuum Equations Yakov Shlapentokh-Rothman
+1101.0834v2 The X-Ray Polarization Signature of Quiescent Magnetars: Effect of Magnetospheric Scattering and Vacuum Polarization Rodrigo Fernández, Shane W. Davis
+all:"Kerr stability" AND cat:math.AP evidence/aq6.xml
+2609.40315v2 Teukolsky equations in perturbations of Kerr Jérémie Szeftel
+2609.40068v2 Kerr stability in the full subextremal range Jérémie Szeftel
+2603.23437v2 Energy-Morawetz estimates for Teukolsky equations in perturbations of Kerr Siyuan Ma, Jérémie Szeftel
+2505.11399v1 On Kerr black hole formation with complete apparent horizon and a new approach toward Penrose inequality Xinliang An, Taoran He
+2412.20119v1 A canonical foliation on null infinity in perturbations of Kerr Sergiu Klainerman, Dawei Shen, Jingbo Wan
+2410.02341v2 Energy-Morawetz estimates for the wave equation in perturbations of Kerr Siyuan Ma, Jérémie Szeftel
+2405.02071v2 Spacelike initial data for black hole stability Allen Juntao Fang, Jérémie Szeftel, Arthur Touati
+2303.12758v2 Kerr stability in external regions Dawei Shen
+2104.11857v1 Kerr stability for small angular momentum Sergiu Klainerman, Jeremie Szeftel
+2009.03704v1 Construction of Cauchy data for the dynamical formation of apparent horizons and the Penrose Inequality Nikolaos Athanasiou, Martin Lesourd
+all:"gluing" AND au:"Unger" evidence/aq7.xml
+2304.08455v1 Event horizon gluing and black hole formation in vacuum: the very slowly rotating case Christoph Kehle, Ryan Unger
+2211.15742v2 Gravitational collapse to extremal black holes and the third law of black hole thermodynamics Christoph Kehle, Ryan Unger
+all:"Einstein" AND all:"gluing" AND cat:math.AP evidence/aq8.xml
+2612.41294v1 A Sharp Threshold for Extremal Characteristic Gluing Junwoo Lee
+2611.34542v1 Gravitational collapse to extremal black holes with $Λ>0$: counterexamples to the third law without charge Mónica Tapia del Moral
+2610.35836v1 Characteristic gluing to extremal Kerr horizons and the third law of black hole thermodynamics in vacuum Stefan Czimek
+2610.10425v2 Compact toric Einstein four-manifolds Mingyang Li, Song Sun
+2607.28599v1 Harmonic, radial, and shell stability of the weighted Einstein constraints on the sphere at infinity Bruno Le Floch, Philippe G. LeFloch
+2607.18989v1 Diffeological non-Abelian Hodge theory: relative harmonic metrics and deformation theory Mahmud Azam, Steven Rayan
+2602.15786v1 Timelike bounce hypersurfaces in charged null dust collapse David Bick
+2512.22704v1 Solving the constraint equation for general free data Xuantao Chen, Sergiu Klainerman
+2510.07431v2 Asymptotically flat black holes with a singular Cauchy horizon and a spacelike singularity Maxime Van de Moortel
+2506.16117v1 Formation of multiple Black Holes from Cauchy data Dawei Shen, Jingbo Wan
+2504.08869v1 Gluing charged black holes into de Sitter space Markus Verlemann
+2408.10859v1 The $C^3$-null gluing problem: linear and nonlinear analysis Robert Sansom
+2408.06715v1 Gluing small black holes along timelike geodesics III: construction of true solutions and extreme mass ratio mergers Peter Hintz
+2408.06712v1 Gluing small black holes along timelike geodesics II: uniform analysis on glued spacetimes Peter Hintz
+2402.17598v2 Optimal shielding for Einstein gravity Bruno Le Floch, Philippe G. LeFloch
+2312.17706v2 Optimal localization for the Einstein constraints Bruno Le Floch, Philippe G. LeFloch
+2306.07409v2 Gluing small black holes along timelike geodesics I: formal solution Peter Hintz
+2304.08455v1 Event horizon gluing and black hole formation in vacuum: the very slowly rotating case Christoph Kehle, Ryan Unger
+2301.08238v1 Multi-localized time-symmetric initial data for the Einstein vacuum equations John Anderson, Justin Corvino, Federico Pasqualotto
+2212.10052v3 Characteristic Gluing with $Λ$ 1. Linearised Einstein equations on four-dimensional spacetimes Piotr T. Chruściel, Wan Cong
+2211.15742v2 Gravitational collapse to extremal black holes and the third law of black hole thermodynamics Christoph Kehle, Ryan Unger
+2210.09663v1 Obstruction-free gluing for the Einstein equations Stefan Czimek, Igor Rodnianski
+2204.09891v1 Naked Singularities for the Einstein Vacuum Equations: The Interior Solution Yakov Shlapentokh-Rothman
+2107.02456v1 Characteristic gluing to the Kerr family and application to spacelike gluing Stefanos Aretakis, Stefan Czimek, Igor Rodnianski
+2107.02449v1 The characteristic gluing problem for the Einstein vacuum equations. Linear and non-linear analysis Stefanos Aretakis, Stefan Czimek, Igor Rodnianski
+2107.02441v1 The characteristic gluing problem for the Einstein equations and applications Stefanos Aretakis, Stefan Czimek, Igor Rodnianski
+2005.01249v1 A construction of collapsing spacetimes in vacuum Junbin Li, He Mei
+2001.10401v1 Black hole gluing in de Sitter space Peter Hintz
+1407.4766v2 Localizing solutions of the Einstein constraint equations Alessandro Carlotto, Richard Schoen
+1405.0056v3 Gluing Eguchi-Hanson metrics and a question of Page S. Brendle, N. Kapouleas
+1303.0827v1 Critical metrics on connected sums of Einstein four-manifolds Matthew J. Gursky, Jeff A. Viaclovsky
+0908.1781v1 A Gluing Construction Regarding Point Particles in General Relativity Iva Stavrov Allen
+0109045v3 Gluing and wormholes for the Einstein constraint equations James Isenberg, Rafe Mazzeo, Daniel Pollack
+all:"singularities" AND all:"trapped surfaces" AND cat:math.AP evidence/aq9.xml
+2612.16204v1 \textbf{A \textit{b}-Mass Function in Melrose's \textit{b}-Geometry: Gauge-Adapted Horizons, Trapped Surfaces, and a Variational Mass Bound} Jean Baptiste Patenou
+2612.15843v1 On critical collapse in the $(2+1)$-dimensional Einstein-scalar field system Serban Cicortas, Igor Rodnianski
+2610.20468v1 A Scale-Critical $μ<\frac38$ Extension Principle for Spherically Symmetric Einstein-Scalar Field System Xinliang An, Haoyang Chen, Jaydeep Singh
+2609.23357v1 Instability of naked singularities of perfect fluid under $C^{1,α}$ gravitational perturbations Junbin Li, Tingting Li, Xi-Ping Zhu
+2609.15107v1 Interior gravitational perturbations to naked singularities of a scalar field Junbin Li, Tingting Li
+2609.04723v1 Naked Singularities beyond Spherical Symmetry: Instability of $κ$-Self-Similar Solutions via an Iteration Scheme Xinliang An, Shengrong Wu
+2608.09746v1 Formation of trapped surfaces for the spherically symmetric Einstein-Yang-Mills system with non-trivial incoming data Nikolaos Athanasiou, Puskar Mondal, Shing-Tung Yau
+2508.07655v1 Interior instability of naked singularities of a scalar field Junbin Li
+2505.20766v1 Scalar perturbations to naked singularities of perfect fluid Junbin Li, Xi-Ping Zhu
+2410.06701v1 Oppenheimer-Snyder type collapse for a collisionless gas Håkan Andréasson, Gerhard Rein
+2402.16250v2 A Proof of Weak Cosmic Censorship Conjecture for the Spherically Symmetric Einstein-Maxwell-Charged Scalar Field System Xinliang An, Hong Kiat Tan
+2209.06134v1 Extensions of Lorentzian Hawking--Page Solutions with Null Singularities, Spacelike Singularities, and Cauchy horizons of Taub--NUT type Serban Cicortas
+2010.12524v2 Anisotropic Dynamical Horizons Arising in Gravitational Collapse Xinliang An, Qing Han
+1903.02967v2 A Scale-Critical Trapped Surface Formation Criterion: A New Proof via Signature for Decay Rates Xinliang An
+1901.08346v2 Initial data and black holes for matter models Annegret Y. Burtscher
+1710.02422v2 Instability of spherical naked singularities of a scalar field under gravitational perturbations Junbin Li, Jue Liu
+1509.07956v3 Examples of naked singularity formation in higher-dimensional Einstein-vacuum spacetimes Xinliang An, Xuefeng Zhang
+1301.1072v2 Nonlinear interaction of impulsive gravitational waves for the vacuum Einstein equations Jonathan Luk, Igor Rodnianski
