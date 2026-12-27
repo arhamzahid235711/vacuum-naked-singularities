@@ -231,7 +231,7 @@ theorem junction (hab : a ≤ b) {C R σ : ℝ} (hC : 0 ≤ C) (hR : 0 < R) (hs 
       hC hR hf hg ?_ centres away
     filter_upwards [hc1] with i hi
     intro ξ
-    exact ((hi ξ).1.measurable.sub (hm ξ)).norm
+    exact ((hi ξ).1.measurable.sub (hm ξ)).norm.aemeasurable
   have hi := recover hab (hc1.mono fun _ he ξ => (he ξ).2)
     (hc1.mono fun _ he ξ => (he ξ).1.intervalIntegrable _ _)
     (fun ξ => (hm ξ).aestronglyMeasurable) ha (hlim 1 le_rfl (by linarith))

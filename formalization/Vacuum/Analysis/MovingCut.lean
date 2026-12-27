@@ -86,7 +86,7 @@ theorem kernel_integral (c : ℝ) {h α : ℝ} (hh : 0 ≤ h) (ha : 0 < α) :
 /-- The comparison works on any measurable portion of the affine interval.
 The cut can be on its boundary. Integrability is part of the conclusion. -/
 theorem integrate_pair {s : Set ℝ} (hs : MeasurableSet s) (hfin : volume s ≠ ⊤)
-    {u : ℝ → ℝ} (hm : Measurable u) (hu : ∀ x, 0 ≤ u x)
+    {u : ℝ → ℝ} (hm : AEMeasurable u (volume.restrict s)) (hu : ∀ x, 0 ≤ u x)
     {c d h α K η : ℝ} (hh : 0 ≤ h) (ha : 0 < α) (hK : 0 ≤ K)
     (hbound : ∀ x ∈ s, x ≠ c → x ≠ d →
         u x ≤ η + K * (kernel c h α x + kernel d h α x)) :
@@ -155,7 +155,7 @@ about the two cuts. Its contribution is uniform in the locations of both. -/
 theorem pair_bound {s : Set ℝ} (hs : MeasurableSet s) (hfin : volume s ≠ ⊤)
     {p σ R C : ℝ} (hp : 1 ≤ p) (ha : 0 < 1 - p * (1 - σ)) (hC : 0 ≤ C)
     {f g : ℝ → E} {c d h η : ℝ} (hf : Envelope s R C σ c f)
-    (hg : Envelope s R C σ d g) (hm : Measurable (fun x => ‖f x - g x‖))
+    (hg : Envelope s R C σ d g) (hm : AEMeasurable (fun x => ‖f x - g x‖) (volume.restrict s))
     (hη : 0 ≤ η) (hR : 2*h ≤ R) (hcd : |c - d| < h)
     (uniform : ∀ x ∈ s, h ≤ |x - c| → h ≤ |x - d| → ‖f x - g x‖ ≤ min 1 η) :
     IntegrableOn (fun x => ‖f x - g x‖ ^ p) s ∧
@@ -202,7 +202,7 @@ theorem strong {l : Filter ι} {s : Set ℝ} (hs : MeasurableSet s) (hfin : volu
     {f : ι → D → ℝ → E} {g : D → ℝ → E} {c : ι → D → ℝ} {d : D → ℝ}
     (hf : ∀ᶠ i in l, ∀ ξ, Envelope s R C σ (c i ξ) (f i ξ))
     (hg : ∀ ξ, Envelope s R C σ (d ξ) (g ξ))
-    (hm : ∀ᶠ i in l, ∀ ξ, Measurable (fun x => ‖f i ξ x - g ξ x‖))
+    (hm : ∀ᶠ i in l, ∀ ξ, AEMeasurable (fun x => ‖f i ξ x - g ξ x‖) (volume.restrict s))
     (centres : ∀ h > (0:ℝ), ∀ᶠ i in l, ∀ ξ, |c i ξ - d ξ| < h)
     (away : ∀ h > (0:ℝ), ∀ ε > (0:ℝ), ∀ᶠ i in l, ∀ ξ, ∀ x ∈ s,
       h ≤ |x - d ξ| → ‖f i ξ x - g ξ x‖ ≤ ε) :
