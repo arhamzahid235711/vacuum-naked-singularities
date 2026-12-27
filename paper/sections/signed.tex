@@ -254,9 +254,14 @@ $y/|y|$, and use the same extension for the $\rho$ velocity.
 Extend the angular velocity by multiplying its radial extension by
 $|y|$. Denote the extended velocity on $(t,\rho,y)$ by
 $X=(1,U)$, where $U=(r-1,vb)$ on the sphere.
-The differential of radial projection sends the extended angular
-velocity back to the spherical one. Thus the equation
-$DY[X]=cY+G$ holds on the tube in the ambient variables. We may use
+For each lifted direction $v e_i$, keep the time component zero,
+extend the $\rho$ component with degree zero and the angular component
+with degree one, as for $X$. The derivative of $y\mapsto y/|y|$
+divides tangential vectors by $|y|$. It therefore sends all three
+extended angular components back to the spherical ones. The chain
+rule for the degree-zero extensions of $W_j$ now gives the same
+screen derivatives on the tube. Thus $DY[X]=cY+G$ holds there in
+the ambient variables. We may use
 ordinary real derivatives there. Their bounds on the unit sphere and
 the conormal bounds determine one another to the same order, by the
 chain rule in a fixed finite atlas.
@@ -568,10 +573,7 @@ The change to $\tau$ on this band has bounded derivatives and inverse
 derivative. Integrating by parts on the two sides produces no surface
 term in the second derivatives because the first jets are continuous.
 This also proves the curvature formula almost everywhere with no
-singular summand. Differentiating $2S=c^{-1}\partial_\lambda c$
-shows that $\partial_\lambda S$ converges in these ray norms.
-The product $(\phi'/\phi)S$ converges uniformly on this compact band.
-The curvature assertion there follows by Hölder's inequality.
+singular summand.
 
 \step{The endpoints.}
 On the regular segment from the vertex use the affine and angular
@@ -591,9 +593,61 @@ and
  \phi/\lambda=A(\xi)+B(\xi)(1-\tau)/\tau
 \]
 with the coefficients converging in the corresponding angular norms.
-Together with classical convergence on the intervening regular
-compact pieces this proves both lines of \eqref{eq:sd-optical}.
-The joint assertion follows by integration over the compact sky.
+These assertions and classical convergence on the intervening
+regular compact pieces give the claimed convergence of $G$ over
+the entire compactified cylinder.
+
+\step{Affine integrals.}
+We give the conversion explicitly, since the compactification has
+unbounded inverse derivative at the end. Suppress the direction and
+write $F=\phi/\lambda$, $C=c$ as functions of $\tau$, with dots
+denoting $\partial_\tau$. In this paragraph put $H=C^{-1}\dot C/2$.
+Then
+\begin{equation}\label{eq:compact-affine}
+ \frac{\dd\tau}{\dd\lambda}=(1-\tau)^2,\qquad
+ \phi'=F+\tau(1-\tau)\dot F,\qquad S=(1-\tau)^2H .
+\end{equation}
+The formulas for $\phi'$ and $S$ extend continuously to both
+endpoints. The positive continuous function $F$ has positive minimum
+on the compact cylinder. The constraints give $\phi''\le0$ on each
+regular interval, since $S$ is self-adjoint for $C$. Continuity of
+$\phi'$ at the exceptional cut gives $\phi'\ge F(1)=A$ on the entire
+ray. Uniform convergence in \eqref{eq:compact-affine} therefore bounds
+the approximating slopes below by $\frac12\min_\xi A(\xi)>0$ for
+all sufficiently small repairs.
+
+The first-jet convergence gives $H_j\to H$ in $C^{0,\beta}$. In
+particular
+\[
+ \int_0^\infty \lambda|\Delta S|_q^2\,\dd\lambda
+    =\int_0^1 \tau(1-\tau)|\Delta H|_q^2\,\dd\tau,\qquad
+ \int_0^\infty |\Delta S|_q^p\,\dd\lambda
+    =\int_0^1 (1-\tau)^{2p-2}|\Delta H|_q^p\,\dd\tau .
+\]
+The second bound gives convergence for every fixed real $p\ge1$.
+For the curvature density, substitution into the Sachs equation
+cancels the leading derivative of $(1-\tau)^2$ and gives
+\begin{equation}\label{eq:compact-tidal}
+ \lambda\mathcal R\,\dd\lambda
+   =-(1-\tau)\left\{\tau\dot H+
+         2\left(1+\tau\frac{\dot F}{F}\right)H\right\}\dd\tau .
+\end{equation}
+Here $\dot H=C^{-1}(\ddot C-\dot C C^{-1}\dot C)/2$ almost everywhere.
+This is the weak derivative as well, by the matching of first jets
+and integrability proved above. The coefficient of $\ddot C$ in
+\eqref{eq:compact-tidal} is $L=-\tau(1-\tau)C^{-1}/2$.
+The rest, denoted $B_*$, is continuous in the compactified first jet.
+With integrals over $(0,1)$ on the right, we obtain
+\[
+ \int_0^\infty \lambda|\Delta\mathcal R|_q\,\dd\lambda
+ \le \|L_j\|_\infty\int|\Delta\ddot C|_q
+   +\|\Delta L\|_\infty\int|\ddot C|_q+\|\Delta B_*\|_\infty .
+\]
+The second integral is uniformly bounded in the direction, for
+instance by comparison with any single sufficiently late smooth
+member in the raywise $L^1$ estimate. All three terms tend to zero
+uniformly. This proves \eqref{eq:sd-optical} and, by integration
+over the compact sky, the joint assertion.
 \end{proof}
 
 \begin{remark}[The marking and the order of choices]
