@@ -35,3 +35,7 @@ The FM use of TJ invokes its late transverse inverse on the new optical map. It 
 * [Verified algebra](research/verified-lemmas/README.md) distinguishes kernel-checked statements from calculations.
 * [Open problems](research/open-lemmas/README.md), [negative results](research/failed-approaches/README.md) and [scope counterexamples](research/counterexamples/README.md) specify what is unresolved.
 * [Review chronology](audit/README.md) identifies revisions, objections and fixes.
+
+## Continuing research
+
+The [program ledger](research/synthesis/ledger.md) records the post-4453d31 work on mixed estimates, magnetic resonances and a different approach via dispersive regularization of the central puncture. All remain separate from the 47-page baseline. The conormal estimates concern a new stability problem for small spatial data on many dyadic annuli. The central chart, regular continuation, convergence to the background, applicability to the geometric RSR data and the continuation to a complete end require their own verification.
