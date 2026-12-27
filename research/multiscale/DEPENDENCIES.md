@@ -1,6 +1,6 @@
 # MS dependency list
 
-**27 December 2026. Integrated candidate incorporating PC and the last-cut checks after 1e077bc.** The new statement and assembly are in [MS-theorem](MS-theorem.md). An argument submitted for checking is distinct from a verified implication. The baseline referee report covers only the 47-page paper at 4453d31. It offers conditional support for that weak characteristic approximation under the named SR and RSR inputs, with source caveats and minor repairs. It does not support the nondegenerate theorem below by transfer.
+**27 December 2026. Integrated candidate incorporating PC, the last-cut checks and MS-6.** The new statement and assembly are in [MS-theorem](MS-theorem.md). An argument submitted for checking is distinct from a verified implication. The baseline referee report covers only the 47-page paper at 4453d31. It offers conditional support for that weak characteristic approximation under the named SR and RSR inputs, with source caveats and minor repairs. It does not support the nondegenerate theorem below by transfer.
 
 ## Reading the graph
 
@@ -26,6 +26,9 @@ Each row below gives the immediate inputs to a proof in this directory unless an
 | III-B | II, I, BG, X-C, PC | [GC-014a](GC-014-comparison.md) common negative side for the **limit** and old metric, equality of graphs, every causal curve and both radial ends | Local implication |
 | III | III-A, III-B, II-A | [GC-014b–c](GC-014-comparison.md), [UE-004](UE-004-limit.md) interior contraction and chart agreement. [GC-019](GC-019-no-impulse.md) plus GC-017 (21) excludes an impulsive Weyl term after these identifications | Proof supplied |
 | IV | I–III, BG | [UE-005 §§1–4](UE-005-vertex.md) actual vertex, rough crossing and causal coverage, [MS-4F](MS-4-fixed.md) same fixed prescription on every genuine cone, [UE-006 §§3–4](UE-006-outer.md) exact optical overlap and marking. UE-006 §§1–2 give an optional longer controlled profile | Proof supplied |
+| SD-A | I, II, negative half of BG-E, PC, GC-013a, GC-014a | [MS-6a](MS-6-damping.md) convergence of the invariant front jets to the prescribed values even when $v\to0$ with $a_{\rm r}/v\to0$ | Local implication, new |
+| SD-B | SD-A, GC-017 (12)–(13), II-A | [MS-6b–c](MS-6-damping.md) the signed extreme Bianchi row and the differential of the backwards flow give (SD3) and strong (SD6)–(SD7) through the reversed front. This route excludes impulse independently of positive-side identification | Local implication, new |
+| SD | SD-B, IV | [MS-6d](MS-6-damping.md) joint first derivatives and raywise second derivatives on the compactified marked cone, uniform shear and weighted absolute curvature convergence (MS.6) | Proof supplied for the specified axial profiles, new |
 | V-0 | II, IV | [MS-5a0](MS-5-slab.md) cut metric, clock, nonaffinity, actual two-sided vacuum strip, conversion (S0)–(S0b), all initial weights and Cauchy corner jets | Local implication |
 | V-A | V-0, II-A, X-L | [GC-012](GC-012-MS5-structures.md) identities (1)–(6), [MS-5a–d](MS-5-slab.md) (S7) flux, (S11) recovery, (S12) determinant, (S13) small regular band, (S14) ordinary transport, (S15) individual smooth restart and reach through the conformal endpoint | Proof supplied |
 | V-F | V-A, IV, X-C, X-P | [MS-5e–f](MS-5-end.md) spacelike ball K, finite reduced wave problem, positive physical region and its null boundary. All interior geodesics starting **above K** have infinite future null affine length | Proof supplied |
@@ -34,7 +37,11 @@ Each row below gives the immediate inputs to a proof in this directory unless an
 | MG | V, MG-C, PC | [Regular comparison](../../manuscripts/ms/comparison.tex) with each competitor for these data. The paired extension must already be covered by the smooth member. This proves universality for these regular approximants | Proof supplied, new |
 | R | BG, II, IV, V-A | [MS-R1–3](MS-R-reference.md) open negative future-side limit and earlier piece, bounded affine lengths, shrinking-loop obstruction, all possible future exits | Proof supplied |
 | R4 | R, X-C, X-M, PC, MG-C, common regular crossing germ, identical data, $C^8$ metric up to the later faces and $C^7$ affine marking | [MS-R4](MS-R-reference.md) comparison to a preassigned later classical development with the stated past condition | Proof supplied, optional |
-| MS | BG, I, II, III, IV, V, MG, R, plus R4 for the optional identification | [Integrated statement](MS-theorem.md) approximation by complete ends in the marked global distance including the weighted squared shear and limiting slope | Draft, review of revised dependencies pending |
+| MS | BG, I, II, III, IV, V, MG, R, plus SD for (MS.6) and R4 for the optional identification | [Integrated statement](MS-theorem.md) approximation by complete ends in the marked global distance including the weighted squared shear and limiting slope | Draft, review of revised dependencies pending |
+
+## Separate research branches of the argument
+
+The [independent source assessment](../../audit/multiscale/GC-023/independent.md) accepts GC-023 as a reduction subject to specific conclusions of SR. It raises concerns about the supporting proof in the arXiv version. No unconditional certification of X-SR follows. [GC-024](GC-024-whole-cone.md) and [UE-013](UE-013-long-sheet.md) study when the original longer prescription works. [GC-025](GC-025-intrinsic-corner.md) supplies a candidate alternative starting at round cuts of the twisted front. It uses GC-010 and GC-018 to supply the exterior without X-SR. The missing regular-vertex cap and the identification with any earlier SR solution are separate problems. None of these alternatives is a premise of the main argument here.
 
 ## Quantifiers and limits on the result
 

@@ -32,3 +32,7 @@ Additional notes cover [the regular cone comparison](referee1-GC006.md) and two 
 The dated independent integrated verdict assumes specified external results, including a consistent reading of parts of the SR interior construction. It does not cover [the later reduction of those inputs](../research/multiscale/GC-023-interior-input.md). The two sector reviewers worked on their respective proof components. The third reviewer assessed the combined proof independently. These roles differ from three independent, blinded external reviews.
 
 The [preliminary GC-008/009 checks](../archive/workspaces/gravitational-focusing/reviewGC89/PAUSED.md) ended before a verdict. They concern a different higher-order matching question. The [archived workspace](../archive/README.md) preserves review snapshots, earlier objections, script outputs and raw report versions.
+
+## Review of the reduced SR input
+
+[Independent check of GC-023](multiscale/GC-023/independent.md) with [source hashes](multiscale/GC-023/digest) and [additional files consulted](multiscale/GC-023/digest.material). This is a conditional assessment of a reduction. It records specific concerns about the proof of the external input. It does not certify the stronger construction or the subsequent intrinsic-corner route.

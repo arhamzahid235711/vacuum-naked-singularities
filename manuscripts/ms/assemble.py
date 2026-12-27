@@ -151,6 +151,8 @@ include(source('UE-006',before='## 1.'))
 include('## UE-006, optional variant. Longer controlled profiles\n\n'+source('UE-006',before='## 3.',after='## 1. Choice of regular completion for a constructed RSR reference'))
 include('## 3. The future clock, optical overlap and compactified regularity\n\nFor the fixed prescription (F) proceed directly with the following argument. In the longer variant the same argument uses its corresponding cutoff.\n\n'+source('UE-006',before='## 5.',after='## 3. The future clock, optical overlap and compactified regularity'))
 
+include(source('MS-6-damping'))
+
 chapter('IV. The future end and maximality')
 include(source('GC-012',1,1)+'\n\n'+source('GC-012',5,before='## Further proposed steps'))
 include(source('MS-5-slab'))

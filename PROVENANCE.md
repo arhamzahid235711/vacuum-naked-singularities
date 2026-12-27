@@ -21,3 +21,7 @@ On 27 December 2026 UTC the owner requested preservation on the public repositor
 A second checkout fetched both remote branches and tags. File hashes, tracked object IDs and the contents of selected GitHub blobs were compared with the originals. The independent GitHub copy also supplied the source for a clean build. [Evidence for the first archive commit](verification/github-3164529.txt), [file manifest](MANIFEST.md), [test scope](verification/README.md).
 
 The independent referee's comparison question and proposed direct finite-regularity proof are recorded separately. Work after the first integrated assessment continues in the existing division of responsibilities. GC covers reference and interface, UE covers the evolution, and the combined audit is the third assignment. The work remains AI-generated research.
+
+## Signed estimate after a73de6b
+
+The parent derived MS-6 and the stronger marked topology in (MS.6). The comparison agent prepared GC-024 and GC-025, and the evolution agent supplied UE-013. The independent referee checked the reduced interior input in the dated [GC-023 report](audit/multiscale/GC-023/independent.md). That report concerns the sources identified there. Its reproduction of short formula fragments is for mathematical criticism. Third-party source archives remain outside this repository. The [remote record](verification/github-a73de6b.txt) covers the preceding manuscript.

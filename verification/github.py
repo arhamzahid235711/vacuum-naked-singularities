@@ -72,6 +72,7 @@ if args.contents:
         "audit/multiscale/UE-010-integrated-audit.md", "audit/multiscale/GC-021-integrated-review.md",
         "audit/referee1.md", "audit/referee2.md", "audit/referee3.md",
         "research/multiscale/MS-theorem.md", "research/multiscale/DEPENDENCIES.md",
+        "audit/multiscale/GC-023/independent.md", "research/multiscale/MS-6-damping.md",
         "verification/1e077bc/local/lean-ms.log", "README.md", "MANIFEST.md", "verification/files.sha256"))
     for path in sorted(inspect):
         blob = api("/git/blobs/" + payload[path][1])
